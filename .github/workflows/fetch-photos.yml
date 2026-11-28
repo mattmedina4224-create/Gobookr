@@ -1,0 +1,33 @@
+name: fetch-photos (temporary)
+on:
+  push:
+    branches: [tmp/fetch-photos]
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Find candidates on Pexels search pages and download them
+        run: |
+          mkdir -p out
+          UA='Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36'
+          for term in hair-coloring waxing eyebrow-threading esthetician permanent-makeup makeup-artist wedding-makeup spray-tan; do
+            curl -sL -A "$UA" -H 'Accept-Language: en-US' "https://www.pexels.com/search/${term}/" -o "out/search-${term}.html" || true
+            echo "$term: $(wc -c < out/search-${term}.html) bytes, $(grep -o 'images.pexels.com/photos/[0-9]*' out/search-${term}.html | sort -u | wc -l) ids"
+            grep -o 'images.pexels.com/photos/[0-9]*' "out/search-${term}.html" | sed 's#.*/##' | awk '!s[$0]++' | head -8 > "out/ids-${term}.txt" || true
+          done
+          printf '%s\n' 8468127 4981476 3993312 8468036 > out/ids-known-colorist.txt
+          printf '%s\n' 12115040 5069494 13899862 12115041 > out/ids-known-esthetician.txt
+          printf '%s\n' 5178004 3148935 7585308 20593111 > out/ids-known-makeup.txt
+          for f in out/ids-*.txt; do
+            name=$(basename "$f" .txt | sed 's/^ids-//')
+            while read -r id; do
+              [ -n "$id" ] || continue
+              curl -sfL -A "$UA" "https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&w=1200" -o "out/${name}--${id}.jpg" || echo "fail $id"
+            done < "$f"
+          done
+          ls -la out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: photos
+          path: out/*.jpg
+          retention-days: 1
