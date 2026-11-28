@@ -15,16 +15,28 @@ const ICON = {
   star: '<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="m12 3.5 2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8-4.3-4.1 5.9-.9z"/></svg>',
 };
 
-// Photo categories for the "Browse by service" rail. Remaining categories are chips below.
+// "Browse by service": every profession in the catalog. Ones with a photo render as photo tiles in the
+// slider; ones still waiting for a photo render as buttons underneath until a photo is added here.
 const CATALOG_VALUES = new Set(PROFESSIONAL_CATEGORIES.map((item) => item.value));
-const PHOTO_CATEGORIES = [
+const SERVICE_TILES = [
   { value: 'barber', label: 'Barbers', sub: 'Fades, cuts, beards', img: '/images/category-barber-v1.webp', alt: 'A barber finishing a clean fade haircut' },
-  { value: 'stylist', label: 'Hairstylists', sub: 'Cuts, color, styling', img: '/images/category-hair-v1.webp', alt: 'Hair styling in a bright salon' },
-  { value: 'nail_technician', label: 'Nails', sub: 'Manicures, nail art', img: '/images/category-nails-polish-v1.webp', alt: 'A nail technician painting a client\'s nails a deep burgundy' },
-  { value: 'eyelash_technician', label: 'Lashes & brows', sub: 'Extensions, lifts, shaping', img: '/images/category-lashes-ext-v1.webp', alt: 'A lash technician applying eyelash extensions' },
+  { value: 'stylist', label: 'Hairstylists', sub: 'Cuts, styling, blowouts', img: '/images/category-hair-v1.webp', alt: 'Hair styling in a bright salon' },
+  { value: 'colorist', label: 'Colorists', sub: 'Balayage, highlights, color' },
+  { value: 'nail_technician', label: 'Nails', sub: 'Manicures, nail art', img: '/images/category-nails-polish-v1.webp', alt: "A nail technician painting a client's nails a deep burgundy" },
+  { value: 'eyelash_technician', label: 'Lashes', sub: 'Extensions, lifts', img: '/images/category-lashes-ext-v1.webp', alt: 'A lash technician applying eyelash extensions' },
+  { value: 'eyebrow_technician', label: 'Brows', sub: 'Tinting, shaping, lamination', img: '/images/category-brows-tint-v1.webp', alt: 'A brow artist tinting a client\'s eyebrows' },
+  { value: 'threading_specialist', label: 'Threading', sub: 'Brows and face' },
+  { value: 'waxing_specialist', label: 'Waxing', sub: 'Face and body' },
+  { value: 'esthetician', label: 'Estheticians', sub: 'Facials, skincare' },
+  { value: 'permanent_makeup_artist', label: 'Permanent makeup', sub: 'Microblading, lip blush' },
+  { value: 'makeup_artist', label: 'Makeup artists', sub: 'Events, photoshoots' },
+  { value: 'wedding_services', label: 'Weddings', sub: 'Bridal hair and makeup' },
+  { value: 'spray_tan_specialist', label: 'Spray tans', sub: 'Sunless tanning' },
   { value: 'tattoo_artist', label: 'Tattoo artists', sub: 'Fine line to full sleeves', img: '/images/category-tattoos-stock-v1.webp', alt: 'A tattoo artist working with blue gloves' },
   { value: 'massage_therapist', label: 'Massage', sub: 'Deep tissue, relaxation', img: '/images/category-massage-stock-v1.webp', alt: 'A professional providing a neck and shoulder massage in a spa' },
 ].filter((item) => CATALOG_VALUES.has(item.value)); // only link categories the canonical catalog supports
+const PHOTO_CATEGORIES = SERVICE_TILES.filter((item) => item.img);
+const PENDING_CATEGORIES = SERVICE_TILES.filter((item) => !item.img);
 
 const POPULAR_SPECIALTIES = ['Skin fade', 'Balayage', 'Russian manicure', 'Lash extensions', 'Brow lamination', 'Silk press', 'Deep tissue massage', 'Fine-line tattoo', 'Bridal makeup', 'Beard trim'];
 
@@ -129,20 +141,15 @@ module.exports = function (router) {
   <section class="gb-section" aria-labelledby="home-cats-title">
     <div class="container">
       <div class="gb-section-head"><div><h2 id="home-cats-title">Browse by service</h2><p>Start with what you need. Every result is a real, local professional.</p></div><a class="gb-link" href="/specialties">All services &amp; specialties ${ICON.arrow}</a></div>
-      <div class="gb-cat-rail">
+      <div class="gb-cat-rail-wrap">
+      <button class="gb-rail-btn gb-rail-prev" type="button" aria-label="Previous services" hidden><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m15 6-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <div class="gb-cat-rail" id="service-rail">
         ${PHOTO_CATEGORIES.map((c) => `<a class="gb-cat home-photo-card" href="/search?type=professionals&amp;category=${c.value}"><img src="${c.img}" width="720" height="720" alt="${escapeHtml(c.alt)}" loading="lazy" decoding="async" /><span class="gb-cat-name">${escapeHtml(c.label)}<span class="gb-cat-sub">${escapeHtml(c.sub)}</span></span></a>`).join('')}
       </div>
-      <div class="gb-cat-more home-pills gb-chips" aria-label="More services">
-        <a href="/search?category=colorist">Colorists</a>
-        <a href="/search?category=eyebrow_technician">Eyebrow Technicians</a>
-        <a href="/search?category=waxing_specialist">Waxing Specialists</a>
-        <a href="/search?category=esthetician">Estheticians</a>
-        <a href="/search?category=permanent_makeup_artist">Permanent Makeup</a>
-        <a href="/search?category=threading_specialist">Threading Specialists</a>
-        <a href="/search?category=massage_therapist">Massage Therapists</a>
-        <a href="/search?category=makeup_artist">Makeup Artists</a>
-        <a href="/search?category=wedding_services">Weddings</a>
+      <button class="gb-rail-btn gb-rail-next" type="button" aria-label="More services" aria-controls="service-rail"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9 6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
       </div>
+      <script>(() => { const rail = document.getElementById('service-rail'); if (!rail) return; const wrap = rail.parentNode; const prev = wrap.querySelector('.gb-rail-prev'); const next = wrap.querySelector('.gb-rail-next'); const step = () => Math.max(rail.clientWidth * 0.8, 200); const sync = () => { prev.hidden = rail.scrollLeft < 8; next.hidden = rail.scrollLeft + rail.clientWidth >= rail.scrollWidth - 8; }; prev.addEventListener('click', () => rail.scrollBy({ left: -step() })); next.addEventListener('click', () => rail.scrollBy({ left: step() })); rail.addEventListener('scroll', sync, { passive: true }); window.addEventListener('resize', sync); sync(); })();</script>
+      ${PENDING_CATEGORIES.length ? `<div class="gb-cat-more home-pills gb-chips" aria-label="More services">${PENDING_CATEGORIES.map((c) => `<a href="/search?category=${c.value}">${escapeHtml(c.label)}</a>`).join('')}</div>` : ''}
     </div>
   </section>
 

@@ -85,9 +85,11 @@ test('marketplace cards show multiple specialties instead of only the legacy cat
 
 test('homepage exposes makeup weddings and massage as direct discovery paths', () => {
   const src = read('routes/home.js');
-  assert.match(src, /search\?category=massage_therapist">Massage Therapists/);
-  assert.match(src, /search\?category=makeup_artist">Makeup Artists/);
-  assert.match(src, /search\?category=wedding_services">Weddings/);
+  // Every profession is listed in SERVICE_TILES and linked from the "Browse by service" slider
+  assert.match(src, /value: 'massage_therapist', label: 'Massage'/);
+  assert.match(src, /value: 'makeup_artist', label: 'Makeup artists'/);
+  assert.match(src, /value: 'wedding_services', label: 'Weddings'/);
+  assert.match(src, /search\?type=professionals&amp;category=\$\{c\.value\}/);
   assert.match(src, /\(pro\.categories \|\| \[\]\)\.slice\(0, 3\)\.map\(slugCategory\)/);
 });
 

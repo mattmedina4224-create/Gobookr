@@ -1122,3 +1122,18 @@ td { border-bottom: 1px solid var(--gb-line); padding: 12px; vertical-align: top
 .profile-page .profile-head.no-avatar, .profile-v3 .profile-head.no-avatar { grid-template-columns: minmax(0, 1fr) minmax(240px, 300px); }
 @media (max-width: 860px) { .profile-page .profile-head.no-avatar, .profile-v3 .profile-head.no-avatar { grid-template-columns: minmax(0, 1fr); } }
 .gb-collage-bottom img { object-position: 50% 45%; }
+
+/* "Browse by service" is one swipeable row at every width; arrow buttons on larger screens */
+.gb-cat-rail-wrap { position: relative; }
+.gb-cat-rail { display: grid; grid-auto-flow: column; grid-auto-columns: calc((100% - 5 * 14px) / 6); grid-template-columns: none; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; scrollbar-width: none; padding-bottom: 4px; }
+.gb-cat-rail::-webkit-scrollbar { display: none; }
+.gb-cat-rail > .gb-cat { scroll-snap-align: start; }
+.gb-rail-btn { position: absolute; top: 50%; z-index: 2; width: 40px; height: 40px; margin-top: -24px; border-radius: 50%; border: 1px solid var(--gb-line); background: var(--gb-white); color: var(--gb-ink); display: grid; place-items: center; cursor: pointer; box-shadow: 0 4px 14px -6px rgba(42, 33, 27, .35); }
+.gb-rail-btn:hover { background: var(--gb-cloud); }
+.gb-rail-btn:focus-visible { outline: 2px solid var(--gb-iris-ink); outline-offset: 2px; }
+.gb-rail-btn[hidden] { display: none; }
+.gb-rail-prev { left: -20px; }
+.gb-rail-next { right: -20px; }
+.gb-rail-btn svg { width: 18px; height: 18px; }
+@media (max-width: 1000px) { .gb-cat-rail { grid-auto-columns: calc((100% - 3 * 14px) / 4); } }
+@media (max-width: 760px) { .gb-rail-btn { display: none; } }
