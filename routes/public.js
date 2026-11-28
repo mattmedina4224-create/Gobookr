@@ -56,8 +56,8 @@ const SEARCH_SERVICE_PHOTOS = [
   { value: 'barber', label: 'Barbers', img: '/images/category-barber-v1.webp' },
   { value: 'stylist', label: 'Hair', img: '/images/category-hair-v1.webp' },
   { value: 'nail_technician', label: 'Nails', img: '/images/category-nails-art-v1.webp' },
-  { value: 'eyelash_technician', label: 'Lashes', img: '/images/category-lashes-v1.webp' },
-  { value: 'eyebrow_technician', label: 'Brows', img: '/images/category-lashes-stock-v1.webp' },
+  { value: 'eyelash_technician', label: 'Lashes', img: '/images/category-lashes-ext-v1.webp' },
+  { value: 'eyebrow_technician', label: 'Brows', img: '/images/category-brows-tint-v1.webp' },
   { value: 'massage_therapist', label: 'Massage', img: '/images/category-massage-v1.webp' },
   { value: 'tattoo_artist', label: 'Tattoo', img: '/images/category-tattoos-v1.webp' },
 ];

@@ -21,7 +21,7 @@ const PHOTO_CATEGORIES = [
   { value: 'barber', label: 'Barbers', sub: 'Fades, cuts, beards', img: '/images/category-barber-v1.webp', alt: 'A barber finishing a clean fade haircut' },
   { value: 'stylist', label: 'Hairstylists', sub: 'Cuts, color, styling', img: '/images/category-hair-v1.webp', alt: 'Hair styling in a bright salon' },
   { value: 'nail_technician', label: 'Nails', sub: 'Manicures, nail art', img: '/images/category-nails-polish-v1.webp', alt: 'A nail technician painting a client\'s nails a deep burgundy' },
-  { value: 'eyelash_technician', label: 'Lashes & brows', sub: 'Extensions, lifts, shaping', img: '/images/category-lashes-stock-v1.webp', alt: "A beauty professional grooming a client's brows" },
+  { value: 'eyelash_technician', label: 'Lashes & brows', sub: 'Extensions, lifts, shaping', img: '/images/category-lashes-ext-v1.webp', alt: 'A lash technician applying eyelash extensions' },
   { value: 'tattoo_artist', label: 'Tattoo artists', sub: 'Fine line to full sleeves', img: '/images/category-tattoos-stock-v1.webp', alt: 'A tattoo artist working with blue gloves' },
   { value: 'massage_therapist', label: 'Massage', sub: 'Deep tissue, relaxation', img: '/images/category-massage-stock-v1.webp', alt: 'A professional providing a neck and shoulder massage in a spa' },
 ].filter((item) => CATALOG_VALUES.has(item.value)); // only link categories the canonical catalog supports
@@ -36,8 +36,8 @@ function initials(name) {
 const SPECIALTY_PHOTOS = {
   'Skin fade': '/images/category-barber-v1.webp', 'Beard trim': '/images/category-barber-v1.webp',
   'Balayage': '/images/category-hair-v1.webp', 'Silk press': '/images/category-hair-v1.webp',
-  'Russian manicure': '/images/category-nails-art-v1.webp', 'Lash extensions': '/images/category-lashes-v1.webp',
-  'Brow lamination': '/images/category-lashes-stock-v1.webp', 'Bridal makeup': '/images/category-lashes-v1.webp',
+  'Russian manicure': '/images/category-nails-art-v1.webp', 'Lash extensions': '/images/category-lashes-ext-v1.webp',
+  'Brow lamination': '/images/category-brows-tint-v1.webp', 'Bridal makeup': '/images/category-hair-v1.webp',
   'Deep tissue massage': '/images/category-massage-stock-v1.webp', 'Fine-line tattoo': '/images/category-tattoos-v1.webp',
 };
 
@@ -177,7 +177,7 @@ module.exports = function (router) {
     <div class="container">
       <div class="gb-section-head"><div><h2 id="home-how-title">How booking works</h2></div></div>
       <ol class="gb-steps">
-        <li><figure class="gb-step-photo"><img src="/images/category-lashes-v1.webp" alt="" width="720" height="720" loading="lazy" decoding="async" /></figure><h3>Search by service and city</h3><p>Look for a service, a specialty like balayage, or a professional by name.</p></li>
+        <li><figure class="gb-step-photo"><img src="/images/category-brows-tint-v1.webp" alt="" width="960" height="636" loading="lazy" decoding="async" /></figure><h3>Search by service and city</h3><p>Look for a service, a specialty like balayage, or a professional by name.</p></li>
         <li><figure class="gb-step-photo"><img src="/images/category-tattoos-v1.webp" alt="" width="720" height="720" loading="lazy" decoding="async" /></figure><h3>Compare profiles</h3><p>Check where they work, what they offer, and whether their license is verified.</p></li>
         <li><figure class="gb-step-photo"><img src="/images/category-massage-v1.webp" alt="" width="720" height="720" loading="lazy" decoding="async" /></figure><h3>Book on their site</h3><p>Booking opens the scheduling page the professional already uses, like Booksy or Vagaro.</p></li>
       </ol>
