@@ -1,5 +1,7 @@
 'use strict';
 const { recordSearch } = require('../lib/marketplace-events');
+// Without a text query, owner-managed and more complete profiles come first (real signals only), then newest.
+const COMPLETENESS_ORDER = " ORDER BY (pro_profiles.claim_status = 'claimed') DESC, (COALESCE(pro_profiles.profile_photo_url, '') <> '') DESC, (COALESCE(pro_profiles.bio, '') <> '') DESC, pro_profiles.id DESC";
 
 const db = require('../db');
 const { favoriteIds, favoriteControl } = require('../lib/favorites');
@@ -232,7 +234,7 @@ module.exports = function (router) {
         query = query.replace('SELECT pro_profiles.*', `SELECT pro_profiles.*, (SELECT matched.name FROM services matched WHERE matched.pro_id = pro_profiles.id AND ${serviceMatch.sql} ORDER BY matched.id LIMIT 1) AS matched_service, (${textSearch.order}) AS search_score`);
         params = [...serviceMatch.args, ...textSearch.orderArgs, ...params];
       }
-      return db.prepare(query + (textSearch ? ' ORDER BY search_score DESC, id DESC' : ' ORDER BY id DESC') + ' LIMIT ' + limit + (offset ? ' OFFSET ' + Number(offset) : '')).all(...params);
+      return db.prepare(query + (textSearch ? ' ORDER BY search_score DESC, id DESC' : COMPLETENESS_ORDER) + ' LIMIT ' + limit + (offset ? ' OFFSET ' + Number(offset) : '')).all(...params);
     };
     // Two bounded selects, one bulk hydration: city-only rows never displace radius matches.
     const primaryPros = resultType === 'businesses' ? [] : findPros(sql, args, 200);
