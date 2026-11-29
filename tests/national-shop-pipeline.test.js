@@ -103,7 +103,7 @@ test('expansion dashboard requires an admin before any query runs', async () => 
   const queries = []; const routes = {};
   const deps = {
     '../db': { prepare(q) { queries.push(q); return { all: () => [] }; } }, '../lib/layout': { layout: () => '' }, '../lib/http': { send() {} },
-    '../lib/util': require('../lib/util'), '../lib/admin': { requireAdmin: () => false }, '../lib/shop-states': require('../lib/shop-states'), '../lib/shop-categories': require('../lib/shop-categories'),
+    '../lib/util': require('../lib/util'), '../lib/admin': { requireAdmin: () => false }, '../lib/admin-shell': { adminLayout: () => '' }, '../lib/shop-states': require('../lib/shop-states'), '../lib/shop-categories': require('../lib/shop-categories'),
   };
   const mod = { exports: {} };
   vm.runInNewContext(fs.readFileSync(path.join(__dirname, '../routes/admin-expansion.js'), 'utf8'), { module: mod, exports: mod.exports, require: (id) => { if (id in deps) return deps[id]; throw new Error('Unexpected dependency ' + id); } });

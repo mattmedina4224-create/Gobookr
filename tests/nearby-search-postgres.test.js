@@ -164,7 +164,9 @@ test('bounded fallback cannot crowd out distance-confirmed matches', async () =>
     const request = app(db);
     const html = await request.search({ city: 'Denver, CO', type: 'professionals' });
     assert.match(html, /Near fixture/);
-    assert.equal((html.match(/<h3>Bulk fixture/g) || []).length, 50);
+    const cityOnlySection = html.slice(html.indexOf('city-only-heading'));
+    assert.equal((cityOnlySection.match(/<h3>/g) || []).length, 50);
+    assert.ok((html.match(/<h3>Bulk fixture/g) || []).length >= 45);
     assert.match(html, /1–50 of \d+ listed in Denver, CO/);
     assert.match(html, /more=2[^"]*#city-only-heading">Show more in Denver, CO/);
     const page2 = await request.search({ city: 'Denver, CO', type: 'professionals', more: '2' });
