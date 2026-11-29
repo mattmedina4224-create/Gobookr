@@ -1145,3 +1145,19 @@ td { border-bottom: 1px solid var(--gb-line); padding: 12px; vertical-align: top
   .gb-hero-proof li:nth-child(n+3) { display: none; }
   .home-search-hint { font-size: .9375rem; margin-top: 12px; }
 }
+
+/* Report this listing */
+.listing-report-line { padding: 8px 0 40px; font-size: var(--gb-text-sm); }
+.listing-report-line a { color: var(--gb-ink-2); text-decoration: underline; text-underline-offset: 3px; }
+.report-page { padding-top: 32px; padding-bottom: 64px; }
+.report-card { max-width: 620px; margin: 0 auto; background: #fff; border: 1px solid var(--gb-silver, #EEE6DF); border-radius: 20px; padding: clamp(20px, 4vw, 36px); }
+.report-card h1 { font-size: clamp(1.75rem, 4vw, 2.25rem); margin: 12px 0 8px; }
+.report-form { display: grid; gap: 10px; margin-top: 20px; }
+.report-form fieldset { border: 0; padding: 0; margin: 0 0 8px; display: grid; gap: 6px; }
+.report-form legend { font-weight: 700; margin-bottom: 8px; }
+.report-option { display: flex; gap: 10px; align-items: center; min-height: 44px; padding: 8px 12px; border: 1px solid var(--gb-silver, #EEE6DF); border-radius: 12px; cursor: pointer; }
+.report-option:has(input:checked) { border-color: var(--gb-ink); background: var(--gb-cloud, #FBF7F3); }
+.report-form textarea, .report-form input[type=email] { width: 100%; }
+.report-form .btn { justify-self: start; margin-top: 8px; }
+.report-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.form-error { color: #9F1D1D; background: #FDECEC; border-radius: 12px; padding: 10px 14px; }

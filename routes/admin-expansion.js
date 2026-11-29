@@ -7,6 +7,7 @@ const { layout } = require('../lib/layout');
 const { send } = require('../lib/http');
 const { escapeHtml } = require('../lib/util');
 const { requireAdmin } = require('../lib/admin');
+const { adminLayout } = require('../lib/admin-shell');
 const { STATES } = require('../lib/shop-states');
 const { shopCategoryLabel } = require('../lib/shop-categories');
 
@@ -98,6 +99,6 @@ module.exports = function (router) {
         <tbody>${rows}</tbody>
       </table></div>
     </section>`;
-    send(ctx.res, layout({ title: 'National shop expansion', currentUser: ctx.currentUser, session: ctx.session, body }));
+    send(ctx.res, adminLayout('expansion', { title: 'National shop expansion', currentUser: ctx.currentUser, session: ctx.session, body }));
   });
 };

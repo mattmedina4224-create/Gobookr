@@ -6,6 +6,7 @@ const { send, redirect } = require('../lib/http');
 const { escapeHtml } = require('../lib/util');
 
 const { requireAdmin } = require('../lib/admin');
+const { adminLayout } = require('../lib/admin-shell');
 
 module.exports = function (router) {
   router.get('/admin/licenses', async (ctx) => {
@@ -41,7 +42,7 @@ module.exports = function (router) {
       </section>
     `;
 
-    send(ctx.res, layout({
+    send(ctx.res, adminLayout('licenses', {
       title: 'License Verification',
       currentUser: ctx.currentUser,
       session: ctx.session,
@@ -63,7 +64,7 @@ module.exports = function (router) {
       FROM shop_claims sc JOIN shops s ON s.id=sc.shop_id JOIN users u ON u.id=sc.claimant_user_id
       WHERE sc.status='pending' ORDER BY sc.requested_at ASC`).all();
     const rows = claims.map(x => `<tr><td><a href="/shop/${x.shop_id}">${escapeHtml(x.shop_name)}</a></td><td>${escapeHtml(x.city)}, ${escapeHtml(x.state)}</td><td>${escapeHtml(x.claimant_name || '')}<br><span class="muted">${escapeHtml(x.claimant_email || '')}</span></td><td>${escapeHtml(String(x.requested_at || ''))}</td><td><form method="POST" action="/admin/shop-claims/${x.id}/approve" style="display:inline"><input type="hidden" name="_csrf" value="${escapeHtml(ctx.session.csrf_token)}"><button class="btn small" type="submit">Approve</button></form> <form method="POST" action="/admin/shop-claims/${x.id}/reject" style="display:inline"><input type="hidden" name="_csrf" value="${escapeHtml(ctx.session.csrf_token)}"><button class="btn ghost small" type="submit">Reject</button></form></td></tr>`).join('');
-    send(ctx.res, layout({title:'Business account claims',currentUser:ctx.currentUser,session:ctx.session,body:`<section class="section container"><h1>Business Account Claim Requests</h1><p class="muted">Verify business ownership before approving access.</p>${rows ? `<table><thead><tr><th>Shop</th><th>Location</th><th>Claimant</th><th>Requested</th><th>Action</th></tr></thead><tbody>${rows}</tbody></table>` : '<div class="panel"><p class="muted" style="margin:0;">No business account claims are waiting for review.</p></div>'}</section>`}));
+    send(ctx.res, adminLayout('shop-claims', {title:'Business account claims',currentUser:ctx.currentUser,session:ctx.session,body:`<section class="section container"><h1>Business Account Claim Requests</h1><p class="muted">Verify business ownership before approving access.</p>${rows ? `<table><thead><tr><th>Shop</th><th>Location</th><th>Claimant</th><th>Requested</th><th>Action</th></tr></thead><tbody>${rows}</tbody></table>` : '<div class="panel"><p class="muted" style="margin:0;">No business account claims are waiting for review.</p></div>'}</section>`}));
   });
 
   router.post('/admin/shop-claims/:id/approve', async (ctx) => {
@@ -96,7 +97,7 @@ module.exports = function (router) {
       FROM profile_claims pc JOIN pro_profiles p ON p.id=pc.pro_id JOIN users u ON u.id=pc.claimant_user_id
       WHERE pc.status='pending' ORDER BY pc.requested_at ASC`).all();
     const rows = claims.map(x => `<tr><td><a href="/pro/${x.pro_id}"><strong>${escapeHtml(x.business_name)}</strong></a>${x.workplace_name ? '<br><span class="muted">'+escapeHtml(x.workplace_name)+'</span>' : ''}<br><span class="muted">${escapeHtml(x.city || '')}, ${escapeHtml(x.state || '')}</span></td><td>${escapeHtml(x.claimant_name || '')}<br><span class="muted">${escapeHtml(x.claimant_email || '')}</span></td><td><strong>${escapeHtml(String(x.verification_method || '').replaceAll('_',' '))}</strong><br>${escapeHtml(x.verification_evidence || '')}</td><td>${escapeHtml(String(x.requested_at || ''))}</td><td><form method="POST" action="/admin/profile-claims/${x.id}/approve" style="display:inline"><input type="hidden" name="_csrf" value="${escapeHtml(ctx.session.csrf_token)}"><button class="btn small" type="submit">Approve</button></form> <form method="POST" action="/admin/profile-claims/${x.id}/reject" style="display:inline"><input type="hidden" name="_csrf" value="${escapeHtml(ctx.session.csrf_token)}"><button class="btn ghost small" type="submit">Reject</button></form></td></tr>`).join('');
-    send(ctx.res, layout({title:'Professional profile claims',currentUser:ctx.currentUser,session:ctx.session,body:`<section class="section container"><h1>Professional Claim Requests</h1><p class="muted">Review ownership evidence before giving a claimant control of an imported professional profile.</p>${rows ? `<div style="overflow-x:auto"><table><thead><tr><th>Profile</th><th>Claimant</th><th>Evidence</th><th>Requested</th><th>Action</th></tr></thead><tbody>${rows}</tbody></table></div>` : '<div class="panel"><p class="muted" style="margin:0;">No professional claims are waiting for review.</p></div>'}</section>`}));
+    send(ctx.res, adminLayout('profile-claims', {title:'Professional profile claims',currentUser:ctx.currentUser,session:ctx.session,body:`<section class="section container"><h1>Professional Claim Requests</h1><p class="muted">Review ownership evidence before giving a claimant control of an imported professional profile.</p>${rows ? `<div style="overflow-x:auto"><table><thead><tr><th>Profile</th><th>Claimant</th><th>Evidence</th><th>Requested</th><th>Action</th></tr></thead><tbody>${rows}</tbody></table></div>` : '<div class="panel"><p class="muted" style="margin:0;">No professional claims are waiting for review.</p></div>'}</section>`}));
   });
 
   router.post('/admin/profile-claims/:id/approve', async (ctx) => {
@@ -182,7 +183,7 @@ module.exports = function (router) {
       <td><form method="POST" action="/admin/outreach/${x.id}/status" style="display:flex;gap:6px;align-items:center"><input type="hidden" name="_csrf" value="${escapeHtml(ctx.session.csrf_token)}"><select name="status" style="min-width:140px">${Object.entries(labels).map(([v,l])=>'<option value="'+v+'"'+(x.outreach_status===v?' selected':'')+'>'+l+'</option>').join('')}</select><button class="btn small" type="submit">Save</button></form></td>
     </tr>`).join('');
     const body = `<section class="section container"><h1>Business Outreach</h1><p class="muted">Public business contact emails and Tovara outreach progress.</p><div style="display:flex;gap:8px;flex-wrap:wrap;margin:18px 0">${tabs}</div><form method="GET" action="/admin/outreach" style="display:flex;gap:8px;max-width:520px;margin-bottom:18px"><input name="q" value="${escapeHtml(q)}" placeholder="Search business, city, or email"><button class="btn small">Search</button></form>${rows ? `<div style="overflow-x:auto"><table><thead><tr><th>Business</th><th>Email</th><th>Status</th><th>Update</th></tr></thead><tbody>${rows}</tbody></table></div>` : '<div class="panel"><p class="muted" style="margin:0;">No businesses match this filter.</p></div>'}</section>`;
-    send(ctx.res, layout({title:'Business Outreach',currentUser:ctx.currentUser,session:ctx.session,body}));
+    send(ctx.res, adminLayout('outreach', {title:'Business Outreach',currentUser:ctx.currentUser,session:ctx.session,body}));
   });
 
   router.post('/admin/outreach/:id/status', async (ctx) => {
@@ -224,7 +225,7 @@ module.exports = function (router) {
       <td><form method="POST" action="/admin/new-pros/${x.id}/status" style="display:flex;gap:6px;align-items:center"><input type="hidden" name="_csrf" value="${escapeHtml(ctx.session.csrf_token)}"><select name="status">${Object.entries(labels).map(([v,l])=>'<option value="'+v+'"'+(x.outreach_status===v?' selected':'')+'>'+l+'</option>').join('')}</select><button class="btn small" type="submit">Save</button></form></td>
     </tr>`).join('');
     const body=`<section class="section container"><h1>New Pros</h1><p class="muted">New unclaimed professionals and publicly listed business contact information. Email and phone are only shown when a public source provides them.</p><form method="GET" action="/admin/new-pros" style="display:flex;gap:8px;max-width:620px;margin:18px 0"><input name="q" value="${escapeHtml(q)}" placeholder="Search name, city, email, or phone"><button class="btn small">Search</button></form>${rows?`<div style="overflow-x:auto"><table><thead><tr><th>Professional</th><th>Location / Added</th><th>Public email</th><th>Public phone</th><th>Outreach</th></tr></thead><tbody>${rows}</tbody></table></div>`:'<div class="panel"><p class="muted" style="margin:0;">No professionals match this filter.</p></div>'}</section>`;
-    send(ctx.res,layout({title:'New Pros',currentUser:ctx.currentUser,session:ctx.session,body}));
+    send(ctx.res,adminLayout('new-pros', {title:'New Pros',currentUser:ctx.currentUser,session:ctx.session,body}));
   });
 
   router.post('/admin/new-pros/:id/status', async (ctx) => {

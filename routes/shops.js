@@ -49,7 +49,7 @@ module.exports = function (router) {
       title: shop.name + (shop.city ? ' · ' + shop.city + ', ' + shop.state : ''),
       description: metaDescription(shop, profile, full), canonical: shopUrl, robots: mode === 'preview' ? 'noindex,nofollow' : '',
       structuredData: structuredData(shop, profile, full), shareImage: full ? ShopProfile.publicUrl(shop.cover_url) : '',
-      currentUser: ctx.currentUser, session: ctx.session, flash: flashFromQuery(ctx.query), body,
+      currentUser: ctx.currentUser, session: ctx.session, flash: flashFromQuery(ctx.query), body: body + (isOwner || mode === 'preview' ? '' : `<div class="container listing-report-line"><a href="/report?type=shop&amp;id=${Number(shop.id)}" rel="nofollow">Report this listing</a></div>`),
     }));
   });
   router.get('/shop/:id/claim', async (ctx) => {

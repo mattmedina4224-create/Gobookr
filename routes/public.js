@@ -1,4 +1,5 @@
 'use strict';
+const { recordSearch } = require('../lib/marketplace-events');
 
 const db = require('../db');
 const { favoriteIds, favoriteControl } = require('../lib/favorites');
@@ -279,6 +280,7 @@ module.exports = function (router) {
     if (resultType === 'professionals') businesses = [];
     attachShopCategories([...businesses, ...cityOnlyBusinesses]);
     const totalResults = results.length + businesses.length;
+    recordSearch({ req: ctx.req, category, place: manualCenter ? manualCenter.label : (hasGps ? 'Current location' : city), hasQuery: Boolean(q), resultCount: totalResults + (cityOnlyTotal || 0), page: cityOnlyPage });
     const filterLink = (overrides) => { const merged = { type: resultType === 'all' ? '' : resultType, category, city, q, radius: radius || '', lat: hasGps ? lat : '', lon: hasGps ? lon : '', ...overrides }; const qs = new URLSearchParams(Object.entries(merged).filter(([, v]) => v !== '' && v !== null && v !== undefined)); return `/search?${qs.toString()}`; };
     const serviceRow = `<nav class="gb-svc-row" aria-label="Browse by service">${SEARCH_SERVICE_PHOTOS.map((item) => `<a href="${filterLink({ category: category === item.value ? '' : item.value, q: '' })}"${category === item.value ? ' class="active" aria-current="true"' : ''}><img src="${item.img}" alt="" width="72" height="72" loading="lazy" decoding="async" /><span>${item.label}</span></a>`).join('')}</nav>`;
     const centerLabel = hasGps ? 'your location' : (manualCenter ? (manualCenter.zip ? `ZIP ${manualCenter.zip} (${manualCenter.label})` : manualCenter.label) : city);
@@ -365,6 +367,7 @@ module.exports = function (router) {
     const profileUrl = 'https://gobookr.com/pro/' + pro.id;
     const structuredData = { '@context': 'https://schema.org', '@type': 'Person', name: pro.business_name, url: profileUrl, description: pro.bio || undefined, image: pro.profile_photo_url || (portfolio.find((item) => item.image_url) || {}).image_url || undefined, jobTitle: displayCategories.map(slugCategory).join(', '), address: (pro.city || pro.state) ? { '@type': 'PostalAddress', addressLocality: pro.city || undefined, addressRegion: pro.state || undefined } : undefined, worksFor: pro.workplace_name ? { '@type': 'Organization', name: pro.workplace_name } : undefined };
     if (rating != null && reviews.length) structuredData.aggregateRating = { '@type': 'AggregateRating', ratingValue: rating, reviewCount: reviews.length };
-    send(ctx.res, layout({ title: `${pro.business_name} · ${pro.city}, ${pro.state}`, description: `View ${pro.business_name}${pro.city ? ' in ' + pro.city + ', ' + pro.state : ''} on Tovara. See services, portfolio, reviews, and booking options.`, canonical: profileUrl, robots: isOwnProfile && !pro.onboarding_completed ? 'noindex, nofollow' : '', structuredData, shareImage: safeExternalUrl(pro.profile_photo_url) || safeExternalUrl((portfolio.find((item) => item.image_url) || {}).image_url), currentUser: ctx.currentUser, session: ctx.session, flash: flashFromQuery(ctx.query), body }));
+    const reportLine = isOwnProfile ? '' : `<div class="container listing-report-line"><a href="/report?type=pro&amp;id=${Number(pro.id)}" rel="nofollow">Report this listing</a></div>`;
+    send(ctx.res, layout({ title: `${pro.business_name} · ${pro.city}, ${pro.state}`, description: `View ${pro.business_name}${pro.city ? ' in ' + pro.city + ', ' + pro.state : ''} on Tovara. See services, portfolio, reviews, and booking options.`, canonical: profileUrl, robots: isOwnProfile && !pro.onboarding_completed ? 'noindex, nofollow' : '', structuredData, shareImage: safeExternalUrl(pro.profile_photo_url) || safeExternalUrl((portfolio.find((item) => item.image_url) || {}).image_url), currentUser: ctx.currentUser, session: ctx.session, flash: flashFromQuery(ctx.query), body: body + reportLine }));
   });
 };
