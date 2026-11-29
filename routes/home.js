@@ -90,6 +90,8 @@ module.exports = function (router) {
     }
     const cities = safeAll("SELECT city, state, COUNT(*) AS total FROM pro_profiles WHERE city <> '' GROUP BY city, state ORDER BY total DESC, city ASC LIMIT 10");
 
+    // Only point to same-day openings when professionals have actually posted some today.
+    const openingsToday = Number((safeAll("SELECT COUNT(*) AS n FROM marketing_campaigns WHERE status = 'published' AND campaign_type IN ('openings-today','last-minute') AND created_at >= CURRENT_DATE")[0] || {}).n) || 0;
     const savedIds = favoriteIds(ctx, featured);
     const body = `
 <link rel="stylesheet" href="/home-specialty-autocomplete.css">
@@ -100,7 +102,7 @@ module.exports = function (router) {
     <div class="container">
       <div class="gb-hero-copy">
         <h1 id="home-title">Find the pro you’ll keep going back to.</h1>
-        <p class="lede">Compare local hairstylists, makeup artists, wedding specialists, barbers, nail and lash artists, and more. See their work, then book on the scheduling site they already use.</p>
+        <p class="lede">See the work of local barbers, stylists, makeup artists and nail and lash pros, then book where they already take appointments.</p>
 
         <div class="gb-search home-search-card" id="find">
           <form class="gb-search-form" method="GET" action="/search" role="search">
@@ -118,7 +120,7 @@ module.exports = function (router) {
           </form>
         </div>
         <p class="gb-search-hint home-search-hint">Try a service or specialty like <a href="/search?q=Russian%20manicure">Russian manicure</a>, <a href="/search?q=skin%20fade">skin fade</a>, or <a href="/search?q=balayage">balayage</a>, then add your location.</p>
-        <a class="home-openings-cta gb-openings" href="/openings"><span class="gb-live-dot" aria-hidden="true"></span><strong>Need something today?</strong><span>See appointments professionals just opened up</span></a>
+        ${openingsToday ? `<a class="home-openings-cta gb-openings" href="/openings"><span class="gb-live-dot" aria-hidden="true"></span><strong>Need something today?</strong><span>See appointments professionals just opened up</span></a>` : ''}
 
         <ul class="gb-hero-proof" aria-label="Why use Tovara">
           <li>${ICON.check}Real local professionals</li>
@@ -131,7 +133,6 @@ module.exports = function (router) {
         <figure class="gb-collage-main"><img src="/images/category-hair-v1.webp" alt="" width="720" height="720" fetchpriority="high" decoding="async" /></figure>
         <figure class="gb-collage-top"><img src="/images/category-barber-v1.webp" alt="" width="720" height="720" decoding="async" /></figure>
         <figure class="gb-collage-bottom"><img src="/images/category-nails-polish-v1.webp" alt="" width="720" height="1076" decoding="async" /></figure>
-        <div class="gb-collage-chip"><span class="gb-collage-dot"></span><div><strong>Skin fade</strong><span>Booked for 2:30 PM</span></div></div>
       </div>
     </div>
   </section>

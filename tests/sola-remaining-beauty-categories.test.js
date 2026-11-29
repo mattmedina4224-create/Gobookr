@@ -24,7 +24,8 @@ test('skin care, permanent makeup and threading keywords remain searchable', () 
 });
 test('new specialty categories are linked from homepage discovery', () => {
  const html = fs.readFileSync(path.join(__dirname,'../routes/home.js'),'utf8');
+ assert.match(html, /href="\/search\?category=\$\{c\.value\}"/);
  for (const cat of ['esthetician','permanent_makeup_artist','threading_specialist']) {
-  assert.ok(html.includes('/search?category='+cat), cat);
+  assert.ok(html.includes(`value: '${cat}'`), cat);
  }
 });

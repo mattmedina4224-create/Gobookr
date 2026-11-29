@@ -1137,3 +1137,11 @@ td { border-bottom: 1px solid var(--gb-line); padding: 12px; vertical-align: top
 .gb-rail-btn svg { width: 18px; height: 18px; }
 @media (max-width: 1000px) { .gb-cat-rail { grid-auto-columns: calc((100% - 3 * 14px) / 4); } }
 @media (max-width: 760px) { .gb-rail-btn { display: none; } }
+
+/* Homepage hero: search first, less copy on phones */
+@media (max-width: 640px) {
+  .gb-hero .lede { font-size: 1.0625rem; line-height: 1.5; margin-bottom: 20px; }
+  .gb-hero-proof { margin-top: 18px; gap: 6px 16px; font-size: .875rem; }
+  .gb-hero-proof li:nth-child(n+3) { display: none; }
+  .home-search-hint { font-size: .9375rem; margin-top: 12px; }
+}
