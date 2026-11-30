@@ -2,7 +2,9 @@
 
 Photos for the homepage "Browse by service" carousel. Every image is a real photograph from Pexels, used under the [Pexels License](https://www.pexels.com/license/) (free commercial use and modification; attribution not required; no implied endorsement; may not be resold unaltered or used in a trademark). Credits are kept here anyway.
 
-Downloaded Nov 30, 2026 from the Pexels image CDN (the file behind each photo's free-download button) by a GitHub job, with the owner's approval. `assets/service-photo-masters/` keeps a 3000px master of each (the full-size original stays at the source URL; its size and SHA-256 are in `credits.csv`). Tiles are square crops resized to 1600px and 720px WebP.
+Downloaded Nov 30, 2026 from the Pexels image CDN (the file behind each photo's free-download button) by a GitHub job, with the owner's approval. `assets/service-photo-masters/` keeps a 3000px master of each (the full-size original stays at the source URL; its size and SHA-256 are in `credits.csv`). Tiles are square crops resized to 1600px and 720px, in WebP and AVIF. All licenses checked Nov 30, 2026.
+
+These photos illustrate service categories only (homepage carousel and category navigation). They must not be used on professional profiles, portfolios, business pages or search-result cards, where they could be mistaken for a real professional's work.
 
 | Service | Photographer | Pexels photo | Original size |
 | --- | --- | --- | --- |
@@ -15,16 +17,16 @@ Downloaded Nov 30, 2026 from the Pexels image CDN (the file behind each photo's 
 | Waxing Specialists | Grove Brands | [#15764070](https://www.pexels.com/photo/a-person-is-using-a-purple-dye-on-a-pot-15764070/) | 6000×4000 |
 | Estheticians / Skincare | Gustavo Fring | [#7446671](https://www.pexels.com/photo/woman-getting-a-facial-treatment-7446671/) | 5760×3840 |
 | Threading Specialists | Antoni Shkraba | [#5177995](https://www.pexels.com/photo/woman-in-black-and-white-striped-shirt-getting-an-eyebrow-threading-5177995/) | 4000×2667 |
-| Tattoo Artists (interim) | Janusz Mitura | [#15591579](https://www.pexels.com/photo/woman-making-tattoo-to-man-15591579/) | 6192×4128 |
+| Tattoo Artists | Janusz Mitura | [#15591579](https://www.pexels.com/photo/woman-making-tattoo-to-man-15591579/) | 6192×4128 |
 | Massage Therapists | Andrea Piacquadio | [#3764568](https://www.pexels.com/photo/selective-focus-photo-of-woman-getting-a-massage-3764568/) | 7680×5120 |
 | Makeup Artists | Chalo Garcia | [#7510154](https://www.pexels.com/photo/makeup-artist-s-hand-stroking-brush-on-woman-s-face-7510154/) | 4000×6000 |
 | Wedding Beauty | César Valeu | [#1900578](https://www.pexels.com/photo/person-holding-woman-s-hair-1900578/) | 6000×4000 |
+| Permanent Makeup Artists (awaiting owner approval) | Thanh Cong Le | [#16057715](https://www.pexels.com/photo/woman-face-at-beautician-16057715/) | 4752×3168 |
 
 ## Not yet photographed
 
-- **Spray Tan Specialists:** placeholder. No real, free-license photo of a professional spray tan was found on Pexels or Unsplash (only beach and sunscreen images). Needs a paid stock license or a commissioned photo with a model release. The Bronze Boss photo is not to be used without permission.
-- **Permanent Makeup Artists:** placeholder until the owner approves an image.
-- **Tattoo Artists:** the Pexels photo above is interim. Preferred photos from Chalice Tattoo Co and Little Pricks Tattoo are not to be used until written permission is received.
+- **Spray Tan Specialists:** placeholder. No real, free-license photo of a technician applying a spray tan was found on Pexels, Unsplash or Pixabay (rechecked Nov 30: only beach, sunscreen and spray-paint images; Unsplash+ and Freepik results are paid or attribution-bound). Needs a paid stock license or a commissioned photo with a model release. The Bronze Boss photo is not to be used without permission.
+- Studio photos from Chalice Tattoo Co, Little Pricks Tattoo and Bronze Boss are not used.
 
 ## Replaced
 

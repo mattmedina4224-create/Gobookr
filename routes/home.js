@@ -29,7 +29,7 @@ const SERVICE_TILES = [
   { value: 'waxing_specialist', label: 'Waxing Specialists', sub: 'Face and body', img: '/images/services/waxing_specialist-720.webp', alt: "An esthetician stirring wax in a wax warmer" },
   { value: 'esthetician', label: 'Estheticians / Skincare', sub: 'Facials, skin treatments', img: '/images/services/esthetician-720.webp', alt: "An esthetician giving a client a facial" },
   { value: 'spray_tan_specialist', label: 'Spray Tan Specialists', sub: 'Sunless tanning', img: null },
-  { value: 'permanent_makeup_artist', label: 'Permanent Makeup Artists', sub: 'Microblading, lip blush', img: null },
+  { value: 'permanent_makeup_artist', label: 'Permanent Makeup Artists', sub: 'Microblading, lip blush', img: '/images/services/permanent_makeup_artist-720.webp', alt: "A permanent makeup artist working with a tattoo pen on a client's brows" },
   { value: 'threading_specialist', label: 'Threading Specialists', sub: 'Brows and face', img: '/images/services/threading_specialist-720.webp', alt: "A threading specialist shaping a client's eyebrows with thread" },
   { value: 'tattoo_artist', label: 'Tattoo Artists', sub: 'Fine line to full sleeves', img: '/images/services/tattoo_artist-720.webp', alt: "A tattoo artist tattooing a client in her studio" },
   { value: 'massage_therapist', label: 'Massage Therapists', sub: 'Deep tissue, relaxation', img: '/images/services/massage_therapist-720.webp', alt: "A massage therapist massaging a client's neck and shoulders" },
@@ -39,7 +39,7 @@ const SERVICE_TILES = [
 
 function serviceTile(c) {
   const media = c.img
-    ? `<img src="${c.img}" srcset="${c.img} 720w, ${c.img.replace('-720.webp', '-1600.webp')} 1600w" sizes="(max-width: 760px) 40vw, 220px" width="720" height="720" alt="${escapeHtml(c.alt)}" loading="lazy" decoding="async" />`
+    ? `<picture><source type="image/avif" srcset="${c.img.replace('.webp', '.avif')} 720w, ${c.img.replace('-720.webp', '-1600.avif')} 1600w" sizes="(max-width: 760px) 40vw, 220px" /><img src="${c.img}" srcset="${c.img} 720w, ${c.img.replace('-720.webp', '-1600.webp')} 1600w" sizes="(max-width: 760px) 40vw, 220px" width="720" height="720" alt="${escapeHtml(c.alt)}" loading="lazy" decoding="async" /></picture>`
     : '<span class="gb-cat-ph" aria-hidden="true"></span>';
   return `<a class="gb-cat home-photo-card${c.img ? '' : ' is-placeholder'}" href="/search?type=professionals&amp;category=${c.value}" data-category="${c.value}">${media}<span class="gb-cat-name">${escapeHtml(c.label)}<span class="gb-cat-sub">${escapeHtml(c.sub)}</span></span></a>`;
 }
