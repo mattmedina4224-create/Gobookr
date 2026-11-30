@@ -11,6 +11,7 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+      - run: python3 -m pip install --quiet pillow
       - run: bash qa/pexels-download.sh
       - name: Commit masters to this branch only
         run: |

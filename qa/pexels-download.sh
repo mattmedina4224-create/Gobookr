@@ -9,8 +9,11 @@ grep -v '^#' qa/pexels-candidates.txt | while read -r cat id; do
   [ -n "$id" ] || continue
   url="https://images.pexels.com/photos/$id/pexels-photo-$id.jpeg"
   if curl -sfL -o /tmp/orig.jpg "$url"; then
-    dims=$(identify -format '%w,%h' /tmp/orig.jpg[0]); bytes=$(stat -c%s /tmp/orig.jpg); sha=$(sha256sum /tmp/orig.jpg | cut -d' ' -f1)
-    convert /tmp/orig.jpg[0] -auto-orient -resize '3000x3000>' -quality 92 "assets/photo-candidates/$cat-$id.jpg"
+    bytes=$(stat -c%s /tmp/orig.jpg); sha=$(sha256sum /tmp/orig.jpg | cut -d' ' -f1)
+    dims=$(python3 -c "
+from PIL import Image, ImageOps
+im=ImageOps.exif_transpose(Image.open('/tmp/orig.jpg')).convert('RGB'); w,h=im.size
+im.thumbnail((3000,3000)); im.save('assets/photo-candidates/$cat-$id.jpg', quality=92); print(f'{w},{h}')")
     echo "$cat,$id,$dims,$bytes,$sha,https://www.pexels.com/photo/$id/,$url" >> assets/photo-candidates/manifest.csv
     echo "OK $cat $id $dims $bytes"
   else
