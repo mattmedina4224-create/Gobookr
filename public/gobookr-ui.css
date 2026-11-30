@@ -385,7 +385,8 @@ td { border-bottom: 1px solid var(--gb-line); padding: 12px; vertical-align: top
 .gb-avatar-dot { width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: var(--gb-iris-wash); color: var(--gb-iris-ink); font-size: .6875rem; font-weight: 700; letter-spacing: .02em; }
 .mobile-menu-toggle { display: none; }
 
-@media (max-width: 1080px) {
+/* The signed-out header needs about 1,300px for the full search pill; below that it becomes an icon. */
+@media (max-width: 1320px) {
   .gb-header-search { flex-basis: 44px; width: 44px; padding: 0; justify-content: center; }
   .gb-header-search span:last-child { display: none; }
 }
