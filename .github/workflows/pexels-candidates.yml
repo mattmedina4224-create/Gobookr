@@ -1,0 +1,20 @@
+name: pexels-candidates
+on:
+  push:
+    branches: [photos/category-candidates]
+    paths: [qa/pexels-candidates.txt, qa/pexels-download.sh, .github/workflows/pexels-candidates.yml]
+permissions:
+  contents: write
+jobs:
+  download:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash qa/pexels-download.sh
+      - name: Commit masters to this branch only
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add assets/photo-candidates
+          git commit -m "Pexels candidate masters for category tiles (licensed, unpublished)" || echo "nothing to commit"
+          git push origin HEAD:photos/category-candidates
