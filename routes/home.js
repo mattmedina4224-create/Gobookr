@@ -186,7 +186,7 @@ module.exports = function (router) {
       <div class="gb-section-head"><div><h2 id="home-how-title">How booking works</h2></div></div>
       <ol class="gb-steps">
         <li><figure class="gb-step-photo"><img src="/images/category-brows-tint-v1.webp" alt="" width="960" height="636" loading="lazy" decoding="async" /></figure><h3>Search by service and city</h3><p>Look for a service, a specialty like balayage, or a professional by name.</p></li>
-        <li><figure class="gb-step-photo"><img src="/images/category-tattoos-v1.webp" alt="" width="720" height="720" loading="lazy" decoding="async" /></figure><h3>Compare profiles</h3><p>Check where they work, what they offer, and whether their license is verified.</p></li>
+        <li><figure class="gb-step-photo"><img src="/images/category-tattoos-v1.webp" alt="" width="720" height="720" loading="lazy" decoding="async" /></figure><h3>Compare profiles</h3><p>Check where they work, what they offer, and photos of their work when they've added them.</p></li>
         <li><figure class="gb-step-photo"><img src="/images/category-massage-v1.webp" alt="" width="720" height="720" loading="lazy" decoding="async" /></figure><h3>Book on their site</h3><p>Booking opens the scheduling page the professional already uses, like Booksy or Vagaro.</p></li>
       </ol>
     </div>

@@ -47,3 +47,15 @@ test('admin pages share one workspace sidebar', () => {
   for (const key of ['licenses', 'shop-claims', 'profile-claims', 'outreach', 'new-pros']) assert.match(admin, new RegExp(`adminLayout\\('${key}'`));
   assert.match(read('routes/admin-expansion.js'), /adminLayout\('expansion'/);
 });
+
+test('admin overview names missing production tables instead of failing silently', () => {
+  const lib = read('lib/marketplace-events.js');
+  for (const t of ['search_events', 'pro_events', 'shop_events', 'listing_reports']) assert.match(lib, new RegExp(`'${t}'`));
+  assert.match(lib, /to_regclass\('public\./);
+  assert.match(read('routes/marketplace-admin.js'), /Database tables are missing/);
+});
+
+test('every table the app writes analytics to has a migration', () => {
+  const migrations = fs.readdirSync(path.join(__dirname, '..', 'db', 'migrations')).map((f) => read('db/migrations/' + f)).join('\n');
+  for (const t of ['shop_events', 'pro_events', 'search_events', 'listing_reports']) assert.match(migrations, new RegExp(`CREATE TABLE IF NOT EXISTS (public\\.)?${t}\\b`), t);
+});

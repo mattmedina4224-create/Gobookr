@@ -10,7 +10,7 @@ const src = fs.readFileSync(path.join(__dirname, '..', 'routes', 'public.js'), '
 test('public professional page preserves owner preview while enforcing customer visibility', () => {
   assert.match(src, /const ownProfile = ctx\.currentUser/);
   assert.match(src, /if \(!ownProfile && !isProPubliclyVisible\(pro\.id\)\)/);
-  assert.match(src, /if \(!isOwnProfile\) \{/);
+  assert.match(src, /if \(!isOwnProfile && isLikelyHuman\(ctx\.req\)\) \{/);
 });
 
 test('professional analytics record real profile views and booking clicks', () => {
@@ -19,6 +19,12 @@ test('professional analytics record real profile views and booking clicks', () =
   assert.match(src, /INSERT INTO booking_clicks/);
   assert.match(src, /router\.get\('\/book\/:id'/);
   assert.match(src, /redirect\(ctx\.res, bookingUrl\)/);
+});
+
+test('crawlers are redirected to booking pages but never counted', () => {
+  assert.match(src, /if \(isLikelyHuman\(ctx\.req\)\) try \{\n\s*db\.prepare\('INSERT INTO booking_clicks/);
+  const book = src.slice(src.indexOf("router.get('/book/:id'"), src.indexOf("router.get('/pro/:id'"));
+  assert.ok(book.indexOf('redirect(ctx.res, bookingUrl)') > book.indexOf('isLikelyHuman'));
 });
 
 

@@ -1,5 +1,6 @@
 'use strict';
 const { recordSearch } = require('../lib/marketplace-events');
+const { isLikelyHuman } = require('../lib/shop-analytics');
 // Without a text query, owner-managed and more complete profiles come first (real signals only), then newest.
 const COMPLETENESS_ORDER = " ORDER BY (pro_profiles.claim_status = 'claimed') DESC, (COALESCE(pro_profiles.profile_photo_url, '') <> '') DESC, (COALESCE(pro_profiles.bio, '') <> '') DESC, pro_profiles.id DESC";
 
@@ -322,7 +323,8 @@ module.exports = function (router) {
     if (!pro || !isProPubliclyVisible(proId)) return send(ctx.res, '<h1>404 — professional not found</h1>', 404);
     const bookingUrl = safeExternalUrl(pro.booking_url);
     if (!bookingUrl) return redirect(ctx.res, '/pro/' + proId + '?error=' + encodeURIComponent('Online booking is not connected yet.'));
-    try {
+    // Crawlers and link previews still get the redirect, but are not counted as booking clicks.
+    if (isLikelyHuman(ctx.req)) try {
       db.prepare('INSERT INTO booking_clicks (pro_id, customer_user_id) VALUES (?, ?)').run(proId, ctx.currentUser ? ctx.currentUser.id : null);
       db.prepare("INSERT INTO pro_events (pro_id, event_type, actor_user_id, source) VALUES (?, 'booking_click', ?, ?)").run(proId, ctx.currentUser ? ctx.currentUser.id : null, queryText(ctx.query.source, 80).replace(/[^A-Za-z0-9._-]/g, '').slice(0, 80) || 'profile');
     } catch (err) {
@@ -345,7 +347,7 @@ module.exports = function (router) {
     catch (err) { console.error('Profile opening lookup failed', err); }
     const todaySlots = todayOpening && Array.isArray(todayOpening.available_slots) ? todayOpening.available_slots.filter(Boolean).slice(0, 8) : [];
     const openingHtml = todaySlots.length ? `<div class="profile-opening-banner"><div><span class="badge category">Available today</span><strong>${todaySlots.length === 1 ? 'An appointment just opened up' : todaySlots.length + ' appointments are open today'}</strong><div class="opening-times">${todaySlots.map((slot) => `<span>${escapeHtml(slot)}</span>`).join('')}</div><p>Posted by this professional today. Confirm availability when you book.</p></div>${bookingUrl && !isOwnProfile ? `<a class="btn" href="${escapeHtml('/book/' + pro.id + '?source=profile-opening')}">Book an opening</a>` : ''}</div>` : '';
-    if (!isOwnProfile) {
+    if (!isOwnProfile && isLikelyHuman(ctx.req)) {
       try { db.prepare("INSERT INTO pro_events (pro_id, event_type, actor_user_id, source) VALUES (?, 'profile_view', ?, ?)").run(pro.id, ctx.currentUser ? ctx.currentUser.id : null, queryText(ctx.query.source, 80).replace(/[^A-Za-z0-9._-]/g, '').slice(0, 80) || 'marketplace'); }
       catch (err) { console.error('Profile view tracking failed', err); }
     }

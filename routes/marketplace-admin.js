@@ -17,9 +17,12 @@ const CATEGORY_LABELS = { barber: 'Barbers', stylist: 'Hairstylists', colorist: 
 module.exports = function (router) {
   router.get('/admin', async (ctx) => {
     if (!requireAdmin(ctx)) return;
-    const f = events.funnel();
+    const missing = events.missingTables();
+    const f = missing.length ? null : events.funnel();
     let content;
-    if (!f) {
+    if (missing.length) {
+      content = ui.pageHeader({ title: 'Marketplace overview' }) + ui.card({ body: ui.emptyState({ iconName: 'activity', title: 'Database tables are missing', text: `Production is missing: ${e(missing.join(', '))}. Apply the matching migration in db/migrations. No numbers are shown until it is fixed.` }) });
+    } else if (!f) {
       content = ui.pageHeader({ title: 'Marketplace overview' }) + ui.card({ body: ui.emptyState({ iconName: 'activity', title: 'Numbers are unavailable right now', text: 'The overview query failed. Check the server logs; no estimates are shown in its place.' }) });
     } else {
       const started = f.search_tracking_started ? new Date(f.search_tracking_started).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'America/Denver' }) : '';
@@ -42,7 +45,7 @@ module.exports = function (router) {
           ${row('Professional signups', 'pro_signups')}
           ${row('Claims submitted', 'claims', 'Business and profile claims')}
           ${row('New paid subscriptions', 'paid_new')}
-        </tbody></table></div><p class="muted gbd-footnote">Visits by owners and obvious crawlers are not counted. Searches store only the service and place, never who searched.</p>` })
+        </tbody></table></div><p class="muted gbd-footnote">Visits by owners and obvious crawlers are not counted. Professional views and clicks recorded before Nov 30, 2026 were not crawler-filtered and include automated traffic (large spikes Nov 24–26). Searches store only the service and place, never who searched.</p>` })
         + ui.card({ title: 'Top searches (30 days)', description: 'Service and place combinations. "No results" shows where inventory is missing.', body: top.length ? `<div class="gbd-table-wrap"><table class="gbd-table"><thead><tr><th>Service</th><th>Place</th><th>Searches</th><th>No results</th></tr></thead><tbody>${top.map((t) => `<tr><td>${e(CATEGORY_LABELS[t.category] || t.category || 'Any')}</td><td>${e(t.place || 'Anywhere')}</td><td>${fmt(t.n)}</td><td>${fmt(t.empty)}</td></tr>`).join('')}</tbody></table></div>` : ui.emptyState({ iconName: 'chart', title: 'No searches recorded yet', text: 'Searches appear here once customers start using the new search tracking.' }) });
     }
     send(ctx.res, adminLayout('overview', { title: 'Admin overview', currentUser: ctx.currentUser, session: ctx.session, body: content }));
