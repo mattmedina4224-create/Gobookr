@@ -20,26 +20,26 @@ const ICON = {
 // until its photo is approved. `photo` records where each image came from, for the approval sheet.
 const CATALOG_VALUES = new Set(PROFESSIONAL_CATEGORIES.map((item) => item.value));
 const SERVICE_TILES = [
-  { value: 'barber', label: 'Barbers', sub: 'Fades, cuts, beards', img: '/images/category-barber-v1.webp', alt: 'A barber finishing a clean fade haircut' },
-  { value: 'stylist', label: 'Hairstylists', sub: 'Cuts, styling, blowouts', img: '/images/category-hair-v1.webp', alt: 'Hair styling in a bright salon' },
-  { value: 'colorist', label: 'Hair Colorists', sub: 'Balayage, highlights', img: null },
-  { value: 'nail_technician', label: 'Nail Technicians', sub: 'Manicures, nail art', img: '/images/category-nails-polish-v1.webp', alt: "A nail technician painting a client's nails a deep burgundy" },
-  { value: 'eyelash_technician', label: 'Lash Technicians', sub: 'Extensions, lifts', img: '/images/category-lashes-ext-v1.webp', alt: 'A lash technician applying eyelash extensions' },
-  { value: 'eyebrow_technician', label: 'Eyebrow Technicians', sub: 'Tinting, shaping, lamination', img: '/images/category-brows-tint-v1.webp', alt: "A brow artist tinting a client's eyebrows" },
-  { value: 'waxing_specialist', label: 'Waxing Specialists', sub: 'Face and body', img: null },
-  { value: 'esthetician', label: 'Estheticians / Skincare', sub: 'Facials, skin treatments', img: null },
+  { value: 'barber', label: 'Barbers', sub: 'Fades, cuts, beards', img: '/images/services/barber-720.webp', alt: "A barber with tattooed forearms cutting a client's hair" },
+  { value: 'stylist', label: 'Hairstylists', sub: 'Cuts, styling, blowouts', img: '/images/services/stylist-720.webp', alt: "A hairstylist working on a client's curly hair in a bright salon" },
+  { value: 'colorist', label: 'Hair Colorists', sub: 'Balayage, highlights', img: '/images/services/colorist-720.webp', alt: "Gloved hands applying color to a client's hair with a brush" },
+  { value: 'nail_technician', label: 'Nail Technicians', sub: 'Manicures, nail art', img: '/images/services/nail_technician-720.webp', alt: "A nail technician painting a client's nails red" },
+  { value: 'eyelash_technician', label: 'Lash Technicians', sub: 'Extensions, lifts', img: '/images/services/eyelash_technician-720.webp', alt: "A lash technician applying eyelash extensions" },
+  { value: 'eyebrow_technician', label: 'Eyebrow Technicians', sub: 'Tinting, shaping, lamination', img: '/images/services/eyebrow_technician-720.webp', alt: "A brow specialist shaping a client's eyebrow" },
+  { value: 'waxing_specialist', label: 'Waxing Specialists', sub: 'Face and body', img: '/images/services/waxing_specialist-720.webp', alt: "An esthetician stirring wax in a wax warmer" },
+  { value: 'esthetician', label: 'Estheticians / Skincare', sub: 'Facials, skin treatments', img: '/images/services/esthetician-720.webp', alt: "An esthetician giving a client a facial" },
   { value: 'spray_tan_specialist', label: 'Spray Tan Specialists', sub: 'Sunless tanning', img: null },
   { value: 'permanent_makeup_artist', label: 'Permanent Makeup Artists', sub: 'Microblading, lip blush', img: null },
-  { value: 'threading_specialist', label: 'Threading Specialists', sub: 'Brows and face', img: null },
-  { value: 'tattoo_artist', label: 'Tattoo Artists', sub: 'Fine line to full sleeves', img: '/images/category-tattoos-stock-v1.webp', alt: 'A tattoo artist working with blue gloves' },
-  { value: 'massage_therapist', label: 'Massage Therapists', sub: 'Deep tissue, relaxation', img: '/images/category-massage-stock-v1.webp', alt: 'A professional providing a neck and shoulder massage in a spa' },
-  { value: 'makeup_artist', label: 'Makeup Artists', sub: 'Events, photoshoots', img: null },
-  { value: 'wedding_services', label: 'Wedding Beauty', sub: 'Bridal hair and makeup', img: null },
+  { value: 'threading_specialist', label: 'Threading Specialists', sub: 'Brows and face', img: '/images/services/threading_specialist-720.webp', alt: "A threading specialist shaping a client's eyebrows with thread" },
+  { value: 'tattoo_artist', label: 'Tattoo Artists', sub: 'Fine line to full sleeves', img: '/images/services/tattoo_artist-720.webp', alt: "A tattoo artist tattooing a client in her studio" },
+  { value: 'massage_therapist', label: 'Massage Therapists', sub: 'Deep tissue, relaxation', img: '/images/services/massage_therapist-720.webp', alt: "A massage therapist massaging a client's neck and shoulders" },
+  { value: 'makeup_artist', label: 'Makeup Artists', sub: 'Events, photoshoots', img: '/images/services/makeup_artist-720.webp', alt: "A makeup artist applying powder to a client's face with a brush" },
+  { value: 'wedding_services', label: 'Wedding Beauty', sub: 'Bridal hair and makeup', img: '/images/services/wedding_services-720.webp', alt: "A stylist finishing a bride's hair with a floral headpiece" },
 ].filter((item) => CATALOG_VALUES.has(item.value)); // only link categories the canonical catalog supports
 
 function serviceTile(c) {
   const media = c.img
-    ? `<img src="${c.img}" width="720" height="720" alt="${escapeHtml(c.alt)}" loading="lazy" decoding="async" />`
+    ? `<img src="${c.img}" srcset="${c.img} 720w, ${c.img.replace('-720.webp', '-1600.webp')} 1600w" sizes="(max-width: 760px) 40vw, 220px" width="720" height="720" alt="${escapeHtml(c.alt)}" loading="lazy" decoding="async" />`
     : '<span class="gb-cat-ph" aria-hidden="true"></span>';
   return `<a class="gb-cat home-photo-card${c.img ? '' : ' is-placeholder'}" href="/search?type=professionals&amp;category=${c.value}" data-category="${c.value}">${media}<span class="gb-cat-name">${escapeHtml(c.label)}<span class="gb-cat-sub">${escapeHtml(c.sub)}</span></span></a>`;
 }
