@@ -21,9 +21,11 @@ test('profile, booking redirect and openings use the direct booking check', () =
   assert.match(src, /Online booking isn't listed for/);
 });
 
-test('homepage hides service links that would open an empty search', () => {
+test('homepage shows all 15 services as tiles in one carousel, no separate buttons', () => {
   const src = fs.readFileSync(path.join(__dirname, '..', 'routes', 'home.js'), 'utf8');
-  assert.match(src, /SELECT category, COUNT\(\*\) AS n FROM pro_categories GROUP BY category/);
-  assert.match(src, /PHOTO_CATEGORIES\.filter\(listed\)/);
-  assert.match(src, /PENDING_CATEGORIES\.filter\(listed\)/);
+  const values = ['barber', 'stylist', 'colorist', 'nail_technician', 'eyelash_technician', 'eyebrow_technician', 'waxing_specialist', 'esthetician', 'spray_tan_specialist', 'permanent_makeup_artist', 'threading_specialist', 'tattoo_artist', 'massage_therapist', 'makeup_artist', 'wedding_services'];
+  for (const v of values) assert.match(src, new RegExp(`value: '${v}'`), v);
+  assert.match(src, /\$\{SERVICE_TILES\.map\(serviceTile\)\.join\(''\)\}/);
+  assert.doesNotMatch(src, /gb-cat-more|PENDING_CATEGORIES/);
+  assert.match(src, /href="\/search\?type=professionals&amp;category=\$\{c\.value\}"/);
 });

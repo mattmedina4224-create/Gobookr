@@ -1166,3 +1166,36 @@ td { border-bottom: 1px solid var(--gb-line); padding: 12px; vertical-align: top
 /* Profile without a direct booking link */
 .profile-no-booking { margin: 0 0 12px; padding: 12px 14px; border-radius: 12px; background: var(--gb-cloud); color: var(--gb-ink-2); font-size: var(--gb-text-sm); line-height: 1.45; }
 .profile-no-booking a { color: var(--gb-iris-ink); font-weight: 600; }
+
+/* Browse by service: one carousel, 15 identical rounded-square tiles (photo or placeholder). */
+.gb-cat-rail-wrap { position: relative; }
+.gb-cat-rail {
+  display: grid; grid-auto-flow: column; grid-template-columns: none;
+  grid-auto-columns: calc((100% - 5 * 14px) / 6); gap: 14px;
+  overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scroll-behavior: smooth;
+  scrollbar-width: none; padding: 2px 0 6px; margin: 0;
+}
+.gb-cat-rail:focus-visible { outline: 2px solid var(--gb-iris-ink); outline-offset: 4px; border-radius: 22px; }
+.gb-cat-rail > .gb-cat { flex: none; scroll-snap-align: start; aspect-ratio: 1 / 1; border-radius: 20px; }
+.gb-cat img { object-position: center 40%; }
+.gb-cat::after { background: linear-gradient(180deg, rgba(42, 33, 27, 0) 42%, rgba(42, 33, 27, .74) 100%); }
+.gb-cat-name { left: 14px; right: 14px; bottom: 12px; font-size: 1rem; line-height: 1.2; text-shadow: 0 1px 2px rgba(0, 0, 0, .25); }
+.gb-cat-sub { font-size: .75rem; margin-top: 3px; }
+.gb-cat:focus-visible { outline: 3px solid var(--gb-iris-ink); outline-offset: 3px; }
+/* Placeholder: same tile, warm tonal fill until the licensed photo is approved. */
+.gb-cat.is-placeholder { background: #EADBCF; }
+.gb-cat-ph { position: absolute; inset: 0; z-index: -2; background:
+  radial-gradient(120% 90% at 85% 10%, rgba(255, 178, 122, .55), transparent 60%),
+  radial-gradient(90% 80% at 10% 100%, rgba(180, 68, 12, .28), transparent 65%),
+  linear-gradient(160deg, #F3E6DB 0%, #DCC3B0 100%); }
+.gb-cat-ph::before { content: ""; position: absolute; left: 50%; top: 38%; width: 34%; aspect-ratio: 1; transform: translate(-50%, -50%); border-radius: 50%;
+  background: url("/tovara-mark.svg?v=1") center / contain no-repeat; opacity: .22; filter: grayscale(.2); }
+@media (max-width: 1000px) { .gb-cat-rail { grid-auto-columns: calc((100% - 3 * 12px) / 4.3); gap: 12px; } }
+@media (max-width: 760px) {
+  .gb-cat-rail { grid-auto-columns: 40%; gap: 10px; margin: 0 calc(-1 * clamp(18px, 4vw, 32px)); padding: 2px clamp(18px, 4vw, 32px) 6px;
+    scroll-padding-inline: clamp(18px, 4vw, 32px); }
+  .gb-cat-name { font-size: .9375rem; left: 12px; right: 12px; bottom: 10px; }
+  .gb-rail-btn { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .gb-cat-rail { scroll-behavior: auto; } .gb-cat img { transition: none; } }
+.gb-cat-sub { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
