@@ -61,7 +61,7 @@
       if (reviews) panes.reviews.appendChild(reviews);
       if (portfolio) panes.photos.appendChild(portfolio);
       const availabilityCard = document.createElement('div'); availabilityCard.className = 'profile-v3-card';
-      availabilityCard.innerHTML = '<h2>Availability</h2>' + (opening ? '<p class="profile-v3-note">These openings were posted by the professional today. Confirm the final time when booking.</p>' : '<p>Ready to book? View this professional’s current schedule on their connected booking page.</p>') + (booking ? '<a class="btn block" href="' + booking.getAttribute('href') + '">View availability &amp; book →</a>' : '<div class="booking-unavailable"><strong>Online booking not connected yet</strong><p class="muted">Check back soon.</p></div>');
+      availabilityCard.innerHTML = '<h2>Availability</h2>' + (opening ? '<p class="profile-v3-note">These openings were posted by the professional today. Confirm the final time when booking.</p>' : booking ? '<p>Ready to book? View this professional’s current schedule on their connected booking page.</p>' : '<p>Online booking isn’t listed for this professional yet.</p>') + (booking ? '<a class="btn block" href="' + booking.getAttribute('href') + '">View availability &amp; book →</a>' : '<div class="booking-unavailable"><strong>Online booking not connected yet</strong><p class="muted">Check back soon.</p></div>');
       if (opening) panes.availability.appendChild(opening);
       panes.availability.appendChild(availabilityCard);
       const tabs = document.createElement('nav'); tabs.className = 'profile-v3-tabs'; tabs.setAttribute('aria-label','Profile sections');
