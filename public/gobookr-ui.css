@@ -1162,3 +1162,7 @@ td { border-bottom: 1px solid var(--gb-line); padding: 12px; vertical-align: top
 .report-form .btn { justify-self: start; margin-top: 8px; }
 .report-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 .form-error { color: #9F1D1D; background: #FDECEC; border-radius: 12px; padding: 10px 14px; }
+
+/* Profile without a direct booking link */
+.profile-no-booking { margin: 0 0 12px; padding: 12px 14px; border-radius: 12px; background: var(--gb-cloud); color: var(--gb-ink-2); font-size: var(--gb-text-sm); line-height: 1.45; }
+.profile-no-booking a { color: var(--gb-iris-ink); font-weight: 600; }

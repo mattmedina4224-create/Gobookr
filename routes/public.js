@@ -10,7 +10,7 @@ const { followIds, followControl, publicUpdates, renderUpdate } = require('../li
 const { layout } = require('../lib/layout');
 const { send, redirect, flashFromQuery } = require('../lib/http');
 const { escapeHtml, money, slugCategory, avgRating, stars, initialsFrom } = require('../lib/util');
-const { identifyBookingPlatform } = require('../lib/booking-platforms');
+const { identifyBookingPlatform, isDirectoryPage } = require('../lib/booking-platforms');
 const { isProPubliclyVisible } = require('../lib/subscription');
 const businessTeam = require('../lib/business-team');
 const { hydratePros } = require('../lib/pro-listing-data');
@@ -25,6 +25,11 @@ const RESULT_TYPES = new Set(['all', 'professionals', 'businesses']);
 
 function queryText(value, max = 100) { return String(value || '').trim().slice(0, max); }
 function likeValue(value) { return '%' + String(value).replace(/[\\%_]/g, (char) => '\\' + char) + '%'; }
+// The professional's own booking page, or '' when the stored link is unsafe or only a marketplace search page.
+function directBookingUrl(value) {
+  const url = safeExternalUrl(value);
+  return url && !isDirectoryPage(url) ? url : '';
+}
 function safeExternalUrl(value) {
   const clean = String(value || '').trim();
   if (!clean || clean.length > 2048) return '';
@@ -208,7 +213,7 @@ module.exports = function (router) {
     const bookingHref = '/book/' + id + '?source=openings-today';
     const shareUrl = 'https://gobookr.com/pro/' + id + '/opening';
     const shareText = pro.business_name + ' has openings today on Tovara.';
-    const body = `<section class="section container narrow"><a class="back-link" href="/openings">← Openings Today</a><div class="opening-detail"><span class="badge category">Available today</span><h1>${escapeHtml(pro.business_name)}</h1>${pro.city ? `<p class="muted">${escapeHtml(pro.city)}, ${escapeHtml(pro.state)}</p>` : ''}<p>${escapeHtml(opening.copy || 'I have openings today.')}</p><div class="opening-times opening-times-large">${slots.map((slot) => `<span>${escapeHtml(slot)}</span>`).join('')}</div>${pro.booking_url ? `<a class="btn block" href="${bookingHref}">Check availability &amp; book</a>` : '<a class="btn block" href="/pro/' + id + '">View professional profile</a>'}<p class="helptext">Times are posted by the professional and can change. Confirm the appointment time on their booking page before making plans.</p><div class="opening-detail-actions"><button class="btn secondary block opening-share" type="button" data-share-url="${escapeHtml(shareUrl)}" data-share-text="${escapeHtml(shareText)}">Share these openings</button><a class="btn ghost block" href="/pro/${id}">See full profile &amp; work</a></div></div></section><script>(()=>{const b=document.querySelector('.opening-share');if(!b)return;b.addEventListener('click',async()=>{const data={title:'Openings Today · Tovara',text:b.dataset.shareText,url:b.dataset.shareUrl};try{if(navigator.share){await navigator.share(data);return;}await navigator.clipboard.writeText(data.url);b.textContent='Link copied';setTimeout(()=>b.textContent='Share these openings',1800);}catch(e){if(e&&e.name!=='AbortError')b.textContent='Copy the page link to share';}});})();</script>`;
+    const body = `<section class="section container narrow"><a class="back-link" href="/openings">← Openings Today</a><div class="opening-detail"><span class="badge category">Available today</span><h1>${escapeHtml(pro.business_name)}</h1>${pro.city ? `<p class="muted">${escapeHtml(pro.city)}, ${escapeHtml(pro.state)}</p>` : ''}<p>${escapeHtml(opening.copy || 'I have openings today.')}</p><div class="opening-times opening-times-large">${slots.map((slot) => `<span>${escapeHtml(slot)}</span>`).join('')}</div>${directBookingUrl(pro.booking_url) ? `<a class="btn block" href="${bookingHref}">Check availability &amp; book</a>` : '<a class="btn block" href="/pro/' + id + '">View professional profile</a>'}<p class="helptext">Times are posted by the professional and can change. Confirm the appointment time on their booking page before making plans.</p><div class="opening-detail-actions"><button class="btn secondary block opening-share" type="button" data-share-url="${escapeHtml(shareUrl)}" data-share-text="${escapeHtml(shareText)}">Share these openings</button><a class="btn ghost block" href="/pro/${id}">See full profile &amp; work</a></div></div></section><script>(()=>{const b=document.querySelector('.opening-share');if(!b)return;b.addEventListener('click',async()=>{const data={title:'Openings Today · Tovara',text:b.dataset.shareText,url:b.dataset.shareUrl};try{if(navigator.share){await navigator.share(data);return;}await navigator.clipboard.writeText(data.url);b.textContent='Link copied';setTimeout(()=>b.textContent='Share these openings',1800);}catch(e){if(e&&e.name!=='AbortError')b.textContent='Copy the page link to share';}});})();</script>`;
     send(ctx.res, layout({ title: `Today's openings · ${pro.business_name}`, description: `See today's appointment openings posted by ${pro.business_name} on Tovara.`, canonical: shareUrl, shareImage: pro.profile_photo_url || pro.image_url || '', robots: 'noindex,follow', currentUser: ctx.currentUser, session: ctx.session, body }));
   });
 
@@ -321,7 +326,7 @@ module.exports = function (router) {
     if (!Number.isInteger(proId) || proId <= 0) return send(ctx.res, '<h1>404 — professional not found</h1>', 404);
     const pro = db.prepare('SELECT id, booking_url FROM pro_profiles WHERE id = ?').get(proId);
     if (!pro || !isProPubliclyVisible(proId)) return send(ctx.res, '<h1>404 — professional not found</h1>', 404);
-    const bookingUrl = safeExternalUrl(pro.booking_url);
+    const bookingUrl = directBookingUrl(pro.booking_url);
     if (!bookingUrl) return redirect(ctx.res, '/pro/' + proId + '?error=' + encodeURIComponent('Online booking is not connected yet.'));
     // Crawlers and link previews still get the redirect, but are not counted as booking clicks.
     if (isLikelyHuman(ctx.req)) try {
@@ -341,7 +346,7 @@ module.exports = function (router) {
     const categories = categoriesForPro(pro.id); const displayCategories = categories.length ? categories : [pro.category];
     const services = db.prepare('SELECT * FROM services WHERE pro_id = ? ORDER BY price ASC').all(pro.id); const portfolio = db.prepare('SELECT * FROM portfolio_items WHERE pro_id = ? ORDER BY id DESC').all(pro.id);
     const reviews = db.prepare(`SELECT reviews.*, users.name AS customer_name FROM reviews JOIN users ON users.id = reviews.customer_id WHERE reviews.pro_id = ? ORDER BY reviews.created_at DESC`).all(pro.id);
-    const rating = avgRating(reviews); const isOwnProfile = Boolean(ownProfile); const bookingUrl = safeExternalUrl(pro.booking_url);
+    const rating = avgRating(reviews); const isOwnProfile = Boolean(ownProfile); const bookingUrl = directBookingUrl(pro.booking_url);
     let todayOpening = null;
     try { todayOpening = db.prepare("SELECT id, available_slots FROM marketing_campaigns WHERE pro_id = ? AND status = 'published' AND campaign_type IN ('openings-today','last-minute') AND created_at >= CURRENT_DATE ORDER BY created_at DESC LIMIT 1").get(pro.id); }
     catch (err) { console.error('Profile opening lookup failed', err); }
@@ -353,9 +358,11 @@ module.exports = function (router) {
     }
     const attributionSource = queryText(ctx.query.source, 80).replace(/[^A-Za-z0-9._-]/g, '').slice(0, 80);
     const bookingHref = '/book/' + pro.id + (attributionSource ? '?source=' + encodeURIComponent(attributionSource) : '');
+    const websiteUrl = safeExternalUrl(pro.website_url);
+    const noBookingNote = `<p class="profile-no-booking">Online booking isn't listed for ${escapeHtml(pro.business_name)} yet.${websiteUrl ? ` <a href="${escapeHtml(websiteUrl)}" target="_blank" rel="noopener noreferrer">Visit their website</a>` : (pro.workplace_name ? ` Contact ${escapeHtml(pro.workplace_name)} to book.` : '')}</p>`;
     let ctaHtml;
     if (isOwnProfile) ctaHtml = `<a class="btn secondary block" href="/dashboard/pro/profile">Manage your profile</a>`;
-    else if (pro.claim_status === 'unclaimed') ctaHtml = `${bookingUrl ? `<a class="btn block profile-book-btn" href="${escapeHtml(bookingHref)}">Book Appointment <span aria-hidden="true">↗</span></a>` : ''}<p class="profile-claim-line">Is this you? <a href="/pro/${pro.id}/claim">Claim this profile</a></p>`;
+    else if (pro.claim_status === 'unclaimed') ctaHtml = `${bookingUrl ? `<a class="btn block profile-book-btn" href="${escapeHtml(bookingHref)}">Book Appointment <span aria-hidden="true">↗</span></a>` : noBookingNote}<p class="profile-claim-line">Is this you? <a href="/pro/${pro.id}/claim">Claim this profile</a></p>`;
     else if (pro.claim_status === 'claim_pending') ctaHtml = `${bookingUrl ? `<a class="btn block profile-book-btn" href="${escapeHtml(bookingHref)}">Book Appointment <span aria-hidden="true">↗</span></a>` : ''}<div class="booking-unavailable" style="margin-top:10px;"><strong>Claim pending</strong><p class="muted" style="margin:4px 0 0;">Tovara is verifying ownership of this profile.</p></div>`;
     else if (bookingUrl) ctaHtml = `<a class="btn block profile-book-btn" href="${escapeHtml(bookingHref)}">Book Appointment <span aria-hidden="true">↗</span></a><p class="muted" style="font-size:12px;margin:8px 0 0;text-align:center;">You'll book on this professional's scheduling site.</p>`;
     else ctaHtml = `<div class="booking-unavailable"><strong>Online booking not connected yet</strong><p class="muted" style="margin:4px 0 0;">Check back soon for this professional's booking link.</p></div>`;

@@ -91,6 +91,9 @@ module.exports = function (router) {
     const cities = safeAll("SELECT city, state, COUNT(*) AS total FROM pro_profiles WHERE city <> '' GROUP BY city, state ORDER BY total DESC, city ASC LIMIT 10");
 
     // Only point to same-day openings when professionals have actually posted some today.
+    // Hide service links that would open an empty search (for example, no wedding or spray tan pros listed yet).
+    const categoryCounts = Object.fromEntries(safeAll('SELECT category, COUNT(*) AS n FROM pro_categories GROUP BY category').map((r) => [r.category, Number(r.n) || 0]));
+    const listed = (c) => !Object.keys(categoryCounts).length || categoryCounts[c.value] > 0;
     const openingsToday = Number((safeAll("SELECT COUNT(*) AS n FROM marketing_campaigns WHERE status = 'published' AND campaign_type IN ('openings-today','last-minute') AND created_at >= CURRENT_DATE")[0] || {}).n) || 0;
     const savedIds = favoriteIds(ctx, featured);
     const body = `
@@ -145,12 +148,12 @@ module.exports = function (router) {
       <div class="gb-cat-rail-wrap">
       <button class="gb-rail-btn gb-rail-prev" type="button" aria-label="Previous services" hidden><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m15 6-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
       <div class="gb-cat-rail" id="service-rail">
-        ${PHOTO_CATEGORIES.map((c) => `<a class="gb-cat home-photo-card" href="/search?type=professionals&amp;category=${c.value}"><img src="${c.img}" width="720" height="720" alt="${escapeHtml(c.alt)}" loading="lazy" decoding="async" /><span class="gb-cat-name">${escapeHtml(c.label)}<span class="gb-cat-sub">${escapeHtml(c.sub)}</span></span></a>`).join('')}
+        ${PHOTO_CATEGORIES.filter(listed).map((c) => `<a class="gb-cat home-photo-card" href="/search?type=professionals&amp;category=${c.value}"><img src="${c.img}" width="720" height="720" alt="${escapeHtml(c.alt)}" loading="lazy" decoding="async" /><span class="gb-cat-name">${escapeHtml(c.label)}<span class="gb-cat-sub">${escapeHtml(c.sub)}</span></span></a>`).join('')}
       </div>
       <button class="gb-rail-btn gb-rail-next" type="button" aria-label="More services" aria-controls="service-rail"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9 6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
       </div>
       <script>(() => { const rail = document.getElementById('service-rail'); if (!rail) return; const wrap = rail.parentNode; const prev = wrap.querySelector('.gb-rail-prev'); const next = wrap.querySelector('.gb-rail-next'); const step = () => Math.max(rail.clientWidth * 0.8, 200); const sync = () => { prev.hidden = rail.scrollLeft < 8; next.hidden = rail.scrollLeft + rail.clientWidth >= rail.scrollWidth - 8; }; prev.addEventListener('click', () => rail.scrollBy({ left: -step() })); next.addEventListener('click', () => rail.scrollBy({ left: step() })); rail.addEventListener('scroll', sync, { passive: true }); window.addEventListener('resize', sync); sync(); })();</script>
-      ${PENDING_CATEGORIES.length ? `<div class="gb-cat-more home-pills gb-chips" aria-label="More services">${PENDING_CATEGORIES.map((c) => `<a href="/search?category=${c.value}">${escapeHtml(c.label)}</a>`).join('')}</div>` : ''}
+      ${PENDING_CATEGORIES.filter(listed).length ? `<div class="gb-cat-more home-pills gb-chips" aria-label="More services">${PENDING_CATEGORIES.filter(listed).map((c) => `<a href="/search?category=${c.value}">${escapeHtml(c.label)}</a>`).join('')}</div>` : ''}
     </div>
   </section>
 
