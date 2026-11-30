@@ -13,4 +13,6 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: npm i --no-save playwright@1 && npx playwright install --with-deps chromium
+      - run: sleep 120
       - run: node qa/prod-screenshots.js
+      - run: cd qa && node prod-qa.js

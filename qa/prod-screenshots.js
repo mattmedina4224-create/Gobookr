@@ -7,6 +7,7 @@ const pages = [
   ['search-phoenix', '/search?city=Phoenix%2C%20AZ&category=eyelash_technician&type=professionals'],
   ['pro', '/pro/2'],
   ['pro-sola', '/pro/13491'],
+  ['pro-nobook', '/pro/29'],
   ['shop', '/shop/63442'],
   ['report', '/report?type=pro&id=2'],
   ['join', '/join'],
