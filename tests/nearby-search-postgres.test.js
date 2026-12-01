@@ -129,7 +129,8 @@ test('nearby search uses real Postgres predicates, separates city-only rows, and
     assert.match(zipHtml, /ZIP fixture/);
     assert.doesNotMatch(zipHtml, /Different ZIP fixture|City fixture/);
     assert.match(zipHtml, /Also listed in 80123/);
-    assert.match(zipHtml, /0 results · within 5 miles/);
+    assert.match(zipHtml, /\d+ listed in 80123/);
+    assert.doesNotMatch(zipHtml, /0 results · within 5 miles/);
     assert.doesNotMatch(zipHtml, /0\.0 mi away/);
 
     const gpsHtml = await request.search({ lat: '39.7392', lon: '-104.9903', city: 'Littleton', type: 'professionals' });

@@ -27,7 +27,7 @@ module.exports = function (router) {
   router.get('/shop/:id', async (ctx) => {
     const id = Number(ctx.params.id);
     const shop = Number.isInteger(id) && id > 0 ? db.prepare('SELECT * FROM shops WHERE id = ?').get(id) : null;
-    if (!shop) return send(ctx.res, layout({ title:'Shop not found', currentUser:ctx.currentUser, session:ctx.session, body:'<section class="section container"><div class="panel"><h1>Shop not found</h1><p>This shop listing is not available.</p></div></section>' }), 404);
+    if (!shop) return require('../lib/not-found').sendNotFound(ctx, 'shop');
     let claimed = shop.claim_status === 'claimed';
     const isOwner = Boolean(claimed && ctx.currentUser && Number(shop.owner_user_id) === Number(ctx.currentUser.id));
     // Owners see their own saves immediately (bypasses the per-instance read cache).
@@ -54,7 +54,7 @@ module.exports = function (router) {
   });
   router.get('/shop/:id/claim', async (ctx) => {
     const id = Number(ctx.params.id); const shop = Number.isInteger(id) && id > 0 ? shopForClaim(id) : null;
-    if (!shop) return send(ctx.res, '<h1>404 — shop not found</h1>', 404);
+    if (!shop) return require('../lib/not-found').sendNotFound(ctx, 'shop');
     if (shop.claim_status === 'claimed') return require('../lib/http').redirect(ctx.res, `/shop/${shop.id}?message=${encodeURIComponent('This shop has already been claimed.')}`);
     const signedIn = Boolean(ctx.currentUser); const pending = signedIn ? Boolean(pendingShopClaim(shop.id, ctx.currentUser.id)) : false;
     const action = pending ? '<div class="panel"><strong>Claim request pending</strong><p class="muted">Tovara will verify ownership before transferring control of this business page.</p></div>' :
@@ -67,7 +67,7 @@ module.exports = function (router) {
     const { redirect } = require('../lib/http');
     if (!ctx.currentUser) return redirect(ctx.res, `/login?claim_shop=${encodeURIComponent(ctx.params.id)}`);
     const id = Number(ctx.params.id); const shop = Number.isInteger(id) && id > 0 ? shopForClaim(id) : null;
-    if (!shop) return send(ctx.res, '<h1>404 — shop not found</h1>', 404);
+    if (!shop) return require('../lib/not-found').sendNotFound(ctx, 'shop');
     if (shop.claim_status === 'claimed') return redirect(ctx.res, `/shop/${shop.id}`);
     if (!pendingShopClaim(shop.id, ctx.currentUser.id)) db.prepare("INSERT INTO shop_claims (shop_id, claimant_user_id, status, requested_at) VALUES (?, ?, 'pending', CURRENT_TIMESTAMP)").run(shop.id, ctx.currentUser.id);
     db.prepare("UPDATE shops SET claim_status = 'pending', updated_at = CURRENT_TIMESTAMP WHERE id = ? AND claim_status != 'claimed'").run(shop.id);

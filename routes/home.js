@@ -230,6 +230,6 @@ module.exports = function (router) {
 </div>
 `;
 
-    send(ctx.res, layout({ title: 'Find trusted local pros', currentUser: ctx.currentUser, session: ctx.session, flash: flashFromQuery(ctx.query), body }));
+    send(ctx.res, layout({ title: 'Find trusted local pros', canonical: 'https://gobookr.com/', currentUser: ctx.currentUser, session: ctx.session, flash: flashFromQuery(ctx.query), body }));
   });
 };

@@ -2,7 +2,9 @@
 const { recordSearch } = require('../lib/marketplace-events');
 const { isLikelyHuman } = require('../lib/shop-analytics');
 // Without a text query, owner-managed and more complete profiles come first (real signals only), then newest.
-const COMPLETENESS_ORDER = " ORDER BY (pro_profiles.claim_status = 'claimed') DESC, (COALESCE(pro_profiles.profile_photo_url, '') <> '') DESC, (COALESCE(pro_profiles.bio, '') <> '') DESC, pro_profiles.id DESC";
+// Listings customers can act on rank first: claimed, then a working direct booking page (not a marketplace search
+// page), then the pro's own photo and details. Nothing here is shown to customers as a badge or trust claim.
+const COMPLETENESS_ORDER = " ORDER BY (pro_profiles.claim_status = 'claimed') DESC, (pro_profiles.booking_url LIKE 'https://%' AND pro_profiles.booking_url NOT LIKE '%booksy.com/__-__/s/%') DESC, (COALESCE(pro_profiles.profile_photo_url, '') <> '') DESC, (COALESCE(pro_profiles.bio, '') <> '') DESC, (COALESCE(pro_profiles.street_address, '') <> '') DESC, pro_profiles.id DESC";
 
 const db = require('../db');
 const { favoriteIds, favoriteControl } = require('../lib/favorites');
@@ -12,6 +14,7 @@ const { send, redirect, flashFromQuery } = require('../lib/http');
 const { escapeHtml, money, slugCategory, avgRating, stars, initialsFrom } = require('../lib/util');
 const { identifyBookingPlatform, isDirectoryPage } = require('../lib/booking-platforms');
 const { isProPubliclyVisible } = require('../lib/subscription');
+const { sendNotFound } = require('../lib/not-found');
 const businessTeam = require('../lib/business-team');
 const { hydratePros } = require('../lib/pro-listing-data');
 const specialtySearch = require('../lib/specialty-search');
@@ -157,10 +160,10 @@ module.exports = function (router) {
 
   router.get('/discover/:city/:category', async (ctx) => {
     const citySlug = queryText(ctx.params.city, 80).toLowerCase(); const category = queryText(ctx.params.category, 40);
-    if (!/^[a-z0-9-]+$/.test(citySlug)) return send(ctx.res, '<h1>404 — page not found</h1>', 404);
-    if (!CATEGORY_VALUES.has(category) || !category) return send(ctx.res, '<h1>404 — page not found</h1>', 404);
+    if (!/^[a-z0-9-]+$/.test(citySlug)) return sendNotFound(ctx);
+    if (!CATEGORY_VALUES.has(category) || !category) return sendNotFound(ctx);
     const cityName = citySlug.split('-').filter(Boolean).map((part)=>part.charAt(0).toUpperCase()+part.slice(1)).join(' ');
-    if (!cityName) return send(ctx.res, '<h1>404 — page not found</h1>', 404);
+    if (!cityName) return sendNotFound(ctx);
     const rows = db.prepare("SELECT * FROM pro_profiles WHERE LOWER(city) = LOWER(?) AND EXISTS (SELECT 1 FROM pro_categories pc WHERE pc.pro_id = pro_profiles.id AND pc.category = ?) ORDER BY id DESC LIMIT 100").all(cityName, category);
     const results = hydratePros(rows); const savedIds = favoriteIds(ctx, results); const categoryLabel = slugCategory(category); const canonical = 'https://gobookr.com/discover/' + encodeURIComponent(citySlug) + '/' + encodeURIComponent(category);
     const relatedCategories = new Set(db.prepare("SELECT DISTINCT pc.category FROM pro_profiles p JOIN pro_categories pc ON pc.pro_id=p.id WHERE LOWER(p.city)=LOWER(?)").all(cityName).map((row)=>row.category));
@@ -308,7 +311,7 @@ module.exports = function (router) {
       category ? `<a class="btn secondary" href="${filterLink({ category: '' })}">Browse all services</a>` : '',
       `<a class="btn ghost" href="/#find">Start a new search</a>`,
     ].filter(Boolean).join('');
-    const body = `<section class="section container search-results-page"><div class="gb-search gb-refine"><form class="gb-search-form" method="GET" action="/search" role="search"><div class="gb-search-field"><label for="refine-q">What</label><input id="refine-q" type="text" name="q" maxlength="100" value="${escapeHtml(q)}" placeholder="Service, specialty, or name" autocomplete="off" /></div><div class="gb-search-field"><label for="refine-city">Where</label><input id="refine-city" type="text" name="city" maxlength="100" value="${escapeHtml(city)}" placeholder="City or ZIP" autocomplete="address-level2" /></div>${category ? `<input type="hidden" name="category" value="${escapeHtml(category)}" />` : ''}${resultType !== 'all' ? `<input type="hidden" name="type" value="${escapeHtml(resultType)}" />` : ''}<button class="btn gb-search-submit" type="submit"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="2"/><path d="m20 20-4.2-4.2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Search</span></button></form></div>${serviceRow}<div class="results-toolbar"><div><a class="back-search" href="/#find">‹ Change search</a><h1>${escapeHtml(resultsHeading)}</h1><p>${totalResults} result${totalResults === 1 ? '' : 's'}${hasRadiusCenter ? ' · within ' + radius + ' miles of ' + escapeHtml(centerLabel) : ''}${cityOnlyGrandTotal ? ` · <a href="#city-only-heading">${cityOnlyGrandTotal} more listed in ${escapeHtml(cityOnly.label)}</a>` : ''}</p></div><div class="results-actions"><div class="result-type-tabs">${[['all','All'],['professionals','Pros'],['businesses','Businesses']].map(([value,label]) => '<a href="' + filterLink({ type: value === 'all' ? '' : value }) + '" class="' + (resultType === value ? 'active' : '') + '">' + label + '</a>').join('')}</div><label class="distance-control"><span>Distance</span><select onchange="window.location.href=this.value">${[1,2,3,4,5,7,9,11,13,15,17,19].map((m) => '<option value="' + filterLink({ radius:m }) + '"' + (radius === m ? ' selected' : '') + '>' + m + ' mi</option>').join('')}</select></label></div></div>${locationNote}${totalResults ? `<div class="pro-grid">${results.map(pro => proCard(pro, ctx, savedIds)).join('')}${businesses.map(businessCard).join('')}</div>` : cityOnlyCount ? `<p class="search-location-note">No distance-confirmed matches within ${radius} miles yet. City/ZIP-only listings are shown below.</p>` : `<div class="empty-state"><h3>No exact matches yet</h3><p>Keep your search and broaden one thing at a time. Tovara will keep the rest of your filters in place.</p><div class="empty-search-actions">${emptySearchActions}</div></div>`}${cityOnlyHtml}</section>`;
+    const body = `<section class="section container search-results-page"><div class="gb-search gb-refine"><form class="gb-search-form" method="GET" action="/search" role="search"><div class="gb-search-field"><label for="refine-q">What</label><input id="refine-q" type="text" name="q" maxlength="100" value="${escapeHtml(q)}" placeholder="Service, specialty, or name" autocomplete="off" /></div><div class="gb-search-field"><label for="refine-city">Where</label><input id="refine-city" type="text" name="city" maxlength="100" value="${escapeHtml(city)}" placeholder="City or ZIP" autocomplete="address-level2" /></div>${category ? `<input type="hidden" name="category" value="${escapeHtml(category)}" />` : ''}${resultType !== 'all' ? `<input type="hidden" name="type" value="${escapeHtml(resultType)}" />` : ''}<button class="btn gb-search-submit" type="submit"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="2"/><path d="m20 20-4.2-4.2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Search</span></button></form></div>${serviceRow}<div class="results-toolbar"><div><a class="back-search" href="/#find">‹ Change search</a><h1>${escapeHtml(resultsHeading)}</h1><p>${!totalResults && cityOnlyGrandTotal ? `${cityOnlyGrandTotal} listed in ${escapeHtml(cityOnly.label)}` : `${totalResults} result${totalResults === 1 ? '' : 's'}${hasRadiusCenter ? ' · within ' + radius + ' miles of ' + escapeHtml(centerLabel) : ''}${cityOnlyGrandTotal ? ` · <a href="#city-only-heading">${cityOnlyGrandTotal} more listed in ${escapeHtml(cityOnly.label)}</a>` : ''}`}</p></div><div class="results-actions"><div class="result-type-tabs">${[['all','All'],['professionals','Pros'],['businesses','Businesses']].map(([value,label]) => '<a href="' + filterLink({ type: value === 'all' ? '' : value }) + '" class="' + (resultType === value ? 'active' : '') + '">' + label + '</a>').join('')}</div><label class="distance-control"><span>Distance</span><select onchange="window.location.href=this.value">${[1,2,3,4,5,7,9,11,13,15,17,19].map((m) => '<option value="' + filterLink({ radius:m }) + '"' + (radius === m ? ' selected' : '') + '>' + m + ' mi</option>').join('')}</select></label></div></div>${locationNote}${totalResults ? `<div class="pro-grid">${results.map(pro => proCard(pro, ctx, savedIds)).join('')}${businesses.map(businessCard).join('')}</div>` : cityOnlyCount ? `<p class="search-location-note">Exact addresses aren’t mapped for these listings yet, so they’re shown by city instead of distance.</p>` : `<div class="empty-state"><h3>No exact matches yet</h3><p>Keep your search and broaden one thing at a time. Tovara will keep the rest of your filters in place.</p><div class="empty-search-actions">${emptySearchActions}</div></div>`}${cityOnlyHtml}</section>`;
     const searchTitle = category ? `${slugCategory(category)} near ${city || 'you'}` : `Personal-service professionals${city ? ' near ' + city : ''}`;
     send(ctx.res, layout({ title: searchTitle, description: `Find ${category ? slugCategory(category).toLowerCase() : 'personal-service professionals'}${city ? ' in ' + city : ''}. Compare profiles, work, reviews, and booking options on Tovara.`, canonical: 'https://gobookr.com/search' + (category || city ? '?' + new URLSearchParams(Object.entries({ category, city }).filter(([,v])=>v)).toString() : ''), robots: q || hasGps ? 'noindex,follow' : 'index,follow', currentUser: ctx.currentUser, session: ctx.session, flash: flashFromQuery(ctx.query), body }));
   });
@@ -323,9 +326,9 @@ module.exports = function (router) {
 
   router.get('/book/:id', async (ctx) => {
     const proId = Number(ctx.params.id);
-    if (!Number.isInteger(proId) || proId <= 0) return send(ctx.res, '<h1>404 — professional not found</h1>', 404);
+    if (!Number.isInteger(proId) || proId <= 0) return sendNotFound(ctx, 'pro');
     const pro = db.prepare('SELECT id, booking_url FROM pro_profiles WHERE id = ?').get(proId);
-    if (!pro || !isProPubliclyVisible(proId)) return send(ctx.res, '<h1>404 — professional not found</h1>', 404);
+    if (!pro || !isProPubliclyVisible(proId)) return sendNotFound(ctx, 'pro');
     const bookingUrl = directBookingUrl(pro.booking_url);
     if (!bookingUrl) return redirect(ctx.res, '/pro/' + proId + '?error=' + encodeURIComponent('Online booking is not connected yet.'));
     // Crawlers and link previews still get the redirect, but are not counted as booking clicks.
@@ -339,10 +342,10 @@ module.exports = function (router) {
   });
 
   router.get('/pro/:id', async (ctx) => {
-    const proId = Number(ctx.params.id); if (!Number.isInteger(proId) || proId <= 0) return send(ctx.res, '<h1>404 — pro not found</h1>', 404);
-    const pro = db.prepare('SELECT * FROM pro_profiles WHERE id = ?').get(proId); if (!pro) return send(ctx.res, '<h1>404 — pro not found</h1>', 404);
+    const proId = Number(ctx.params.id); if (!Number.isInteger(proId) || proId <= 0) return sendNotFound(ctx, 'pro');
+    const pro = db.prepare('SELECT * FROM pro_profiles WHERE id = ?').get(proId); if (!pro) return sendNotFound(ctx, 'pro');
     const ownProfile = ctx.currentUser && ctx.currentUser.role === 'pro' && db.prepare('SELECT id FROM pro_profiles WHERE user_id = ?').get(ctx.currentUser.id)?.id === pro.id;
-    if (!ownProfile && !isProPubliclyVisible(pro.id)) return send(ctx.res, '<h1>404 — pro not found</h1>', 404);
+    if (!ownProfile && !isProPubliclyVisible(pro.id)) return sendNotFound(ctx, 'pro');
     const categories = categoriesForPro(pro.id); const displayCategories = categories.length ? categories : [pro.category];
     const services = db.prepare('SELECT * FROM services WHERE pro_id = ? ORDER BY price ASC').all(pro.id); const portfolio = db.prepare('SELECT * FROM portfolio_items WHERE pro_id = ? ORDER BY id DESC').all(pro.id);
     const reviews = db.prepare(`SELECT reviews.*, users.name AS customer_name FROM reviews JOIN users ON users.id = reviews.customer_id WHERE reviews.pro_id = ? ORDER BY reviews.created_at DESC`).all(pro.id);

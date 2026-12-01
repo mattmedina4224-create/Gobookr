@@ -7,7 +7,6 @@ const path = require('node:path');
 
 const root = path.join(__dirname, '..');
 const server = fs.readFileSync(path.join(root, 'server.js'), 'utf8');
-const staticSitemap = fs.readFileSync(path.join(root, 'public', 'sitemap.xml'), 'utf8');
 
 test('launch SEO endpoints use the canonical Tovara domain', () => {
   assert.match(server, /Sitemap: https:\/\/gobookr\.com\/sitemap\.xml/);
@@ -15,7 +14,10 @@ test('launch SEO endpoints use the canonical Tovara domain', () => {
   assert.match(server, /https:\/\/gobookr\.com\/pro\//);
   assert.match(server, /https:\/\/gobookr\.com\/shop\//);
   assert.match(server, /https:\/\/gobookr\.com\/discover\//);
-  assert.match(staticSitemap, /<loc>https:\/\/gobookr\.com\/<\/loc>/);
+  assert.match(server, /'https:\/\/gobookr\.com\/'/);
+  // A static public/sitemap.xml would shadow the dynamic sitemap; it must not come back.
+  assert.equal(fs.existsSync(path.join(root, 'public', 'sitemap.xml')), false);
+  assert.match(server, /sitemapindex/);
 });
 
 test('robots keeps private account surfaces out of search', () => {
