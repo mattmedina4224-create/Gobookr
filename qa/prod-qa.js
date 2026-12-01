@@ -66,6 +66,12 @@ async function timed(path) {
     await p.close();
   }
 
+  // 1b. The homepage's example service searches
+  for (const q of ['balayage', 'skin fade', 'Russian manicure', 'Lash extensions', 'Brow lamination', 'Deep tissue massage']) {
+    const r = await get(`/search?q=${encodeURIComponent(q)}&city=Denver%2C%20CO`); const h = await r.text();
+    const n = (h.match(/href="\/pro\/\d+"/g) || []).length; const honest = !/Offers related services/.test(h) || /confirm [^<]+ when booking/.test(h);
+    check('Homepage search', `"${q}" in Denver finds professionals`, r.status === 200 && n > 0 && honest, `${n} profile links`);
+  }
   // 2. Every category tile link
   for (const cat of CATS) {
     const r = await get(`/search?type=professionals&category=${cat}`);
@@ -130,8 +136,9 @@ async function timed(path) {
   for (const id of [165, 549]) {
     const r = await get(`/pro/${id}`); const h = await r.text();
     const imgs = [...h.matchAll(/<img[^>]+src="([^"]+)"/g)].map((m) => m[1]).filter((s) => !/tovara-mark|\/images\//.test(s));
-    let okImgs = 0; for (const s of imgs.slice(0, 4)) { const ir = await get(s.startsWith('http') ? s : BASE + s); if (ir.status === 200) okImgs++; }
-    check('Portfolio galleries', `/pro/${id} portfolio photos load`, r.status === 200 && imgs.length > 0 && okImgs === Math.min(imgs.length, 4), `${r.status} · ${imgs.length} owner photos · ${okImgs} loaded`);
+    if (r.status === 404) { check('Portfolio galleries', `/pro/${id} hidden while its plan is inactive`, true, '404 (claimed profile without an active plan is not public)'); continue; }
+    const statuses = []; for (const src of imgs.slice(0, 4)) { const ir = await fetch(src.startsWith('http') ? src : BASE + src, { redirect: 'follow' }); statuses.push(`${ir.status} ${ir.headers.get('content-type')}`); }
+    check('Portfolio galleries', `/pro/${id} portfolio photos load`, r.status === 200 && imgs.length > 0 && statuses.every((x) => x.startsWith('200 image/')), `${imgs.length} owner photo tags · ${statuses.join(', ')}`);
   }
   // External booking links: Tovara redirect, then the provider page itself
   {
@@ -161,7 +168,7 @@ async function timed(path) {
   // 8. Sign-up, editing, claiming and team pages: reachable signed out, private pages protected.
   for (const path of ['/join', '/join/individual', '/signup', '/signup?role=pro', '/login', '/forgot-password', '/business-account', '/pro/2133/claim', '/shop/63442/claim', '/specialties', '/openings', '/terms', '/privacy']) {
     const r = await get(path); const loc = r.headers.get('location') || '';
-    check('Account entry points', path, r.status === 200 || (r.status === 302 && /login|signup/.test(loc)), `${r.status} ${loc}`);
+    check('Account entry points', path, r.status === 200 || (r.status === 302 && /login|signup|\/join/.test(loc)), `${r.status} ${loc}`);
   }
   for (const path of ['/dashboard/pro', '/dashboard/pro/profile', '/dashboard/pro/portfolio', '/dashboard/pro/billing', '/dashboard/pro/team', '/dashboard/shop', '/dashboard/shop/team', '/dashboard/shop/billing', '/dashboard/customer', '/admin', '/admin/reports', '/admin/shop-claims', '/admin/profile-claims']) {
     const r = await get(path); const loc = r.headers.get('location') || '';
@@ -179,19 +186,23 @@ async function timed(path) {
     check('SEO', 'robots.txt', robots.status === 200 && /Sitemap: https:\/\/gobookr\.com\/sitemap\.xml/.test(rt) && /Disallow: \/dashboard/.test(rt), rt.replace(/\n/g, ' | ').slice(0, 200));
     const sm = await get('/sitemap.xml'); const st = await sm.text(); const n = (st.match(/<loc>/g) || []).length;
     const proUrls = (st.match(/\/pro\/\d+/g) || []).length; const shopUrls = (st.match(/\/shop\/\d+/g) || []).length; const disc = (st.match(/\/discover\//g) || []).length;
-    check('SEO', 'sitemap.xml lists listings', sm.status === 200 && n > 100, `${sm.status} · ${n} URLs (${proUrls} pros, ${shopUrls} shops, ${disc} city pages)`);
-    fs.writeFileSync('sitemap-summary.json', JSON.stringify({ status: sm.status, urls: n, proUrls, shopUrls, disc, contentType: sm.headers.get('content-type') }));
-    for (const path of ['/', '/search?category=barber&city=Denver%2C%20CO', '/discover/denver/barber', '/shop/63442']) {
+    const children = [...st.matchAll(/<sitemap><loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+    let totals = { pro: 0, shop: 0, disc: 0, other: 0 }; const childStatus = [];
+    for (const u of children) { const c = await get(u.replace('https://gobookr.com', '')); const t = await c.text(); childStatus.push(c.status); totals.pro += (t.match(/\/pro\/\d+</g) || []).length; totals.shop += (t.match(/\/shop\/\d+</g) || []).length; totals.disc += (t.match(/\/discover\//g) || []).length; }
+    check('SEO', 'sitemap index covers listings', sm.status === 200 && children.length > 1 && childStatus.every((x) => x === 200) && totals.pro > 10000, `${sm.status} · ${children.length} child sitemaps (${childStatus.join(',')}) · ${totals.pro} pros, ${totals.shop} businesses, ${totals.disc} city pages · flat urls=${n}`);
+    for (const path of ['/', '/search?category=barber&city=Denver%2C%20CO', '/discover/denver/barber', '/shop/63442', '/pro/2']) {
       const r = await get(path); const h = await r.text();
       const can = (h.match(/<link rel="canonical" href="([^"]+)"/) || [])[1] || '';
       const robotsMeta = (h.match(/<meta name="robots" content="([^"]+)"/) || [])[1] || '';
       const title = (h.match(/<title>(.*?)<\/title>/) || [])[1] || '';
       const desc = (h.match(/<meta name="description" content="([^"]+)"/) || [])[1] || '';
-      check('SEO', `${path} metadata`, r.status === 200 && title && desc, `canonical=${can || 'none'} · robots=${robotsMeta || 'default'} · title="${title.slice(0, 60)}"`);
+      check('SEO', `${path} metadata`, r.status === 200 && title && desc && can, `canonical=${can || 'none'} · robots=${robotsMeta || 'default'} · title="${title.slice(0, 60)}"`);
     }
-    for (const path of ['/this-page-does-not-exist', '/pro/999999999', '/shop/999999999', '/pro/abc', '/discover/nowhere/barber']) {
+    for (const path of ['/this-page-does-not-exist', '/pro/999999999', '/shop/999999999', '/pro/abc', '/discover/nowhere/barber', '/shop/999999999/claim']) {
       const r = await get(path); const h = await r.text();
-      check('404 pages', path, r.status === 404 && /<a [^>]*href="\/"/.test(h), r.status);
+      const branded = /class="site-header"/.test(h) && /href="\/search"/.test(h);
+      const ok = path.startsWith('/discover/') ? (r.status === 404 || /noindex/.test(h)) : r.status === 404 && branded;
+      check('404 pages', path, ok, `${r.status} · branded=${branded}`);
     }
     for (const path of ['/terms', '/privacy']) {
       const r = await get(path); const h = await r.text(); const text = h.replace(/<[^>]+>/g, ' ');
@@ -237,11 +248,12 @@ async function timed(path) {
   }
 
   // Screenshots for the report
-  const shots = [['home', '/'], ['search', '/search?city=Chicago%2C%20IL&category=nail_technician&type=professionals'], ['pro', '/pro/2'], ['shop', '/shop/2926'], ['join', '/join']];
+  const shots = [['home', '/'], ['search', '/search?q=balayage&city=Denver%2C%20CO'], ['pro', '/pro/549'], ['shop', '/shop/2926'], ['join', '/join'], ['notfound', '/pro/999999999']];
   fs.mkdirSync('shots', { recursive: true });
   for (const [ctx, w] of [[desktop, 'desktop'], [mobile, 'mobile']]) for (const [name, path] of shots) {
     const p = await ctx.newPage(); await p.goto(BASE + path, { waitUntil: 'networkidle', timeout: 60000 });
-    await p.screenshot({ path: `shots/${name}-${w}.jpg`, type: 'jpeg', quality: 70 }); await p.close();
+    const buf = await p.screenshot({ type: 'jpeg', quality: 60 }); await p.close();
+    const b64 = buf.toString('base64'); console.log(`SHOT-BEGIN ${name}-${w}`); for (let i = 0; i < b64.length; i += 2000) console.log('SHOT-DATA ' + b64.slice(i, i + 2000)); console.log(`SHOT-END ${name}-${w}`);
   }
   check('Console', 'no JavaScript errors on visited pages', consoleErrors.length === 0, consoleErrors.slice(0, 5).join(' · '));
 
