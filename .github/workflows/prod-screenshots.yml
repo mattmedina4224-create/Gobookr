@@ -1,18 +1,25 @@
-name: prod-screenshots
+name: prod-qa
 on:
   push:
     branches: [qa/prod-screenshots]
 permissions:
   contents: read
 jobs:
-  shots:
+  qa:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: npm i --no-save playwright@1 && npx playwright install --with-deps chromium
-      - run: sleep 120
-      - run: node qa/prod-screenshots.js
       - run: cd qa && node prod-qa.js
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: prod-qa
+          path: |
+            qa/results.json
+            qa/booking-sample.json
+            qa/sitemap-summary.json
+            qa/shots/
