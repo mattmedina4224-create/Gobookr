@@ -1,10 +1,10 @@
 {
  "state": "AL",
  "census_places": 591,
- "places_covered": 35,
- "place_coverage_pct": 5.9,
+ "places_covered": 33,
+ "place_coverage_pct": 5.6,
  "census_counties": 67,
- "counties_covered": 25,
+ "counties_covered": 23,
  "counties_uncovered": [
   "Barbour County",
   "Bibb County",
@@ -19,6 +19,7 @@
   "Clay County",
   "Cleburne County",
   "Coffee County",
+  "Colbert County",
   "Conecuh County",
   "Coosa County",
   "Covington County",
@@ -26,6 +27,7 @@
   "Dallas County",
   "DeKalb County",
   "Escambia County",
+  "Etowah County",
   "Fayette County",
   "Franklin County",
   "Geneva County",
@@ -53,27 +55,19 @@
   {
    "city": "Tusclaoosa",
    "shops": 1
-  },
-  {
-   "city": "Hoover Hoover",
-   "shops": 1
   }
  ],
  "top_covered_places": [
   {
-   "name": "Huntsville",
-   "shops": 19
+   "name": "Birmingham",
+   "shops": 13
   },
   {
-   "name": "Birmingham",
-   "shops": 15
+   "name": "Huntsville",
+   "shops": 12
   },
   {
    "name": "Auburn",
-   "shops": 10
-  },
-  {
-   "name": "Madison",
    "shops": 10
   },
   {
@@ -81,12 +75,12 @@
    "shops": 9
   },
   {
-   "name": "Opelika",
-   "shops": 7
+   "name": "Madison",
+   "shops": 9
   },
   {
-   "name": "Dothan",
-   "shops": 4
+   "name": "Opelika",
+   "shops": 7
   },
   {
    "name": "Oneonta",
@@ -97,11 +91,11 @@
    "shops": 3
   },
   {
-   "name": "Montgomery",
-   "shops": 2
+   "name": "Dothan",
+   "shops": 3
   },
   {
-   "name": "Homewood",
+   "name": "Montgomery",
    "shops": 2
   },
   {
@@ -113,23 +107,7 @@
    "shops": 2
   },
   {
-   "name": "Phenix City",
-   "shops": 2
-  },
-  {
-   "name": "Guntersville",
-   "shops": 2
-  },
-  {
-   "name": "Foley",
-   "shops": 2
-  },
-  {
    "name": "Daphne",
-   "shops": 2
-  },
-  {
-   "name": "Troy",
    "shops": 2
   },
   {
@@ -142,6 +120,10 @@
   },
   {
    "name": "Gardendale",
+   "shops": 1
+  },
+  {
+   "name": "Homewood",
    "shops": 1
   },
   {
@@ -165,6 +147,10 @@
    "shops": 1
   },
   {
+   "name": "Phenix City",
+   "shops": 1
+  },
+  {
    "name": "Fultondale",
    "shops": 1
   },
@@ -173,7 +159,15 @@
    "shops": 1
   },
   {
+   "name": "Guntersville",
+   "shops": 1
+  },
+  {
    "name": "Northport",
+   "shops": 1
+  },
+  {
+   "name": "Foley",
    "shops": 1
   },
   {
@@ -189,15 +183,11 @@
    "shops": 1
   },
   {
+   "name": "Troy",
+   "shops": 1
+  },
+  {
    "name": "Talladega",
-   "shops": 1
-  },
-  {
-   "name": "Gadsden",
-   "shops": 1
-  },
-  {
-   "name": "Muscle Shoals",
    "shops": 1
   }
  ],
@@ -205,22 +195,27 @@
   {
    "name": "Trussville",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 22
+   "held_candidates": 21
   },
   {
    "name": "Gulf Shores",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 11
+   "held_candidates": 10
   },
   {
    "name": "Greensboro",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 9
+  },
+  {
+   "name": "Gadsden",
    "type": "INCORPORATED PLACE",
    "held_candidates": 8
   },
   {
    "name": "Rainsville",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 7
+   "held_candidates": 6
   },
   {
    "name": "Decatur",
@@ -258,16 +253,6 @@
    "held_candidates": 3
   },
   {
-   "name": "Childersburg",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Clanton",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
    "name": "Enterprise",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
@@ -298,11 +283,6 @@
    "held_candidates": 2
   },
   {
-   "name": "Bessemer",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
    "name": "Brantley",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
@@ -314,6 +294,11 @@
   },
   {
    "name": "Centre",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Childersburg",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -338,16 +323,6 @@
    "held_candidates": 2
   },
   {
-   "name": "Hazel Green",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Ozark",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
    "name": "Selma",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
@@ -358,17 +333,17 @@
    "held_candidates": 2
   },
   {
-   "name": "Addison",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Anniston",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
    "name": "Ardmore",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Bessemer",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -398,6 +373,11 @@
    "held_candidates": 1
   },
   {
+   "name": "Clanton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Eclectic",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
@@ -413,13 +393,13 @@
    "held_candidates": 1
   },
   {
-   "name": "Grayson Valley",
-   "type": "CENSUS DESIGNATED PLACE",
+   "name": "Hartford",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Hartford",
-   "type": "INCORPORATED PLACE",
+   "name": "Hazel Green",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
@@ -473,12 +453,22 @@
    "held_candidates": 1
   },
   {
+   "name": "Muscle Shoals",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Odenville",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
    "name": "Owens Cross Roads",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Ozark",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -513,18 +503,8 @@
    "held_candidates": 1
   },
   {
-   "name": "Saraland",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Scottsboro",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Stapleton",
-   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
@@ -543,6 +523,6 @@
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 488,
+ "uncovered_places_without_candidates": 492,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
