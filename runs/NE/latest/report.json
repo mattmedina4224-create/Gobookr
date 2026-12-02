@@ -2,14 +2,14 @@
  "state": "NE",
  "state_name": "Nebraska",
  "wave": 7,
- "created_at": "2026-11-25T00:31:34.811Z",
+ "created_at": "2026-12-02T11:23:36.968Z",
  "staging_only": true,
  "sources": [
   {
    "name": "OpenStreetMap (Overpass)",
    "url": "https://overpass-api.de/api/interpreter",
    "status": "processed",
-   "records": 343,
+   "records": 345,
    "parts_ok": 4,
    "parts_total": 4
   },
@@ -17,7 +17,7 @@
    "name": "U.S. Census Geocoder (place containing map point)",
    "url": "https://geocoding.geo.census.gov/",
    "status": "processed",
-   "records": 125
+   "records": 127
   }
  ],
  "license_records_scanned": 0,
@@ -28,16 +28,16 @@
  "license_type_counts": [],
  "license_type_lookup": [],
  "census_city_lookup": {
-  "attempted": 125,
-  "filled": 125,
+  "attempted": 127,
+  "filled": 127,
   "failed": 0
  },
- "mapped_beauty_places": 343,
+ "mapped_beauty_places": 345,
  "overpass_endpoint": "https://overpass-api.de/api/interpreter",
- "total_candidates": 322,
+ "total_candidates": 324,
  "with_websites": 78,
  "category_counts": {
-  "hair": 167,
+  "hair": 169,
   "salon_suites": 2,
   "spray_tanning": 13,
   "barber": 33,
