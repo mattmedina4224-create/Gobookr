@@ -1,0 +1,70 @@
+{
+ "state": "RI",
+ "checked_at": "2026-12-02",
+ "candidates": 163,
+ "existing_compared": 0,
+ "publish": 21,
+ "review": 142,
+ "skipped": 0,
+ "enrich_existing": 0,
+ "publish_with_website": 21,
+ "publish_with_street": 21,
+ "publish_with_phone": 19,
+ "review_reasons": {
+  "map_only_without_website": 103,
+  "missing_city": 27,
+  "map_website_not_confirmed_live": 11,
+  "school_or_training_facility": 1
+ },
+ "skipped_reasons": {},
+ "publish_categories": {
+  "stylist": 14,
+  "barber": 1,
+  "nail_technician": 2,
+  "spray_tan_specialist": 1,
+  "waxing_specialist": 1,
+  "makeup_artist": 1,
+  "threading_specialist": 1
+ },
+ "publish_sources": {
+  "OpenStreetMap contributors": 21
+ },
+ "publish_cities": {
+  "East Greenwich": 6,
+  "Cranston": 3,
+  "Providence": 3,
+  "Warwick": 1,
+  "Wakefield": 1,
+  "Pawtucket": 1,
+  "Narragansett": 1,
+  "North Providence": 1,
+  "Kingston": 1,
+  "Smithfield": 1,
+  "Newport": 1,
+  "Middletown": 1
+ },
+ "review_cities": {
+  "Providence": 32,
+  "(no city)": 27,
+  "East Greenwich": 19,
+  "Cranston": 11,
+  "Warwick": 9,
+  "Johnston": 7,
+  "Newport": 6,
+  "Middletown": 6,
+  "North Providence": 5,
+  "North Kingstown": 4,
+  "East Providence": 4,
+  "Wakefield": 2,
+  "Pawtucket": 2,
+  "Westerly": 1,
+  "Bristol": 1,
+  "Newport East": 1,
+  "Jamestown": 1,
+  "Smithfield": 1,
+  "Central Falls": 1,
+  "Narragansett": 1,
+  "Coventry": 1
+ },
+ "batches": 1
+}
