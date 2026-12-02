@@ -1,8 +1,8 @@
 {
  "state": "OR",
  "census_places": 425,
- "places_covered": 50,
- "place_coverage_pct": 11.8,
+ "places_covered": 49,
+ "place_coverage_pct": 11.5,
  "census_counties": 36,
  "counties_covered": 20,
  "counties_uncovered": [
@@ -44,7 +44,7 @@
  "top_covered_places": [
   {
    "name": "Portland",
-   "shops": 252
+   "shops": 251
   },
   {
    "name": "Beaverton",
@@ -56,7 +56,7 @@
   },
   {
    "name": "Medford",
-   "shops": 31
+   "shops": 30
   },
   {
    "name": "Hillsboro",
@@ -68,7 +68,7 @@
   },
   {
    "name": "Tigard",
-   "shops": 26
+   "shops": 25
   },
   {
    "name": "Eugene",
@@ -115,11 +115,11 @@
    "shops": 5
   },
   {
-   "name": "Ashland",
-   "shops": 4
+   "name": "Springfield",
+   "shops": 5
   },
   {
-   "name": "Springfield",
+   "name": "Ashland",
    "shops": 4
   },
   {
@@ -171,10 +171,6 @@
    "shops": 1
   },
   {
-   "name": "McMinnville",
-   "shops": 1
-  },
-  {
    "name": "Newberg",
    "shops": 1
   },
@@ -200,6 +196,10 @@
   },
   {
    "name": "Florence",
+   "shops": 1
+  },
+  {
+   "name": "Scappoose",
    "shops": 1
   }
  ],
@@ -236,6 +236,11 @@
   },
   {
    "name": "Central Point",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "McMinnville",
    "type": "INCORPORATED PLACE",
    "held_candidates": 5
   },
@@ -302,6 +307,11 @@
   {
    "name": "Damascus",
    "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Dayton",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
@@ -565,6 +575,6 @@
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 303,
+ "uncovered_places_without_candidates": 302,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
