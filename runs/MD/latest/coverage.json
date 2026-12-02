@@ -1,8 +1,8 @@
 {
  "state": "MD",
  "census_places": 532,
- "places_covered": 91,
- "place_coverage_pct": 17.1,
+ "places_covered": 90,
+ "place_coverage_pct": 16.9,
  "census_counties": 24,
  "counties_covered": 22,
  "counties_uncovered": [
@@ -16,7 +16,7 @@
   },
   {
    "city": "Forest Hill",
-   "shops": 5
+   "shops": 6
   },
   {
    "city": "Clarksville",
@@ -82,11 +82,11 @@
  "top_covered_places": [
   {
    "name": "Bel Air",
-   "shops": 46
+   "shops": 47
   },
   {
    "name": "Baltimore",
-   "shops": 43
+   "shops": 45
   },
   {
    "name": "Glen Burnie",
@@ -101,6 +101,10 @@
    "shops": 11
   },
   {
+   "name": "Silver Spring",
+   "shops": 11
+  },
+  {
    "name": "Laurel",
    "shops": 10
   },
@@ -110,15 +114,15 @@
   },
   {
    "name": "Annapolis",
-   "shops": 9
-  },
-  {
-   "name": "Silver Spring",
-   "shops": 9
+   "shops": 10
   },
   {
    "name": "Columbia",
    "shops": 8
+  },
+  {
+   "name": "Abingdon",
+   "shops": 7
   },
   {
    "name": "Edgewood",
@@ -129,15 +133,15 @@
    "shops": 7
   },
   {
-   "name": "Pasadena",
-   "shops": 7
-  },
-  {
-   "name": "Abingdon",
+   "name": "Westminster",
    "shops": 6
   },
   {
-   "name": "Westminster",
+   "name": "Hagerstown",
+   "shops": 6
+  },
+  {
+   "name": "Pasadena",
    "shops": 6
   },
   {
@@ -161,10 +165,6 @@
    "shops": 5
   },
   {
-   "name": "Hagerstown",
-   "shops": 5
-  },
-  {
    "name": "Fallston",
    "shops": 4
   },
@@ -178,6 +178,10 @@
   },
   {
    "name": "Perryville",
+   "shops": 4
+  },
+  {
+   "name": "Potomac",
    "shops": 4
   },
   {
@@ -229,15 +233,11 @@
    "shops": 3
   },
   {
-   "name": "Potomac",
-   "shops": 3
-  },
-  {
-   "name": "Berlin",
+   "name": "Kensington",
    "shops": 2
   },
   {
-   "name": "Denton",
+   "name": "Berlin",
    "shops": 2
   }
  ],
@@ -245,12 +245,17 @@
   {
    "name": "Essex",
    "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 32
+   "held_candidates": 33
   },
   {
    "name": "Middle River",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 18
+  },
+  {
+   "name": "Takoma Park",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 16
   },
   {
    "name": "Carney",
@@ -328,11 +333,6 @@
    "held_candidates": 4
   },
   {
-   "name": "Deale",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 4
-  },
-  {
    "name": "Frostburg",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
@@ -379,6 +379,11 @@
   },
   {
    "name": "Chillum",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Deale",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 3
   },
@@ -505,11 +510,6 @@
   {
    "name": "Mountain Lake Park",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "North Kensington",
-   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 2
   },
   {
@@ -663,6 +663,11 @@
    "held_candidates": 1
   },
   {
+   "name": "North Kensington",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Ocean Pines",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
@@ -746,8 +751,13 @@
    "name": "White Oak",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
+  },
+  {
+   "name": "Woodsboro",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 340,
+ "uncovered_places_without_candidates": 339,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
