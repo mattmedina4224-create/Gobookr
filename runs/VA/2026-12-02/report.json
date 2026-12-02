@@ -1,0 +1,56 @@
+{
+ "state": "VA",
+ "state_name": "Virginia",
+ "wave": 3,
+ "created_at": "2026-12-02T08:59:57.231Z",
+ "staging_only": true,
+ "sources": [
+  {
+   "name": "OpenStreetMap (Overpass)",
+   "url": "https://overpass.private.coffee/api/interpreter",
+   "status": "processed",
+   "records": 2002,
+   "parts_ok": 4,
+   "parts_total": 4
+  },
+  {
+   "name": "U.S. Census Geocoder (place containing map point)",
+   "url": "https://geocoding.geo.census.gov/",
+   "status": "processed",
+   "records": 726
+  }
+ ],
+ "license_records_scanned": 0,
+ "licensed_active_candidates": 0,
+ "license_dropped": null,
+ "license_fields": null,
+ "license_shop_types": [],
+ "license_type_counts": [],
+ "license_type_lookup": [],
+ "census_city_lookup": {
+  "attempted": 855,
+  "filled": 726,
+  "failed": 0
+ },
+ "mapped_beauty_places": 2002,
+ "overpass_endpoint": "https://overpass.private.coffee/api/interpreter",
+ "total_candidates": 1855,
+ "with_websites": 382,
+ "category_counts": {
+  "hair": 416,
+  "barber": 14,
+  "skincare": 64,
+  "nails": 852,
+  "spray_tanning": 63,
+  "waxing": 23,
+  "brows": 23,
+  "makeup": 64,
+  "tattoo": 113,
+  "lashes": 14,
+  "massage": 202,
+  "salon_suites": 7
+ },
+ "errors": [],
+ "note": "A license record or map listing alone does not prove a business is open. The importer publishes only rows that meet its rules; the rest are held.",
+ "attribution": "OpenStreetMap data © OpenStreetMap contributors (ODbL, https://www.openstreetmap.org/copyright). Licensing data from the listed state open-data portals."
+}
