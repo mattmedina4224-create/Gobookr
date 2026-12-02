@@ -1,17 +1,20 @@
 {
  "state": "FL",
  "census_places": 947,
- "places_covered": 112,
- "place_coverage_pct": 11.8,
+ "places_covered": 77,
+ "place_coverage_pct": 8.1,
  "census_counties": 67,
- "counties_covered": 36,
+ "counties_covered": 28,
  "counties_uncovered": [
+  "Baker County",
   "Bradford County",
   "Calhoun County",
   "Citrus County",
   "Clay County",
   "Columbia County",
+  "DeSoto County",
   "Dixie County",
+  "Escambia County",
   "Franklin County",
   "Gadsden County",
   "Gilchrist County",
@@ -25,11 +28,16 @@
   "Jackson County",
   "Jefferson County",
   "Lafayette County",
+  "Levy County",
   "Liberty County",
   "Madison County",
   "Martin County",
   "Monroe County",
+  "Nassau County",
   "Okeechobee County",
+  "Putnam County",
+  "Santa Rosa County",
+  "St. Johns County",
   "St. Lucie County",
   "Suwannee County",
   "Taylor County",
@@ -44,30 +52,22 @@
    "shops": 1
   },
   {
-   "city": "Santa Rosa Beach",
-   "shops": 1
-  },
-  {
-   "city": "Saint Johns",
-   "shops": 1
-  },
-  {
    "city": "Parrish",
    "shops": 1
   },
   {
-   "city": "Hallandale",
+   "city": "Viera",
    "shops": 1
   },
   {
-   "city": "Viera",
+   "city": "Singer Island",
    "shops": 1
   }
  ],
  "top_covered_places": [
   {
    "name": "Orlando",
-   "shops": 18
+   "shops": 15
   },
   {
    "name": "Tampa",
@@ -75,34 +75,14 @@
   },
   {
    "name": "Naples",
-   "shops": 14
-  },
-  {
-   "name": "Miami",
-   "shops": 13
-  },
-  {
-   "name": "Tallahassee",
-   "shops": 11
-  },
-  {
-   "name": "Miami Beach",
-   "shops": 11
-  },
-  {
-   "name": "St. Petersburg",
    "shops": 10
   },
   {
    "name": "Fort Myers",
-   "shops": 10
+   "shops": 8
   },
   {
    "name": "Melbourne",
-   "shops": 9
-  },
-  {
-   "name": "Celebration",
    "shops": 8
   },
   {
@@ -110,39 +90,39 @@
    "shops": 7
   },
   {
+   "name": "St. Petersburg",
+   "shops": 7
+  },
+  {
    "name": "Port Orange",
+   "shops": 7
+  },
+  {
+   "name": "Tallahassee",
+   "shops": 7
+  },
+  {
+   "name": "Sarasota",
    "shops": 6
   },
   {
-   "name": "Largo",
+   "name": "Daytona Beach",
    "shops": 6
   },
   {
-   "name": "Jacksonville",
+   "name": "Celebration",
    "shops": 6
-  },
-  {
-   "name": "Boynton Beach",
-   "shops": 6
-  },
-  {
-   "name": "Lakeland",
-   "shops": 5
-  },
-  {
-   "name": "Wesley Chapel",
-   "shops": 5
   },
   {
    "name": "Gainesville",
    "shops": 5
   },
   {
-   "name": "Bradenton",
-   "shops": 5
+   "name": "Winter Park",
+   "shops": 4
   },
   {
-   "name": "Palm Coast",
+   "name": "Lakeland",
    "shops": 4
   },
   {
@@ -150,27 +130,23 @@
    "shops": 4
   },
   {
-   "name": "Daytona Beach",
+   "name": "Riverview",
    "shops": 4
   },
   {
-   "name": "Sarasota",
+   "name": "Miami",
    "shops": 4
   },
   {
-   "name": "West Palm Beach",
-   "shops": 4
-  },
-  {
-   "name": "Pensacola",
-   "shops": 4
-  },
-  {
-   "name": "Kissimmee",
+   "name": "Largo",
    "shops": 3
   },
   {
-   "name": "Sanford",
+   "name": "Cape Coral",
+   "shops": 3
+  },
+  {
+   "name": "Kissimmee",
    "shops": 3
   },
   {
@@ -178,158 +154,152 @@
    "shops": 3
   },
   {
-   "name": "Riverview",
+   "name": "Bay Lake",
    "shops": 3
   },
   {
-   "name": "Palm Beach Gardens",
+   "name": "Miami Beach",
    "shops": 3
-  },
-  {
-   "name": "North Miami Beach",
-   "shops": 3
-  },
-  {
-   "name": "Sebastian",
-   "shops": 3
-  },
-  {
-   "name": "Boca Raton",
-   "shops": 3
-  },
-  {
-   "name": "Winter Park",
-   "shops": 3
-  },
-  {
-   "name": "Fort Lauderdale",
-   "shops": 3
-  },
-  {
-   "name": "Oldsmar",
-   "shops": 2
   },
   {
    "name": "Winter Springs",
    "shops": 2
   },
   {
-   "name": "Cape Coral",
+   "name": "Altamonte Springs",
    "shops": 2
   },
   {
-   "name": "Valrico",
+   "name": "Lutz",
    "shops": 2
+  },
+  {
+   "name": "New Port Richey",
+   "shops": 2
+  },
+  {
+   "name": "Wesley Chapel",
+   "shops": 2
+  },
+  {
+   "name": "Palm Coast",
+   "shops": 2
+  },
+  {
+   "name": "Seminole",
+   "shops": 2
+  },
+  {
+   "name": "Port Richey",
+   "shops": 1
+  },
+  {
+   "name": "Four Corners",
+   "shops": 1
+  },
+  {
+   "name": "Winter Garden",
+   "shops": 1
+  },
+  {
+   "name": "Titusville",
+   "shops": 1
+  },
+  {
+   "name": "Palmetto",
+   "shops": 1
+  },
+  {
+   "name": "Davenport",
+   "shops": 1
+  },
+  {
+   "name": "Brandon",
+   "shops": 1
+  },
+  {
+   "name": "Viera West",
+   "shops": 1
   },
   {
    "name": "Forest City",
-   "shops": 2
+   "shops": 1
   }
  ],
  "uncovered_places_with_held_candidates": [
   {
-   "name": "Golden Gate",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 18
+   "name": "Palm Bay",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 16
   },
   {
-   "name": "Kendall",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 13
+   "name": "Pinellas Park",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 16
   },
   {
-   "name": "University",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 13
-  },
-  {
-   "name": "Naples Park",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 10
-  },
-  {
-   "name": "Oviedo",
+   "name": "Winter Haven",
    "type": "INCORPORATED PLACE",
    "held_candidates": 10
+  },
+  {
+   "name": "Marco Island",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 8
+  },
+  {
+   "name": "Mount Dora",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 8
+  },
+  {
+   "name": "South Daytona",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 8
+  },
+  {
+   "name": "Temple Terrace",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 8
+  },
+  {
+   "name": "Golden Gate",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 7
   },
   {
    "name": "Pelican Marsh",
    "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 10
-  },
-  {
-   "name": "Avon Park",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 8
-  },
-  {
-   "name": "Lynn Haven",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 8
-  },
-  {
-   "name": "Auburndale",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 7
-  },
-  {
-   "name": "Daytona Beach Shores",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 7
-  },
-  {
-   "name": "Deltona",
-   "type": "INCORPORATED PLACE",
    "held_candidates": 7
   },
   {
    "name": "Key West",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 7
+   "held_candidates": 6
   },
   {
-   "name": "Mount Dora",
+   "name": "Pensacola",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 7
+   "held_candidates": 6
   },
   {
-   "name": "Viera West",
+   "name": "Sebring",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "University",
    "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 7
-  },
-  {
-   "name": "Cocoa Beach",
-   "type": "INCORPORATED PLACE",
    "held_candidates": 6
   },
   {
-   "name": "Cutler Bay",
+   "name": "Daytona Beach Shores",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 6
+   "held_candidates": 5
   },
   {
-   "name": "Edgewater",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 6
-  },
-  {
-   "name": "Haines City",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 6
-  },
-  {
-   "name": "Marco Island",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 6
-  },
-  {
-   "name": "Sunny Isles Beach",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 6
-  },
-  {
-   "name": "Crystal River",
-   "type": "INCORPORATED PLACE",
+   "name": "Naples Park",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 5
   },
   {
@@ -338,27 +308,7 @@
    "held_candidates": 5
   },
   {
-   "name": "Oakland Park",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 5
-  },
-  {
-   "name": "Orange City",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 5
-  },
-  {
-   "name": "Pine Ridge",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 5
-  },
-  {
-   "name": "Plant City",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 5
-  },
-  {
-   "name": "Sebring",
+   "name": "St. Pete Beach",
    "type": "INCORPORATED PLACE",
    "held_candidates": 5
   },
@@ -368,7 +318,37 @@
    "held_candidates": 5
   },
   {
-   "name": "Fort Meade",
+   "name": "West Melbourne",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Avon Park",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Citrus Park",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Delray Beach",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Deltona",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Dunedin",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Haines City",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
@@ -378,52 +358,37 @@
    "held_candidates": 4
   },
   {
-   "name": "Keystone Heights",
+   "name": "Orange City",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
   {
-   "name": "Niceville",
+   "name": "Tarpon Springs",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
   {
-   "name": "Pelican Bay",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "Poinciana",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "Safety Harbor",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "Sunset",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "Ave Maria",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Berkshire Lakes",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Callaway",
+   "name": "Auburndale",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "Flagler Beach",
+   "name": "Crestview",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Edgewater",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Fort Lauderdale",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Fort Meade",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
@@ -433,37 +398,32 @@
    "held_candidates": 3
   },
   {
-   "name": "Indian Harbour Beach",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
    "name": "Land O' Lakes",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "Ormond Beach",
+   "name": "Oviedo",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "Plantation",
+   "name": "Pelican Bay",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Pine Ridge",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Safety Harbor",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "Stuart",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Tarpon Springs",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Zephyrhills",
+   "name": "West Palm Beach",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
@@ -473,8 +433,8 @@
    "held_candidates": 2
   },
   {
-   "name": "Bay Lake",
-   "type": "INCORPORATED PLACE",
+   "name": "Berkshire Lakes",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 2
   },
   {
@@ -483,17 +443,7 @@
    "held_candidates": 2
   },
   {
-   "name": "Coral Springs",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Cypress Gardens",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Dundee",
+   "name": "Crystal River",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -503,28 +453,13 @@
    "held_candidates": 2
   },
   {
-   "name": "Egypt Lake-Leto",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 2
-  },
-  {
    "name": "Eustis",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Ferry Pass",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Gulf Gate",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Homosassa",
-   "type": "CENSUS DESIGNATED PLACE",
+   "name": "Indian Harbour Beach",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
@@ -533,7 +468,12 @@
    "held_candidates": 2
   },
   {
-   "name": "Lake City",
+   "name": "Key Largo",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Keystone Heights",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -543,17 +483,7 @@
    "held_candidates": 2
   },
   {
-   "name": "Lake Placid",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Lauderhill",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Lealman",
+   "name": "Lake Magdalene",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 2
   },
@@ -563,47 +493,17 @@
    "held_candidates": 2
   },
   {
-   "name": "Longwood",
+   "name": "Plant City",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Orange Park",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Orlovista",
+   "name": "Poinciana",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Pace",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Palatka",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Palm City",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Palm Valley",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Pine Castle",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Royal Palm Beach",
+   "name": "St. Augustine",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -613,18 +513,8 @@
    "held_candidates": 2
   },
   {
-   "name": "Sun City Center",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 2
-  },
-  {
    "name": "Sweetwater",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "World Golf Village",
-   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 2
   },
   {
@@ -633,17 +523,12 @@
    "held_candidates": 2
   },
   {
-   "name": "Bayonet Point",
+   "name": "Ave Maria",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Bayshore Gardens",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Belle Glade",
+   "name": "Bartow",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -653,7 +538,7 @@
    "held_candidates": 1
   },
   {
-   "name": "Brooksville",
+   "name": "Bonita Springs",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -668,22 +553,17 @@
    "held_candidates": 1
   },
   {
-   "name": "Chipley",
+   "name": "Campbell",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Clermont",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Coconut Creek",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Cooper City",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Crawfordville",
+   "name": "Cypress Gardens",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
@@ -693,7 +573,7 @@
    "held_candidates": 1
   },
   {
-   "name": "DeBary",
+   "name": "Davie",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -703,47 +583,37 @@
    "held_candidates": 1
   },
   {
-   "name": "Doctor Phillips",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Doral",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Dunnellon",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Feather Sound",
+   "name": "Duck Key",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Floral City",
+   "name": "Egypt Lake-Leto",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Freeport",
+   "name": "Fernandina Beach",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Frostproof",
+   "name": "Fort Pierce",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Glenvar Heights",
+   "name": "Goldenrod",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Highland City",
+   "name": "Gulf Gate",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
@@ -753,17 +623,7 @@
    "held_candidates": 1
   },
   {
-   "name": "Holly Hill",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Holmes Beach",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Immokalee",
+   "name": "Homosassa",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
@@ -778,28 +638,33 @@
    "held_candidates": 1
   },
   {
-   "name": "Jan Phyl Village",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Key Biscayne",
+   "name": "Inverness",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "LaBelle",
+   "name": "Lauderdale-by-the-Sea",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Lake Hamilton",
+   "name": "Leesburg",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Laurel",
-   "type": "CENSUS DESIGNATED PLACE",
+   "name": "Longwood",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Lynn Haven",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Macclenny",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
@@ -813,28 +678,23 @@
    "held_candidates": 1
   },
   {
-   "name": "Micanopy",
+   "name": "Marianna",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Monticello",
+   "name": "Milton",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Mulberry",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Nocatee",
+   "name": "Navarre",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Northdale",
-   "type": "CENSUS DESIGNATED PLACE",
+   "name": "North Miami Beach",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
@@ -843,8 +703,18 @@
    "held_candidates": 1
   },
   {
-   "name": "Palm Beach",
+   "name": "Orlovista",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Palatka",
    "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Palm Harbor",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
@@ -853,37 +723,37 @@
    "held_candidates": 1
   },
   {
+   "name": "Panama City",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Pembroke Pines",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Pine Castle",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Pinecrest",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Port St. Joe",
+   "name": "Pompano Beach",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Punta Gorda",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Quincy",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Sanibel",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Schall Circle",
+   "name": "Punta Rassa",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Sea Ranch Lakes",
+   "name": "Satellite Beach",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -898,37 +768,12 @@
    "held_candidates": 1
   },
   {
-   "name": "South Miami",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "South Miami Heights",
+   "name": "Sun City Center",
    "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "St. Augustine Beach",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Stock Island",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Treasure Island",
-   "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
    "name": "Trenton",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Umatilla",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -938,12 +783,17 @@
    "held_candidates": 1
   },
   {
+   "name": "Wellington",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "West Bradenton",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "West Miami",
+   "name": "Wildwood",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -951,13 +801,8 @@
    "name": "Williston",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
-  },
-  {
-   "name": "Wimauma",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 689,
+ "uncovered_places_without_candidates": 755,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
