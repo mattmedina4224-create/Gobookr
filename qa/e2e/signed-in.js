@@ -19,11 +19,14 @@ async function completeSetup(p) {
     const fields = await form.locator('input:visible, select:visible, textarea:visible').all();
     const groupsChecked = new Set();
     for (const el of fields) {
+      if (!(await el.isEditable().catch(() => false))) continue;
       const [tag, type, name] = await el.evaluate((n) => [n.tagName.toLowerCase(), (n.type || '').toLowerCase(), n.name || '']);
       if (!name || ['hidden', 'file', 'submit', 'button'].includes(type)) continue;
       if (type === 'checkbox' || type === 'radio') { if (!groupsChecked.has(name) && !(await form.locator(`input[name="${name}"]:checked`).count())) { await el.check().catch(() => {}); } groupsChecked.add(name); continue; }
       if (tag === 'select') { if (!(await el.inputValue())) { const opts = await el.locator('option').evaluateAll((os) => os.map((o) => o.value).filter(Boolean)); if (opts.length) await el.selectOption(name === 'state' ? 'CO' : opts[0]); } continue; }
       if (await el.inputValue()) continue;
+      const known = ['business_name', 'workplace_name', 'street_address', 'city', 'state', 'zip_code', 'booking_url', 'bio'].includes(name);
+      if (!known && !(await el.evaluate((n) => n.required))) continue;
       const v = { business_name: 'Riley Stone Hair', workplace_name: 'Stone Studio', street_address: '1550 Larimer St', city: 'Denver', state: 'CO', zip_code: '80202', booking_url: 'https://example.com/book/riley', bio: 'Lived-in color and precision cuts in downtown Denver.' }[name]
         ?? (type === 'number' ? '5' : type === 'url' ? 'https://example.com/riley' : type === 'email' ? 'riley.pro@example.test' : type === 'tel' ? '3035550100' : /price/.test(name) ? '45' : /year/.test(name) ? '5' : /duration/.test(name) ? '45' : 'QA entry');
       await el.fill(v).catch(() => {});
@@ -72,7 +75,7 @@ async function signup(ctx, path, name, email) {
   const editForm = p.locator('main form:has(textarea[name="bio"])').first();
   if (await editForm.count()) {
     await editForm.locator('textarea[name="bio"]').fill('Updated by QA: balayage and lived-in color.');
-    await Promise.all([p.waitForNavigation({ waitUntil: 'domcontentloaded' }), editForm.locator('button[type="submit"]').last().click()]);
+    await Promise.all([p.waitForNavigation({ waitUntil: 'domcontentloaded', timeout: 15000 }).catch(() => {}), editForm.locator('button[type="submit"]').last().click()]);
   }
   const bio = sql(`SELECT bio FROM pro_profiles WHERE id=${newProId || 0}`);
   check('Profile editing', 'pro edits bio from dashboard and it saves', /^Updated by QA/.test(bio), `${p.url().replace(BASE, '')} · bio="${bio.slice(0, 60)}"`);
