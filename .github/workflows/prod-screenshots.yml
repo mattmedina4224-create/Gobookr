@@ -2,7 +2,7 @@ name: prod-qa
 on:
   push:
     branches: [qa/prod-screenshots]
-    paths: ['qa/*.js', '.github/workflows/prod-screenshots.yml']
+    paths: ['qa/denver-qa.js', 'qa/prod-qa.js']
 permissions:
   contents: read
 jobs:
