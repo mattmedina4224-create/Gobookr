@@ -2,14 +2,14 @@
  "state": "HI",
  "state_name": "Hawaii",
  "wave": 10,
- "created_at": "2026-11-25T01:39:09.930Z",
+ "created_at": "2026-12-02T13:23:53.480Z",
  "staging_only": true,
  "sources": [
   {
    "name": "OpenStreetMap (Overpass)",
    "url": "https://overpass-api.de/api/interpreter",
    "status": "processed",
-   "records": 323,
+   "records": 322,
    "parts_ok": 4,
    "parts_total": 4
   },
@@ -17,7 +17,7 @@
    "name": "U.S. Census Geocoder (place containing map point)",
    "url": "https://geocoding.geo.census.gov/",
    "status": "processed",
-   "records": 140
+   "records": 141
   }
  ],
  "license_records_scanned": 0,
@@ -28,14 +28,14 @@
  "license_type_counts": [],
  "license_type_lookup": [],
  "census_city_lookup": {
-  "attempted": 141,
-  "filled": 140,
+  "attempted": 142,
+  "filled": 141,
   "failed": 0
  },
- "mapped_beauty_places": 323,
+ "mapped_beauty_places": 322,
  "overpass_endpoint": "https://overpass-api.de/api/interpreter",
  "total_candidates": 303,
- "with_websites": 82,
+ "with_websites": 81,
  "category_counts": {
   "hair": 109,
   "barber": 27,
