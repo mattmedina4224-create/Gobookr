@@ -1,0 +1,482 @@
+{
+ "state": "NC",
+ "census_places": 774,
+ "places_covered": 17,
+ "place_coverage_pct": 2.2,
+ "census_counties": 100,
+ "counties_covered": 13,
+ "counties_uncovered": [
+  "Alamance County",
+  "Alexander County",
+  "Alleghany County",
+  "Anson County",
+  "Ashe County",
+  "Avery County",
+  "Beaufort County",
+  "Bertie County",
+  "Bladen County",
+  "Brunswick County",
+  "Camden County",
+  "Carteret County",
+  "Caswell County",
+  "Chatham County",
+  "Cherokee County",
+  "Chowan County",
+  "Clay County",
+  "Columbus County",
+  "Craven County",
+  "Cumberland County",
+  "Currituck County",
+  "Dare County",
+  "Davidson County",
+  "Davie County",
+  "Duplin County",
+  "Durham County",
+  "Edgecombe County",
+  "Forsyth County",
+  "Franklin County",
+  "Gates County",
+  "Graham County",
+  "Granville County",
+  "Greene County",
+  "Guilford County",
+  "Halifax County",
+  "Harnett County",
+  "Henderson County",
+  "Hertford County",
+  "Hoke County",
+  "Hyde County",
+  "Jackson County",
+  "Johnston County",
+  "Jones County",
+  "Lee County",
+  "Lenoir County",
+  "Lincoln County",
+  "Macon County",
+  "Madison County",
+  "Martin County",
+  "McDowell County",
+  "Mitchell County",
+  "Montgomery County",
+  "Moore County",
+  "Nash County",
+  "New Hanover County",
+  "Northampton County",
+  "Onslow County",
+  "Orange County",
+  "Pamlico County",
+  "Pasquotank County",
+  "Pender County",
+  "Perquimans County",
+  "Person County",
+  "Pitt County",
+  "Polk County",
+  "Randolph County",
+  "Richmond County",
+  "Robeson County",
+  "Rockingham County",
+  "Rowan County",
+  "Rutherford County",
+  "Sampson County",
+  "Scotland County",
+  "Stanly County",
+  "Stokes County",
+  "Swain County",
+  "Transylvania County",
+  "Tyrrell County",
+  "Vance County",
+  "Wake County",
+  "Warren County",
+  "Washington County",
+  "Wayne County",
+  "Wilkes County",
+  "Wilson County",
+  "Yadkin County",
+  "Yancey County"
+ ],
+ "communities_outside_census_places": [
+  {
+   "city": "Arden",
+   "shops": 1
+  }
+ ],
+ "top_covered_places": [
+  {
+   "name": "Charlotte",
+   "shops": 23
+  },
+  {
+   "name": "Boone",
+   "shops": 6
+  },
+  {
+   "name": "Mooresville",
+   "shops": 6
+  },
+  {
+   "name": "Mint Hill",
+   "shops": 5
+  },
+  {
+   "name": "Concord",
+   "shops": 4
+  },
+  {
+   "name": "Asheville",
+   "shops": 4
+  },
+  {
+   "name": "Huntersville",
+   "shops": 3
+  },
+  {
+   "name": "Hickory",
+   "shops": 2
+  },
+  {
+   "name": "Shelby",
+   "shops": 2
+  },
+  {
+   "name": "Matthews",
+   "shops": 2
+  },
+  {
+   "name": "Mount Airy",
+   "shops": 1
+  },
+  {
+   "name": "Indian Trail",
+   "shops": 1
+  },
+  {
+   "name": "Gastonia",
+   "shops": 1
+  },
+  {
+   "name": "Waynesville",
+   "shops": 1
+  },
+  {
+   "name": "Cherryville",
+   "shops": 1
+  },
+  {
+   "name": "Conover",
+   "shops": 1
+  },
+  {
+   "name": "Newton",
+   "shops": 1
+  }
+ ],
+ "uncovered_places_with_held_candidates": [
+  {
+   "name": "Pineville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 18
+  },
+  {
+   "name": "Marion",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 16
+  },
+  {
+   "name": "Morganton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 12
+  },
+  {
+   "name": "Weaverville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 12
+  },
+  {
+   "name": "Mocksville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 9
+  },
+  {
+   "name": "Harrisburg",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Murphy",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Forest City",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Hendersonville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Mars Hill",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Mount Holly",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Spruce Pine",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Newland",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Black Mountain",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Clyde",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Spindale",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Bakersville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Bostic",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Burnsville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Cherokee",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Cornelius",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Elkin",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Rutherfordton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Swannanoa",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Belmont",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Brevard",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Columbus",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Highlands",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Lenoir",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "McAdenville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Monroe",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Old Fort",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Wilkesboro",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Blowing Rock",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Bryson City",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Casar",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Claremont",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Dallas",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Dobson",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Flat Rock",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Foscoe",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Franklin",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Granite Falls",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Harmony",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Hays",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Hudson",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Jonesville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Kannapolis",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Lake Junaluska",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Linville",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Marshall",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Midland",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Robbinsville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Statesville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Sylva",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Taylorsville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Troutman",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Tryon",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Valdese",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "West Jefferson",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Woodfin",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  }
+ ],
+ "uncovered_places_without_candidates": 696,
+ "source": "U.S. Census Bureau 2020 place-by-county and county code files"
+}
