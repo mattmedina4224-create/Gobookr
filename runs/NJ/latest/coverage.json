@@ -1,8 +1,8 @@
 {
  "state": "NJ",
  "census_places": 697,
- "places_covered": 92,
- "place_coverage_pct": 13.2,
+ "places_covered": 89,
+ "place_coverage_pct": 12.8,
  "census_counties": 21,
  "counties_covered": 20,
  "counties_uncovered": [
@@ -11,19 +11,19 @@
  "communities_outside_census_places": [
   {
    "city": "Montclair",
-   "shops": 49
+   "shops": 20
   },
   {
    "city": "East Brunswick",
-   "shops": 9
-  },
-  {
-   "city": "Brick",
-   "shops": 6
+   "shops": 8
   },
   {
    "city": "Belleville",
    "shops": 6
+  },
+  {
+   "city": "Brick",
+   "shops": 5
   },
   {
    "city": "Saddle Brook",
@@ -185,15 +185,15 @@
   },
   {
    "name": "Metuchen",
-   "shops": 8
-  },
-  {
-   "name": "Hoboken",
-   "shops": 6
+   "shops": 7
   },
   {
    "name": "Toms River",
    "shops": 6
+  },
+  {
+   "name": "Hoboken",
+   "shops": 5
   },
   {
    "name": "Jersey City",
@@ -212,10 +212,6 @@
    "shops": 4
   },
   {
-   "name": "Highland Park",
-   "shops": 4
-  },
-  {
    "name": "Hopewell",
    "shops": 3
   },
@@ -228,11 +224,11 @@
    "shops": 3
   },
   {
-   "name": "Clinton",
+   "name": "Highland Park",
    "shops": 3
   },
   {
-   "name": "Rockaway",
+   "name": "Clinton",
    "shops": 3
   },
   {
@@ -272,11 +268,11 @@
    "shops": 2
   },
   {
-   "name": "Basking Ridge",
+   "name": "Pennsville",
    "shops": 2
   },
   {
-   "name": "Pennsville",
+   "name": "Rockaway",
    "shops": 2
   },
   {
@@ -304,10 +300,6 @@
    "shops": 2
   },
   {
-   "name": "Skillman",
-   "shops": 2
-  },
-  {
    "name": "Sicklerville",
    "shops": 2
   },
@@ -330,13 +322,21 @@
   {
    "name": "Union City",
    "shops": 1
+  },
+  {
+   "name": "Monmouth Junction",
+   "shops": 1
+  },
+  {
+   "name": "Glen Rock",
+   "shops": 1
   }
  ],
  "uncovered_places_with_held_candidates": [
   {
    "name": "Trenton",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 117
+   "held_candidates": 118
   },
   {
    "name": "Camden",
@@ -346,7 +346,7 @@
   {
    "name": "Newark",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 62
+   "held_candidates": 51
   },
   {
    "name": "Cranford",
@@ -389,13 +389,18 @@
    "held_candidates": 13
   },
   {
-   "name": "Clifton",
+   "name": "Totowa",
    "type": "INCORPORATED PLACE",
    "held_candidates": 12
   },
   {
    "name": "Moorestown-Lenola",
    "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 11
+  },
+  {
+   "name": "Paterson",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 11
   },
   {
@@ -406,7 +411,7 @@
   {
    "name": "Dover",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 9
+   "held_candidates": 10
   },
   {
    "name": "Westfield",
@@ -420,6 +425,11 @@
   },
   {
    "name": "Leonia",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 8
+  },
+  {
+   "name": "Riverdale",
    "type": "INCORPORATED PLACE",
    "held_candidates": 8
   },
@@ -440,11 +450,6 @@
   },
   {
    "name": "Paramus",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 7
-  },
-  {
-   "name": "Riverdale",
    "type": "INCORPORATED PLACE",
    "held_candidates": 7
   },
@@ -594,11 +599,6 @@
    "held_candidates": 3
   },
   {
-   "name": "Golden Triangle",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 3
-  },
-  {
    "name": "Guttenberg",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
@@ -615,6 +615,11 @@
   },
   {
    "name": "Landing",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Ledgewood",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 3
   },
@@ -726,6 +731,11 @@
   {
    "name": "Gibbsboro",
    "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Golden Triangle",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 2
   },
   {
@@ -984,11 +994,6 @@
    "held_candidates": 1
   },
   {
-   "name": "Martinsville",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "McGuire AFB",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
@@ -1119,6 +1124,6 @@
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 448,
+ "uncovered_places_without_candidates": 450,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
