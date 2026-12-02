@@ -1,8 +1,8 @@
 {
  "state": "GA",
  "census_places": 672,
- "places_covered": 71,
- "place_coverage_pct": 10.6,
+ "places_covered": 70,
+ "place_coverage_pct": 10.4,
  "census_counties": 159,
  "counties_covered": 36,
  "counties_uncovered": [
@@ -155,27 +155,27 @@
  "top_covered_places": [
   {
    "name": "Atlanta",
-   "shops": 79
+   "shops": 77
   },
   {
    "name": "Marietta",
-   "shops": 65
+   "shops": 64
   },
   {
    "name": "Kennesaw",
-   "shops": 23
-  },
-  {
-   "name": "Woodstock",
-   "shops": 13
+   "shops": 24
   },
   {
    "name": "Savannah",
    "shops": 13
   },
   {
+   "name": "Woodstock",
+   "shops": 12
+  },
+  {
    "name": "Alpharetta",
-   "shops": 9
+   "shops": 10
   },
   {
    "name": "Smyrna",
@@ -206,20 +206,8 @@
    "shops": 5
   },
   {
-   "name": "Roswell",
-   "shops": 5
-  },
-  {
    "name": "Columbus",
    "shops": 5
-  },
-  {
-   "name": "Snellville",
-   "shops": 5
-  },
-  {
-   "name": "Dunwoody",
-   "shops": 4
   },
   {
    "name": "Braselton",
@@ -234,7 +222,19 @@
    "shops": 4
   },
   {
+   "name": "Snellville",
+   "shops": 4
+  },
+  {
+   "name": "Dunwoody",
+   "shops": 3
+  },
+  {
    "name": "Cartersville",
+   "shops": 3
+  },
+  {
+   "name": "Roswell",
    "shops": 3
   },
   {
@@ -242,19 +242,7 @@
    "shops": 3
   },
   {
-   "name": "Grovetown",
-   "shops": 3
-  },
-  {
    "name": "Sandy Springs",
-   "shops": 3
-  },
-  {
-   "name": "Peachtree City",
-   "shops": 3
-  },
-  {
-   "name": "Duluth",
    "shops": 3
   },
   {
@@ -263,6 +251,10 @@
   },
   {
    "name": "Decatur",
+   "shops": 3
+  },
+  {
+   "name": "Avondale Estates",
    "shops": 3
   },
   {
@@ -290,7 +282,19 @@
    "shops": 2
   },
   {
+   "name": "Duluth",
+   "shops": 2
+  },
+  {
    "name": "Tucker",
+   "shops": 2
+  },
+  {
+   "name": "Peachtree City",
+   "shops": 2
+  },
+  {
+   "name": "Grovetown",
    "shops": 2
   },
   {
@@ -298,7 +302,7 @@
    "shops": 2
   },
   {
-   "name": "Avondale Estates",
+   "name": "Dalton",
    "shops": 2
   },
   {
@@ -307,10 +311,6 @@
   },
   {
    "name": "Morrow",
-   "shops": 1
-  },
-  {
-   "name": "Waycross",
    "shops": 1
   }
  ],
@@ -336,17 +336,17 @@
    "held_candidates": 15
   },
   {
+   "name": "Johns Creek",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 13
+  },
+  {
    "name": "Forest Park",
    "type": "INCORPORATED PLACE",
    "held_candidates": 10
   },
   {
    "name": "Lovejoy",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 10
-  },
-  {
-   "name": "Royston",
    "type": "INCORPORATED PLACE",
    "held_candidates": 10
   },
@@ -361,17 +361,17 @@
    "held_candidates": 8
   },
   {
+   "name": "Royston",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 8
+  },
+  {
    "name": "South Fulton",
    "type": "INCORPORATED PLACE",
    "held_candidates": 8
   },
   {
    "name": "Macon-Bibb County",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 7
-  },
-  {
-   "name": "Winder",
    "type": "INCORPORATED PLACE",
    "held_candidates": 7
   },
@@ -407,6 +407,11 @@
   },
   {
    "name": "Sugar Hill",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Winder",
    "type": "INCORPORATED PLACE",
    "held_candidates": 5
   },
@@ -626,6 +631,11 @@
    "held_candidates": 2
   },
   {
+   "name": "Wilmington Island",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
    "name": "Arcade",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
@@ -746,6 +756,11 @@
    "held_candidates": 1
   },
   {
+   "name": "Jesup",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Kingsland",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
@@ -841,16 +856,11 @@
    "held_candidates": 1
   },
   {
-   "name": "Wilmington Island",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Wrens",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 494,
+ "uncovered_places_without_candidates": 493,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
