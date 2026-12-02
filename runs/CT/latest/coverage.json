@@ -1,15 +1,15 @@
 {
  "state": "CT",
  "census_places": 214,
- "places_covered": 36,
- "place_coverage_pct": 16.8,
+ "places_covered": 32,
+ "place_coverage_pct": 15,
  "census_counties": 8,
  "counties_covered": 8,
  "counties_uncovered": [],
  "communities_outside_census_places": [
   {
    "city": "Glastonbury",
-   "shops": 12
+   "shops": 10
   },
   {
    "city": "Fairfield",
@@ -18,10 +18,6 @@
   {
    "city": "Southington",
    "shops": 4
-  },
-  {
-   "city": "South Windsor",
-   "shops": 3
   },
   {
    "city": "Hamden",
@@ -52,6 +48,10 @@
    "shops": 2
   },
   {
+   "city": "South Windsor",
+   "shops": 2
+  },
+  {
    "city": "Southbury",
    "shops": 2
   },
@@ -69,10 +69,6 @@
   },
   {
    "city": "Wallingford",
-   "shops": 1
-  },
-  {
-   "city": "Uncasville",
    "shops": 1
   },
   {
@@ -114,31 +110,15 @@
   {
    "city": "Woodbridge",
    "shops": 1
-  },
-  {
-   "city": "Hebron",
-   "shops": 1
   }
  ],
  "top_covered_places": [
   {
-   "name": "West Hartford",
-   "shops": 11
-  },
-  {
-   "name": "Long Hill",
-   "shops": 7
-  },
-  {
    "name": "New Haven",
-   "shops": 6
-  },
-  {
-   "name": "Milford",
    "shops": 5
   },
   {
-   "name": "New London",
+   "name": "West Hartford",
    "shops": 5
   },
   {
@@ -146,23 +126,23 @@
    "shops": 4
   },
   {
-   "name": "Norwalk",
-   "shops": 4
-  },
-  {
    "name": "Newington",
    "shops": 4
   },
   {
-   "name": "Storrs",
+   "name": "Long Hill",
    "shops": 4
   },
   {
-   "name": "Willimantic",
+   "name": "Milford",
    "shops": 3
   },
   {
-   "name": "Greenwich",
+   "name": "Norwalk",
+   "shops": 3
+  },
+  {
+   "name": "New London",
    "shops": 3
   },
   {
@@ -174,15 +154,19 @@
    "shops": 2
   },
   {
+   "name": "Willimantic",
+   "shops": 2
+  },
+  {
    "name": "Hartford",
    "shops": 2
   },
   {
-   "name": "Norwich",
+   "name": "Wethersfield",
    "shops": 2
   },
   {
-   "name": "Wethersfield",
+   "name": "Storrs",
    "shops": 2
   },
   {
@@ -194,7 +178,7 @@
    "shops": 2
   },
   {
-   "name": "Stamford",
+   "name": "Greenwich",
    "shops": 2
   },
   {
@@ -202,7 +186,15 @@
    "shops": 1
   },
   {
+   "name": "Norwich",
+   "shops": 1
+  },
+  {
    "name": "Wilton Center",
+   "shops": 1
+  },
+  {
+   "name": "Stamford",
    "shops": 1
   },
   {
@@ -210,11 +202,7 @@
    "shops": 1
   },
   {
-   "name": "New Milford",
-   "shops": 1
-  },
-  {
-   "name": "Sharon",
+   "name": "Ridgefield",
    "shops": 1
   },
   {
@@ -252,30 +240,18 @@
   {
    "name": "Waterford",
    "shops": 1
-  },
-  {
-   "name": "Collinsville",
-   "shops": 1
-  },
-  {
-   "name": "Brooklyn",
-   "shops": 1
-  },
-  {
-   "name": "Groton",
-   "shops": 1
   }
  ],
  "uncovered_places_with_held_candidates": [
   {
    "name": "Meriden",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 37
+   "held_candidates": 34
   },
   {
    "name": "Orange",
    "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 30
+   "held_candidates": 27
   },
   {
    "name": "Shelton",
@@ -285,22 +261,22 @@
   {
    "name": "Kensington",
    "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 17
-  },
-  {
-   "name": "Wallingford Center",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 13
-  },
-  {
-   "name": "Colchester",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 12
+   "held_candidates": 16
   },
   {
    "name": "Mystic",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 12
+  },
+  {
+   "name": "Wallingford Center",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 12
+  },
+  {
+   "name": "Colchester",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 11
   },
   {
    "name": "Niantic",
@@ -310,15 +286,10 @@
   {
    "name": "Portland",
    "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 8
+   "held_candidates": 7
   },
   {
    "name": "Clinton",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 6
-  },
-  {
-   "name": "Ridgefield",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 6
   },
@@ -331,11 +302,6 @@
    "name": "Guilford Center",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 5
-  },
-  {
-   "name": "Lake Pocotopaug",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 4
   },
   {
    "name": "Northford",
@@ -358,7 +324,7 @@
    "held_candidates": 3
   },
   {
-   "name": "East Hartford",
+   "name": "Brooklyn",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 3
   },
@@ -373,7 +339,17 @@
    "held_candidates": 3
   },
   {
+   "name": "Lake Pocotopaug",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 3
+  },
+  {
    "name": "Mashantucket",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "New Milford",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 3
   },
@@ -385,6 +361,16 @@
   {
    "name": "Ansonia",
    "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Collinsville",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "East Hartford",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 2
   },
   {
@@ -513,6 +499,6 @@
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 129,
+ "uncovered_places_without_candidates": 131,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
