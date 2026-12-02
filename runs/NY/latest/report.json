@@ -2,36 +2,35 @@
  "state": "NY",
  "state_name": "New York",
  "wave": 2,
- "created_at": "2026-11-27T22:12:21.155Z",
+ "created_at": "2026-12-02T08:09:54.797Z",
  "staging_only": true,
  "sources": [
   {
    "name": "New York DOS Appearance Enhancement & Barber Business License",
    "url": "https://data.ny.gov/d/y3u4-jbgh",
    "status": "processed",
-   "records": 27596
+   "records": 27562
   },
   {
    "name": "OpenStreetMap (Overpass)",
    "url": "https://overpass-api.de/api/interpreter",
-   "status": "partial",
-   "records": 5234,
-   "parts_ok": 3,
-   "parts_total": 4,
-   "error": "https://overpass-api.de/api/interpreter [nwr[\"shop\"~\"^(beauty|nails|barber|cosmet]: HTTP 502 https://overpass-api.de/api/interpreter | https://overpass.private.coffee/api/interpreter [nwr[\"shop\"~\"^(beauty|nails|barber|cosmet]: HTTP 502 https://overpass.private.coffee/api/interpreter | https://overpass.kumi.systems/api/interpreter [nwr[\"shop\"~\"^(beauty|nails|barber|cosmet]: HTTP 502 https://overpass.kumi.systems/api/interpreter | https://overpass-api.de/api/interpreter [nwr[\"shop\"~\"^(beauty|nails|barber|cosmet]: HTTP 502 https://overpass-api.de/api/interpreter | https://overpass.private.coffee/api/interpreter [nwr[\"shop\"~\"^(beauty|nails|barber|cosmet]: HTTP 504 https://overpass.private.coffee/api/interpreter | https://overpass.kumi.systems/api/interpreter [nwr[\"shop\"~\"^(beauty|nails|barber|cosmet]: The operation was aborted due to timeout"
+   "status": "processed",
+   "records": 6826,
+   "parts_ok": 4,
+   "parts_total": 4
   },
   {
    "name": "U.S. Census Geocoder (place containing map point)",
    "url": "https://geocoding.geo.census.gov/",
    "status": "processed",
-   "records": 3064
+   "records": 3845
   }
  ],
- "license_records_scanned": 27613,
- "licensed_active_candidates": 27596,
+ "license_records_scanned": 27602,
+ "licensed_active_candidates": 27562,
  "license_dropped": {
   "inactive": 0,
-  "expired": 0,
+  "expired": 23,
   "out_of_state": 10,
   "no_name_or_city": 7
  },
@@ -55,47 +54,40 @@
  "license_type_counts": [
   {
    "license_type": "DOSAEBUSINESS",
-   "n": "23208"
+   "n": "23201"
   },
   {
    "license_type": "DOSBARSHOPOWNER",
-   "n": "4405"
+   "n": "4401"
   }
  ],
  "license_type_lookup": [],
  "census_city_lookup": {
-  "attempted": 3195,
-  "filled": 3064,
-  "failed": 4
+  "attempted": 4000,
+  "filled": 3845,
+  "failed": 0
  },
- "mapped_beauty_places": 5234,
+ "mapped_beauty_places": 6826,
  "overpass_endpoint": "https://overpass-api.de/api/interpreter",
- "total_candidates": 31618,
- "with_websites": 1024,
+ "total_candidates": 33036,
+ "with_websites": 1413,
  "category_counts": {
-  "shop_category_review": 8943,
-  "hair": 10158,
-  "lashes": 457,
-  "waxing": 407,
-  "nails": 6043,
-  "skincare": 674,
-  "barber": 3696,
-  "spray_tanning": 92,
-  "massage": 451,
-  "brows": 276,
-  "salon_suites": 36,
-  "makeup": 87,
+  "shop_category_review": 8938,
+  "hair": 10916,
+  "nails": 6274,
+  "barber": 3692,
+  "skincare": 740,
+  "brows": 340,
+  "lashes": 511,
+  "waxing": 454,
+  "spray_tanning": 96,
+  "massage": 464,
+  "salon_suites": 38,
+  "makeup": 271,
   "permanent_makeup": 6,
-  "tattoo": 292
+  "tattoo": 296
  },
- "errors": [
-  "osm: https://overpass-api.de/api/interpreter [nwr[\"shop\"~\"^(beauty|nails|barber|cosmet]: HTTP 502 https://overpass-api.de/api/interpreter",
-  "osm: https://overpass.private.coffee/api/interpreter [nwr[\"shop\"~\"^(beauty|nails|barber|cosmet]: HTTP 502 https://overpass.private.coffee/api/interpreter",
-  "osm: https://overpass.kumi.systems/api/interpreter [nwr[\"shop\"~\"^(beauty|nails|barber|cosmet]: HTTP 502 https://overpass.kumi.systems/api/interpreter",
-  "osm: https://overpass-api.de/api/interpreter [nwr[\"shop\"~\"^(beauty|nails|barber|cosmet]: HTTP 502 https://overpass-api.de/api/interpreter",
-  "osm: https://overpass.private.coffee/api/interpreter [nwr[\"shop\"~\"^(beauty|nails|barber|cosmet]: HTTP 504 https://overpass.private.coffee/api/interpreter",
-  "osm: https://overpass.kumi.systems/api/interpreter [nwr[\"shop\"~\"^(beauty|nails|barber|cosmet]: The operation was aborted due to timeout"
- ],
+ "errors": [],
  "note": "A license record or map listing alone does not prove a business is open. The importer publishes only rows that meet its rules; the rest are held.",
  "attribution": "OpenStreetMap data © OpenStreetMap contributors (ODbL, https://www.openstreetmap.org/copyright). Licensing data from the listed state open-data portals."
 }
