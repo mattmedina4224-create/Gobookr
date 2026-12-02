@@ -23,15 +23,19 @@
  ],
  "communities_outside_census_places": [
   {
-   "city": "La Jolla",
-   "shops": 5
-  },
-  {
    "city": "Woodland Hills",
    "shops": 5
   },
   {
+   "city": "La Jolla",
+   "shops": 4
+  },
+  {
    "city": "Ventura",
+   "shops": 4
+  },
+  {
+   "city": "Carmel",
    "shops": 4
   },
   {
@@ -52,10 +56,6 @@
   },
   {
    "city": "Sherman Oaks",
-   "shops": 2
-  },
-  {
-   "city": "Carmel",
    "shops": 2
   },
   {
@@ -83,6 +83,14 @@
    "shops": 1
   },
   {
+   "city": "Van Nuys",
+   "shops": 1
+  },
+  {
+   "city": "Newbury Park",
+   "shops": 1
+  },
+  {
    "city": "La Crescenta",
    "shops": 1
   },
@@ -106,7 +114,7 @@
  "top_covered_places": [
   {
    "name": "San Jose",
-   "shops": 147
+   "shops": 151
   },
   {
    "name": "San Francisco",
@@ -114,27 +122,27 @@
   },
   {
    "name": "San Diego",
-   "shops": 91
+   "shops": 82
   },
   {
    "name": "Fresno",
-   "shops": 80
-  },
-  {
-   "name": "Pasadena",
-   "shops": 48
+   "shops": 77
   },
   {
    "name": "Los Angeles",
-   "shops": 48
+   "shops": 47
+  },
+  {
+   "name": "Pasadena",
+   "shops": 46
   },
   {
    "name": "Berkeley",
-   "shops": 39
+   "shops": 38
   },
   {
    "name": "Santa Barbara",
-   "shops": 37
+   "shops": 35
   },
   {
    "name": "Sunnyvale",
@@ -157,11 +165,15 @@
    "shops": 21
   },
   {
-   "name": "Simi Valley",
-   "shops": 21
+   "name": "Burbank",
+   "shops": 20
   },
   {
-   "name": "Burbank",
+   "name": "Simi Valley",
+   "shops": 20
+  },
+  {
+   "name": "Alameda",
    "shops": 20
   },
   {
@@ -169,16 +181,12 @@
    "shops": 19
   },
   {
-   "name": "Alameda",
-   "shops": 19
-  },
-  {
    "name": "Los Gatos",
-   "shops": 17
+   "shops": 18
   },
   {
    "name": "Sonoma",
-   "shops": 17
+   "shops": 18
   },
   {
    "name": "Goleta",
@@ -193,24 +201,20 @@
    "shops": 15
   },
   {
-   "name": "Oakland",
-   "shops": 14
-  },
-  {
-   "name": "Sacramento",
-   "shops": 14
-  },
-  {
    "name": "Milpitas",
-   "shops": 14
-  },
-  {
-   "name": "Lake Forest",
    "shops": 14
   },
   {
    "name": "Orange",
    "shops": 14
+  },
+  {
+   "name": "Oakland",
+   "shops": 13
+  },
+  {
+   "name": "Sacramento",
+   "shops": 13
   },
   {
    "name": "San Gabriel",
@@ -222,10 +226,6 @@
   },
   {
    "name": "San Luis Obispo",
-   "shops": 11
-  },
-  {
-   "name": "Clovis",
    "shops": 11
   },
   {
@@ -241,11 +241,19 @@
    "shops": 10
   },
   {
+   "name": "Riverside",
+   "shops": 10
+  },
+  {
+   "name": "Lake Forest",
+   "shops": 10
+  },
+  {
    "name": "Turlock",
    "shops": 10
   },
   {
-   "name": "Elk Grove",
+   "name": "Clovis",
    "shops": 10
   },
   {
@@ -257,7 +265,7 @@
    "shops": 9
   },
   {
-   "name": "Riverside",
+   "name": "Elk Grove",
    "shops": 9
   },
   {
@@ -275,6 +283,11 @@
    "name": "San Fernando",
    "type": "INCORPORATED PLACE",
    "held_candidates": 25
+  },
+  {
+   "name": "Daly City",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 20
   },
   {
    "name": "Millbrae",
@@ -342,6 +355,11 @@
    "held_candidates": 10
   },
   {
+   "name": "Brea",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 10
+  },
+  {
    "name": "Carson",
    "type": "INCORPORATED PLACE",
    "held_candidates": 10
@@ -360,11 +378,6 @@
    "name": "El Paso de Robles (Paso Robles)",
    "type": "INCORPORATED PLACE",
    "held_candidates": 10
-  },
-  {
-   "name": "Brea",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 9
   },
   {
    "name": "Lakeside",
@@ -922,6 +935,11 @@
    "held_candidates": 2
   },
   {
+   "name": "Willits",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
    "name": "Alturas",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
@@ -1255,18 +1273,8 @@
    "name": "Palo Cedro",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
-  },
-  {
-   "name": "Palos Verdes Estates",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Parkway",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 1101,
+ "uncovered_places_without_candidates": 1100,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
