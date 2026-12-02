@@ -1,0 +1,56 @@
+{
+ "state": "NV",
+ "state_name": "Nevada",
+ "wave": 1,
+ "created_at": "2026-12-02T07:40:25.683Z",
+ "staging_only": true,
+ "sources": [
+  {
+   "name": "OpenStreetMap (Overpass)",
+   "url": "https://overpass.kumi.systems/api/interpreter",
+   "status": "processed",
+   "records": 754,
+   "parts_ok": 4,
+   "parts_total": 4
+  },
+  {
+   "name": "U.S. Census Geocoder (place containing map point)",
+   "url": "https://geocoding.geo.census.gov/",
+   "status": "processed",
+   "records": 298
+  }
+ ],
+ "license_records_scanned": 0,
+ "licensed_active_candidates": 0,
+ "license_dropped": null,
+ "license_fields": null,
+ "license_shop_types": [],
+ "license_type_counts": [],
+ "license_type_lookup": [],
+ "census_city_lookup": {
+  "attempted": 299,
+  "filled": 298,
+  "failed": 0
+ },
+ "mapped_beauty_places": 754,
+ "overpass_endpoint": "https://overpass.kumi.systems/api/interpreter",
+ "total_candidates": 694,
+ "with_websites": 162,
+ "category_counts": {
+  "hair": 270,
+  "barber": 47,
+  "nails": 155,
+  "salon_suites": 5,
+  "waxing": 8,
+  "lashes": 8,
+  "makeup": 44,
+  "spray_tanning": 18,
+  "skincare": 24,
+  "brows": 12,
+  "massage": 50,
+  "tattoo": 53
+ },
+ "errors": [],
+ "note": "A license record or map listing alone does not prove a business is open. The importer publishes only rows that meet its rules; the rest are held.",
+ "attribution": "OpenStreetMap data © OpenStreetMap contributors (ODbL, https://www.openstreetmap.org/copyright). Licensing data from the listed state open-data portals."
+}
