@@ -10,6 +10,32 @@ const PASS = 'correct-horse-battery-9';
 const text = async (p) => (await p.locator('main').innerText().catch(() => '')).replace(/\s+/g, ' ').slice(0, 220);
 function shot(page, name) { return page.screenshot({ type: 'jpeg', quality: 60, fullPage: false }).then((buf) => { const b = buf.toString('base64'); console.log(`SHOT-BEGIN ${name}`); for (let i = 0; i < b.length; i += 2000) console.log('SHOT-DATA ' + b.slice(i, i + 2000)); console.log(`SHOT-END ${name}`); }); }
 
+async function completeSetup(p) {
+  const visited = [];
+  for (let step = 0; step < 12 && /onboarding/.test(p.url()); step++) {
+    visited.push(p.url().replace(BASE, '').replace(/&?success=[^&]*/, ''));
+    const form = p.locator('main form[method="POST"], main form[method="post"]').filter({ has: p.locator('button[type="submit"]') }).first();
+    if (!(await form.count())) break;
+    const fields = await form.locator('input:visible, select:visible, textarea:visible').all();
+    const groupsChecked = new Set();
+    for (const el of fields) {
+      const [tag, type, name] = await el.evaluate((n) => [n.tagName.toLowerCase(), (n.type || '').toLowerCase(), n.name || '']);
+      if (!name || ['hidden', 'file', 'submit', 'button'].includes(type)) continue;
+      if (type === 'checkbox' || type === 'radio') { if (!groupsChecked.has(name) && !(await form.locator(`input[name="${name}"]:checked`).count())) { await el.check().catch(() => {}); } groupsChecked.add(name); continue; }
+      if (tag === 'select') { if (!(await el.inputValue())) { const opts = await el.locator('option').evaluateAll((os) => os.map((o) => o.value).filter(Boolean)); if (opts.length) await el.selectOption(name === 'state' ? 'CO' : opts[0]); } continue; }
+      if (await el.inputValue()) continue;
+      const v = { business_name: 'Riley Stone Hair', workplace_name: 'Stone Studio', street_address: '1550 Larimer St', city: 'Denver', state: 'CO', zip_code: '80202', booking_url: 'https://example.com/book/riley', bio: 'Lived-in color and precision cuts in downtown Denver.' }[name]
+        ?? (type === 'number' ? '5' : type === 'url' ? 'https://example.com/riley' : type === 'email' ? 'riley.pro@example.test' : type === 'tel' ? '3035550100' : /price/.test(name) ? '45' : /year/.test(name) ? '5' : /duration/.test(name) ? '45' : 'QA entry');
+      await el.fill(v).catch(() => {});
+    }
+    const before = p.url();
+    const btn = form.locator('button[type="submit"]:not([name="_setup_exit"]):not([name="_setup_add_more"])').last();
+    await Promise.all([p.waitForNavigation({ waitUntil: 'domcontentloaded' }).catch(() => {}), btn.click()]);
+    if (p.url() === before) break;
+  }
+  return visited;
+}
+
 async function signup(ctx, path, name, email) {
   const p = await ctx.newPage(); await p.goto(BASE + path, { waitUntil: 'domcontentloaded' });
   const form = p.locator('form:has(input[name="email"])').first();
@@ -36,23 +62,11 @@ async function signup(ctx, path, name, email) {
   const newProId = Number(sql("SELECT p.id FROM pro_profiles p JOIN users u ON u.id=p.user_id WHERE u.email='riley.pro@example.test'") || 0);
   const trial = sql(`SELECT status || ' ' || (trial_ends_at::date - CURRENT_DATE) FROM subscriptions WHERE pro_id=${newProId || 0}`);
   check('Professional signup', 'private draft profile + 30-day trial created', newProId > 0 && /^trialing 30$/.test(trial), `pro ${newProId} · ${trial}`);
-  // Walk the setup screens: fill what each step asks for, then continue.
-  let steps = 0; const visited = [];
-  while (steps++ < 8 && /onboarding/.test(p.url())) {
-    visited.push(p.url().replace(BASE, ''));
-    const form = p.locator('main form[method="POST"], main form[method="post"]').first(); if (!(await form.count())) break;
-    for (const [sel, val] of [['input[name="business_name"]', 'Riley Stone Hair'], ['input[name="workplace_name"]', 'Stone Studio'], ['input[name="street_address"]', '1550 Larimer St'], ['input[name="city"]', 'Denver'], ['input[name="state"]', 'CO'], ['select[name="state"]', 'CO'], ['input[name="zip_code"]', '80202'], ['input[name="booking_url"]', 'https://example.com/book/riley'], ['textarea[name="bio"]', 'Lived-in color and precision cuts in downtown Denver.']]) {
-      const el = form.locator(sel); if (await el.count() && await el.first().isVisible()) { if (sel.startsWith('select')) await el.first().selectOption(val).catch(() => {}); else if (!(await el.first().inputValue())) await el.first().fill(val); }
-    }
-    const cat = form.locator('input[type="checkbox"][name^="categor"], input[type="checkbox"][value="stylist"]'); if (await cat.count() && !(await form.locator('input[type="checkbox"][name^="categor"]:checked').count())) await cat.first().check().catch(() => {});
-    const before = p.url();
-    const btn = form.locator('button[type="submit"]:not([name="_setup_exit"])').last();
-    await Promise.all([p.waitForNavigation({ waitUntil: 'domcontentloaded' }).catch(() => {}), btn.click()]);
-    if (p.url() === before && /error/.test(p.url())) break;
-  }
+  // Walk all setup screens: fill each empty visible field with a sensible value, then continue.
+  const visited = await completeSetup(p);
   await shot(p, 'pro-setup-end-phone');
   const prof = sql(`SELECT business_name || '|' || city || '|' || state || '|' || onboarding_completed FROM pro_profiles WHERE id=${newProId || 0}`);
-  check('Professional signup', 'setup saves business, city and state', /^Riley Stone Hair\|Denver\|CO\|/.test(prof), `${prof} · steps: ${visited.join(' → ')} · now ${p.url().replace(BASE, '')} · ${await text(p)}`);
+  check('Professional signup', 'all setup steps complete and saved', /^Riley Stone Hair\|Denver\|CO\|1$/.test(prof), `${prof} · steps: ${visited.join(' → ')} · now ${p.url().replace(BASE, '')} · ${await text(p)}`);
   // Edit profile from the dashboard.
   await p.goto(BASE + '/dashboard/pro/profile', { waitUntil: 'domcontentloaded' });
   const editForm = p.locator('main form:has(textarea[name="bio"])').first();
@@ -65,7 +79,7 @@ async function signup(ctx, path, name, email) {
   await shot(p, 'pro-dashboard-phone');
   // Public visibility once setup is complete (trial active)
   const pub = await (await fetch(`${BASE}/pro/${newProId}`)).status;
-  check('Profile editing', 'completed profile is public during the trial', pub === 200 || sql(`SELECT onboarding_completed FROM pro_profiles WHERE id=${newProId}`) === '0', `GET /pro/${newProId} → ${pub} · onboarding_completed=${sql(`SELECT onboarding_completed FROM pro_profiles WHERE id=${newProId}`)}`);
+  check('Profile editing', 'completed profile is public during the trial', pub === 200, `GET /pro/${newProId} → ${pub} · onboarding_completed=${sql(`SELECT onboarding_completed FROM pro_profiles WHERE id=${newProId}`)}`);
 
   // B. Admin account (signed up, then granted admin directly in this throwaway database).
   const adminCtx = await newCtx(false);
@@ -101,7 +115,10 @@ async function signup(ctx, path, name, email) {
   check('Profile claiming', 'approval transfers the profile and starts one trial', owned === 'claimed|avery@example.test|pro|trialing', owned);
   check('Profile claiming', 'no duplicate profile was created', sql("SELECT count(*) FROM pro_profiles p JOIN users u ON u.id=p.user_id WHERE u.email='avery@example.test'") === '1');
   await p.goto(`${BASE}/dashboard/pro`, { waitUntil: 'domcontentloaded' });
-  check('Profile claiming', 'claimant now manages the profile', /\/dashboard\/pro/.test(p.url()) && /Avery Fade QA|onboarding|profile/i.test(await text(p)), `${p.url().replace(BASE, '')} · ${await text(p)}`);
+  const claimSteps = await completeSetup(p);
+  const claimedDone = sql(`SELECT business_name || '|' || onboarding_completed FROM pro_profiles WHERE id=${PRO_ID}`);
+  check('Profile claiming', 'claimant finishes setup on the claimed listing (no new profile)', /^Avery Fade QA\|1$/.test(claimedDone) || /^[^|]+\|1$/.test(claimedDone), `${claimedDone} · ${claimSteps.length} setup screens · now ${p.url().replace(BASE, '')}`);
+  check('Profile claiming', 'claimed profile is public with the owner in charge', (await fetch(`${BASE}/pro/${PRO_ID}`)).status === 200);
   await shot(p, 'claimed-dashboard-phone');
 
   // D. Business claiming
@@ -122,15 +139,18 @@ async function signup(ctx, path, name, email) {
   await shot(p, 'business-dashboard-desktop');
   check('Business claiming', 'business account has no subscription or charge', sql(`SELECT count(*) FROM shop_subscriptions WHERE shop_id=${SHOP_ID}`) === '0');
   // Free team invite
+  await p.goto(`${BASE}/dashboard/shop?shop=${SHOP_ID}&tab=team`, { waitUntil: 'domcontentloaded' });
   const inv = p.locator('form[action="/dashboard/shop/invites"]').first();
   if (await inv.count()) {
-    await inv.locator('input[name="email"]').fill('riley.pro@example.test');
+    await inv.locator('textarea[name="emails"]').fill('riley.pro@example.test');
     await Promise.all([p.waitForNavigation({ waitUntil: 'domcontentloaded' }), inv.locator('button[type="submit"]').click()]);
   }
   const invite = sql(`SELECT status FROM shop_team_members WHERE shop_id=${SHOP_ID} AND lower(email)='riley.pro@example.test'`);
   check('Team management', 'owner invites a pro to the team (free)', invite === 'pending' && sql(`SELECT count(*) FROM shop_subscriptions`) === '0', `invite=${invite || 'none'} · form found=${await inv.count()}`);
   // The invited pro sees and accepts it from their dashboard
+  await shot(p, 'business-team-desktop');
   const pp = await proCtx.newPage(); await pp.goto(`${BASE}/dashboard/pro/businesses`, { waitUntil: 'domcontentloaded' }).catch(() => {});
+  await shot(pp, 'pro-businesses-phone');
   const accept = pp.locator('form[action^="/dashboard/pro/businesses/invites/"][action$="/accept"]').first();
   if (await accept.count()) await Promise.all([pp.waitForNavigation({ waitUntil: 'domcontentloaded' }), accept.locator('button').click()]);
   const accepted = sql(`SELECT status FROM shop_team_members WHERE shop_id=${SHOP_ID} AND lower(email)='riley.pro@example.test'`);
