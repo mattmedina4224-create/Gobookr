@@ -1,10 +1,10 @@
 {
  "state": "MI",
  "census_places": 743,
- "places_covered": 107,
- "place_coverage_pct": 14.4,
+ "places_covered": 105,
+ "place_coverage_pct": 14.1,
  "census_counties": 83,
- "counties_covered": 45,
+ "counties_covered": 44,
  "counties_uncovered": [
   "Alcona County",
   "Alger County",
@@ -14,6 +14,7 @@
   "Barry County",
   "Benzie County",
   "Branch County",
+  "Cass County",
   "Charlevoix County",
   "Chippewa County",
   "Clare County",
@@ -89,12 +90,16 @@
   {
    "city": "White Lake",
    "shops": 1
+  },
+  {
+   "city": "Northville Township",
+   "shops": 1
   }
  ],
  "top_covered_places": [
   {
    "name": "Ann Arbor",
-   "shops": 28
+   "shops": 30
   },
   {
    "name": "Sterling Heights",
@@ -105,36 +110,24 @@
    "shops": 19
   },
   {
-   "name": "Detroit",
-   "shops": 12
-  },
-  {
    "name": "Okemos",
    "shops": 12
   },
   {
-   "name": "Traverse City",
-   "shops": 10
-  },
-  {
-   "name": "Alpena",
-   "shops": 10
-  },
-  {
-   "name": "Lansing",
-   "shops": 9
+   "name": "Detroit",
+   "shops": 11
   },
   {
    "name": "Holland",
    "shops": 9
   },
   {
-   "name": "Gaylord",
-   "shops": 9
+   "name": "Lansing",
+   "shops": 8
   },
   {
-   "name": "Cheboygan",
-   "shops": 7
+   "name": "Alpena",
+   "shops": 8
   },
   {
    "name": "Fraser",
@@ -153,7 +146,7 @@
    "shops": 6
   },
   {
-   "name": "Wyandotte",
+   "name": "Cheboygan",
    "shops": 6
   },
   {
@@ -165,11 +158,23 @@
    "shops": 5
   },
   {
+   "name": "Traverse City",
+   "shops": 5
+  },
+  {
    "name": "Birmingham",
    "shops": 5
   },
   {
+   "name": "Wyandotte",
+   "shops": 5
+  },
+  {
    "name": "Grandville",
+   "shops": 5
+  },
+  {
+   "name": "Warren",
    "shops": 5
   },
   {
@@ -181,20 +186,8 @@
    "shops": 4
   },
   {
-   "name": "Warren",
-   "shops": 4
-  },
-  {
    "name": "Blissfield",
    "shops": 4
-  },
-  {
-   "name": "Troy",
-   "shops": 4
-  },
-  {
-   "name": "Saginaw",
-   "shops": 3
   },
   {
    "name": "Dearborn",
@@ -217,6 +210,14 @@
    "shops": 3
   },
   {
+   "name": "Dundee",
+   "shops": 3
+  },
+  {
+   "name": "Gaylord",
+   "shops": 3
+  },
+  {
    "name": "Muskegon",
    "shops": 3
   },
@@ -229,15 +230,15 @@
    "shops": 3
   },
   {
+   "name": "Troy",
+   "shops": 3
+  },
+  {
    "name": "Saline",
    "shops": 2
   },
   {
    "name": "Madison Heights",
-   "shops": 2
-  },
-  {
-   "name": "Waverly",
    "shops": 2
   },
   {
@@ -251,6 +252,10 @@
   {
    "name": "Southgate",
    "shops": 2
+  },
+  {
+   "name": "St. Ignace",
+   "shops": 2
   }
  ],
  "uncovered_places_with_held_candidates": [
@@ -262,7 +267,7 @@
   {
    "name": "Riverview",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 15
+   "held_candidates": 14
   },
   {
    "name": "Hastings",
@@ -285,27 +290,7 @@
    "held_candidates": 8
   },
   {
-   "name": "Sault Ste. Marie",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 7
-  },
-  {
-   "name": "Whitehall",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 7
-  },
-  {
-   "name": "Auburn Hills",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 6
-  },
-  {
    "name": "Garden City",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 6
-  },
-  {
-   "name": "Inkster",
    "type": "INCORPORATED PLACE",
    "held_candidates": 6
   },
@@ -315,12 +300,22 @@
    "held_candidates": 6
   },
   {
-   "name": "Southfield",
+   "name": "Whitehall",
    "type": "INCORPORATED PLACE",
    "held_candidates": 6
   },
   {
+   "name": "Auburn Hills",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
    "name": "Holly",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Inkster",
    "type": "INCORPORATED PLACE",
    "held_candidates": 5
   },
@@ -336,6 +331,16 @@
   },
   {
    "name": "Romulus",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Sault Ste. Marie",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Southfield",
    "type": "INCORPORATED PLACE",
    "held_candidates": 5
   },
@@ -356,11 +361,6 @@
   },
   {
    "name": "Bad Axe",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Birch Run",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
@@ -455,16 +455,6 @@
    "held_candidates": 3
   },
   {
-   "name": "Atlanta",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Bay City",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
    "name": "Bellaire",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
@@ -510,27 +500,12 @@
    "held_candidates": 2
   },
   {
-   "name": "Gwinn",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Harrison",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
    "name": "Hillman",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
    "name": "Howell",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Ishpeming",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -570,16 +545,6 @@
    "held_candidates": 2
   },
   {
-   "name": "Sebewaing",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Standish",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
    "name": "Algonac",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
@@ -592,6 +557,16 @@
   {
    "name": "Argentine",
    "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Atlanta",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Bay City",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
@@ -616,11 +591,6 @@
   },
   {
    "name": "Beverly Hills",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Big Rapids",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -680,6 +650,11 @@
    "held_candidates": 1
   },
   {
+   "name": "Conway",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Deerfield",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
@@ -725,13 +700,18 @@
    "held_candidates": 1
   },
   {
+   "name": "Gwinn",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Hamtramck",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Harvey",
-   "type": "CENSUS DESIGNATED PLACE",
+   "name": "Harrison",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
@@ -750,32 +730,12 @@
    "held_candidates": 1
   },
   {
-   "name": "Ironwood",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Kalkaska",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Kinde",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Lincoln",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
    "name": "Linden",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Manistee",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -870,7 +830,17 @@
    "held_candidates": 1
   },
   {
+   "name": "Sebewaing",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "St. Johns",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Standish",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -900,6 +870,6 @@
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 507,
+ "uncovered_places_without_candidates": 516,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
