@@ -1,0 +1,48 @@
+{
+ "state": "AK",
+ "checked_at": "2026-12-02",
+ "candidates": 86,
+ "existing_compared": 0,
+ "publish": 6,
+ "review": 80,
+ "skipped": 0,
+ "enrich_existing": 0,
+ "publish_with_website": 6,
+ "publish_with_street": 6,
+ "publish_with_phone": 6,
+ "review_reasons": {
+  "map_only_without_website": 78,
+  "map_website_not_confirmed_live": 2
+ },
+ "skipped_reasons": {},
+ "publish_categories": {
+  "barber": 2,
+  "stylist": 2,
+  "eyelash_technician": 1,
+  "spray_tan_specialist": 1
+ },
+ "publish_sources": {
+  "OpenStreetMap contributors": 6
+ },
+ "publish_cities": {
+  "Fairbanks": 3,
+  "Anchorage": 2,
+  "Sitka": 1
+ },
+ "review_cities": {
+  "Anchorage": 50,
+  "Homer": 12,
+  "Fairbanks": 4,
+  "Juneau": 2,
+  "Wasilla": 2,
+  "Palmer": 2,
+  "Sitka": 2,
+  "Petersburg": 1,
+  "Seward": 1,
+  "Houston": 1,
+  "City Of Palmer": 1,
+  "Eagle River": 1,
+  "Valdez": 1
+ },
+ "batches": 1
+}
