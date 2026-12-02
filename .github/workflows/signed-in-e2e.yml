@@ -26,7 +26,7 @@ jobs:
         with: { ref: main, path: app }
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
-      - run: cd app && git log --oneline -1 && npm ci --omit=dev --no-audit --no-fund
+      - run: cd app && git log --oneline -1 && npm install --omit=dev --no-audit --no-fund
       - run: psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -f qa-src/qa/e2e/schema.sql -f qa-src/qa/e2e/seed.sql
       - run: cd app && (node server.js > ../server.log 2>&1 &) && for i in $(seq 1 30); do curl -sf http://127.0.0.1:3000/ >/dev/null && break; sleep 1; done; curl -s -o /dev/null -w "%{http_code}\n" http://127.0.0.1:3000/
       - run: cd qa-src && npm i --no-save playwright@1 && npx playwright install --with-deps chromium

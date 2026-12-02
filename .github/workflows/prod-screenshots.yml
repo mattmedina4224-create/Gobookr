@@ -2,6 +2,7 @@ name: prod-qa
 on:
   push:
     branches: [qa/prod-screenshots]
+    paths: ['qa/*.js', '.github/workflows/prod-screenshots.yml']
 permissions:
   contents: read
 jobs:
