@@ -1,0 +1,17 @@
+name: storage-check
+on:
+  push:
+    branches: [qa/prod-screenshots]
+    paths: ['.github/workflows/storage-check.yml']
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for u in \
+            https://jbhgeoedwvfxjteyuxum.supabase.co/storage/v1/object/public/portfolio/549/1792074245040-1d1b910622b8.jpg \
+            https://jbhgeoedwvfxjteyuxum.supabase.co/storage/v1/version \
+            https://jbhgeoedwvfxjteyuxum.supabase.co/rest/v1/ ; do
+            echo "== $u"; curl -s -o /tmp/body -w "HTTP %{http_code} %{content_type}\n" "$u"; head -c 300 /tmp/body; echo; done
