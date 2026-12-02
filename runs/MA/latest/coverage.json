@@ -1,8 +1,8 @@
 {
  "state": "MA",
  "census_places": 248,
- "places_covered": 73,
- "place_coverage_pct": 29.4,
+ "places_covered": 72,
+ "place_coverage_pct": 29,
  "census_counties": 14,
  "counties_covered": 11,
  "counties_uncovered": [
@@ -26,10 +26,6 @@
   {
    "city": "Watertown",
    "shops": 3
-  },
-  {
-   "city": "Tyngsboro",
-   "shops": 2
   },
   {
    "city": "Jamaica Plain",
@@ -58,6 +54,10 @@
   {
    "city": "Millbury",
    "shops": 2
+  },
+  {
+   "city": "Tyngsboro",
+   "shops": 1
   },
   {
    "city": "Tyngsborough",
@@ -140,10 +140,6 @@
    "shops": 1
   },
   {
-   "city": "Needham Heights",
-   "shops": 1
-  },
-  {
    "city": "Hadley",
    "shops": 1
   }
@@ -151,15 +147,19 @@
  "top_covered_places": [
   {
    "name": "Boston",
-   "shops": 60
+   "shops": 58
   },
   {
    "name": "Cambridge",
-   "shops": 19
+   "shops": 22
   },
   {
    "name": "Somerville",
-   "shops": 9
+   "shops": 12
+  },
+  {
+   "name": "Brookline",
+   "shops": 11
   },
   {
    "name": "Medford",
@@ -170,20 +170,16 @@
    "shops": 8
   },
   {
-   "name": "Brookline",
-   "shops": 8
-  },
-  {
    "name": "Burlington",
    "shops": 7
   },
   {
-   "name": "Provincetown",
+   "name": "Melrose",
    "shops": 6
   },
   {
-   "name": "Melrose",
-   "shops": 5
+   "name": "Provincetown",
+   "shops": 6
   },
   {
    "name": "Reading",
@@ -194,7 +190,7 @@
    "shops": 5
   },
   {
-   "name": "Everett",
+   "name": "Arlington",
    "shops": 5
   },
   {
@@ -210,6 +206,10 @@
    "shops": 4
   },
   {
+   "name": "Hudson",
+   "shops": 4
+  },
+  {
    "name": "Wakefield",
    "shops": 4
   },
@@ -218,7 +218,7 @@
    "shops": 4
   },
   {
-   "name": "Arlington",
+   "name": "Everett",
    "shops": 4
   },
   {
@@ -238,6 +238,10 @@
    "shops": 3
   },
   {
+   "name": "Lynn",
+   "shops": 3
+  },
+  {
    "name": "Salem",
    "shops": 3
   },
@@ -254,10 +258,6 @@
    "shops": 3
   },
   {
-   "name": "Hudson",
-   "shops": 2
-  },
-  {
    "name": "Braintree Town",
    "shops": 2
   },
@@ -267,10 +267,6 @@
   },
   {
    "name": "Needham",
-   "shops": 2
-  },
-  {
-   "name": "Lynn",
    "shops": 2
   },
   {
@@ -302,11 +298,11 @@
    "shops": 2
   },
   {
-   "name": "Great Barrington",
+   "name": "Sturbridge",
    "shops": 2
   },
   {
-   "name": "Fall River",
+   "name": "Great Barrington",
    "shops": 2
   }
  ],
@@ -320,11 +316,6 @@
    "name": "Gardner",
    "type": "INCORPORATED PLACE",
    "held_candidates": 23
-  },
-  {
-   "name": "Westfield",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 19
   },
   {
    "name": "Maynard",
@@ -344,12 +335,12 @@
   {
    "name": "Norwood",
    "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 10
+   "held_candidates": 11
   },
   {
    "name": "Belmont",
    "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 9
+   "held_candidates": 10
   },
   {
    "name": "Barnstable Town",
@@ -357,7 +348,17 @@
    "held_candidates": 7
   },
   {
+   "name": "Bridgewater Town",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 7
+  },
+  {
    "name": "Pittsfield",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Springfield",
    "type": "INCORPORATED PLACE",
    "held_candidates": 7
   },
@@ -372,13 +373,13 @@
    "held_candidates": 5
   },
   {
-   "name": "Bliss Corner",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 4
+   "name": "Taunton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
   },
   {
-   "name": "Bridgewater Town",
-   "type": "INCORPORATED PLACE",
+   "name": "Bliss Corner",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 4
   },
   {
@@ -422,11 +423,6 @@
    "held_candidates": 3
   },
   {
-   "name": "Taunton",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
    "name": "Topsfield",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 3
@@ -454,6 +450,11 @@
   {
    "name": "Franklin Town",
    "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Harwich Port",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 2
   },
   {
@@ -487,6 +488,11 @@
    "held_candidates": 1
   },
   {
+   "name": "East Douglas",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Falmouth",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
@@ -502,11 +508,6 @@
    "held_candidates": 1
   },
   {
-   "name": "Harwich Port",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Hull",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
@@ -518,6 +519,11 @@
   },
   {
    "name": "Littleton Common",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Lunenburg",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
@@ -567,6 +573,11 @@
    "held_candidates": 1
   },
   {
+   "name": "South Yarmouth",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Southbridge Town",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
@@ -587,6 +598,11 @@
    "held_candidates": 1
   },
   {
+   "name": "West Springfield Town",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Williamstown",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
@@ -597,6 +613,6 @@
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 118,
+ "uncovered_places_without_candidates": 115,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }

@@ -2,14 +2,14 @@
  "state": "MA",
  "state_name": "Massachusetts",
  "wave": 4,
- "created_at": "2026-11-24T23:03:28.608Z",
+ "created_at": "2026-12-02T09:52:05.672Z",
  "staging_only": true,
  "sources": [
   {
    "name": "OpenStreetMap (Overpass)",
-   "url": "https://overpass.private.coffee/api/interpreter",
+   "url": "https://overpass-api.de/api/interpreter",
    "status": "processed",
-   "records": 1984,
+   "records": 2064,
    "parts_ok": 4,
    "parts_total": 4
   },
@@ -17,7 +17,7 @@
    "name": "U.S. Census Geocoder (place containing map point)",
    "url": "https://geocoding.geo.census.gov/",
    "status": "processed",
-   "records": 872
+   "records": 917
   }
  ],
  "license_records_scanned": 0,
@@ -28,25 +28,25 @@
  "license_type_counts": [],
  "license_type_lookup": [],
  "census_city_lookup": {
-  "attempted": 1081,
-  "filled": 872,
+  "attempted": 1139,
+  "filled": 917,
   "failed": 0
  },
- "mapped_beauty_places": 1984,
- "overpass_endpoint": "https://overpass.private.coffee/api/interpreter",
- "total_candidates": 1882,
- "with_websites": 474,
+ "mapped_beauty_places": 2064,
+ "overpass_endpoint": "https://overpass-api.de/api/interpreter",
+ "total_candidates": 1959,
+ "with_websites": 484,
  "category_counts": {
-  "hair": 927,
-  "barber": 241,
-  "nails": 372,
+  "hair": 972,
+  "barber": 271,
+  "nails": 374,
   "lashes": 16,
   "waxing": 21,
   "skincare": 54,
-  "spray_tanning": 18,
+  "spray_tanning": 17,
   "makeup": 48,
   "brows": 7,
-  "massage": 114,
+  "massage": 115,
   "salon_suites": 1,
   "permanent_makeup": 1,
   "tattoo": 62
