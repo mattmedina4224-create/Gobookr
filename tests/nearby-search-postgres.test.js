@@ -145,7 +145,7 @@ test('nearby search uses real Postgres predicates, separates city-only rows, and
     assert.match(shops, /selected>7 mi/);
 
     const ambiguous = await request.search({ city: 'Denver', type: 'professionals' });
-    assert.match(ambiguous, /distance filter has not been applied/);
+    assert.match(ambiguous, /Distance filtering isn’t available/);
     assert.doesNotMatch(ambiguous, /within 5 miles/);
 
     const malicious = await request.search({ city: "Denver' OR 1=1 --, CO", type: 'professionals', q: "' OR 1=1 --" });
