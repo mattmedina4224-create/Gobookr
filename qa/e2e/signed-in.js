@@ -14,6 +14,14 @@ async function completeSetup(p) {
   const visited = [];
   for (let step = 0; step < 12 && /onboarding/.test(p.url()); step++) {
     visited.push(p.url().replace(BASE, '').replace(/&?success=[^&]*/, ''));
+    // Photo storage is not available in this throwaway environment (and is restricted in production), so the portfolio
+    // step is satisfied by recording one photo row directly, as a successful upload would.
+    if (/step=portfolio/.test(p.url()) && !(await p.locator('.setup-photos img').count())) {
+      sql(`INSERT INTO portfolio_items (pro_id, caption, image_url) SELECT p.id, 'QA work photo', 'https://example.com/qa-photo.jpg' FROM pro_profiles p JOIN sessions s ON s.user_id = p.user_id WHERE s.token = '${(await p.context().cookies()).find((c) => /session/i.test(c.name))?.value || ''}'`);
+      await p.reload({ waitUntil: 'domcontentloaded' });
+      const cont = p.locator('main a.btn, main a.setup-continue').filter({ hasText: /Continue/ }).first();
+      if (await cont.count()) { await Promise.all([p.waitForNavigation({ waitUntil: 'domcontentloaded' }), cont.click()]); console.log('SETUP-STEP portfolio satisfied → ' + p.url().replace(BASE, '')); continue; }
+    }
     const form = p.locator('main form[method="POST"], main form[method="post"]').filter({ has: p.locator('button[type="submit"]') }).first();
     if (!(await form.count())) break;
     const fields = await form.locator('input:visible, select:visible, textarea:visible').all();
