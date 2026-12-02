@@ -1,21 +1,20 @@
 {
  "state": "NH",
  "census_places": 100,
- "places_covered": 29,
- "place_coverage_pct": 29,
+ "places_covered": 30,
+ "place_coverage_pct": 30,
  "census_counties": 10,
- "counties_covered": 8,
+ "counties_covered": 9,
  "counties_uncovered": [
-  "Coos County",
-  "Sullivan County"
+  "Coos County"
  ],
  "communities_outside_census_places": [
   {
-   "city": "West Lebanon",
-   "shops": 5
+   "city": "Merrimack",
+   "shops": 6
   },
   {
-   "city": "Merrimack",
+   "city": "West Lebanon",
    "shops": 5
   },
   {
@@ -76,6 +75,10 @@
   },
   {
    "city": "Newington",
+   "shops": 1
+  },
+  {
+   "city": "Lee",
    "shops": 1
   },
   {
@@ -203,6 +206,10 @@
   {
    "name": "Lisbon",
    "shops": 1
+  },
+  {
+   "name": "Claremont",
+   "shops": 1
   }
  ],
  "uncovered_places_with_held_candidates": [
@@ -210,11 +217,6 @@
    "name": "Laconia",
    "type": "INCORPORATED PLACE",
    "held_candidates": 5
-  },
-  {
-   "name": "Claremont",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 4
   },
   {
    "name": "Meredith",
@@ -248,6 +250,16 @@
   },
   {
    "name": "New London",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Pinardville",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Plymouth",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 2
   },
@@ -312,16 +324,11 @@
    "held_candidates": 1
   },
   {
-   "name": "Pinardville",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Pittsfield",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 48,
+ "uncovered_places_without_candidates": 47,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
