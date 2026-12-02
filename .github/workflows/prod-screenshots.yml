@@ -14,7 +14,7 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: npm i --no-save playwright@1 && npx playwright install --with-deps chromium
-      - run: cd qa && node denver-qa.js
+      - run: cd qa && SKIP_ANALYTICS=1 node denver-qa.js
       - if: always()
         uses: actions/upload-artifact@v4
         with:

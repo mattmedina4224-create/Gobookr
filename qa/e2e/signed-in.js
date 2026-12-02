@@ -1,4 +1,5 @@
 // Signed-in end-to-end tests of the exact production code (main) against a throwaway Postgres database.
+// Run against main 3b2a51f (Dec 2 deploy).
 // Every account here is fictional (example.test) and exists only inside this CI job.
 const { chromium } = require('playwright');
 const { execSync } = require('child_process');

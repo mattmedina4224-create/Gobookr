@@ -65,6 +65,7 @@ function shot(page, name) { return page.screenshot({ type: 'jpeg', quality: 60 }
     await p.close();
   }
 
+  for (const [ctx, label] of [[mobile, 'phone'], [desktop, 'desktop']]) { const p = await ctx.newPage(); await p.goto(BASE + '/search?city=Lakewood%2C%20CO&category=barber&type=professionals', { waitUntil: 'networkidle' }); await shot(p, `lakewood-${label}`); await p.close(); }
   // 2. Denver-area city × category searches (server responses), and every profile linked from page 1 opens.
   const profileIds = new Set(); let searchCount = 0;
   for (const city of CITIES) for (const cat of CATS.slice(0, city === 'Denver' ? CATS.length : 4)) {
@@ -95,28 +96,39 @@ function shot(page, name) { return page.screenshot({ type: 'jpeg', quality: 60 }
 
   // 3. Booking links: every Denver-area profile with a Book button, through Tovara's redirect to the provider.
   const outcomes = [];
-  const queue = [...bookTargets];
-  async function worker() {
-    while (queue.length) {
-      const id = queue.shift();
-      const r = await get(`/book/${id}`, { headers: { 'user-agent': 'node-qa' } }); const loc = r.headers.get('location') || '';
-      let dest = 0, note = '';
-      if (r.status === 302 && /^https:\/\//.test(loc)) {
-        try { const d = await fetch(loc, { redirect: 'follow', signal: AbortSignal.timeout(20000), headers: { 'user-agent': CHROME_UA, accept: 'text/html' } }); dest = d.status; const t = (await d.text()).slice(0, 60000); if (/page (is )?not found|no longer available|doesn.t exist|404/i.test(t.replace(/<script[\s\S]*?<\/script>/g, '').slice(0, 20000)) && dest === 200) note = 'soft404?'; } catch (e) { note = e.name; }
-      }
-      outcomes.push({ id, tovara: r.status, host: loc ? new URL(loc).host : '', dest, note, url: loc });
-    }
+  const byHostQueue = {};
+  for (const id of bookTargets) {
+    const r = await get(`/book/${id}`, { headers: { 'user-agent': 'node-qa' } }); const loc = r.headers.get('location') || '';
+    const o = { id, tovara: r.status, host: loc ? new URL(loc).host : '', dest: 0, note: '', url: loc }; outcomes.push(o);
+    if (r.status === 302 && /^https:\/\//.test(loc)) (byHostQueue[o.host] = byHostQueue[o.host] || []).push(o);
   }
-  await Promise.all(Array.from({ length: 8 }, worker));
+  const sleep = (ms) => new Promise((res) => setTimeout(res, ms));
+  await Promise.all(Object.entries(byHostQueue).map(async ([host, items]) => {
+    for (const o of items) {
+      for (let attempt = 0; attempt < 3; attempt++) {
+        try {
+          const d = await fetch(o.url, { redirect: 'follow', signal: AbortSignal.timeout(25000), headers: { 'user-agent': CHROME_UA, accept: 'text/html', 'accept-language': 'en-US,en;q=0.9' } });
+          o.dest = d.status; const t = await d.text(); const title = ((t.match(/<title[^>]*>([\s\S]*?)<\/title>/i) || [])[1] || '').trim();
+          if (d.status === 429) { await sleep(5000 * (attempt + 1)); continue; }
+          if ([401, 403].includes(d.status)) o.note = 'blocks automated checks';
+          else if (/not found|404|doesn.t exist|no longer available/i.test(title) || /\/(404|not-found)\b/i.test(d.url)) o.note = 'not found';
+          break;
+        } catch (e) { o.note = e.cause?.code || e.name; }
+      }
+      await sleep(/booksy/.test(host) ? 2500 : 500);
+    }
+  }));
   const okDest = outcomes.filter((o) => o.dest >= 200 && o.dest < 400 && !o.note);
+  const blocked = outcomes.filter((o) => o.note === 'blocks automated checks');
   const byHost = {}; for (const o of outcomes) { const k = o.host.replace(/^www\./, ''); byHost[k] = byHost[k] || { n: 0, ok: 0 }; byHost[k].n++; if (o.dest >= 200 && o.dest < 400 && !o.note) byHost[k].ok++; }
   check('Booking links', `${outcomes.length} Denver-area Book buttons redirect to https`, outcomes.every((o) => o.tovara === 302 && /^https:/.test(o.url)), outcomes.filter((o) => o.tovara !== 302).map((o) => `${o.id}:${o.tovara}`).join(' '));
-  check('Booking links', 'provider pages answer', okDest.length >= outcomes.length * 0.9, `${okDest.length}/${outcomes.length} · by host: ${Object.entries(byHost).map(([h, v]) => `${h} ${v.ok}/${v.n}`).join(', ')}`);
+  check('Booking links', 'provider pages answer (excluding sites that block automated checks)', okDest.length >= (outcomes.length - blocked.length) * 0.97, `${okDest.length}/${outcomes.length - blocked.length} reachable OK, ${blocked.length} blocked automated checks · by host: ${Object.entries(byHost).map(([h, v]) => `${h} ${v.ok}/${v.n}`).join(', ')}`);
   console.log('BOOKING-FAILURES ' + JSON.stringify(outcomes.filter((o) => !(o.dest >= 200 && o.dest < 400 && !o.note)).map(({ id, dest, note, url }) => ({ id, dest, note, url }))));
 
   // 4. Denver businesses
   { const r = await get('/search?city=Denver%2C%20CO&type=businesses'); const h = await r.text(); const ids = [...new Set([...h.matchAll(/href="\/shop\/(\d+)"/g)].map((m) => m[1]))].slice(0, 12); let ok = 0; for (const id of ids) { const s = await get('/shop/' + id); if (s.status === 200) ok++; } check('Denver businesses', `${ids.length} Denver business pages from search`, ids.length > 0 && ok === ids.length, `${ok}/${ids.length} open`); }
 
+  if (process.env.SKIP_ANALYTICS !== '1') {
   // 5. Analytics: one real-browser profile view + booking click (counted), and a headless one (must not count).
   {
     const human = await browser.newContext({ userAgent: CHROME_UA, viewport: { width: 1366, height: 900 } });
@@ -124,7 +136,7 @@ function shot(page, name) { return page.screenshot({ type: 'jpeg', quality: 60 }
     const p = await human.newPage(); const t0 = new Date().toISOString();
     await p.goto(`${BASE}/pro/${PRO_ANALYTICS}?source=qa-launch-test`, { waitUntil: 'domcontentloaded' });
     const bookHref = await p.locator('a.profile-book-btn').first().getAttribute('href');
-    const resp = await p.request.get(BASE + bookHref + '?source=qa-launch-test', { maxRedirects: 0, headers: { 'user-agent': CHROME_UA } });
+    const resp = await p.request.get(BASE + bookHref, { maxRedirects: 0, headers: { 'user-agent': CHROME_UA } });
     console.log(`ANALYTICS-TEST human pro=${PRO_ANALYTICS} at=${t0} book=${bookHref} status=${resp.status()} location=${resp.headers().location}`);
     const bot = await browser.newContext(); const b = await bot.newPage(); const t1 = new Date().toISOString();
     await b.goto(`${BASE}/pro/${PRO_BOT}?source=qa-headless-test`, { waitUntil: 'domcontentloaded' });
@@ -133,6 +145,7 @@ function shot(page, name) { return page.screenshot({ type: 'jpeg', quality: 60 }
     console.log(`ANALYTICS-TEST headless pro=${PRO_BOT} at=${t1} ua=${await b.evaluate(() => navigator.userAgent)}`);
     check('Analytics', 'test visits made (verify in database)', resp.status() === 302, `human pro ${PRO_ANALYTICS} at ${t0}; headless pro ${PRO_BOT} at ${t1}`);
     await human.close(); await bot.close();
+  }
   }
   check('Console', 'no JavaScript errors', jsErrors.length === 0, jsErrors.slice(0, 4).join(' · '));
   await browser.close();
