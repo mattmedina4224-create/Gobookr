@@ -33,6 +33,8 @@ async function uploadPublicImage(bucket, profileId, filename, image) {
       ...(config.serviceKey.startsWith('sb_secret_') ? {} : { authorization: 'Bearer ' + config.serviceKey }),
       apikey: config.serviceKey,
       'content-type': image.contentType,
+      // Upload names are unique and never overwritten, so browsers and the Supabase CDN can keep them.
+      'cache-control': '31536000',
       'x-upsert': 'false',
     },
     body: image.data,
@@ -160,7 +162,7 @@ function dashNav(active) {
 }
 
 function portfolioTile(item, i, gradientFor) {
-  const visual = item.image_url ? `<img src="${escapeHtml(item.image_url)}" alt="${escapeHtml(item.caption || 'Portfolio photo')}" style="width:100%; height:100%; object-fit:cover; display:block;" />` : `<span>${escapeHtml(item.caption)}</span>`;
+  const visual = item.image_url ? `<img src="${escapeHtml(item.image_url)}" alt="${escapeHtml(item.caption || 'Portfolio photo')}" loading="lazy" decoding="async" style="width:100%; height:100%; object-fit:cover; display:block;" />` : `<span>${escapeHtml(item.caption)}</span>`;
   const background = item.image_url ? 'background:#eee;' : `background:${gradientFor(i)};`;
   return `<div class="portfolio-item" style="${background} overflow:hidden;">${visual}</div>`;
 }
