@@ -64,11 +64,7 @@
  "top_covered_places": [
   {
    "name": "Morgantown",
-   "shops": 5
-  },
-  {
-   "name": "Martinsburg",
-   "shops": 2
+   "shops": 4
   },
   {
    "name": "Parkersburg",
@@ -83,15 +79,19 @@
    "shops": 2
   },
   {
+   "name": "Martinsburg",
+   "shops": 1
+  },
+  {
    "name": "Wellsburg",
    "shops": 1
   },
   {
-   "name": "Bridgeport",
+   "name": "Beckley",
    "shops": 1
   },
   {
-   "name": "Beckley",
+   "name": "Bridgeport",
    "shops": 1
   },
   {
@@ -116,14 +116,14 @@
    "held_candidates": 15
   },
   {
-   "name": "Clarksburg",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 9
-  },
-  {
    "name": "Wheeling",
    "type": "INCORPORATED PLACE",
    "held_candidates": 7
+  },
+  {
+   "name": "Clarksburg",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
   },
   {
    "name": "Glenville",
@@ -146,11 +146,6 @@
    "held_candidates": 4
   },
   {
-   "name": "Buckhannon",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
    "name": "Charles Town",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
@@ -171,17 +166,7 @@
    "held_candidates": 3
   },
   {
-   "name": "Bath (Berkeley Springs)",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
    "name": "Chester",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Elkins",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -206,11 +191,6 @@
    "held_candidates": 2
   },
   {
-   "name": "Star City",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
    "name": "Sutton",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
@@ -218,11 +198,6 @@
   {
    "name": "Teays Valley",
    "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Weston",
-   "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
@@ -236,8 +211,18 @@
    "held_candidates": 1
   },
   {
+   "name": "Bath (Berkeley Springs)",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Beaver",
    "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Buckhannon",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
@@ -266,8 +251,8 @@
    "held_candidates": 1
   },
   {
-   "name": "Falling Waters",
-   "type": "CENSUS DESIGNATED PLACE",
+   "name": "Fayetteville",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
@@ -278,11 +263,6 @@
   {
    "name": "Gallipolis Ferry",
    "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Granville",
-   "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
@@ -361,6 +341,11 @@
    "held_candidates": 1
   },
   {
+   "name": "Star City",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "War",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
@@ -371,11 +356,16 @@
    "held_candidates": 1
   },
   {
+   "name": "Weston",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Whitesville",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 375,
+ "uncovered_places_without_candidates": 377,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
