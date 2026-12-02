@@ -1,0 +1,52 @@
+{
+ "state": "WY",
+ "state_name": "Wyoming",
+ "wave": 10,
+ "created_at": "2026-12-02T12:38:07.414Z",
+ "staging_only": true,
+ "sources": [
+  {
+   "name": "OpenStreetMap (Overpass)",
+   "url": "https://overpass-api.de/api/interpreter",
+   "status": "processed",
+   "records": 98,
+   "parts_ok": 4,
+   "parts_total": 4
+  },
+  {
+   "name": "U.S. Census Geocoder (place containing map point)",
+   "url": "https://geocoding.geo.census.gov/",
+   "status": "processed",
+   "records": 26
+  }
+ ],
+ "license_records_scanned": 0,
+ "licensed_active_candidates": 0,
+ "license_dropped": null,
+ "license_fields": null,
+ "license_shop_types": [],
+ "license_type_counts": [],
+ "license_type_lookup": [],
+ "census_city_lookup": {
+  "attempted": 26,
+  "filled": 26,
+  "failed": 0
+ },
+ "mapped_beauty_places": 98,
+ "overpass_endpoint": "https://overpass-api.de/api/interpreter",
+ "total_candidates": 95,
+ "with_websites": 19,
+ "category_counts": {
+  "hair": 40,
+  "barber": 6,
+  "nails": 18,
+  "makeup": 5,
+  "tattoo": 9,
+  "massage": 10,
+  "spray_tanning": 5,
+  "skincare": 2
+ },
+ "errors": [],
+ "note": "A license record or map listing alone does not prove a business is open. The importer publishes only rows that meet its rules; the rest are held.",
+ "attribution": "OpenStreetMap data © OpenStreetMap contributors (ODbL, https://www.openstreetmap.org/copyright). Licensing data from the listed state open-data portals."
+}

@@ -1,0 +1,55 @@
+{
+ "state": "WY",
+ "checked_at": "2026-12-02",
+ "candidates": 95,
+ "existing_compared": 0,
+ "publish": 14,
+ "review": 81,
+ "skipped": 0,
+ "enrich_existing": 0,
+ "publish_with_website": 14,
+ "publish_with_street": 12,
+ "publish_with_phone": 10,
+ "review_reasons": {
+  "map_only_without_website": 76,
+  "map_website_not_confirmed_live": 5
+ },
+ "skipped_reasons": {},
+ "publish_categories": {
+  "stylist": 5,
+  "barber": 1,
+  "makeup_artist": 1,
+  "massage_therapist": 2,
+  "tattoo_artist": 2,
+  "spray_tan_specialist": 1,
+  "nail_technician": 2
+ },
+ "publish_sources": {
+  "OpenStreetMap contributors": 14
+ },
+ "publish_cities": {
+  "Gillette": 5,
+  "Cheyenne": 4,
+  "Afton": 2,
+  "Casper": 2,
+  "Pinedale": 1
+ },
+ "review_cities": {
+  "Gillette": 24,
+  "Pinedale": 11,
+  "Cheyenne": 11,
+  "Laramie": 8,
+  "Afton": 5,
+  "Jackson": 4,
+  "Thayne": 4,
+  "Rock Springs": 3,
+  "Lusk": 2,
+  "Torrington": 2,
+  "Kemmerer": 2,
+  "Lander": 2,
+  "Alpine": 1,
+  "Sheridan": 1,
+  "Cody": 1
+ },
+ "batches": 1
+}
