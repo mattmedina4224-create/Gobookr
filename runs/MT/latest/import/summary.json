@@ -1,32 +1,33 @@
 {
  "state": "MT",
- "checked_at": "2026-11-25",
- "candidates": 423,
+ "checked_at": "2026-12-02",
+ "candidates": 425,
  "existing_compared": 0,
- "publish": 25,
- "review": 398,
+ "publish": 26,
+ "review": 399,
  "skipped": 0,
  "enrich_existing": 0,
- "publish_with_website": 25,
- "publish_with_street": 21,
+ "publish_with_website": 26,
+ "publish_with_street": 22,
  "publish_with_phone": 23,
  "review_reasons": {
-  "map_only_without_website": 379,
+  "map_only_without_website": 381,
   "missing_city": 6,
-  "map_website_not_confirmed_live": 9,
+  "map_website_not_confirmed_live": 8,
   "school_or_training_facility": 4
  },
  "skipped_reasons": {},
  "publish_categories": {
   "barber": 4,
   "stylist": 12,
+  "spray_tan_specialist": 1,
   "threading_specialist": 1,
   "esthetician": 1,
   "massage_therapist": 4,
   "tattoo_artist": 3
  },
  "publish_sources": {
-  "OpenStreetMap contributors": 25
+  "OpenStreetMap contributors": 26
  },
  "publish_cities": {
   "Billings": 5,
@@ -37,11 +38,12 @@
   "Butte": 2,
   "Great Falls": 2,
   "Miles City": 1,
+  "Lewistown": 1,
   "Whitefish": 1
  },
  "review_cities": {
-  "Billings": 107,
-  "Bozeman": 55,
+  "Billings": 108,
+  "Bozeman": 56,
   "Helena": 48,
   "Missoula": 43,
   "Great Falls": 28,
@@ -54,8 +56,8 @@
   "Fort Benton": 5,
   "Livingston": 4,
   "Whitefish": 4,
-  "Lewistown": 4,
   "Lolo": 4,
+  "Lewistown": 3,
   "Four Corners": 3,
   "Evergreen": 3,
   "Butte": 3,
