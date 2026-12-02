@@ -10,8 +10,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
+          B=https://jbhgeoedwvfxjteyuxum.supabase.co/storage/v1
           for u in \
-            https://jbhgeoedwvfxjteyuxum.supabase.co/storage/v1/object/public/portfolio/549/1792074245040-1d1b910622b8.jpg \
-            https://jbhgeoedwvfxjteyuxum.supabase.co/storage/v1/version \
-            https://jbhgeoedwvfxjteyuxum.supabase.co/rest/v1/ ; do
-            echo "== $u"; curl -s -o /tmp/body -w "HTTP %{http_code} %{content_type}\n" "$u"; head -c 300 /tmp/body; echo; done
+            $B/object/public/portfolio/549/1792074245040-1d1b910622b8.jpg \
+            $B/object/public/portfolio/165/1790616613074-2a3c7df0b3cb.png \
+            $B/object/public/profile-photos/165/6cab3e96-a0cd-4d0d-8b97-1e3ea391cc8b.jpg \
+            $B/render/image/public/portfolio/549/1792074245040-1d1b910622b8.jpg?width=400 \
+            $B/version ; do
+            echo "== GET $u"; curl -s -D /tmp/h -o /tmp/body -w "HTTP %{http_code} bytes=%{size_download}\n" "$u"; grep -iE '^(content-type|cache-control|cf-cache-status|x-served-by):' /tmp/h; head -c 300 /tmp/body; echo; done
+          echo "== POST upload without credentials (expect auth error unless restricted)"
+          printf 'x' > /tmp/x.jpg
+          curl -s -X POST -H 'Content-Type: image/jpeg' --data-binary @/tmp/x.jpg -w "\nHTTP %{http_code}\n" "$B/object/portfolio/qa-probe/never-written.jpg"
+          echo "== Tovara pages"
+          for p in / /pro/549 /pro/165; do curl -s -o /tmp/p -w "$p HTTP %{http_code} bytes=%{size_download}\n" "https://gobookr.com$p"; grep -o 'supabase.co/storage[^"'"'"' )]*' /tmp/p | sort -u | head -5; done
