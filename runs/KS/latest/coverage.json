@@ -96,7 +96,7 @@
  "top_covered_places": [
   {
    "name": "Lawrence",
-   "shops": 32
+   "shops": 31
   },
   {
    "name": "Overland Park",
@@ -107,6 +107,10 @@
    "shops": 11
   },
   {
+   "name": "Olathe",
+   "shops": 10
+  },
+  {
    "name": "Wichita",
    "shops": 8
   },
@@ -115,11 +119,11 @@
    "shops": 7
   },
   {
-   "name": "Olathe",
-   "shops": 7
+   "name": "Manhattan",
+   "shops": 4
   },
   {
-   "name": "Manhattan",
+   "name": "Hays",
    "shops": 4
   },
   {
@@ -129,10 +133,6 @@
   {
    "name": "Hutchinson",
    "shops": 4
-  },
-  {
-   "name": "Hays",
-   "shops": 3
   },
   {
    "name": "Kansas City",
@@ -208,7 +208,7 @@
   {
    "name": "Mission",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 5
+   "held_candidates": 6
   },
   {
    "name": "Paola",
@@ -261,6 +261,11 @@
    "held_candidates": 2
   },
   {
+   "name": "Augusta",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
    "name": "Belleville",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
@@ -299,11 +304,6 @@
    "name": "Valley Center",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
-  },
-  {
-   "name": "Augusta",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
   },
   {
    "name": "Axtell",
@@ -406,6 +406,11 @@
    "held_candidates": 1
   },
   {
+   "name": "Louisburg",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Mankato",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
@@ -491,6 +496,6 @@
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 656,
+ "uncovered_places_without_candidates": 655,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }

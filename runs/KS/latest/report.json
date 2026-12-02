@@ -2,14 +2,14 @@
  "state": "KS",
  "state_name": "Kansas",
  "wave": 7,
- "created_at": "2026-11-25T00:25:24.798Z",
+ "created_at": "2026-12-02T11:11:32.455Z",
  "staging_only": true,
  "sources": [
   {
    "name": "OpenStreetMap (Overpass)",
    "url": "https://overpass-api.de/api/interpreter",
    "status": "processed",
-   "records": 568,
+   "records": 573,
    "parts_ok": 4,
    "parts_total": 4
   },
@@ -17,7 +17,7 @@
    "name": "U.S. Census Geocoder (place containing map point)",
    "url": "https://geocoding.geo.census.gov/",
    "status": "processed",
-   "records": 224
+   "records": 225
   }
  ],
  "license_records_scanned": 0,
@@ -28,18 +28,18 @@
  "license_type_counts": [],
  "license_type_lookup": [],
  "census_city_lookup": {
-  "attempted": 225,
-  "filled": 224,
+  "attempted": 226,
+  "filled": 225,
   "failed": 0
  },
- "mapped_beauty_places": 568,
+ "mapped_beauty_places": 573,
  "overpass_endpoint": "https://overpass-api.de/api/interpreter",
- "total_candidates": 535,
- "with_websites": 155,
+ "total_candidates": 540,
+ "with_websites": 157,
  "category_counts": {
-  "hair": 295,
-  "barber": 45,
-  "nails": 91,
+  "hair": 296,
+  "barber": 46,
+  "nails": 90,
   "brows": 3,
   "lashes": 7,
   "waxing": 5,
@@ -47,7 +47,7 @@
   "spray_tanning": 17,
   "makeup": 14,
   "skincare": 8,
-  "massage": 37,
+  "massage": 41,
   "tattoo": 12
  },
  "errors": [],
