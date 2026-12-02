@@ -2,14 +2,14 @@
  "state": "IA",
  "state_name": "Iowa",
  "wave": 7,
- "created_at": "2026-11-25T00:23:50.279Z",
+ "created_at": "2026-12-02T11:17:29.163Z",
  "staging_only": true,
  "sources": [
   {
    "name": "OpenStreetMap (Overpass)",
    "url": "https://overpass-api.de/api/interpreter",
    "status": "processed",
-   "records": 803,
+   "records": 804,
    "parts_ok": 4,
    "parts_total": 4
   },
@@ -17,7 +17,7 @@
    "name": "U.S. Census Geocoder (place containing map point)",
    "url": "https://geocoding.geo.census.gov/",
    "status": "processed",
-   "records": 300
+   "records": 299
   }
  ],
  "license_records_scanned": 0,
@@ -28,22 +28,22 @@
  "license_type_counts": [],
  "license_type_lookup": [],
  "census_city_lookup": {
-  "attempted": 301,
-  "filled": 300,
+  "attempted": 300,
+  "filled": 299,
   "failed": 0
  },
- "mapped_beauty_places": 803,
+ "mapped_beauty_places": 804,
  "overpass_endpoint": "https://overpass-api.de/api/interpreter",
- "total_candidates": 758,
- "with_websites": 193,
+ "total_candidates": 759,
+ "with_websites": 194,
  "category_counts": {
-  "hair": 392,
+  "hair": 393,
   "barber": 59,
   "salon_suites": 3,
   "brows": 6,
-  "spray_tanning": 24,
+  "spray_tanning": 25,
   "skincare": 9,
-  "nails": 117,
+  "nails": 116,
   "makeup": 19,
   "lashes": 5,
   "massage": 62,
