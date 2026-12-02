@@ -24,9 +24,10 @@ async function completeSetup(p) {
       if (!name || ['hidden', 'file', 'submit', 'button'].includes(type)) continue;
       if (type === 'checkbox' || type === 'radio') { if (!groupsChecked.has(name) && !(await form.locator(`input[name="${name}"]:checked`).count())) { await el.check().catch(() => {}); } groupsChecked.add(name); continue; }
       if (tag === 'select') { if (!(await el.inputValue())) { const opts = await el.locator('option').evaluateAll((os) => os.map((o) => o.value).filter(Boolean)); if (opts.length) await el.selectOption(name === 'state' ? 'CO' : opts[0]); } continue; }
-      if (await el.inputValue()) continue;
+      const current = await el.inputValue();
       const known = ['business_name', 'workplace_name', 'street_address', 'city', 'state', 'zip_code', 'booking_url', 'bio', 'years_experience', 'price_min', 'price_max'].includes(name) || /^(service|services)/.test(name);
       if (!known && !(await el.evaluate((n) => n.required))) continue;
+      if (current && !(known && (current === '0' || ['years_experience', 'price_min', 'price_max'].includes(name)))) continue;
       const v = { business_name: 'Riley Stone Hair', workplace_name: 'Stone Studio', street_address: '1550 Larimer St', city: 'Denver', state: 'CO', zip_code: '80202', booking_url: 'https://example.com/book/riley', bio: 'Lived-in color and precision cuts in downtown Denver.', years_experience: '6', price_min: '40', price_max: '120' }[name]
         ?? (type === 'number' ? '5' : type === 'url' ? 'https://example.com/riley' : type === 'email' ? 'riley.pro@example.test' : type === 'tel' ? '3035550100' : /price/.test(name) ? '45' : /year/.test(name) ? '5' : /duration/.test(name) ? '45' : 'QA entry');
       await el.fill(v).catch(() => {});
