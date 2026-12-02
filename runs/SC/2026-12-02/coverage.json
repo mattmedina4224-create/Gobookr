@@ -1,0 +1,649 @@
+{
+ "state": "SC",
+ "census_places": 472,
+ "places_covered": 38,
+ "place_coverage_pct": 8.1,
+ "census_counties": 46,
+ "counties_covered": 20,
+ "counties_uncovered": [
+  "Abbeville County",
+  "Allendale County",
+  "Bamberg County",
+  "Barnwell County",
+  "Cherokee County",
+  "Chester County",
+  "Chesterfield County",
+  "Clarendon County",
+  "Darlington County",
+  "Dillon County",
+  "Edgefield County",
+  "Fairfield County",
+  "Georgetown County",
+  "Hampton County",
+  "Jasper County",
+  "Kershaw County",
+  "Lancaster County",
+  "Laurens County",
+  "Lee County",
+  "Marion County",
+  "Marlboro County",
+  "McCormick County",
+  "Newberry County",
+  "Orangeburg County",
+  "Saluda County",
+  "Williamsburg County"
+ ],
+ "communities_outside_census_places": [
+  {
+   "city": "Franklin",
+   "shops": 1
+  },
+  {
+   "city": "Indian Land",
+   "shops": 1
+  }
+ ],
+ "top_covered_places": [
+  {
+   "name": "Greenville",
+   "shops": 59
+  },
+  {
+   "name": "Charleston",
+   "shops": 36
+  },
+  {
+   "name": "Columbia",
+   "shops": 25
+  },
+  {
+   "name": "Mount Pleasant",
+   "shops": 23
+  },
+  {
+   "name": "Spartanburg",
+   "shops": 13
+  },
+  {
+   "name": "Greer",
+   "shops": 8
+  },
+  {
+   "name": "Simpsonville",
+   "shops": 8
+  },
+  {
+   "name": "Beaufort",
+   "shops": 8
+  },
+  {
+   "name": "Lexington",
+   "shops": 7
+  },
+  {
+   "name": "Myrtle Beach",
+   "shops": 7
+  },
+  {
+   "name": "Easley",
+   "shops": 5
+  },
+  {
+   "name": "Aiken",
+   "shops": 5
+  },
+  {
+   "name": "Summerville",
+   "shops": 5
+  },
+  {
+   "name": "Clemson",
+   "shops": 4
+  },
+  {
+   "name": "North Charleston",
+   "shops": 4
+  },
+  {
+   "name": "Seneca",
+   "shops": 3
+  },
+  {
+   "name": "North Myrtle Beach",
+   "shops": 3
+  },
+  {
+   "name": "Travelers Rest",
+   "shops": 2
+  },
+  {
+   "name": "Moncks Corner",
+   "shops": 2
+  },
+  {
+   "name": "Conway",
+   "shops": 2
+  },
+  {
+   "name": "Mauldin",
+   "shops": 2
+  },
+  {
+   "name": "Sumter",
+   "shops": 2
+  },
+  {
+   "name": "Goose Creek",
+   "shops": 1
+  },
+  {
+   "name": "Duncan",
+   "shops": 1
+  },
+  {
+   "name": "Dentsville",
+   "shops": 1
+  },
+  {
+   "name": "Bluffton",
+   "shops": 1
+  },
+  {
+   "name": "St. Matthews",
+   "shops": 1
+  },
+  {
+   "name": "Taylors",
+   "shops": 1
+  },
+  {
+   "name": "Landrum",
+   "shops": 1
+  },
+  {
+   "name": "Inman",
+   "shops": 1
+  },
+  {
+   "name": "Walterboro",
+   "shops": 1
+  },
+  {
+   "name": "Hilton Head Island",
+   "shops": 1
+  },
+  {
+   "name": "Piedmont",
+   "shops": 1
+  },
+  {
+   "name": "Florence",
+   "shops": 1
+  },
+  {
+   "name": "Rock Hill",
+   "shops": 1
+  },
+  {
+   "name": "Irmo",
+   "shops": 1
+  },
+  {
+   "name": "Greenwood",
+   "shops": 1
+  },
+  {
+   "name": "Union",
+   "shops": 1
+  }
+ ],
+ "uncovered_places_with_held_candidates": [
+  {
+   "name": "Woodruff",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 19
+  },
+  {
+   "name": "Barnwell",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 12
+  },
+  {
+   "name": "Laurens",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 11
+  },
+  {
+   "name": "Manning",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 11
+  },
+  {
+   "name": "Batesburg-Leesville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 9
+  },
+  {
+   "name": "Honea Path",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 9
+  },
+  {
+   "name": "Lancaster",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 9
+  },
+  {
+   "name": "Surfside Beach",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 9
+  },
+  {
+   "name": "Boiling Springs",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 8
+  },
+  {
+   "name": "Lyman",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 8
+  },
+  {
+   "name": "Murrells Inlet",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 8
+  },
+  {
+   "name": "Lake City",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Anderson",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Belton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Fountain Inn",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Garden City",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Hampton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Loris",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Ware Shoals",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "West Columbia",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Blackville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Clinton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Denmark",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Hanahan",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Orangeburg",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Pickens",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Walhalla",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Central",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Fort Mill",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Ladson",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "North Augusta",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Pendleton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Seven Oaks",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "St. Andrews",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Wade Hampton",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Camden",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Carolina Forest",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Cayce",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Ninety Six",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Olanta",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Westminster",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Williamston",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Arial",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Bishopville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Blacksburg",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Chesnee",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Forest Acres",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Hollywood",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Jonesville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Little River",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Marion",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Newberry",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Northlake",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Oak Grove",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Pawleys Island",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Pelzer",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Sangaree",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "York",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Bamberg",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Belvedere",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Blythewood",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Capitol View",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Conestee",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Cowpens",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Eutawville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Georgetown",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Gilbert",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Jenkinsville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Lake Murray of Richland",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Lakewood",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Liberty",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Lincolnville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Litchfield Beach",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Little Mountain",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "New Ellenton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Parker",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Pauline",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Port Royal",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Powdersville",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Red Bank",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Reidville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Scranton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Sullivan's Island",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Timmonsville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Turbeville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Wagener",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "West Pelzer",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "White Knoll",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Woodfield",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  }
+ ],
+ "uncovered_places_without_candidates": 345,
+ "source": "U.S. Census Bureau 2020 place-by-county and county code files"
+}
