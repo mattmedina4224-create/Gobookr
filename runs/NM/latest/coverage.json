@@ -1,10 +1,10 @@
 {
  "state": "NM",
  "census_places": 517,
- "places_covered": 7,
- "place_coverage_pct": 1.4,
+ "places_covered": 4,
+ "place_coverage_pct": 0.8,
  "census_counties": 33,
- "counties_covered": 6,
+ "counties_covered": 4,
  "counties_uncovered": [
   "Catron County",
   "Chaves County",
@@ -17,6 +17,7 @@
   "Guadalupe County",
   "Harding County",
   "Hidalgo County",
+  "Lea County",
   "Lincoln County",
   "Los Alamos County",
   "Luna County",
@@ -28,6 +29,7 @@
   "Roosevelt County",
   "San Juan County",
   "San Miguel County",
+  "Sandoval County",
   "Sierra County",
   "Socorro County",
   "Taos County",
@@ -38,27 +40,15 @@
  "top_covered_places": [
   {
    "name": "Albuquerque",
-   "shops": 35
-  },
-  {
-   "name": "Santa Fe",
-   "shops": 8
+   "shops": 10
   },
   {
    "name": "Las Cruces",
-   "shops": 6
+   "shops": 3
   },
   {
-   "name": "Rio Rancho",
-   "shops": 2
-  },
-  {
-   "name": "Lovington",
-   "shops": 1
-  },
-  {
-   "name": "Placitas",
-   "shops": 1
+   "name": "Santa Fe",
+   "shops": 3
   },
   {
    "name": "Los Lunas",
@@ -69,60 +59,20 @@
   {
    "name": "Los Alamos",
    "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 19
-  },
-  {
-   "name": "Taos",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 14
-  },
-  {
-   "name": "Truth or Consequences",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 13
-  },
-  {
-   "name": "Portales",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 9
-  },
-  {
-   "name": "Socorro",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 9
-  },
-  {
-   "name": "Farmington",
-   "type": "INCORPORATED PLACE",
    "held_candidates": 6
   },
   {
    "name": "Gallup",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 6
+   "held_candidates": 5
   },
   {
-   "name": "Deming",
+   "name": "Taos",
    "type": "INCORPORATED PLACE",
    "held_candidates": 5
   },
   {
-   "name": "Corrales",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "Eldorado at Santa Fe",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "Española",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "Hobbs",
+   "name": "Farmington",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
@@ -132,69 +82,39 @@
    "held_candidates": 3
   },
   {
-   "name": "Bosque Farms",
+   "name": "Rio Rancho",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "Las Vegas",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Peralta",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Alamogordo",
+   "name": "Deming",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Artesia",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Belen",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Cannon AFB",
+   "name": "Eldorado at Santa Fe",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Clovis",
+   "name": "Hobbs",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Los Ranchos de Albuquerque",
+   "name": "Portales",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Moriarty",
+   "name": "Socorro",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Raton",
+   "name": "Truth or Consequences",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
-  },
-  {
-   "name": "Roswell",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Alcalde",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
   },
   {
    "name": "Aztec",
@@ -207,17 +127,17 @@
    "held_candidates": 1
   },
   {
-   "name": "Carlsbad",
+   "name": "Bosque Farms",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Edgewood",
+   "name": "Corrales",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Hatch",
+   "name": "Española",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -227,61 +147,31 @@
    "held_candidates": 1
   },
   {
-   "name": "Logan",
+   "name": "Las Vegas",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Los Chaves",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Madrid",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Magdalena",
+   "name": "Los Ranchos de Albuquerque",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Mesilla",
+   "name": "Lovington",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Mountainair",
+   "name": "Moriarty",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Picacho Hills",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Rio Communities",
+   "name": "Roswell",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Sandia Heights",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Silver City",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "White Sands",
-   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 467,
+ "uncovered_places_without_candidates": 490,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }

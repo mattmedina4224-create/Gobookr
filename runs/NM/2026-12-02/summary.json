@@ -1,0 +1,67 @@
+{
+ "state": "NM",
+ "checked_at": "2026-12-02",
+ "candidates": 202,
+ "existing_compared": 0,
+ "publish": 17,
+ "review": 185,
+ "skipped": 0,
+ "enrich_existing": 0,
+ "publish_with_website": 17,
+ "publish_with_street": 17,
+ "publish_with_phone": 13,
+ "review_reasons": {
+  "map_only_without_website": 168,
+  "missing_city": 1,
+  "map_website_not_confirmed_live": 16
+ },
+ "skipped_reasons": {},
+ "publish_categories": {
+  "tattoo_artist": 3,
+  "massage_therapist": 5,
+  "stylist": 4,
+  "waxing_specialist": 1,
+  "nail_technician": 4,
+  "esthetician": 1
+ },
+ "publish_sources": {
+  "OpenStreetMap contributors": 17
+ },
+ "publish_cities": {
+  "Albuquerque": 10,
+  "Las Cruces": 3,
+  "Santa Fe": 3,
+  "Los Lunas": 1
+ },
+ "review_cities": {
+  "Albuquerque": 85,
+  "Santa Fe": 44,
+  "Los Alamos": 6,
+  "Gallup": 5,
+  "Las Cruces": 5,
+  "Taos": 5,
+  "Farmington": 4,
+  "Bloomfield": 3,
+  "Rio Rancho": 3,
+  "Deming": 2,
+  "Truth Or Consequences": 2,
+  "Eldorado At Santa Fe": 2,
+  "Socorro": 2,
+  "Hobbs": 2,
+  "Portales": 2,
+  "Kirtland": 1,
+  "Aztec": 1,
+  "(no city)": 1,
+  "Las Vegas": 1,
+  "Los Lunas": 1,
+  "Bosque Farms": 1,
+  "Moriarty": 1,
+  "Corrales": 1,
+  "Roswell": 1,
+  "Bernalillo": 1,
+  "Lovington": 1,
+  "EspañOla": 1,
+  "Los Ranchos De Albuquerque": 1
+ },
+ "batches": 1
+}
