@@ -1,0 +1,35 @@
+name: signed-in-e2e
+on:
+  push:
+    branches: [qa/prod-screenshots]
+    paths: ['qa/e2e/**', '.github/workflows/signed-in-e2e.yml']
+permissions:
+  contents: read
+jobs:
+  e2e:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    services:
+      postgres:
+        image: postgres:17
+        env: { POSTGRES_PASSWORD: postgres, POSTGRES_DB: tovara }
+        ports: ['5432:5432']
+        options: --health-cmd "pg_isready -U postgres" --health-interval 5s --health-retries 10
+    env:
+      DATABASE_URL: postgres://postgres:postgres@localhost:5432/tovara
+      PORT: '3000'
+      APP_URL: http://127.0.0.1:3000
+    steps:
+      - uses: actions/checkout@v4
+        with: { path: qa-src }
+      - uses: actions/checkout@v4
+        with: { ref: main, path: app }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: cd app && git log --oneline -1 && npm ci --omit=dev --no-audit --no-fund
+      - run: psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -f qa-src/qa/e2e/schema.sql -f qa-src/qa/e2e/seed.sql
+      - run: cd app && (node server.js > ../server.log 2>&1 &) && for i in $(seq 1 30); do curl -sf http://127.0.0.1:3000/ >/dev/null && break; sleep 1; done; curl -s -o /dev/null -w "%{http_code}\n" http://127.0.0.1:3000/
+      - run: cd qa-src && npm i --no-save playwright@1 && npx playwright install --with-deps chromium
+      - run: cd qa-src && node qa/e2e/signed-in.js
+      - if: always()
+        run: tail -60 server.log
