@@ -18,7 +18,7 @@
   "latitude": 35.0625913,
   "longitude": -85.3071217,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "ed/it Salon",
   "website_candidate": "https://editsalonchattanooga.com/",
   "website_source_url": ""
@@ -42,7 +42,7 @@
   "latitude": 35.0366115,
   "longitude": -85.3074985,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Plum Fancy",
   "website_candidate": "https://www.plumfancyhairstudio.com/",
   "website_source_url": ""
@@ -66,7 +66,7 @@
   "latitude": 36.5295197,
   "longitude": -87.363426,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Holiday Barber Shop",
   "website_candidate": "http://www.holidaybarbershop.com/",
   "website_source_url": ""
@@ -90,7 +90,7 @@
   "latitude": 35.8597831,
   "longitude": -84.0765956,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Great Clips",
   "website_candidate": "https://salons.greatclips.com/us/tn/knoxville/2024-town-center-blvd",
   "website_source_url": ""
@@ -114,7 +114,7 @@
   "latitude": 36.1677846,
   "longitude": -84.0854284,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Great Clips",
   "website_candidate": "https://www.greatclips.com/",
   "website_source_url": ""
@@ -138,7 +138,7 @@
   "latitude": 35.1305453,
   "longitude": -84.8637493,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Bruce's Cut & Curl",
   "website_candidate": "https://brucescutandcurl.com/",
   "website_source_url": ""
@@ -162,7 +162,7 @@
   "latitude": 36.4884068,
   "longitude": -86.8645016,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Great Clips",
   "website_candidate": "https://m.greatclips.com/salons/4410",
   "website_source_url": ""
@@ -186,7 +186,7 @@
   "latitude": 36.5929435,
   "longitude": -82.2604635,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Great Clips",
   "website_candidate": "https://salons.greatclips.com/us/tn/bristol/412-pinnacle-pkwy",
   "website_source_url": ""
@@ -210,9 +210,33 @@
   "latitude": 36.5200394,
   "longitude": -87.3424554,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Angie's Hair Designs",
   "website_candidate": "https://www.angieshairdesign.com/",
+  "website_source_url": ""
+ },
+ {
+  "name": "Great Clips",
+  "city": "Hixson",
+  "state": "TN",
+  "street_address": "5928 Hixson Pike",
+  "zip_code": "37343",
+  "county": "",
+  "categories": [
+   "stylist"
+  ],
+  "website_url": "https://salons.greatclips.com/us/tn/hixson/5928-hixson-pike",
+  "phone": "(423) 842-1700",
+  "source_name": "OpenStreetMap contributors",
+  "source_url": "https://www.openstreetmap.org/node/6591447156",
+  "source_external_id": "osm:node/6591447156",
+  "license_number": null,
+  "latitude": 35.1474355,
+  "longitude": -85.206754,
+  "operational_status": "verified",
+  "checked_at": "2026-12-02",
+  "raw_name": "Great Clips",
+  "website_candidate": "https://salons.greatclips.com/us/tn/hixson/5928-hixson-pike",
   "website_source_url": ""
  },
  {
@@ -220,13 +244,13 @@
   "city": "Nashville-Davidson Metropolitan Government (Balance)",
   "state": "TN",
   "street_address": "",
-  "zip_code": "",
+  "zip_code": "37208",
   "county": "Davidson",
   "categories": [
    "stylist"
   ],
   "website_url": "https://www.trumangrey.com/",
-  "phone": "",
+  "phone": "(615) 255-1419",
   "source_name": "OpenStreetMap contributors",
   "source_url": "https://www.openstreetmap.org/node/8320144771",
   "source_external_id": "osm:node/8320144771",
@@ -234,7 +258,7 @@
   "latitude": 36.175308,
   "longitude": -86.788208,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Truman Grey Salon",
   "website_candidate": "https://trumangrey.com/",
   "website_source_url": ""
@@ -258,7 +282,7 @@
   "latitude": 35.1188591,
   "longitude": -85.2912465,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Supercuts",
   "website_candidate": "https://www.supercuts.com/locations/nearme/haircut/tn/red-bank/3849-dayton-blvd-ste-107/81308",
   "website_source_url": ""
@@ -282,9 +306,57 @@
   "latitude": 35.3620734,
   "longitude": -86.1964363,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Hair By Sher",
   "website_candidate": "https://hairbysher.com/",
+  "website_source_url": ""
+ },
+ {
+  "name": "E.D. Bailey Barbers",
+  "city": "Knoxville",
+  "state": "TN",
+  "street_address": "303 North Central Street",
+  "zip_code": "37917",
+  "county": "",
+  "categories": [
+   "barber"
+  ],
+  "website_url": "https://www.edbaileybarbers.com/",
+  "phone": "(865) 500-7051",
+  "source_name": "OpenStreetMap contributors",
+  "source_url": "https://www.openstreetmap.org/node/9579243735",
+  "source_external_id": "osm:node/9579243735",
+  "license_number": null,
+  "latitude": 35.9718365,
+  "longitude": -83.9195179,
+  "operational_status": "verified",
+  "checked_at": "2026-12-02",
+  "raw_name": "E.D. Bailey Barbers",
+  "website_candidate": "https://www.edbaileybarbers.com/",
+  "website_source_url": ""
+ },
+ {
+  "name": "Great Clips",
+  "city": "Cleveland",
+  "state": "TN",
+  "street_address": "645 Paul Huff Parkway",
+  "zip_code": "37312",
+  "county": "Bradley",
+  "categories": [
+   "stylist"
+  ],
+  "website_url": "https://salons.greatclips.com/us/tn/cleveland/645-paul-huff-pkwy-nw",
+  "phone": "(423) 478-8777",
+  "source_name": "OpenStreetMap contributors",
+  "source_url": "https://www.openstreetmap.org/node/10065433288",
+  "source_external_id": "osm:node/10065433288",
+  "license_number": null,
+  "latitude": 35.2095889,
+  "longitude": -84.8617865,
+  "operational_status": "verified",
+  "checked_at": "2026-12-02",
+  "raw_name": "Great Clips",
+  "website_candidate": "https://salons.greatclips.com/us/tn/cleveland/645-paul-huff-pkwy-nw",
   "website_source_url": ""
  },
  {
@@ -306,7 +378,7 @@
   "latitude": 36.0246225,
   "longitude": -84.2311867,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Backstage Hair Salon",
   "website_candidate": "https://backstage-salon.com/",
   "website_source_url": ""
@@ -330,7 +402,7 @@
   "latitude": 36.3442095,
   "longitude": -82.2479331,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Great Clips",
   "website_candidate": "https://salons.greatclips.com/us/tn/elizabethton/1514-west-elk-avenue",
   "website_source_url": ""
@@ -351,10 +423,10 @@
   "source_url": "https://www.openstreetmap.org/node/11006296801",
   "source_external_id": "osm:node/11006296801",
   "license_number": null,
-  "latitude": 36.317574,
-  "longitude": -82.3500164,
+  "latitude": 36.3175514,
+  "longitude": -82.3500329,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Everyday Magick Salon",
   "website_candidate": "https://www.everydaymagicksalon.com/",
   "website_source_url": ""
@@ -378,7 +450,7 @@
   "latitude": 35.9169625,
   "longitude": -84.0853715,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Salon OC",
   "website_candidate": "https://salonocknox.com/",
   "website_source_url": ""
@@ -402,9 +474,33 @@
   "latitude": 35.0638721,
   "longitude": -85.3123271,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Hair Color Bar",
   "website_candidate": "https://haircolorchattanooga.com/",
+  "website_source_url": ""
+ },
+ {
+  "name": "Supercuts",
+  "city": "Cleveland",
+  "state": "TN",
+  "street_address": "118 Stuart Road NE",
+  "zip_code": "37312",
+  "county": "Bradley",
+  "categories": [
+   "stylist"
+  ],
+  "website_url": "https://www.supercuts.com/locations/nearme/haircut/tn/cleveland/118-stuart-rd-ne/82509",
+  "phone": "(423) 478-1341",
+  "source_name": "OpenStreetMap contributors",
+  "source_url": "https://www.openstreetmap.org/node/11286251183",
+  "source_external_id": "osm:node/11286251183",
+  "license_number": null,
+  "latitude": 35.1999169,
+  "longitude": -84.845718,
+  "operational_status": "verified",
+  "checked_at": "2026-12-02",
+  "raw_name": "Supercuts",
+  "website_candidate": "https://www.supercuts.com/locations/nearme/haircut/tn/cleveland/118-stuart-rd-ne/82509",
   "website_source_url": ""
  },
  {
@@ -426,7 +522,7 @@
   "latitude": 35.2769265,
   "longitude": -89.6662523,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Lowered Mens Grooming",
   "website_candidate": "https://loweredmensgrooming.com/",
   "website_source_url": ""
@@ -450,57 +546,9 @@
   "latitude": 36.0132601,
   "longitude": -84.2568876,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Bolt's Barbershop",
   "website_candidate": "https://www.boltsbarbershop.com/",
-  "website_source_url": ""
- },
- {
-  "name": "C.S. McCullough's",
-  "city": "Johnson City",
-  "state": "TN",
-  "street_address": "207 East Main Street",
-  "zip_code": "",
-  "county": "",
-  "categories": [
-   "stylist"
-  ],
-  "website_url": "https://www.csbarbers.com/",
-  "phone": "(423) 722-3080",
-  "source_name": "OpenStreetMap contributors",
-  "source_url": "https://www.openstreetmap.org/node/11445313096",
-  "source_external_id": "osm:node/11445313096",
-  "license_number": null,
-  "latitude": 36.3165915,
-  "longitude": -82.3522731,
-  "operational_status": "verified",
-  "checked_at": "2026-11-24",
-  "raw_name": "C.S. McCullough's",
-  "website_candidate": "https://www.csbarbers.com/",
-  "website_source_url": ""
- },
- {
-  "name": "Cutting Crew Family hair Care",
-  "city": "Knoxville",
-  "state": "TN",
-  "street_address": "2730 Schaad Road",
-  "zip_code": "37921",
-  "county": "",
-  "categories": [
-   "stylist"
-  ],
-  "website_url": "https://www.cuttingcrewknoxville.com/",
-  "phone": "",
-  "source_name": "OpenStreetMap contributors",
-  "source_url": "https://www.openstreetmap.org/node/12037461215",
-  "source_external_id": "osm:node/12037461215",
-  "license_number": null,
-  "latitude": 36.005115,
-  "longitude": -84.0195396,
-  "operational_status": "verified",
-  "checked_at": "2026-11-24",
-  "raw_name": "Cutting Crew Family hair Care",
-  "website_candidate": "https://www.cuttingcrewknoxville.com/",
   "website_source_url": ""
  },
  {
@@ -522,7 +570,7 @@
   "latitude": 35.0823163,
   "longitude": -85.0624285,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Great Clips",
   "website_candidate": "https://salons.greatclips.com/us/tn/ooltewah/5910-reagan-lane",
   "website_source_url": ""
@@ -546,7 +594,7 @@
   "latitude": 36.1637861,
   "longitude": -85.5077655,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "WestSide Salon",
   "website_candidate": "https://westside-salon.square.site/",
   "website_source_url": ""
@@ -570,7 +618,7 @@
   "latitude": 35.8959498,
   "longitude": -84.1713439,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Great Clips",
   "website_candidate": "https://salons.greatclips.com/us/tn/knoxville/11657-parkside-dr",
   "website_source_url": ""
@@ -594,7 +642,7 @@
   "latitude": 35.8852794,
   "longitude": -84.1553676,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Studio 135",
   "website_candidate": "https://www.studio135knoxville.com/",
   "website_source_url": ""
@@ -618,7 +666,7 @@
   "latitude": 36.1219777,
   "longitude": -86.7759924,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Hawkins Barbershop",
   "website_candidate": "https://www.hawkinsbarbershop.com/",
   "website_source_url": ""
@@ -642,7 +690,7 @@
   "latitude": 36.1441779,
   "longitude": -86.8139505,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Hue Hair Studio",
   "website_candidate": "https://www.huehairstudionashville.com/",
   "website_source_url": ""
@@ -666,7 +714,7 @@
   "latitude": 36.0480442,
   "longitude": -86.6469435,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "A Touch of Eden Salon",
   "website_candidate": "https://www.atouchofeden2.com/",
   "website_source_url": ""
@@ -690,7 +738,7 @@
   "latitude": 35.0668815,
   "longitude": -85.3088617,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Anchor Barber Co.",
   "website_candidate": "https://anchorbarberco.com/",
   "website_source_url": ""
@@ -714,7 +762,7 @@
   "latitude": 36.0109759,
   "longitude": -83.9231714,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Dee the barber - In The Cut Barber Shop",
   "website_candidate": "https://booksy.com/en-us/1012832_dee-the-barber_barber-shop_35902_knoxville",
   "website_source_url": ""
@@ -738,7 +786,7 @@
   "latitude": 35.4429137,
   "longitude": -84.5935421,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Eddie's Downtown Bourbon & Blades",
   "website_candidate": "https://downtownbourbonandblades.barberly.app/",
   "website_source_url": ""
@@ -762,7 +810,7 @@
   "latitude": 35.8627103,
   "longitude": -84.0667362,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Sport Clips",
   "website_candidate": "https://sportclips.com/us-tn-knoxville-tn412",
   "website_source_url": ""
@@ -786,7 +834,7 @@
   "latitude": 35.905516,
   "longitude": -84.0189851,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Salon Mercury",
   "website_candidate": "https://www.salonmercuryknox.com/",
   "website_source_url": ""
@@ -810,7 +858,7 @@
   "latitude": 35.9133263,
   "longitude": -84.0830664,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Sport Clips",
   "website_candidate": "https://sportclips.com/us-tn-knoxville-tn405",
   "website_source_url": ""
@@ -834,7 +882,7 @@
   "latitude": 35.9128041,
   "longitude": -84.0902195,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Natural Alternatives Salon",
   "website_candidate": "https://naturalalternativessalonspa.com/locations/the-landings-at-cedar-bluff/",
   "website_source_url": ""
@@ -858,7 +906,7 @@
   "latitude": 36.1432548,
   "longitude": -86.767168,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Nashville Wildfire Hair Salon",
   "website_candidate": "https://wildfiresalonnashville.com/",
   "website_source_url": ""
@@ -882,7 +930,7 @@
   "latitude": 35.9361491,
   "longitude": -84.0035634,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Sport Clips",
   "website_candidate": "https://sportclips.com/us-tn-knoxville-tn408",
   "website_source_url": ""
@@ -906,7 +954,7 @@
   "latitude": 35.9413823,
   "longitude": -83.9781291,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Natural Alternatives Salon & Spa",
   "website_candidate": "https://naturalalternativessalonspa.com/locations/western-plaza-bearden/",
   "website_source_url": ""
@@ -930,7 +978,7 @@
   "latitude": 35.9404038,
   "longitude": -83.9805575,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Pike Barber Shop",
   "website_candidate": "https://pikebarbershop.com/",
   "website_source_url": ""
@@ -954,7 +1002,7 @@
   "latitude": 35.9389876,
   "longitude": -83.9876979,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Roc Shop Barbershop",
   "website_candidate": "https://rocbarbering.com/",
   "website_source_url": ""
@@ -978,7 +1026,7 @@
   "latitude": 35.9390571,
   "longitude": -83.9876039,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "ROC COCO",
   "website_candidate": "https://roccocosalon.com/",
   "website_source_url": ""
@@ -1002,7 +1050,7 @@
   "latitude": 36.2627739,
   "longitude": -86.7569572,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Lavishlylaidhair",
   "website_candidate": "https://lavishlylaidhair.square.site/",
   "website_source_url": ""
@@ -1026,7 +1074,7 @@
   "latitude": 35.1256397,
   "longitude": -89.7973504,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Breeze Hair Restoration",
   "website_candidate": "https://breeze-hair-restoration.square.site/",
   "website_source_url": ""
@@ -1050,7 +1098,7 @@
   "latitude": 36.0056934,
   "longitude": -83.9261398,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Philbilly Cut and Shave",
   "website_candidate": "https://www.vagaro.com/philbillycutandshave",
   "website_source_url": ""
@@ -1074,7 +1122,7 @@
   "latitude": 35.065275,
   "longitude": -89.7550239,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Kari Alsup at Luxe Salon Suites",
   "website_candidate": "https://luxebygoulds.com/germantown",
   "website_source_url": ""
@@ -1098,7 +1146,7 @@
   "latitude": 36.1799554,
   "longitude": -86.8079914,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Kingcameo Nashville Barbershop",
   "website_candidate": "https://www.kingcameonashvillebarber.com/",
   "website_source_url": ""
@@ -1122,7 +1170,7 @@
   "latitude": 36.3750646,
   "longitude": -86.504331,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Hair by Megan",
   "website_candidate": "https://hair-by-megan-105147.square.site/",
   "website_source_url": ""
@@ -1146,7 +1194,7 @@
   "latitude": 36.3581189,
   "longitude": -82.3824106,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Meaga Hair",
   "website_candidate": "https://meagahair.square.site/",
   "website_source_url": ""
@@ -1170,33 +1218,9 @@
   "latitude": 36.1016286,
   "longitude": -86.7408429,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "JR Barbershop",
   "website_candidate": "https://jr-barbershop.com/",
-  "website_source_url": ""
- },
- {
-  "name": "Great Clips",
-  "city": "Hixson",
-  "state": "TN",
-  "street_address": "5450 TN 153",
-  "zip_code": "37343",
-  "county": "",
-  "categories": [
-   "stylist"
-  ],
-  "website_url": "https://salons.greatclips.com/us/tn/hixson/5450-highway-153",
-  "phone": "",
-  "source_name": "OpenStreetMap contributors",
-  "source_url": "https://www.openstreetmap.org/node/13783975432",
-  "source_external_id": "osm:node/13783975432",
-  "license_number": null,
-  "latitude": 35.1405322,
-  "longitude": -85.2451549,
-  "operational_status": "verified",
-  "checked_at": "2026-11-24",
-  "raw_name": "Great Clips",
-  "website_candidate": "https://salons.greatclips.com/us/tn/hixson/5450-highway-153",
   "website_source_url": ""
  },
  {
@@ -1218,7 +1242,7 @@
   "latitude": 35.0619068,
   "longitude": -85.3055254,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Hairbenders",
   "website_candidate": "https://hbisalon.com/",
   "website_source_url": ""
@@ -1242,7 +1266,7 @@
   "latitude": 35.0649378,
   "longitude": -85.3091977,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Saint Salon",
   "website_candidate": "https://www.saintsalonchatt.com/",
   "website_source_url": ""
@@ -1266,9 +1290,297 @@
   "latitude": 35.1306719,
   "longitude": -85.2391746,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Salons by JC",
   "website_candidate": "https://www.salonsbyjc.com/",
+  "website_source_url": ""
+ },
+ {
+  "name": "Steve Wolff at The Dapper Den Barbershop",
+  "city": "Clarksville",
+  "state": "TN",
+  "street_address": "127 Franklin Street",
+  "zip_code": "37040",
+  "county": "",
+  "categories": [
+   "barber"
+  ],
+  "website_url": "https://linktr.ee/thedapperdenbarbershop",
+  "phone": "(931) 266-0041",
+  "source_name": "OpenStreetMap contributors",
+  "source_url": "https://www.openstreetmap.org/node/13902194721",
+  "source_external_id": "osm:node/13902194721",
+  "license_number": null,
+  "latitude": 36.527629,
+  "longitude": -87.3593388,
+  "operational_status": "verified",
+  "checked_at": "2026-12-02",
+  "raw_name": "Steve Wolff at The Dapper Den Barbershop",
+  "website_candidate": "https://linktr.ee/thedapperdenbarbershop",
+  "website_source_url": ""
+ },
+ {
+  "name": "Scout's Barbershop",
+  "city": "Gallatin",
+  "state": "TN",
+  "street_address": "2145 Suite 203 Nashville Pike",
+  "zip_code": "37066",
+  "county": "Sumner",
+  "categories": [
+   "barber"
+  ],
+  "website_url": "https://scoutsbarbershop.com/",
+  "phone": "(615) 719-9929",
+  "source_name": "OpenStreetMap contributors",
+  "source_url": "https://www.openstreetmap.org/node/13929559201",
+  "source_external_id": "osm:node/13929559201",
+  "license_number": null,
+  "latitude": 36.3402701,
+  "longitude": -86.5338198,
+  "operational_status": "verified",
+  "checked_at": "2026-12-02",
+  "raw_name": "Scout's Barbershop",
+  "website_candidate": "https://scoutsbarbershop.com/",
+  "website_source_url": ""
+ },
+ {
+  "name": "Salon 387",
+  "city": "Memphis",
+  "state": "TN",
+  "street_address": "387 South Main Street",
+  "zip_code": "38103",
+  "county": "Shelby",
+  "categories": [
+   "stylist"
+  ],
+  "website_url": "https://salon387.com/",
+  "phone": "(901) 288-6208",
+  "source_name": "OpenStreetMap contributors",
+  "source_url": "https://www.openstreetmap.org/node/13944213901",
+  "source_external_id": "osm:node/13944213901",
+  "license_number": null,
+  "latitude": 35.1358656,
+  "longitude": -90.0581785,
+  "operational_status": "verified",
+  "checked_at": "2026-12-02",
+  "raw_name": "Salon 387",
+  "website_candidate": "https://salon387.com/",
+  "website_source_url": ""
+ },
+ {
+  "name": "Chopper City Barber Shop",
+  "city": "Memphis",
+  "state": "TN",
+  "street_address": "2824 Coleman Road",
+  "zip_code": "38128",
+  "county": "Shelby",
+  "categories": [
+   "barber"
+  ],
+  "website_url": "https://choppercitybarbershop.simplybook.me/sheduler/manage",
+  "phone": "(901) 859-1230",
+  "source_name": "OpenStreetMap contributors",
+  "source_url": "https://www.openstreetmap.org/node/13954631101",
+  "source_external_id": "osm:node/13954631101",
+  "license_number": null,
+  "latitude": 35.2024239,
+  "longitude": -89.9126195,
+  "operational_status": "verified",
+  "checked_at": "2026-12-02",
+  "raw_name": "Chopper City Barber Shop",
+  "website_candidate": "https://choppercitybarbershop.simplybook.me/sheduler/manage",
+  "website_source_url": ""
+ },
+ {
+  "name": "Good Sister Studio",
+  "city": "Chattanooga",
+  "state": "TN",
+  "street_address": "514 West Bell Avenue",
+  "zip_code": "",
+  "county": "Hamilton",
+  "categories": [
+   "stylist"
+  ],
+  "website_url": "https://www.goodsisterstudio.com/",
+  "phone": "",
+  "source_name": "OpenStreetMap contributors",
+  "source_url": "https://www.openstreetmap.org/node/13978769342",
+  "source_external_id": "osm:node/13978769342",
+  "license_number": null,
+  "latitude": 35.0686539,
+  "longitude": -85.3164759,
+  "operational_status": "verified",
+  "checked_at": "2026-12-02",
+  "raw_name": "Good Sister Studio",
+  "website_candidate": "https://www.goodsisterstudio.com/",
+  "website_source_url": ""
+ },
+ {
+  "name": "Sport Clips",
+  "city": "Knoxville",
+  "state": "TN",
+  "street_address": "4227 Sam Walton Way",
+  "zip_code": "37938",
+  "county": "",
+  "categories": [
+   "barber"
+  ],
+  "website_url": "https://www.sportclipsinc.com/store/TN407",
+  "phone": "(865) 922-1656",
+  "source_name": "OpenStreetMap contributors",
+  "source_url": "https://www.openstreetmap.org/node/13991703002",
+  "source_external_id": "osm:node/13991703002",
+  "license_number": null,
+  "latitude": 36.0885851,
+  "longitude": -83.9361254,
+  "operational_status": "verified",
+  "checked_at": "2026-12-02",
+  "raw_name": "Sport Clips",
+  "website_candidate": "https://www.sportclipsinc.com/store/TN407",
+  "website_source_url": ""
+ },
+ {
+  "name": "Better Beauty",
+  "city": "Elizabethton",
+  "state": "TN",
+  "street_address": "524 East Elk Avenue",
+  "zip_code": "37643",
+  "county": "",
+  "categories": [
+   "stylist"
+  ],
+  "website_url": "https://better-beauty-studio.square.site/",
+  "phone": "(423) 470-5012",
+  "source_name": "OpenStreetMap contributors",
+  "source_url": "https://www.openstreetmap.org/node/14007230580",
+  "source_external_id": "osm:node/14007230580",
+  "license_number": null,
+  "latitude": 36.3477512,
+  "longitude": -82.2153886,
+  "operational_status": "verified",
+  "checked_at": "2026-12-02",
+  "raw_name": "Better Beauty",
+  "website_candidate": "https://better-beauty-studio.square.site/",
+  "website_source_url": ""
+ },
+ {
+  "name": "Sport Clips",
+  "city": "Murfreesboro",
+  "state": "TN",
+  "street_address": "2104 Memorial Boulevard",
+  "zip_code": "37129",
+  "county": "",
+  "categories": [
+   "barber"
+  ],
+  "website_url": "https://sportclips.com/us-tn-murfreesboro-tn222",
+  "phone": "(615) 217-0081",
+  "source_name": "OpenStreetMap contributors",
+  "source_url": "https://www.openstreetmap.org/node/14140583301",
+  "source_external_id": "osm:node/14140583301",
+  "license_number": null,
+  "latitude": 35.8804467,
+  "longitude": -86.3835325,
+  "operational_status": "verified",
+  "checked_at": "2026-12-02",
+  "raw_name": "Sport Clips",
+  "website_candidate": "https://sportclips.com/us-tn-murfreesboro-tn222",
+  "website_source_url": ""
+ },
+ {
+  "name": "Hair by Baylee",
+  "city": "Knoxville",
+  "state": "TN",
+  "street_address": "4813 North Broadway",
+  "zip_code": "37918",
+  "county": "",
+  "categories": [
+   "stylist"
+  ],
+  "website_url": "https://bayleemadon.glossgenius.com/",
+  "phone": "",
+  "source_name": "OpenStreetMap contributors",
+  "source_url": "https://www.openstreetmap.org/node/14175268249",
+  "source_external_id": "osm:node/14175268249",
+  "license_number": null,
+  "latitude": 36.0252522,
+  "longitude": -83.9290682,
+  "operational_status": "verified",
+  "checked_at": "2026-12-02",
+  "raw_name": "Hair by Baylee",
+  "website_candidate": "https://bayleemadon.glossgenius.com/",
+  "website_source_url": ""
+ },
+ {
+  "name": "What's New Salon & Barber",
+  "city": "Murfreesboro",
+  "state": "TN",
+  "street_address": "412 Uptown Square",
+  "zip_code": "37129",
+  "county": "",
+  "categories": [
+   "barber"
+  ],
+  "website_url": "https://whatsnewthesalon.com/all-salon-services/",
+  "phone": "(615) 890-5020",
+  "source_name": "OpenStreetMap contributors",
+  "source_url": "https://www.openstreetmap.org/node/14178304845",
+  "source_external_id": "osm:node/14178304845",
+  "license_number": null,
+  "latitude": 35.8748551,
+  "longitude": -86.3827703,
+  "operational_status": "verified",
+  "checked_at": "2026-12-02",
+  "raw_name": "What's New Salon & Barber",
+  "website_candidate": "https://www.whatsnewthesalon.com/all-salon-services/",
+  "website_source_url": ""
+ },
+ {
+  "name": "Uncle Classic Barbershop",
+  "city": "Nolensville",
+  "state": "TN",
+  "street_address": "Nolensville Road",
+  "zip_code": "",
+  "county": "Williamson",
+  "categories": [
+   "barber"
+  ],
+  "website_url": "https://uncleclassicbarbershop.com/",
+  "phone": "(615) 283-3154",
+  "source_name": "OpenStreetMap contributors",
+  "source_url": "https://www.openstreetmap.org/node/14319703002",
+  "source_external_id": "osm:node/14319703002",
+  "license_number": null,
+  "latitude": 35.960747,
+  "longitude": -86.6718455,
+  "operational_status": "verified",
+  "checked_at": "2026-12-02",
+  "raw_name": "Uncle Classic Barbershop",
+  "website_candidate": "https://uncleclassicbarbershop.com/",
+  "website_source_url": ""
+ },
+ {
+  "name": "Poppy & Pearl",
+  "city": "Cookeville",
+  "state": "TN",
+  "street_address": "136 East Broad Street",
+  "zip_code": "38501",
+  "county": "",
+  "categories": [
+   "stylist"
+  ],
+  "website_url": "https://styledbypoppyandpearl.com/",
+  "phone": "",
+  "source_name": "OpenStreetMap contributors",
+  "source_url": "https://www.openstreetmap.org/node/14375671206",
+  "source_external_id": "osm:node/14375671206",
+  "license_number": null,
+  "latitude": 36.1631833,
+  "longitude": -85.5027457,
+  "operational_status": "verified",
+  "checked_at": "2026-12-02",
+  "raw_name": "Poppy & Pearl",
+  "website_candidate": "https://styledbypoppyandpearl.com/",
   "website_source_url": ""
  },
  {
@@ -1290,7 +1602,7 @@
   "latitude": 35.938686,
   "longitude": -83.9881968,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Salon Azure & Spa",
   "website_candidate": "https://www.salonazure.com/",
   "website_source_url": ""
@@ -1314,7 +1626,7 @@
   "latitude": 36.5513555,
   "longitude": -87.3960589,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Mane Control Salon",
   "website_candidate": "https://www.manecontrolsalon.com/",
   "website_source_url": ""
@@ -1338,7 +1650,7 @@
   "latitude": 36.1415795,
   "longitude": -86.7697217,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Fruits Hair Lab",
   "website_candidate": "https://fruitshairlab.com/",
   "website_source_url": ""
@@ -1362,7 +1674,7 @@
   "latitude": 36.1696423,
   "longitude": -86.6746443,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Monty's Barber Shop - Donelson",
   "website_candidate": "https://www.montysbarbershop.com/",
   "website_source_url": ""
@@ -1387,9 +1699,33 @@
   "latitude": 35.0364274,
   "longitude": -85.1488869,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Sport Clips Haircuts of Hamilton Place",
   "website_candidate": "https://sportclips.com/us-tn-chattanooga-tn501",
+  "website_source_url": ""
+ },
+ {
+  "name": "Great Clips",
+  "city": "Chattanooga",
+  "state": "TN",
+  "street_address": "2372 Lifestyle Way",
+  "zip_code": "37421",
+  "county": "Hamilton",
+  "categories": [
+   "stylist"
+  ],
+  "website_url": "https://salons.greatclips.com/us/tn/chattanooga/2372-lifestyle-way",
+  "phone": "(423) 541-1400",
+  "source_name": "OpenStreetMap contributors",
+  "source_url": "https://www.openstreetmap.org/way/693814874",
+  "source_external_id": "osm:way/693814874",
+  "license_number": null,
+  "latitude": 35.0431628,
+  "longitude": -85.1501359,
+  "operational_status": "verified",
+  "checked_at": "2026-12-02",
+  "raw_name": "Great Clips",
+  "website_candidate": "https://salons.greatclips.com/us/tn/chattanooga/2372-lifestyle-way",
   "website_source_url": ""
  },
  {
@@ -1411,33 +1747,9 @@
   "latitude": 36.1431259,
   "longitude": -86.7934016,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "The Moose Nashville",
   "website_candidate": "https://moosenashville.com/",
-  "website_source_url": ""
- },
- {
-  "name": "Great Clips",
-  "city": "Chattanooga",
-  "state": "TN",
-  "street_address": "2288 Gunbarrel Road",
-  "zip_code": "37421",
-  "county": "Hamilton",
-  "categories": [
-   "stylist"
-  ],
-  "website_url": "https://salons.greatclips.com/us/tn/chattanooga/2288-gunbarrel-rd",
-  "phone": "(423) 892-4944",
-  "source_name": "OpenStreetMap contributors",
-  "source_url": "https://www.openstreetmap.org/way/832439571",
-  "source_external_id": "osm:way/832439571",
-  "license_number": null,
-  "latitude": 35.0377721,
-  "longitude": -85.1496335,
-  "operational_status": "verified",
-  "checked_at": "2026-11-24",
-  "raw_name": "Great Clips",
-  "website_candidate": "https://salons.greatclips.com/us/tn/chattanooga/2288-gunbarrel-rd",
   "website_source_url": ""
  },
  {
@@ -1459,9 +1771,33 @@
   "latitude": 35.0197861,
   "longitude": -85.1617566,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Hair Benders Internationale",
   "website_candidate": "https://www.hbisalon.com/hair-benders-east-brainerd/",
+  "website_source_url": ""
+ },
+ {
+  "name": "Green Pea Salon",
+  "city": "Nashville",
+  "state": "TN",
+  "street_address": "1113 12th Avenue South",
+  "zip_code": "37203",
+  "county": "",
+  "categories": [
+   "stylist"
+  ],
+  "website_url": "https://www.greenpeasalon.com/",
+  "phone": "",
+  "source_name": "OpenStreetMap contributors",
+  "source_url": "https://www.openstreetmap.org/way/1013858851",
+  "source_external_id": "osm:way/1013858851",
+  "license_number": null,
+  "latitude": 36.1438405,
+  "longitude": -86.7870425,
+  "operational_status": "verified",
+  "checked_at": "2026-12-02",
+  "raw_name": "Green Pea Salon",
+  "website_candidate": "https://www.greenpeasalon.com/",
   "website_source_url": ""
  },
  {
@@ -1483,7 +1819,7 @@
   "latitude": 36.3207809,
   "longitude": -86.6019979,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Phenix Salon Suites",
   "website_candidate": "https://phenixsalonstennessee.com/",
   "website_source_url": ""
@@ -1507,7 +1843,7 @@
   "latitude": 36.2487603,
   "longitude": -87.0352719,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Great Clips",
   "website_candidate": "https://salons.greatclips.com/us/tn/ashland-city/300-hutton-place",
   "website_source_url": ""
@@ -1531,9 +1867,33 @@
   "latitude": 36.3174727,
   "longitude": -82.3531764,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Rouge",
   "website_candidate": "https://www.rougesalonandgallery.com/",
+  "website_source_url": ""
+ },
+ {
+  "name": "Belleza Salon",
+  "city": "Knoxville",
+  "state": "TN",
+  "street_address": "11467 Parkside Drive",
+  "zip_code": "37934",
+  "county": "",
+  "categories": [
+   "stylist"
+  ],
+  "website_url": "https://www.blza.com/locations/turkey-creek/",
+  "phone": "(865) 558-8424",
+  "source_name": "OpenStreetMap contributors",
+  "source_url": "https://www.openstreetmap.org/way/1393269702",
+  "source_external_id": "osm:way/1393269702",
+  "license_number": null,
+  "latitude": 35.9001491,
+  "longitude": -84.1654572,
+  "operational_status": "verified",
+  "checked_at": "2026-12-02",
+  "raw_name": "Belleza Salon",
+  "website_candidate": "https://www.blza.com/locations/turkey-creek/",
   "website_source_url": ""
  },
  {
@@ -1555,9 +1915,57 @@
   "latitude": 35.9634959,
   "longitude": -86.8015525,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Image Studios",
   "website_candidate": "https://imagestudios360.com/",
+  "website_source_url": ""
+ },
+ {
+  "name": "Beauty Xpress",
+  "city": "Chattanooga",
+  "state": "TN",
+  "street_address": "2100 Hamilton Place Boulevard",
+  "zip_code": "37421",
+  "county": "",
+  "categories": [
+   "stylist"
+  ],
+  "website_url": "https://www.hamiltonplace.com/store/beauty_xpress?location=u0277",
+  "phone": "(423) 499-3583",
+  "source_name": "OpenStreetMap contributors",
+  "source_url": "https://www.openstreetmap.org/way/1472987571",
+  "source_external_id": "osm:way/1472987571",
+  "license_number": null,
+  "latitude": 35.0357221,
+  "longitude": -85.1586181,
+  "operational_status": "verified",
+  "checked_at": "2026-12-02",
+  "raw_name": "Beauty Xpress",
+  "website_candidate": "https://www.hamiltonplace.com/store/beauty_xpress?location=u0277",
+  "website_source_url": ""
+ },
+ {
+  "name": "Good Hair Day",
+  "city": "Knoxville",
+  "state": "TN",
+  "street_address": "2541 Maple Drive Northeast",
+  "zip_code": "37918",
+  "county": "",
+  "categories": [
+   "stylist"
+  ],
+  "website_url": "https://goodhairdaybyaudrey.glossgenius.com/",
+  "phone": "",
+  "source_name": "OpenStreetMap contributors",
+  "source_url": "https://www.openstreetmap.org/way/1559171892",
+  "source_external_id": "osm:way/1559171892",
+  "license_number": null,
+  "latitude": 36.0319314,
+  "longitude": -83.9322126,
+  "operational_status": "verified",
+  "checked_at": "2026-12-02",
+  "raw_name": "Good Hair Day",
+  "website_candidate": "https://goodhairdaybyaudrey.glossgenius.com/",
   "website_source_url": ""
  },
  {
@@ -1579,7 +1987,7 @@
   "latitude": 35.9350758,
   "longitude": -84.0133088,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Alchemy Salon",
   "website_candidate": "https://www.thealchemysalon.com/",
   "website_source_url": ""
@@ -1603,7 +2011,7 @@
   "latitude": 36.144374,
   "longitude": -86.812215,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "True Blue Salon",
   "website_candidate": "https://truebluesalon.com/",
   "website_source_url": ""
@@ -1627,7 +2035,7 @@
   "latitude": 35.7701203,
   "longitude": -83.9908307,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Sun Tan City",
   "website_candidate": "https://www.suntancity.com/find-a-salon/tennessee/maryville/hunters-crossing/",
   "website_source_url": ""
@@ -1651,7 +2059,7 @@
   "latitude": 35.0621386,
   "longitude": -90.0276624,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Omololu International",
   "website_candidate": "https://omololu.com/",
   "website_source_url": ""
@@ -1675,7 +2083,7 @@
   "latitude": 35.199656,
   "longitude": -89.747625,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Mary Kay Cosmetics: Barbara Vaughn",
   "website_candidate": "https://www.marykay.com/bvaughn",
   "website_source_url": ""
@@ -1699,7 +2107,7 @@
   "latitude": 36.2327609,
   "longitude": -86.5134219,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Le'Bella Nail Spa",
   "website_candidate": "https://lebellanailspa.com/",
   "website_source_url": ""
@@ -1723,7 +2131,7 @@
   "latitude": 36.1184343,
   "longitude": -84.1166537,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Top Nails",
   "website_candidate": "https://topnailsclintontn.com/",
   "website_source_url": ""
@@ -1747,7 +2155,7 @@
   "latitude": 36.5944407,
   "longitude": -82.2608475,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Ulta Beauty",
   "website_candidate": "https://www.ulta.com/stores/bristol-tn-756",
   "website_source_url": ""
@@ -1771,7 +2179,7 @@
   "latitude": 36.1497406,
   "longitude": -86.7972584,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Salon Fx",
   "website_candidate": "http://www.salonfxspa.com/",
   "website_source_url": ""
@@ -1795,7 +2203,7 @@
   "latitude": 36.3959717,
   "longitude": -83.0132271,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Simply You Day Spa",
   "website_candidate": "https://www.simplyyoudayspa.com/",
   "website_source_url": ""
@@ -1819,7 +2227,7 @@
   "latitude": 35.0460643,
   "longitude": -89.794879,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Arch 2 Arch Spa & Threading Salon",
   "website_candidate": "https://a2aspasalon.com/",
   "website_source_url": ""
@@ -1843,7 +2251,7 @@
   "latitude": 36.1095274,
   "longitude": -86.7650007,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Ulta Beauty",
   "website_candidate": "https://www.ulta.com/stores/nashville-tn-722",
   "website_source_url": ""
@@ -1867,7 +2275,7 @@
   "latitude": 35.6656326,
   "longitude": -88.8614371,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Ulta Beauty",
   "website_candidate": "https://www.ulta.com/stores/jackson-tn-237",
   "website_source_url": ""
@@ -1891,7 +2299,7 @@
   "latitude": 35.8607354,
   "longitude": -86.4482317,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Ulta Beauty",
   "website_candidate": "https://www.ulta.com/stores/murfreesboro-tn-254",
   "website_source_url": ""
@@ -1915,7 +2323,7 @@
   "latitude": 36.3177089,
   "longitude": -82.3500606,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Vibes Nails and Lotion Bar",
   "website_candidate": "https://vibesnailsandlotionbar.com/",
   "website_source_url": ""
@@ -1939,7 +2347,7 @@
   "latitude": 35.9573442,
   "longitude": -86.8019303,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "A Moment's Peace Salon & Day Spa",
   "website_candidate": "https://amomentspeace.com/",
   "website_source_url": ""
@@ -1963,7 +2371,7 @@
   "latitude": 35.9458697,
   "longitude": -86.8210683,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Exquisite Nails & Spa",
   "website_candidate": "https://www.exquisitenailsfranklin.com/",
   "website_source_url": ""
@@ -1987,7 +2395,7 @@
   "latitude": 35.9487972,
   "longitude": -86.8166085,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Phenix Salon Suites",
   "website_candidate": "https://phenixsalonsuitestn.com/",
   "website_source_url": ""
@@ -2011,7 +2419,7 @@
   "latitude": 35.2111954,
   "longitude": -84.8606098,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Lux Nail and Spa",
   "website_candidate": "https://www.luxnailspacleveland.com/",
   "website_source_url": ""
@@ -2035,7 +2443,7 @@
   "latitude": 35.2096651,
   "longitude": -84.862002,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Zen Nail Spa",
   "website_candidate": "https://zennailspatn.com/",
   "website_source_url": ""
@@ -2059,7 +2467,7 @@
   "latitude": 36.0102584,
   "longitude": -84.2557544,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Ulta Beauty",
   "website_candidate": "https://www.ulta.com/stores/oak-ridge-tn-1145",
   "website_source_url": ""
@@ -2084,7 +2492,7 @@
   "latitude": 36.0174961,
   "longitude": -84.2472518,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Premium Nails and Lashes",
   "website_candidate": "https://premanailsandlashes.com/",
   "website_source_url": ""
@@ -2108,7 +2516,7 @@
   "latitude": 36.0177022,
   "longitude": -84.2472279,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "SALLY Beauty",
   "website_candidate": "https://stores.sallybeauty.com/tn/oakridge/beauty-supply-oakridge-tn-3954.html",
   "website_source_url": ""
@@ -2132,7 +2540,7 @@
   "latitude": 36.0125243,
   "longitude": -84.2698517,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Manhattan Nail Bar",
   "website_candidate": "https://manhattannailbaror.com/",
   "website_source_url": ""
@@ -2156,7 +2564,7 @@
   "latitude": 36.0248655,
   "longitude": -84.2472357,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Spa One Seventy",
   "website_candidate": "https://spaoneseventy.com/",
   "website_source_url": ""
@@ -2180,7 +2588,7 @@
   "latitude": 36.4268499,
   "longitude": -82.3186172,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "La Bella",
   "website_candidate": "https://labellanailspapineyflats.com/",
   "website_source_url": ""
@@ -2204,7 +2612,7 @@
   "latitude": 36.1016548,
   "longitude": -86.8183399,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "J. Bangs Salon",
   "website_candidate": "https://jbangssalon.com/",
   "website_source_url": ""
@@ -2228,7 +2636,7 @@
   "latitude": 35.0625629,
   "longitude": -85.3141331,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Larimar Medspa",
   "website_candidate": "https://www.larimarmedspa.com/contact",
   "website_source_url": ""
@@ -2252,7 +2660,7 @@
   "latitude": 35.7288765,
   "longitude": -83.997166,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Zen Nail Bar",
   "website_candidate": "https://zennailmaryville.com/",
   "website_source_url": ""
@@ -2276,7 +2684,7 @@
   "latitude": 35.9335979,
   "longitude": -84.0150222,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Ulta Beauty",
   "website_candidate": "https://www.ulta.com/stores/knoxville-tn-760",
   "website_source_url": ""
@@ -2300,7 +2708,7 @@
   "latitude": 35.3787012,
   "longitude": -86.2252259,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Ulta Beauty",
   "website_candidate": "https://www.ulta.com/stores/tullahoma-tn-1730",
   "website_source_url": ""
@@ -2324,7 +2732,7 @@
   "latitude": 36.5781088,
   "longitude": -87.3137369,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "The Wax House",
   "website_candidate": "https://thewaxhouse.net/",
   "website_source_url": ""
@@ -2348,7 +2756,7 @@
   "latitude": 36.3736405,
   "longitude": -82.4267765,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Changes Medical Spa",
   "website_candidate": "https://changesmedical.com/",
   "website_source_url": ""
@@ -2372,7 +2780,7 @@
   "latitude": 35.8808981,
   "longitude": -83.5705517,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Ulta Beauty",
   "website_candidate": "https://www.ulta.com/stores/sevierville-tn-638",
   "website_source_url": ""
@@ -2396,7 +2804,7 @@
   "latitude": 36.1560893,
   "longitude": -82.8458672,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Divine Styles Mobile Salon",
   "website_candidate": "https://divinestylesmobilesalon.com/",
   "website_source_url": ""
@@ -2420,7 +2828,7 @@
   "latitude": 36.3155724,
   "longitude": -82.3499799,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Made Beauty By Her",
   "website_candidate": "https://madebeautybyher.glossgenius.com/",
   "website_source_url": ""
@@ -2444,7 +2852,7 @@
   "latitude": 36.164637,
   "longitude": -85.5085853,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "OMAET The Salon",
   "website_candidate": "https://www.omaetsalon.com/",
   "website_source_url": ""
@@ -2468,7 +2876,7 @@
   "latitude": 36.1925063,
   "longitude": -86.6183786,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Dermazen Spa",
   "website_candidate": "https://dermazenspa.com/",
   "website_source_url": ""
@@ -2492,7 +2900,7 @@
   "latitude": 36.350942,
   "longitude": -82.3980431,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "VIP Nails Spa",
   "website_candidate": "https://www.vipnailsspajohnsoncity.com/",
   "website_source_url": ""
@@ -2516,7 +2924,7 @@
   "latitude": 36.0743246,
   "longitude": -86.9181192,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "J'adore Haus of Brows",
   "website_candidate": "https://jadorehausofbrows.com/",
   "website_source_url": ""
@@ -2540,7 +2948,7 @@
   "latitude": 36.0757482,
   "longitude": -86.9215106,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Merle Norman",
   "website_candidate": "https://www.merlenormanofbellevue.com/",
   "website_source_url": ""
@@ -2564,7 +2972,7 @@
   "latitude": 35.0641341,
   "longitude": -85.3099327,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "The Nail Bar",
   "website_candidate": "https://thenailbarnorthshore.com/",
   "website_source_url": ""
@@ -2588,7 +2996,7 @@
   "latitude": 35.8929435,
   "longitude": -84.1704829,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "54th Nail Lounge",
   "website_candidate": "https://www.54thnailfarragut.com/",
   "website_source_url": ""
@@ -2612,7 +3020,7 @@
   "latitude": 36.0478371,
   "longitude": -86.6469606,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Serenity Suites Salon Spa",
   "website_candidate": "https://serenitysuitessalonspa.com/home",
   "website_source_url": ""
@@ -2636,7 +3044,7 @@
   "latitude": 35.8825789,
   "longitude": -84.1557108,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Urban Nail Bar",
   "website_candidate": "https://urbannailbarknoxville.com/",
   "website_source_url": ""
@@ -2660,7 +3068,7 @@
   "latitude": 36.1773067,
   "longitude": -85.4665283,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "5th Nail Lounge",
   "website_candidate": "https://5thnailloungetn.com/",
   "website_source_url": ""
@@ -2684,7 +3092,7 @@
   "latitude": 36.1219032,
   "longitude": -86.7760603,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Haus of MO",
   "website_candidate": "https://www.hausofmo.co/",
   "website_source_url": ""
@@ -2708,7 +3116,7 @@
   "latitude": 35.08766,
   "longitude": -85.0721296,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "M Nail Spa",
   "website_candidate": "https://mnailspa1.com/",
   "website_source_url": ""
@@ -2732,7 +3140,7 @@
   "latitude": 35.8747463,
   "longitude": -84.0955828,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Westland Nails",
   "website_candidate": "https://westlandnailsknoxville.com/",
   "website_source_url": ""
@@ -2756,7 +3164,7 @@
   "latitude": 35.7857913,
   "longitude": -83.9858226,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "54th Nail Salon",
   "website_candidate": "https://54thnailloungealcoa.com/",
   "website_source_url": ""
@@ -2780,7 +3188,7 @@
   "latitude": 35.9508526,
   "longitude": -83.9397474,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Serenity Nails",
   "website_candidate": "https://serenitynailsut.com/",
   "website_source_url": ""
@@ -2804,7 +3212,7 @@
   "latitude": 36.0990785,
   "longitude": -86.8223409,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Nicole Diamond Holistic Skin Care",
   "website_candidate": "https://nicole-diamond-holistic-skin-care.square.site/",
   "website_source_url": ""
@@ -2828,7 +3236,7 @@
   "latitude": 35.9147516,
   "longitude": -84.0831646,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Dynasty Nail Bar",
   "website_candidate": "https://dynastynailbar.com/",
   "website_source_url": ""
@@ -2852,7 +3260,7 @@
   "latitude": 35.9132179,
   "longitude": -84.0944315,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Top Knox Beauty Bar",
   "website_candidate": "https://topknoxbeautybar.com/",
   "website_source_url": ""
@@ -2876,7 +3284,7 @@
   "latitude": 35.9126216,
   "longitude": -84.0926812,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "A Better You Med Spa",
   "website_candidate": "https://abetteryoumedspatn.com/",
   "website_source_url": ""
@@ -2900,7 +3308,7 @@
   "latitude": 35.8929057,
   "longitude": -84.0676537,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Blanc Nail Bar",
   "website_candidate": "https://blancnailbarknox.com/",
   "website_source_url": ""
@@ -2925,7 +3333,7 @@
   "latitude": 35.9102967,
   "longitude": -84.0915182,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "COCO Nails & Lashes",
   "website_candidate": "https://coconailslashes.com/",
   "website_source_url": ""
@@ -2949,7 +3357,7 @@
   "latitude": 36.1483296,
   "longitude": -86.8086227,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Aponte Salon",
   "website_candidate": "https://aponte-salon.square.site/",
   "website_source_url": ""
@@ -2973,7 +3381,7 @@
   "latitude": 35.9347514,
   "longitude": -84.0041053,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "European Wax Center",
   "website_candidate": "https://locations.waxcenter.com/tn/knoxville/knoxville-brookview-0802.html",
   "website_source_url": ""
@@ -2997,7 +3405,7 @@
   "latitude": 35.9356052,
   "longitude": -84.0037604,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Removery",
   "website_candidate": "https://removery.com/tattoo-removal/locations/tn/knoxville/bearden-hills/",
   "website_source_url": ""
@@ -3021,7 +3429,7 @@
   "latitude": 35.9416078,
   "longitude": -83.9856858,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "The Nail Room - Bearden",
   "website_candidate": "http://thenailroombearden.com/",
   "website_source_url": ""
@@ -3045,7 +3453,7 @@
   "latitude": 35.450496,
   "longitude": -84.6180205,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Lovely Nails & Spa",
   "website_candidate": "http://www.lovely-nail.com/",
   "website_source_url": ""
@@ -3069,7 +3477,7 @@
   "latitude": 35.766212,
   "longitude": -83.9860687,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Paris Nail and Head Spa",
   "website_candidate": "https://parisnailspaalcoa.com/",
   "website_source_url": ""
@@ -3093,34 +3501,9 @@
   "latitude": 36.5522017,
   "longitude": -82.5530738,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "ARMÉ Wellness",
   "website_candidate": "https://www.armewellness.com/",
-  "website_source_url": ""
- },
- {
-  "name": "Luna’s Nail and Wax",
-  "city": "Kingsport",
-  "state": "TN",
-  "street_address": "1805 North Eastman Road",
-  "zip_code": "37664",
-  "county": "",
-  "categories": [
-   "nail_technician",
-   "waxing_specialist"
-  ],
-  "website_url": "https://linktr.ee/lunasnailandwax",
-  "phone": "(423) 765-0904",
-  "source_name": "OpenStreetMap contributors",
-  "source_url": "https://www.openstreetmap.org/node/13599089581",
-  "source_external_id": "osm:node/13599089581",
-  "license_number": null,
-  "latitude": 36.541571,
-  "longitude": -82.5191992,
-  "operational_status": "verified",
-  "checked_at": "2026-11-24",
-  "raw_name": "Luna’s Nail and Wax",
-  "website_candidate": "https://linktr.ee/lunasnailandwax",
   "website_source_url": ""
  },
  {
@@ -3142,7 +3525,7 @@
   "latitude": 36.3181359,
   "longitude": -82.3562206,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Aspiral Healing",
   "website_candidate": "https://aspiralhealing.com/",
   "website_source_url": ""
@@ -3167,7 +3550,7 @@
   "latitude": 35.7444629,
   "longitude": -83.9960395,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Lashes & Esthetics by Haley",
   "website_candidate": "https://www.lashesandesthetics.com/",
   "website_source_url": ""
@@ -3191,7 +3574,7 @@
   "latitude": 35.2215255,
   "longitude": -88.2461596,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Envy Spa Nails",
   "website_candidate": "https://envyspanails.com/",
   "website_source_url": ""
@@ -3215,7 +3598,7 @@
   "latitude": 35.2257233,
   "longitude": -88.2289209,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "The Facial Room",
   "website_candidate": "https://the-facial-room-salon-spa.square.site/",
   "website_source_url": ""
@@ -3239,7 +3622,7 @@
   "latitude": 35.0625891,
   "longitude": -85.3145273,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Cha Nails & Spa",
   "website_candidate": "https://chanailspachattanooga.com/",
   "website_source_url": ""
@@ -3263,7 +3646,7 @@
   "latitude": 35.1403425,
   "longitude": -85.2444409,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Glo Tanning",
   "website_candidate": "https://www.glotanning.com/location/hixson-tn/",
   "website_source_url": ""
@@ -3287,7 +3670,7 @@
   "latitude": 35.8800388,
   "longitude": -84.1616633,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Elegant SKNN & Beauty Bar",
   "website_candidate": "https://elegantsknnbeautybar.as.me/",
   "website_source_url": ""
@@ -3311,7 +3694,7 @@
   "latitude": 35.0595351,
   "longitude": -85.0692103,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "King Nails Spa",
   "website_candidate": "https://kingnailsspatn.com/",
   "website_source_url": ""
@@ -3335,7 +3718,7 @@
   "latitude": 35.9547625,
   "longitude": -86.8221837,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Tatiana's European Spa",
   "website_candidate": "https://www.tatianalaykam.com/",
   "website_source_url": ""
@@ -3359,7 +3742,7 @@
   "latitude": 36.388008,
   "longitude": -86.4998163,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Wright's Wax",
   "website_candidate": "https://wrightswaxco.square.site/",
   "website_source_url": ""
@@ -3383,7 +3766,7 @@
   "latitude": 36.1494714,
   "longitude": -86.8064337,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "West End Nail Bar",
   "website_candidate": "https://westendnailbarnashville.com/",
   "website_source_url": ""
@@ -3407,7 +3790,7 @@
   "latitude": 36.1266315,
   "longitude": -86.803871,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Skin Pharm",
   "website_candidate": "https://skinpharm.com/",
   "website_source_url": ""
@@ -3431,7 +3814,7 @@
   "latitude": 35.0355029,
   "longitude": -85.3121522,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Curate MedAesthetics",
   "website_candidate": "https://curatemedspa.com/",
   "website_source_url": ""
@@ -3455,7 +3838,7 @@
   "latitude": 35.2027894,
   "longitude": -89.9128114,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Beautiful Nails",
   "website_candidate": "https://beautifulnailstn.localsearch.com/",
   "website_source_url": ""
@@ -3479,7 +3862,7 @@
   "latitude": 35.205761,
   "longitude": -89.8425704,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Palm Beach Tan",
   "website_candidate": "https://palmbeachtan.com/locations/tn/bartlett-stage-road",
   "website_source_url": ""
@@ -3503,7 +3886,7 @@
   "latitude": 36.0886399,
   "longitude": -83.9361841,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "5th Nail Spa",
   "website_candidate": "https://5thnailspaknoxvilletn.com/",
   "website_source_url": ""
@@ -3527,7 +3910,7 @@
   "latitude": 36.3480805,
   "longitude": -82.2150469,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Merle Norman",
   "website_candidate": "https://www.merlenormanstudio.com/tn/elizabethton/mn-10067/",
   "website_source_url": ""
@@ -3551,7 +3934,7 @@
   "latitude": 36.3235178,
   "longitude": -86.7136342,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "The Erasure",
   "website_candidate": "https://www.theerasure.com/",
   "website_source_url": ""
@@ -3575,7 +3958,7 @@
   "latitude": 36.0739453,
   "longitude": -83.9272182,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Luxe Nail Bar",
   "website_candidate": "https://luxenailbarinc.com/",
   "website_source_url": ""
@@ -3599,9 +3982,33 @@
   "latitude": 35.2413457,
   "longitude": -87.3349188,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Bend Soap Company Store",
   "website_candidate": "https://www.bendsoap.com/",
+  "website_source_url": ""
+ },
+ {
+  "name": "Buff City Soap",
+  "city": "Morristown",
+  "state": "TN",
+  "street_address": "3 West Andrew Johnson Highway",
+  "zip_code": "37814",
+  "county": "Hamblen",
+  "categories": [
+   "stylist"
+  ],
+  "website_url": "https://buffcitysoap.com/",
+  "phone": "(423) 839-1684",
+  "source_name": "OpenStreetMap contributors",
+  "source_url": "https://www.openstreetmap.org/node/14427469701",
+  "source_external_id": "osm:node/14427469701",
+  "license_number": null,
+  "latitude": 36.1926473,
+  "longitude": -83.3573728,
+  "operational_status": "verified",
+  "checked_at": "2026-12-02",
+  "raw_name": "Buff City Soap",
+  "website_candidate": "http://buffcitysoap.com/",
   "website_source_url": ""
  },
  {
@@ -3623,7 +4030,7 @@
   "latitude": 36.5539541,
   "longitude": -87.3977643,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Top Nails",
   "website_candidate": "https://www.topnails.org/",
   "website_source_url": ""
@@ -3647,7 +4054,7 @@
   "latitude": 36.53711,
   "longitude": -87.3671852,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "State Beauty Supply",
   "website_candidate": "http://www.statebeautystores.com/20101/",
   "website_source_url": ""
@@ -3671,7 +4078,7 @@
   "latitude": 36.5527182,
   "longitude": -82.4923911,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Ulta Beauty",
   "website_candidate": "https://www.ulta.com/stores/kingsport-tn-372",
   "website_source_url": ""
@@ -3695,7 +4102,7 @@
   "latitude": 36.1412445,
   "longitude": -85.5092131,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Ulta Beauty",
   "website_candidate": "https://www.ulta.com/stores/cookeville-tn-1199",
   "website_source_url": ""
@@ -3719,7 +4126,7 @@
   "latitude": 35.0313079,
   "longitude": -85.1590683,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Zen Nail Spa",
   "website_candidate": "https://www.zennailspa.com/zen-nail-spa-hamilton-place-chattanooga",
   "website_source_url": ""
@@ -3743,7 +4150,7 @@
   "latitude": 35.0296512,
   "longitude": -85.1835795,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "SalonCentric",
   "website_candidate": "https://stores.saloncentric.com/tn/chattanooga/2205",
   "website_source_url": ""
@@ -3767,7 +4174,7 @@
   "latitude": 35.9793144,
   "longitude": -86.5675179,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Ulta Beauty",
   "website_candidate": "https://www.ulta.com/stores/smyrna-tn-1201",
   "website_source_url": ""
@@ -3791,7 +4198,7 @@
   "latitude": 35.0400469,
   "longitude": -85.1537594,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Ulta Beauty",
   "website_candidate": "https://www.ulta.com/stores/chattanooga-tn-308",
   "website_source_url": ""
@@ -3815,7 +4222,7 @@
   "latitude": 36.058288,
   "longitude": -89.3822341,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Ulta Beauty",
   "website_candidate": "https://www.ulta.com/stores/dyersburg-tn-1644",
   "website_source_url": ""
@@ -3839,9 +4246,33 @@
   "latitude": 35.6987487,
   "longitude": -88.8563467,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "South of New York Salon & Spa",
   "website_candidate": "https://www.southofnewyorksalon.com/",
+  "website_source_url": ""
+ },
+ {
+  "name": "Casa Blanca",
+  "city": "Hendersonville",
+  "state": "TN",
+  "street_address": "217 Indian Lake Boulevard",
+  "zip_code": "37075",
+  "county": "",
+  "categories": [
+   "nail_technician"
+  ],
+  "website_url": "https://casablancanailbartn.com/",
+  "phone": "(615) 431-2248",
+  "source_name": "OpenStreetMap contributors",
+  "source_url": "https://www.openstreetmap.org/way/1044397429",
+  "source_external_id": "osm:way/1044397429",
+  "license_number": null,
+  "latitude": 36.3227106,
+  "longitude": -86.6004783,
+  "operational_status": "verified",
+  "checked_at": "2026-12-02",
+  "raw_name": "Casa Blanca",
+  "website_candidate": "https://casablancanailbartn.com/",
   "website_source_url": ""
  },
  {
@@ -3863,7 +4294,7 @@
   "latitude": 36.316125,
   "longitude": -82.3519222,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "J’Clares Nail Salon",
   "website_candidate": "https://jclaresnailsalon.com/",
   "website_source_url": ""
@@ -3887,33 +4318,9 @@
   "latitude": 36.5920262,
   "longitude": -87.292334,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Ulta Beauty",
   "website_candidate": "https://www.ulta.com/stores/clarksville-tn-733",
-  "website_source_url": ""
- },
- {
-  "name": "The Bristol Tattoo",
-  "city": "Bristol",
-  "state": "TN",
-  "street_address": "504 State Street",
-  "zip_code": "",
-  "county": "",
-  "categories": [
-   "tattoo_artist"
-  ],
-  "website_url": "https://thebristoltattooco.dudaone.com/",
-  "phone": "(423) 573-7804",
-  "source_name": "OpenStreetMap contributors",
-  "source_url": "https://www.openstreetmap.org/node/2485404323",
-  "source_external_id": "osm:node/2485404323",
-  "license_number": null,
-  "latitude": 36.594796,
-  "longitude": -82.1820971,
-  "operational_status": "verified",
-  "checked_at": "2026-11-24",
-  "raw_name": "The Bristol Tattoo Company",
-  "website_candidate": "https://thebristoltattooco.dudaone.com/home",
   "website_source_url": ""
  },
  {
@@ -3935,7 +4342,7 @@
   "latitude": 35.7692845,
   "longitude": -83.9906575,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Head to Toe",
   "website_candidate": "https://head2toemassage.com/",
   "website_source_url": ""
@@ -3959,7 +4366,7 @@
   "latitude": 36.0434954,
   "longitude": -86.7445688,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Sunny Massage",
   "website_candidate": "http://sunnymassage.net/",
   "website_source_url": ""
@@ -3983,7 +4390,7 @@
   "latitude": 35.9440011,
   "longitude": -86.8062551,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Repose Massage Therapy",
   "website_candidate": "https://www.reposemt.com/",
   "website_source_url": ""
@@ -4007,7 +4414,7 @@
   "latitude": 35.158714,
   "longitude": -84.8742583,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Oasis Massage and Spa",
   "website_candidate": "https://oasismassageandspa.net/",
   "website_source_url": ""
@@ -4031,7 +4438,7 @@
   "latitude": 35.9716875,
   "longitude": -83.9187918,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Riverside Tattoo Company",
   "website_candidate": "https://riversidetattoo.club/",
   "website_source_url": ""
@@ -4055,7 +4462,7 @@
   "latitude": 35.9647666,
   "longitude": -83.9184178,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Wake Foot Sanctuary",
   "website_candidate": "https://wakespa.com/knoxville-tn-spa-massage/",
   "website_source_url": ""
@@ -4079,7 +4486,7 @@
   "latitude": 35.9147373,
   "longitude": -84.0785381,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Elite Tattoo",
   "website_candidate": "https://www.elitetattoocompanyknoxville.com/",
   "website_source_url": ""
@@ -4103,7 +4510,7 @@
   "latitude": 35.9120849,
   "longitude": -84.0805699,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Rose Massage And Spa",
   "website_candidate": "https://rosemassageandspa.com/",
   "website_source_url": ""
@@ -4127,7 +4534,7 @@
   "latitude": 35.8615203,
   "longitude": -84.0675062,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Massage Envy",
   "website_candidate": "https://locations.massageenvy.com/tennessee/knoxville/9450-s-northshore-dr.html",
   "website_source_url": ""
@@ -4151,7 +4558,7 @@
   "latitude": 36.5464741,
   "longitude": -82.5605771,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Now or Never",
   "website_candidate": "https://www.nowornevergallery.com/",
   "website_source_url": ""
@@ -4175,33 +4582,9 @@
   "latitude": 36.3165903,
   "longitude": -82.3518486,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Gold Cross Tattoo Co.",
   "website_candidate": "https://www.goldcrosstattooco.com/",
-  "website_source_url": ""
- },
- {
-  "name": "O.liv Body Bar",
-  "city": "Nashville-Davidson Metropolitan Government (Balance)",
-  "state": "TN",
-  "street_address": "1032 West Eastland Avenue",
-  "zip_code": "37206",
-  "county": "Davidson",
-  "categories": [
-   "massage_therapist"
-  ],
-  "website_url": "https://olivbodybar.com/",
-  "phone": "(615) 750-3701",
-  "source_name": "OpenStreetMap contributors",
-  "source_url": "https://www.openstreetmap.org/node/13376602802",
-  "source_external_id": "osm:node/13376602802",
-  "license_number": null,
-  "latitude": 36.1835741,
-  "longitude": -86.7500398,
-  "operational_status": "verified",
-  "checked_at": "2026-11-24",
-  "raw_name": "O.liv Body Bar",
-  "website_candidate": "https://olivbodybar.com/",
   "website_source_url": ""
  },
  {
@@ -4223,7 +4606,7 @@
   "latitude": 36.3032282,
   "longitude": -86.6197103,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Ink Doctor Doodle",
   "website_candidate": "https://inkdoctordoodle.square.site/",
   "website_source_url": ""
@@ -4247,7 +4630,7 @@
   "latitude": 35.76604,
   "longitude": -83.9859634,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Massage Envy",
   "website_candidate": "https://locations.massageenvy.com/tennessee/alcoa/258-hamilton-crossing-drive.html",
   "website_source_url": ""
@@ -4271,7 +4654,7 @@
   "latitude": 35.366869,
   "longitude": -87.2715917,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Three Oaks Wellness",
   "website_candidate": "https://threeoakswellness.square.site/",
   "website_source_url": ""
@@ -4295,7 +4678,7 @@
   "latitude": 36.5415722,
   "longitude": -82.5189156,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "West Arts Tattoo Studio",
   "website_candidate": "http://westartstattoostudio.weebly.com/",
   "website_source_url": ""
@@ -4319,7 +4702,7 @@
   "latitude": 35.0086018,
   "longitude": -85.1521939,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Laughing Koffin Tattoo",
   "website_candidate": "https://laughingkoffintattoo.com/",
   "website_source_url": ""
@@ -4343,7 +4726,7 @@
   "latitude": 36.1804907,
   "longitude": -86.7859763,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Sunrise Tattoo",
   "website_candidate": "https://www.tattoosunrise.com/",
   "website_source_url": ""
@@ -4367,7 +4750,7 @@
   "latitude": 35.9203334,
   "longitude": -84.0738327,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Sursa Massage and Wellness",
   "website_candidate": "https://www.sursamassageandwellness.com/",
   "website_source_url": ""
@@ -4391,7 +4774,7 @@
   "latitude": 35.0677962,
   "longitude": -85.3156473,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Chill One Hour Integrated Massage",
   "website_candidate": "https://www.c1hmassage.com/",
   "website_source_url": ""
@@ -4415,7 +4798,7 @@
   "latitude": 36.1628692,
   "longitude": -86.7759858,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Hart & Huntington Tattoo Co.",
   "website_candidate": "https://hhtattoonashville.com/",
   "website_source_url": ""
@@ -4439,57 +4822,9 @@
   "latitude": 35.7559251,
   "longitude": -83.9500787,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Studio 617 Tattoos",
   "website_candidate": "https://www.studio617tattoos.com/",
-  "website_source_url": ""
- },
- {
-  "name": "I Love You Tattoo",
-  "city": "Maryville",
-  "state": "TN",
-  "street_address": "143 Cherokee Heights Drive",
-  "zip_code": "37801",
-  "county": "Blount",
-  "categories": [
-   "tattoo_artist"
-  ],
-  "website_url": "https://iloveyou.tattoo/",
-  "phone": "(865) 724-1322",
-  "source_name": "OpenStreetMap contributors",
-  "source_url": "https://www.openstreetmap.org/node/14052693102",
-  "source_external_id": "osm:node/14052693102",
-  "license_number": null,
-  "latitude": 35.7303721,
-  "longitude": -83.9980399,
-  "operational_status": "verified",
-  "checked_at": "2026-11-24",
-  "raw_name": "I Love You Tattoo",
-  "website_candidate": "https://iloveyou.tattoo/",
-  "website_source_url": ""
- },
- {
-  "name": "Dark Raine Tattoo",
-  "city": "Clarksville",
-  "state": "TN",
-  "street_address": "1148 College Street",
-  "zip_code": "37040",
-  "county": "",
-  "categories": [
-   "tattoo_artist"
-  ],
-  "website_url": "https://dark-raine-tattoo-studio-llc-105288.square.site/",
-  "phone": "(931) 266-0680",
-  "source_name": "OpenStreetMap contributors",
-  "source_url": "https://www.openstreetmap.org/node/14072941870",
-  "source_external_id": "osm:node/14072941870",
-  "license_number": null,
-  "latitude": 36.5343927,
-  "longitude": -87.3416503,
-  "operational_status": "verified",
-  "checked_at": "2026-11-24",
-  "raw_name": "Dark Raine Tattoo",
-  "website_candidate": "https://dark-raine-tattoo-studio-llc-105288.square.site/",
   "website_source_url": ""
  },
  {
@@ -4511,7 +4846,7 @@
   "latitude": 36.5276768,
   "longitude": -87.3592783,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Tattoo Technique",
   "website_candidate": "https://www.tattootechnique97.com/",
   "website_source_url": ""
@@ -4535,7 +4870,7 @@
   "latitude": 35.9427,
   "longitude": -83.9112674,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Hard Knox Tattoo",
   "website_candidate": "https://hard-knox-tattoo.mapsite.site/",
   "website_source_url": ""
@@ -4559,7 +4894,7 @@
   "latitude": 36.5513935,
   "longitude": -87.3959789,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Harmony Massage",
   "website_candidate": "https://mysite.vagaro.com/harmonymassageclarksville/home",
   "website_source_url": ""
@@ -4583,7 +4918,7 @@
   "latitude": 35.0338647,
   "longitude": -85.1595339,
   "operational_status": "verified",
-  "checked_at": "2026-11-24",
+  "checked_at": "2026-12-02",
   "raw_name": "Massage Envy",
   "website_candidate": "https://locations.massageenvy.com/tennessee/chattanooga/2100-hamilton-place-blvd.html",
   "website_source_url": ""

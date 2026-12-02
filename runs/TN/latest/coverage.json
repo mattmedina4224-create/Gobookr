@@ -1,10 +1,10 @@
 {
  "state": "TN",
  "census_places": 501,
- "places_covered": 40,
- "place_coverage_pct": 8,
+ "places_covered": 42,
+ "place_coverage_pct": 8.4,
  "census_counties": 95,
- "counties_covered": 29,
+ "counties_covered": 31,
  "counties_uncovered": [
   "Bedford County",
   "Benton County",
@@ -27,7 +27,6 @@
   "Giles County",
   "Grainger County",
   "Grundy County",
-  "Hamblen County",
   "Hancock County",
   "Hardeman County",
   "Haywood County",
@@ -37,7 +36,6 @@
   "Houston County",
   "Humphreys County",
   "Jackson County",
-  "Jefferson County",
   "Johnson County",
   "Lake County",
   "Lauderdale County",
@@ -76,11 +74,15 @@
  "communities_outside_census_places": [
   {
    "city": "Nashville",
-   "shops": 18
+   "shops": 19
   },
   {
    "city": "Nashville-Davidson Metropolitan Government (Balance)",
-   "shops": 6
+   "shops": 5
+  },
+  {
+   "city": "Hixson",
+   "shops": 2
   },
   {
    "city": "Antioch",
@@ -88,10 +90,6 @@
   },
   {
    "city": "Cordova",
-   "shops": 2
-  },
-  {
-   "city": "Hixson",
    "shops": 2
   },
   {
@@ -110,23 +108,35 @@
  "top_covered_places": [
   {
    "name": "Knoxville",
-   "shops": 41
+   "shops": 45
   },
   {
    "name": "Chattanooga",
-   "shops": 21
-  },
-  {
-   "name": "Johnson City",
-   "shops": 11
+   "shops": 23
   },
   {
    "name": "Clarksville",
    "shops": 10
   },
   {
+   "name": "Johnson City",
+   "shops": 10
+  },
+  {
    "name": "Oak Ridge",
    "shops": 7
+  },
+  {
+   "name": "Cleveland",
+   "shops": 6
+  },
+  {
+   "name": "Cookeville",
+   "shops": 5
+  },
+  {
+   "name": "Memphis",
+   "shops": 5
   },
   {
    "name": "Alcoa",
@@ -138,26 +148,26 @@
   },
   {
    "name": "Kingsport",
-   "shops": 5
-  },
-  {
-   "name": "Cleveland",
    "shops": 4
   },
   {
-   "name": "Cookeville",
-   "shops": 4
-  },
-  {
-   "name": "Maryville",
-   "shops": 4
-  },
-  {
-   "name": "Bristol",
+   "name": "Elizabethton",
    "shops": 3
   },
   {
-   "name": "Memphis",
+   "name": "Gallatin",
+   "shops": 3
+  },
+  {
+   "name": "Murfreesboro",
+   "shops": 3
+  },
+  {
+   "name": "Hendersonville",
+   "shops": 3
+  },
+  {
+   "name": "Maryville",
    "shops": 3
   },
   {
@@ -165,23 +175,15 @@
    "shops": 2
   },
   {
+   "name": "Bristol",
+   "shops": 2
+  },
+  {
    "name": "Tullahoma",
    "shops": 2
   },
   {
-   "name": "Elizabethton",
-   "shops": 2
-  },
-  {
    "name": "Athens",
-   "shops": 2
-  },
-  {
-   "name": "Gallatin",
-   "shops": 2
-  },
-  {
-   "name": "Hendersonville",
    "shops": 2
   },
   {
@@ -213,6 +215,10 @@
    "shops": 1
   },
   {
+   "name": "Nolensville",
+   "shops": 1
+  },
+  {
    "name": "Ashland City",
    "shops": 1
   },
@@ -226,10 +232,6 @@
   },
   {
    "name": "Rogersville",
-   "shops": 1
-  },
-  {
-   "name": "Murfreesboro",
    "shops": 1
   },
   {
@@ -257,15 +259,11 @@
    "shops": 1
   },
   {
+   "name": "Morristown",
+   "shops": 1
+  },
+  {
    "name": "Smyrna",
-   "shops": 1
-  },
-  {
-   "name": "Dyersburg",
-   "shops": 1
-  },
-  {
-   "name": "Ethridge",
    "shops": 1
   }
  ],
@@ -278,7 +276,12 @@
   {
    "name": "Halls",
    "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 6
+   "held_candidates": 7
+  },
+  {
+   "name": "Oakland",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 7
   },
   {
    "name": "Atoka",
@@ -297,11 +300,6 @@
   },
   {
    "name": "Martin",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 5
-  },
-  {
-   "name": "Oakland",
    "type": "INCORPORATED PLACE",
    "held_candidates": 5
   },
@@ -401,6 +399,11 @@
    "held_candidates": 2
   },
   {
+   "name": "Fayetteville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
    "name": "Henderson",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
@@ -417,6 +420,11 @@
   },
   {
    "name": "Loudon",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "McMinnville",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -496,11 +504,6 @@
    "held_candidates": 1
   },
   {
-   "name": "Fayetteville",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Grand Junction",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
@@ -512,6 +515,11 @@
   },
   {
    "name": "Jamestown",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Jasper",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -541,27 +549,12 @@
    "held_candidates": 1
   },
   {
-   "name": "McMinnville",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Morristown",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Mountain City",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
    "name": "Newbern",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Nolensville",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -651,6 +644,6 @@
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 385,
+ "uncovered_places_without_candidates": 384,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
