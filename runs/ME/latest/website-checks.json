@@ -1,27 +1,261 @@
 {
+ "http://www.michaeltaylorhair.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 94
+ },
+ "http://oceanwavessalon.net/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 122
+ },
+ "https://www.supercuts.com/locations/me/westbrook/westbrook-plaza-haircuts-80573.html": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 231
+ },
+ "https://www.acapellosalons.com/": {
+  "status": "error",
+  "http_status": 502,
+  "ms": 238
+ },
+ "https://www.saundaryasalon.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 246
+ },
+ "https://www.desantosmensgrooming.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 291
+ },
+ "https://www.jaysbarbering.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 375
+ },
+ "https://www.supercuts.com/locations/me/waterville/the-shops-at-waterville-haircuts-80586.html": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 312
+ },
+ "https://echosalonbh.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 446
+ },
+ "https://cornerstonebarbershop.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 468
+ },
+ "https://www.starzhairstudio.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 305
+ },
+ "https://www.beicapelli.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 347
+ },
+ "https://cliffsbarbershop.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 408
+ },
+ "https://latitude-forty-five.square.site/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 515
+ },
+ "https://www.houseofjhenry.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 480
+ },
+ "https://www.orbithair.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 688
+ },
+ "https://www.muah.salon/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 939
+ },
+ "http://www.hairunlimitedme.com/default.asp": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 276
+ },
+ "https://www.chuffedbarbershop.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 312
+ },
+ "https://www.supercuts.com/locations/me/augusta/journal-square-retail-center-haircuts-81344.html": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 20
+ },
+ "https://www.chairsalon.me/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 704
+ },
+ "https://www.foiledmaine.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 250
+ },
+ "http://sarahjeanneslewiston.net/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 142
+ },
+ "https://frankiecintron.setmore.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1076
+ },
  "http://tcnailsme.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 8
+  "ms": 161
+ },
+ "https://mintsalonblock.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1063
+ },
+ "https://greenenvysalon.com/": {
+  "status": "error",
+  "error": "UND_ERR_SOCKET",
+  "ms": 310
+ },
+ "https://purespastudio.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 188
  },
  "https://le-nails-old-town.edan.io/": {
   "status": "blocked",
   "http_status": 403,
-  "ms": 54
+  "ms": 164
+ },
+ "http://bathandbodyworks.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "http://www.bathandbodyworks.com/",
+  "ms": 551
+ },
+ "https://www.alchemistsalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 110
+ },
+ "https://headlinesbangor.com/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 108
  },
  "https://leosnailspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 61
+  "ms": 455
+ },
+ "https://northernrootssalonandspa.business.site/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 842
+ },
+ "https://theprincesslounge.glossgenius.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 527
  },
  "http://www.rootsspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 162
+  "ms": 260
+ },
+ "https://www.kvwellnesscenter.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 306
+ },
+ "https://www.hallspondhealingarts.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 204
+ },
+ "https://www.onpointtattoocompany.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 223
+ },
+ "https://www.coastallightmassage.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 57
+ },
+ "https://www.vagaro.com/highandtight": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://mysite.vagaro.com/highandtight",
+  "ms": 1261
+ },
+ "https://glowsalonbelfast.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.glowsalonbelfast.com/",
+  "ms": 418
+ },
+ "https://venomink.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 401
+ },
+ "https://vagaro.com/themillsbarbershop": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.vagaro.com/themillsbarbershop",
+  "ms": 1750
+ },
+ "http://www.coopacreations.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 184
+ },
+ "https://abodyinknead.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 235
+ },
+ "https://www.timberhearthtattoo.co/booking-an-appointment": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 250
  },
  "https://www.ulta.com/stores/augusta-me-412": {
   "status": "live",
   "http_status": 200,
-  "ms": 491
+  "ms": 687
+ },
+ "https://www.hayeschiropracticcenter.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 210
+ },
+ "https://abbysbeautylounge.glossgenius.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1446
+ },
+ "https://www.oubliettetattoo.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 650
  }
 }
