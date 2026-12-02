@@ -32,9 +32,12 @@ async function completeSetup(p) {
       await el.fill(v).catch(() => {});
     }
     const before = p.url();
+    const btns = await form.locator('button[type="submit"]').evaluateAll((bs) => bs.map((b) => `${b.name || ''}=${b.value || ''}:${b.textContent.trim()}`));
     const btn = form.locator('button[type="submit"]:not([name="_setup_exit"]):not([name="_setup_add_more"])').last();
-    await Promise.all([p.waitForNavigation({ waitUntil: 'domcontentloaded' }).catch(() => {}), btn.click()]);
-    if (p.url() === before) break;
+    await Promise.all([p.waitForNavigation({ waitUntil: 'domcontentloaded', timeout: 15000 }).catch(() => {}), btn.click()]);
+    const alertText = await p.locator('.flash, [role="alert"], .error, .alert').allInnerTexts().catch(() => []);
+    console.log(`SETUP-STEP ${before.replace(BASE, '')} buttons=${JSON.stringify(btns)} → ${p.url().replace(BASE, '')} alerts=${JSON.stringify(alertText.map((t) => t.trim()).filter(Boolean).slice(0, 3))}`);
+    if (p.url() === before) { await shot(p, 'setup-stuck'); break; }
   }
   return visited;
 }
