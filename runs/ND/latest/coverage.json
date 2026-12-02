@@ -1,10 +1,10 @@
 {
  "state": "ND",
  "census_places": 406,
- "places_covered": 7,
- "place_coverage_pct": 1.7,
+ "places_covered": 6,
+ "place_coverage_pct": 1.5,
  "census_counties": 53,
- "counties_covered": 6,
+ "counties_covered": 5,
  "counties_uncovered": [
   "Adams County",
   "Barnes County",
@@ -52,24 +52,17 @@
   "Traill County",
   "Walsh County",
   "Ward County",
-  "Wells County"
+  "Wells County",
+  "Williams County"
  ],
  "communities_outside_census_places": [],
  "top_covered_places": [
   {
    "name": "Fargo",
-   "shops": 6
+   "shops": 5
   },
   {
    "name": "Bismarck",
-   "shops": 4
-  },
-  {
-   "name": "Dickinson",
-   "shops": 2
-  },
-  {
-   "name": "Williston",
    "shops": 1
   },
   {
@@ -81,6 +74,10 @@
    "shops": 1
   },
   {
+   "name": "Dickinson",
+   "shops": 1
+  },
+  {
    "name": "West Fargo",
    "shops": 1
   }
@@ -89,50 +86,15 @@
   {
    "name": "Minot",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 8
-  },
-  {
-   "name": "Mandan",
-   "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "Valley City",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Devils Lake",
+   "name": "Williston",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Beach",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Cogswell",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Finley",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Forman",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Glen Ullin",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Grafton",
+   "name": "Devils Lake",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -142,41 +104,11 @@
    "held_candidates": 1
   },
   {
-   "name": "Kulm",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Lakota",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Lidgerwood",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Mayville",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "McClusky",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Rolla",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Tolna",
+   "name": "Valley City",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 381,
+ "uncovered_places_without_candidates": 395,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
