@@ -1,8 +1,8 @@
 {
  "state": "LA",
  "census_places": 488,
- "places_covered": 27,
- "place_coverage_pct": 5.5,
+ "places_covered": 28,
+ "place_coverage_pct": 5.7,
  "census_counties": 64,
  "counties_covered": 18,
  "counties_uncovered": [
@@ -62,11 +62,11 @@
  "top_covered_places": [
   {
    "name": "Baton Rouge",
-   "shops": 15
+   "shops": 18
   },
   {
    "name": "Metairie",
-   "shops": 11
+   "shops": 12
   },
   {
    "name": "New Orleans",
@@ -89,6 +89,10 @@
    "shops": 3
   },
   {
+   "name": "Kenner",
+   "shops": 3
+  },
+  {
    "name": "Covington",
    "shops": 2
   },
@@ -97,7 +101,7 @@
    "shops": 2
   },
   {
-   "name": "Kenner",
+   "name": "Shreveport",
    "shops": 2
   },
   {
@@ -125,7 +129,7 @@
    "shops": 1
   },
   {
-   "name": "Shreveport",
+   "name": "Westlake",
    "shops": 1
   },
   {
@@ -178,6 +182,11 @@
   {
    "name": "Mandeville",
    "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Moss Bluff",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 5
   },
   {
@@ -246,11 +255,6 @@
    "held_candidates": 2
   },
   {
-   "name": "Moss Bluff",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 2
-  },
-  {
    "name": "Addis",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
@@ -258,6 +262,11 @@
   {
    "name": "Avondale",
    "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Blanchard",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
@@ -356,11 +365,6 @@
    "held_candidates": 1
   },
   {
-   "name": "Westlake",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Winnsboro",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
@@ -371,6 +375,6 @@
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 421,
+ "uncovered_places_without_candidates": 420,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
