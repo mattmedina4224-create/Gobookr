@@ -1,11 +1,12 @@
 {
  "state": "IN",
  "census_places": 695,
- "places_covered": 58,
- "place_coverage_pct": 8.3,
+ "places_covered": 57,
+ "place_coverage_pct": 8.2,
  "census_counties": 92,
- "counties_covered": 34,
+ "counties_covered": 33,
  "counties_uncovered": [
+  "Adams County",
   "Bartholomew County",
   "Benton County",
   "Blackford County",
@@ -181,6 +182,10 @@
    "shops": 2
   },
   {
+   "name": "Michigan City",
+   "shops": 2
+  },
+  {
    "name": "Huntingburg",
    "shops": 2
   },
@@ -235,10 +240,6 @@
   {
    "name": "Kokomo",
    "shops": 1
-  },
-  {
-   "name": "Chesterton",
-   "shops": 1
   }
  ],
  "uncovered_places_with_held_candidates": [
@@ -291,6 +292,11 @@
    "name": "Whitestown",
    "type": "INCORPORATED PLACE",
    "held_candidates": 6
+  },
+  {
+   "name": "Decatur",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
   },
   {
    "name": "Granger",
