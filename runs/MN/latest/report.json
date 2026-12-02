@@ -2,14 +2,14 @@
  "state": "MN",
  "state_name": "Minnesota",
  "wave": 5,
- "created_at": "2026-11-24T23:40:25.921Z",
+ "created_at": "2026-12-02T10:05:14.316Z",
  "staging_only": true,
  "sources": [
   {
    "name": "OpenStreetMap (Overpass)",
-   "url": "https://overpass-api.de/api/interpreter",
+   "url": "https://overpass.private.coffee/api/interpreter",
    "status": "processed",
-   "records": 1381,
+   "records": 1488,
    "parts_ok": 4,
    "parts_total": 4
   },
@@ -17,7 +17,7 @@
    "name": "U.S. Census Geocoder (place containing map point)",
    "url": "https://geocoding.geo.census.gov/",
    "status": "processed",
-   "records": 667
+   "records": 709
   }
  ],
  "license_records_scanned": 0,
@@ -28,27 +28,27 @@
  "license_type_counts": [],
  "license_type_lookup": [],
  "census_city_lookup": {
-  "attempted": 669,
-  "filled": 667,
+  "attempted": 714,
+  "filled": 709,
   "failed": 0
  },
- "mapped_beauty_places": 1381,
- "overpass_endpoint": "https://overpass-api.de/api/interpreter",
- "total_candidates": 1265,
- "with_websites": 337,
+ "mapped_beauty_places": 1488,
+ "overpass_endpoint": "https://overpass.private.coffee/api/interpreter",
+ "total_candidates": 1365,
+ "with_websites": 389,
  "category_counts": {
-  "hair": 696,
-  "barber": 142,
+  "hair": 649,
+  "barber": 125,
   "nails": 254,
   "spray_tanning": 39,
   "makeup": 31,
   "skincare": 27,
   "salon_suites": 4,
   "lashes": 18,
-  "brows": 7,
-  "waxing": 11,
-  "massage": 24,
-  "tattoo": 12
+  "waxing": 12,
+  "massage": 110,
+  "brows": 6,
+  "tattoo": 90
  },
  "errors": [],
  "note": "A license record or map listing alone does not prove a business is open. The importer publishes only rows that meet its rules; the rest are held.",
