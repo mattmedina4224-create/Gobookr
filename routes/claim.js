@@ -18,7 +18,7 @@ module.exports = function (router) {
     if (ctx.currentUser && Number(pro.user_id) === Number(ctx.currentUser.id)) return redirect(ctx.res, '/dashboard/pro');
     const signedIn = Boolean(ctx.currentUser);
     const alreadyPending = signedIn ? Boolean(pendingClaim(pro.id, ctx.currentUser.id)) : false;
-    if (pro.user_id || pro.claim_status === 'claimed') return send(ctx.res, '<h1>This profile has already been claimed.</h1>', 409);
+    if (pro.user_id || pro.claim_status === 'claimed') return send(ctx.res, layout({ title: 'Profile already claimed', robots: 'noindex,follow', currentUser: ctx.currentUser, session: ctx.session, body: `<section class="section container" style="max-width:640px;"><h1>This profile has already been claimed</h1><p>The professional manages this profile. If something on it is wrong, you can report it from the profile page.</p><p><a class="btn" href="/pro/${pro.id}">View profile</a></p></section>` }), 409);
     const actionHtml = alreadyPending
       ? `<div class="panel claim-status-card"><span class="badge category">Under review</span><h2>Claim request received</h2><p class="muted">We’re reviewing the ownership details you submitted. You can keep using Tovara while the profile remains public.</p><p class="muted claim-next-step"><strong>What happens next:</strong> after approval, this profile will be connected to your account and your 30-day professional trial will begin.</p></div>`
       : signedIn
@@ -53,7 +53,7 @@ module.exports = function (router) {
     DO UPDATE SET verification_method = EXCLUDED.verification_method,
                   verification_evidence = EXCLUDED.verification_evidence
     RETURNING id`).run(pro.id, ctx.currentUser.id, verificationMethod, verificationEvidence);
-    if (!result.changes) return send(ctx.res, '<h1>This profile is not available to claim.</h1>', 409);
+    if (!result.changes) return send(ctx.res, layout({ title: 'Profile not available to claim', robots: 'noindex,follow', currentUser: ctx.currentUser, session: ctx.session, body: `<section class="section container" style="max-width:640px;"><h1>This profile is not available to claim</h1><p>It may already be claimed or under review.</p><p><a class="btn" href="/pro/${pro.id}">View profile</a></p></section>` }), 409);
     redirect(ctx.res, `/pro/${pro.id}/claim`);
   });
 };

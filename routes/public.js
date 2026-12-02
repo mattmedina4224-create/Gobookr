@@ -27,6 +27,14 @@ const CATEGORY_VALUES = new Set(['', ...PROFESSIONAL_CATEGORY_VALUES]);
 const RESULT_TYPES = new Set(['all', 'professionals', 'businesses']);
 
 function queryText(value, max = 100) { return String(value || '').trim().slice(0, max); }
+// Location text when no map center is known. "Lakewood, CO" must match city = Lakewood and state = CO; matching the
+// whole string against the city column found nothing for any "City, ST" search.
+function textLocationFilter(value, prefix = '') {
+  const parts = String(value || '').split(',').map((part) => part.trim()).filter(Boolean);
+  if (parts.length === 2 && parts[0] && /^[A-Za-z]{2}$/.test(parts[1])) return { sql: ` AND LOWER(${prefix}city) = LOWER(?) AND UPPER(${prefix}state) = ?`, args: [parts[0], parts[1].toUpperCase()] };
+  const like = likeValue(value);
+  return { sql: ` AND (${prefix}city LIKE ? ESCAPE '\\' OR ${prefix}state LIKE ? ESCAPE '\\' OR ${prefix}zip_code LIKE ? ESCAPE '\\')`, args: [like, like, like] };
+}
 function likeValue(value) { return '%' + String(value).replace(/[\\%_]/g, (char) => '\\' + char) + '%'; }
 // The professional's own booking page, or '' when the stored link is unsafe or only a marketplace search page.
 function directBookingUrl(value) {
@@ -185,7 +193,7 @@ module.exports = function (router) {
           AND mc.campaign_type IN ('openings-today','last-minute')
           AND mc.created_at >= CURRENT_DATE`;
       const args = [];
-      if (city) { sql += " AND (p.city LIKE ? ESCAPE '\\\\' OR p.state LIKE ? ESCAPE '\\\\' OR p.zip_code LIKE ? ESCAPE '\\\\')"; const value = likeValue(city); args.push(value, value, value); }
+      if (city) { const loc = textLocationFilter(city, 'p.'); sql += loc.sql; args.push(...loc.args); }
       if (category) { sql += ' AND EXISTS (SELECT 1 FROM pro_categories pc WHERE pc.pro_id = p.id AND pc.category = ?)'; args.push(category); }
       sql += ' ORDER BY mc.created_at DESC LIMIT 100';
       openings = db.prepare(sql).all(...args);
@@ -231,7 +239,7 @@ module.exports = function (router) {
     let sql = "SELECT pro_profiles.* FROM pro_profiles LEFT JOIN subscriptions search_sub ON search_sub.pro_id=pro_profiles.id WHERE ((pro_profiles.user_id IS NULL AND pro_profiles.claim_status IN ('unclaimed','claim_pending') AND COALESCE(pro_profiles.business_name,'') <> '' AND COALESCE(pro_profiles.city,'') <> '' AND COALESCE(pro_profiles.state,'') <> '' AND COALESCE(pro_profiles.source_url,'') <> '' AND COALESCE(pro_profiles.source_name,'') <> '') OR (pro_profiles.user_id IS NOT NULL AND pro_profiles.onboarding_completed=1 AND (search_sub.status='active' OR (search_sub.status='trialing' AND search_sub.trial_ends_at > CURRENT_TIMESTAMP) OR (search_sub.status IN ('past_due','unpaid') AND search_sub.past_due_since IS NOT NULL AND search_sub.past_due_since > CURRENT_TIMESTAMP - INTERVAL '7 days'))))"; const args = [];
     if(businessTeam.enabled()) sql=sql.replace("search_sub.status='active'",`EXISTS(SELECT 1 FROM (${businessTeam.coverageSql}) sponsored WHERE sponsored.pro_id=pro_profiles.id) OR search_sub.status='active'`);
     if (category) { sql += ' AND EXISTS (SELECT 1 FROM pro_categories pc WHERE pc.pro_id = pro_profiles.id AND pc.category = ?)'; args.push(category); }
-    if (city && !hasRadiusCenter) { sql += " AND (city LIKE ? ESCAPE '\\' OR state LIKE ? ESCAPE '\\' OR zip_code LIKE ? ESCAPE '\\')"; const value = likeValue(city); args.push(value, value, value); }
+    if (city && !hasRadiusCenter) { const loc = textLocationFilter(city); sql += loc.sql; args.push(...loc.args); }
     const textSearch = q ? specialtySearch.buildSearch(q) : null;
     if (textSearch) { sql += ' AND ' + textSearch.where; args.push(...textSearch.args); }
     const cityOnlyProSql = cityOnly ? sql + ' AND ' + cityOnly.sql : '';
@@ -262,7 +270,7 @@ module.exports = function (router) {
     if (q) cityOnlyResults = cityOnlyResults.map(pro => ({ ...pro, matchReason: specialtySearch.explain(pro,q) }));
     if (resultType === 'businesses') results = [];
     let businessSql = 'SELECT * FROM shops WHERE 1=1'; const businessArgs = [];
-    if (city && !hasRadiusCenter) { businessSql += " AND (city LIKE ? OR state LIKE ? OR zip_code LIKE ?)"; const value = likeValue(city); businessArgs.push(value, value, value); }
+    if (city && !hasRadiusCenter) { const loc = textLocationFilter(city); businessSql += loc.sql; businessArgs.push(...loc.args); }
     if (q) { businessSql += " AND name LIKE ?"; businessArgs.push(likeValue(q)); }
     const cityOnlyBusinessSql = cityOnly ? businessSql + ' AND ' + cityOnly.sql + ' ORDER BY id DESC LIMIT 50' : '';
     const cityOnlyBusinessArgs = cityOnly ? [...businessArgs, ...cityOnly.args] : [];
@@ -304,7 +312,7 @@ module.exports = function (router) {
     const cityOnlyShownFrom = cityOnlyCount ? cityOnlyOffset + 1 : 0; const cityOnlyShownTo = cityOnlyOffset + cityOnlyCount;
     const cityOnlyHasMore = cityOnlyOffset + cityOnlyResults.length < cityOnlyTotal;
     const cityOnlyHtml = cityOnlyCount ? `<section class="city-only-results" aria-labelledby="city-only-heading"><h2 id="city-only-heading">Also listed in ${escapeHtml(cityOnly.label)}</h2><p class="search-location-note">${cityOnlyShownFrom}–${cityOnlyShownTo} of ${cityOnlyGrandTotal} listed in ${escapeHtml(cityOnly.label)}. Exact locations are not available yet, so these listings may be outside your ${radius}-mile radius.</p><div class="pro-grid">${cityOnlyResults.map(pro => proCard(pro, ctx, savedIds)).join('')}${cityOnlyBusinesses.map(businessCard).join('')}</div>${cityOnlyHasMore ? `<div class="search-more"><a class="btn secondary" href="${filterLink({ more: cityOnlyPage + 1 })}#city-only-heading">Show more in ${escapeHtml(cityOnly.label)}</a></div>` : ''}</section>` : '';
-    let locationNote = !hasRadiusCenter && city ? '<p class="search-location-note">Showing location-text matches. We could not determine a map center, so the distance filter has not been applied. Try a ZIP code or include the state.</p>' : hasRadiusCenter && !hasGps ? `<p class="search-location-note">Distances are measured from the center of ${escapeHtml(centerLabel)}.</p>` : '';
+    let locationNote = !hasRadiusCenter && city ? '<p class="search-location-note">Showing professionals listed in this city. Distance filtering isn’t available for this location yet; try a ZIP code to search by distance.</p>' : hasRadiusCenter && !hasGps ? `<p class="search-location-note">Distances are measured from the center of ${escapeHtml(centerLabel)}.</p>` : '';
     const broadenDistance = radius !== null && radius < 19 ? [1,2,3,4,5,7,9,11,13,15,17,19].find((m) => m > radius) : null;
     const emptySearchActions = [
       broadenDistance ? `<a class="btn" href="${filterLink({ radius: broadenDistance })}">Search within ${broadenDistance} miles</a>` : '',

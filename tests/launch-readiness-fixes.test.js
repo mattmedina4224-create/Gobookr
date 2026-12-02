@@ -48,3 +48,17 @@ test('result summary names city listings instead of "0 results"', () => {
   const pub = fs.readFileSync(path.join(root, 'routes', 'public.js'), 'utf8');
   assert.match(pub, /!totalResults && cityOnlyGrandTotal \? `\$\{cityOnlyGrandTotal\} listed in/);
 });
+
+test('"City, ST" searches without a map center match the city and state, not the whole string', () => {
+  const src = fs.readFileSync(path.join(root, 'routes', 'public.js'), 'utf8');
+  const fn = src.slice(src.indexOf('function textLocationFilter'), src.indexOf('function likeValue'));
+  const likeSrc = src.slice(src.indexOf('function likeValue'), src.indexOf('\n', src.indexOf('function likeValue')));
+  const textLocationFilter = new Function(`${likeSrc}\n${fn}\nreturn textLocationFilter;`)();
+  assert.deepEqual(textLocationFilter('Lakewood, CO').args, ['Lakewood', 'CO']);
+  assert.match(textLocationFilter('Lakewood, CO').sql, /LOWER\(city\) = LOWER\(\?\) AND UPPER\(state\) = \?/);
+  assert.deepEqual(textLocationFilter('Highlands Ranch, co', 'p.').args, ['Highlands Ranch', 'CO']);
+  assert.match(textLocationFilter('Highlands Ranch, co', 'p.').sql, /p\.city/);
+  assert.deepEqual(textLocationFilter('Lakewood').args, ['%Lakewood%', '%Lakewood%', '%Lakewood%']);
+  assert.equal((src.match(/textLocationFilter\(city/g) || []).length, 3);
+  for (const file of ['pro-entry.js', 'business-team.js', 'pro.js']) assert.doesNotMatch(fs.readFileSync(path.join(root, 'routes', file), 'utf8'), /GOBOOKR (FOR|·)/);
+});
