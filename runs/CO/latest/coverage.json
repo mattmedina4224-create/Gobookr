@@ -55,115 +55,115 @@
  "top_covered_places": [
   {
    "name": "Denver",
-   "shops": 780
+   "shops": 747
   },
   {
    "name": "Colorado Springs",
-   "shops": 543
+   "shops": 495
   },
   {
    "name": "Aurora",
-   "shops": 257
+   "shops": 248
   },
   {
    "name": "Fort Collins",
-   "shops": 208
+   "shops": 185
   },
   {
    "name": "Grand Junction",
-   "shops": 184
-  },
-  {
-   "name": "Lakewood",
-   "shops": 159
+   "shops": 175
   },
   {
    "name": "Littleton",
-   "shops": 156
+   "shops": 153
+  },
+  {
+   "name": "Lakewood",
+   "shops": 143
   },
   {
    "name": "Westminster",
-   "shops": 130
-  },
-  {
-   "name": "Boulder",
-   "shops": 130
-  },
-  {
-   "name": "Centennial",
-   "shops": 119
+   "shops": 125
   },
   {
    "name": "Loveland",
-   "shops": 115
+   "shops": 108
   },
   {
-   "name": "Arvada",
-   "shops": 109
+   "name": "Centennial",
+   "shops": 106
   },
   {
    "name": "Thornton",
-   "shops": 104
+   "shops": 103
+  },
+  {
+   "name": "Boulder",
+   "shops": 103
+  },
+  {
+   "name": "Arvada",
+   "shops": 102
   },
   {
    "name": "Pueblo",
-   "shops": 97
-  },
-  {
-   "name": "Parker",
    "shops": 94
   },
   {
+   "name": "Parker",
+   "shops": 88
+  },
+  {
    "name": "Longmont",
-   "shops": 91
+   "shops": 85
   },
   {
    "name": "Greeley",
-   "shops": 84
-  },
-  {
-   "name": "Castle Rock",
-   "shops": 69
-  },
-  {
-   "name": "Englewood",
-   "shops": 67
+   "shops": 80
   },
   {
    "name": "Lone Tree",
-   "shops": 66
+   "shops": 65
+  },
+  {
+   "name": "Englewood",
+   "shops": 65
+  },
+  {
+   "name": "Castle Rock",
+   "shops": 62
   },
   {
    "name": "Highlands Ranch",
-   "shops": 65
-  },
-  {
-   "name": "Greenwood Village",
-   "shops": 65
-  },
-  {
-   "name": "Wheat Ridge",
    "shops": 61
   },
   {
+   "name": "Greenwood Village",
+   "shops": 61
+  },
+  {
+   "name": "Wheat Ridge",
+   "shops": 54
+  },
+  {
    "name": "Broomfield",
-   "shops": 55
+   "shops": 51
   },
   {
    "name": "Brighton",
-   "shops": 46
+   "shops": 44
   },
   {
    "name": "Durango",
-   "shops": 41
+   "shops": 40
   },
   {
    "name": "Lafayette",
-   "shops": 34
+   "shops": 33
   },
   {
    "name": "Northglenn",
-   "shops": 31
+   "shops": 30
   },
   {
    "name": "Montrose",
@@ -174,12 +174,8 @@
    "shops": 29
   },
   {
-   "name": "Louisville",
-   "shops": 28
-  },
-  {
    "name": "Windsor",
-   "shops": 28
+   "shops": 27
   },
   {
    "name": "Pueblo West",
@@ -190,15 +186,19 @@
    "shops": 23
   },
   {
+   "name": "Louisville",
+   "shops": 22
+  },
+  {
    "name": "Commerce City",
    "shops": 20
   },
   {
-   "name": "Johnstown",
-   "shops": 20
+   "name": "Delta",
+   "shops": 19
   },
   {
-   "name": "Delta",
+   "name": "Johnstown",
    "shops": 19
   },
   {
@@ -210,21 +210,11 @@
    "shops": 17
   },
   {
-   "name": "Salida",
+   "name": "Steamboat Springs",
    "shops": 17
   }
  ],
  "uncovered_places_with_held_candidates": [
-  {
-   "name": "Ken Caryl",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 10
-  },
-  {
-   "name": "Applewood",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 2
-  },
   {
    "name": "Del Norte",
    "type": "INCORPORATED PLACE",
@@ -261,32 +251,12 @@
    "held_candidates": 2
   },
   {
-   "name": "Manitou Springs",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Stratmoor",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 2
-  },
-  {
    "name": "Aspen Park",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
    "name": "Black Hawk",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Blende",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Deer Trail",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -331,6 +301,11 @@
    "held_candidates": 1
   },
   {
+   "name": "Manitou Springs",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Manzanola",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
@@ -361,21 +336,26 @@
    "held_candidates": 1
   },
   {
+   "name": "Snowmass Village",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "South Fork",
    "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Stratmoor",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
    "name": "Tabernash",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
-  },
-  {
-   "name": "West Pleasant View",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 259,
+ "uncovered_places_without_candidates": 263,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }

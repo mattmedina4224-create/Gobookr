@@ -2,7 +2,7 @@
  "state": "CO",
  "state_name": "Colorado",
  "wave": 1,
- "created_at": "2026-11-27T21:43:02.378Z",
+ "created_at": "2026-12-02T07:36:10.608Z",
  "staging_only": true,
  "sources": [
   {
@@ -14,16 +14,17 @@
   {
    "name": "OpenStreetMap (Overpass)",
    "url": "https://overpass.private.coffee/api/interpreter",
-   "status": "processed",
-   "records": 2474,
-   "parts_ok": 4,
-   "parts_total": 4
+   "status": "partial",
+   "records": 1085,
+   "parts_ok": 3,
+   "parts_total": 4,
+   "error": "https://overpass-api.de/api/interpreter [nwr[\"shop\"=\"hairdresser\"](area.a);nwr[\"c]: fetch failed | https://overpass-api.de/api/interpreter [nwr[\"shop\"~\"^(beauty|nails|barber|cosmet]: fetch failed | https://overpass-api.de/api/interpreter [nwr[\"shop\"~\"^(tattoo|massage)$\"](area.a)]: fetch failed | https://overpass.private.coffee/api/interpreter [nwr[\"shop\"~\"^(tattoo|massage)$\"](area.a)]: HTTP 502 https://overpass.private.coffee/api/interpreter | https://overpass.kumi.systems/api/interpreter [nwr[\"shop\"~\"^(tattoo|massage)$\"](area.a)]: The operation was aborted due to timeout | https://overpass-api.de/api/interpreter [nwr[\"shop\"~\"^(tattoo|massage)$\"](area.a)]: fetch failed | https://overpass.private.coffee/api/interpreter [nwr[\"shop\"~\"^(tattoo|massage)$\"](area.a)]: HTTP 504 https://overpass.private.coffee/api/interpreter | https://overpass.kumi.systems/api/interpreter [nwr[\"shop\"~\"^(tattoo|massage)$\"](area.a)]: HTTP 504 https://overpass.kumi.systems/api/interpreter | https://overpass-api.de/api/interpreter [nwr[\"beauty\"~\"^(nails|tanning|eyelash|ey]: fetch failed"
   },
   {
    "name": "U.S. Census Geocoder (place containing map point)",
    "url": "https://geocoding.geo.census.gov/",
    "status": "processed",
-   "records": 809
+   "records": 320
   }
  ],
  "license_records_scanned": 23299,
@@ -115,31 +116,41 @@
   }
  ],
  "census_city_lookup": {
-  "attempted": 821,
-  "filled": 809,
+  "attempted": 326,
+  "filled": 320,
   "failed": 0
  },
- "mapped_beauty_places": 2474,
+ "mapped_beauty_places": 1085,
  "overpass_endpoint": "https://overpass.private.coffee/api/interpreter",
- "total_candidates": 8693,
- "with_websites": 829,
+ "total_candidates": 7436,
+ "with_websites": 367,
  "category_counts": {
-  "hair": 2867,
+  "hair": 2627,
   "shop_category_review": 2294,
-  "nails": 1336,
-  "barber": 760,
-  "skincare": 467,
-  "lashes": 136,
-  "waxing": 139,
-  "brows": 55,
-  "salon_suites": 28,
-  "makeup": 75,
-  "spray_tanning": 71,
-  "massage": 273,
+  "nails": 966,
+  "barber": 753,
+  "skincare": 407,
+  "lashes": 113,
+  "waxing": 114,
+  "brows": 46,
+  "salon_suites": 26,
+  "makeup": 43,
+  "spray_tanning": 11,
+  "massage": 25,
   "permanent_makeup": 7,
-  "tattoo": 185
+  "tattoo": 4
  },
- "errors": [],
+ "errors": [
+  "osm: https://overpass-api.de/api/interpreter [nwr[\"shop\"=\"hairdresser\"](area.a);nwr[\"c]: fetch failed",
+  "osm: https://overpass-api.de/api/interpreter [nwr[\"shop\"~\"^(beauty|nails|barber|cosmet]: fetch failed",
+  "osm: https://overpass-api.de/api/interpreter [nwr[\"shop\"~\"^(tattoo|massage)$\"](area.a)]: fetch failed",
+  "osm: https://overpass.private.coffee/api/interpreter [nwr[\"shop\"~\"^(tattoo|massage)$\"](area.a)]: HTTP 502 https://overpass.private.coffee/api/interpreter",
+  "osm: https://overpass.kumi.systems/api/interpreter [nwr[\"shop\"~\"^(tattoo|massage)$\"](area.a)]: The operation was aborted due to timeout",
+  "osm: https://overpass-api.de/api/interpreter [nwr[\"shop\"~\"^(tattoo|massage)$\"](area.a)]: fetch failed",
+  "osm: https://overpass.private.coffee/api/interpreter [nwr[\"shop\"~\"^(tattoo|massage)$\"](area.a)]: HTTP 504 https://overpass.private.coffee/api/interpreter",
+  "osm: https://overpass.kumi.systems/api/interpreter [nwr[\"shop\"~\"^(tattoo|massage)$\"](area.a)]: HTTP 504 https://overpass.kumi.systems/api/interpreter",
+  "osm: https://overpass-api.de/api/interpreter [nwr[\"beauty\"~\"^(nails|tanning|eyelash|ey]: fetch failed"
+ ],
  "note": "A license record or map listing alone does not prove a business is open. The importer publishes only rows that meet its rules; the rest are held.",
  "attribution": "OpenStreetMap data © OpenStreetMap contributors (ODbL, https://www.openstreetmap.org/copyright). Licensing data from the listed state open-data portals."
 }
