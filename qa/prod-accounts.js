@@ -112,8 +112,17 @@ async function imagesOn(url) {
   // Profile photo
   await p.goto(BASE + '/dashboard/pro/profile', { waitUntil: 'domcontentloaded' });
   const ppForm = p.locator('form[action="/dashboard/pro/profile-photo"]').first();
-  if (await ppForm.count()) { await ppForm.locator('input[type="file"]').setInputFiles(PRO_PHOTO); await nav(p, ppForm.locator('button[type="submit"]').first().click()); }
-  check('Uploads', 'profile photo upload accepted', (await ppForm.count()) > 0 && !/error=/.test(p.url()), `${decodeURIComponent(p.url().replace(BASE, ''))}`);
+  let ppStatus = '';
+  if (await ppForm.count()) {
+    // Real flow: choose a file → crop dialog opens → "Use photo" uploads the cropped image.
+    await ppForm.locator('input[type="file"]').setInputFiles(PRO_PHOTO);
+    await p.locator('#profile-crop-dialog[open]').waitFor({ timeout: 15000 });
+    await shot(p, 'profile-crop-dialog-phone');
+    await Promise.all([p.waitForNavigation({ waitUntil: 'domcontentloaded', timeout: 30000 }).catch(() => {}), p.locator('#profile-crop-save').click()]);
+    await p.waitForTimeout(2000);
+    ppStatus = await p.locator('#profile-photo-form [role="status"], .flash, [role="alert"]').allInnerTexts().catch(() => []);
+  }
+  check('Uploads', 'profile photo upload accepted', (await ppForm.count()) > 0 && !/error=/.test(p.url()), `${decodeURIComponent(p.url().replace(BASE, ''))} · ${JSON.stringify(ppStatus)}`);
   { const { imgs, statuses } = await imagesOn(`${BASE}/pro/${newId}`); check('Uploads', 'profile photo stored and served from Supabase', imgs.some((u) => /\/profile-photos\//.test(u)) && statuses.every((s) => s.startsWith('200 image/')), statuses.join(' | ')); }
   { const ctx = await phone(); const v = await ctx.newPage(); await v.goto(`${BASE}/pro/${newId}`, { waitUntil: 'networkidle' }); const shown = await v.locator('img[src*="supabase.co/storage"]').evaluateAll((is) => is.map((i) => `${i.naturalWidth}x${i.naturalHeight}`)); check('Uploads', 'both photos render for a visitor on a phone', shown.length >= 2 && shown.every((s) => !/^0x/.test(s)), shown.join(', ')); await shot(v, 'new-pro-public-phone'); await ctx.close(); }
   console.log(`NEW-PRO-ID ${newId}`);
