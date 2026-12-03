@@ -103,7 +103,7 @@ async function imagesOn(url) {
   await p.goto(BASE + '/signup?role=pro', { waitUntil: 'domcontentloaded' });
   await signup(p, 'Tovara QA Test', proEmail, proPass);
   check('Professional signup', 'account created and sent to setup', /onboarding|\/dashboard\/pro/.test(p.url()), `${p.url().replace(BASE, '')} · ${await text(p)}`);
-  const steps = await completeSetup(p, { business_name: 'Tovara QA Test', workplace_name: 'Tovara QA', street_address: '', city: 'Denver', state: 'CO', zip_code: '80202', booking_url: 'https://example.com/tovara-qa-booking', bio: 'Test account used to verify Tovara sign-up. Not a real professional.', years_experience: '1', price_min: '10', price_max: '20' });
+  const steps = await completeSetup(p, { business_name: 'Tovara QA Test', workplace_name: 'Tovara QA', street_address: '100 QA Test Way', city: 'Denver', state: 'CO', zip_code: '80202', booking_url: 'https://example.com/tovara-qa-booking', bio: 'Test account used to verify Tovara sign-up. Not a real professional.', years_experience: '1', price_min: '10', price_max: '20' });
   await shot(p, 'pro-setup-end-phone');
   check('Professional signup', 'setup finished and published', /setup=complete|ready for customers/i.test(decodeURIComponent(p.url())), `${p.url().replace(BASE, '')} · steps: ${steps.join(' → ')}`);
   const newId = await proIdFromDashboard(p);
@@ -144,7 +144,7 @@ async function imagesOn(url) {
   check('Profile claiming', 'owner approved the claim in admin', approved, approved ? 'approved' : 'not approved within 80 minutes');
   if (approved) {
     await p.goto(BASE + '/dashboard/pro', { waitUntil: 'domcontentloaded' });
-    const csteps = await completeSetup(p, { business_name: 'Tovara QA Claim Test', city: 'Denver', state: 'CO', zip_code: '80202', booking_url: 'https://example.com/tovara-qa-claim-booking', bio: 'Test listing used to verify Tovara profile claiming. Not a real professional.', years_experience: '1', price_min: '10', price_max: '20' });
+    const csteps = await completeSetup(p, { business_name: 'Tovara QA Claim Test', street_address: '100 QA Test Way', city: 'Denver', state: 'CO', zip_code: '80202', booking_url: 'https://example.com/tovara-qa-claim-booking', bio: 'Test listing used to verify Tovara profile claiming. Not a real professional.', years_experience: '1', price_min: '10', price_max: '20' });
     await shot(p, 'claimed-setup-end-phone');
     const claimedId = await proIdFromDashboard(p);
     check('Profile claiming', 'claimant manages the same listing (no duplicate)', claimedId === CLAIM_ID, `dashboard links to /pro/${claimedId}`);
