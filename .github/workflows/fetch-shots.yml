@@ -1,0 +1,17 @@
+name: fetch-shots
+on:
+  push:
+    branches: [qa/prod-screenshots]
+    paths: ['.github/workflows/fetch-shots.yml']
+permissions:
+  contents: read
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          B=https://sb-2cax5mxs3mej.vercel.run/s6bfdb10389835d641a74e524
+          for f in ai-home-phone ai-review-ticked-phone after-apply-phone ai-home-desktop ai-review-desktop ai-home-desktop-after; do
+            curl -sf "$B/$f.jpg" -o /tmp/$f.jpg || { echo "MISSING $f"; continue; }
+            echo "SHOT-BEGIN $f"; base64 -w 2000 /tmp/$f.jpg | sed 's/^/SHOT-DATA /'; echo "SHOT-END $f"
+          done
