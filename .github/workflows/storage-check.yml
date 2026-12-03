@@ -21,5 +21,5 @@ jobs:
           echo "== POST upload without credentials (expect auth error unless restricted)"
           printf 'x' > /tmp/x.jpg
           curl -s -X POST -H 'Content-Type: image/jpeg' --data-binary @/tmp/x.jpg -w "\nHTTP %{http_code}\n" "$B/object/portfolio/qa-probe/never-written.jpg"
-          echo "== Tovara pages"
+          echo "== Tovara pages (run 2)"
           for p in / /pro/549 /pro/165; do curl -s -o /tmp/p -w "$p HTTP %{http_code} bytes=%{size_download}\n" "https://gobookr.com$p"; grep -o 'supabase.co/storage[^"'"'"' )]*' /tmp/p | sort -u | head -5; done
