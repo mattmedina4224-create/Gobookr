@@ -1,0 +1,24 @@
+name: prod-accounts
+on:
+  push:
+    branches: [qa/prod-screenshots]
+    paths: ['qa/prod-accounts.js', '.github/workflows/prod-accounts.yml']
+permissions:
+  contents: read
+concurrency: { group: prod-accounts, cancel-in-progress: false }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install --no-save playwright@1 && npx playwright install --with-deps chromium
+      - name: Make labelled test images (generated, not photographs of anyone)
+        run: |
+          convert -size 1200x1200 plasma:peachpuff-sienna -gravity center -pointsize 72 -fill white -annotate 0 'Tovara QA\ntest upload' -quality 82 /tmp/work.jpg
+          convert -size 800x800 gradient:sienna-peachpuff -gravity center -pointsize 60 -fill white -annotate 0 'QA profile\nphoto' -quality 82 /tmp/profile.jpg
+          ls -l /tmp/work.jpg /tmp/profile.jpg
+      - run: node qa/prod-accounts.js
+        env: { CLAIM_PRO_ID: '17062', WORK_PHOTO: /tmp/work.jpg, PRO_PHOTO: /tmp/profile.jpg }
