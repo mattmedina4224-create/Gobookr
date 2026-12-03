@@ -5,7 +5,7 @@ on:
     paths: ['qa/prod-accounts.js', '.github/workflows/prod-accounts.yml']
 permissions:
   contents: read
-concurrency: { group: prod-accounts, cancel-in-progress: false }
+concurrency: { group: prod-accounts, cancel-in-progress: true }
 jobs:
   run:
     runs-on: ubuntu-latest
@@ -17,6 +17,7 @@ jobs:
       - run: npm install --no-save playwright@1 && npx playwright install --with-deps chromium
       - name: Make labelled test images (generated, not photographs of anyone)
         run: |
+          command -v convert || sudo apt-get install -y imagemagick
           convert -size 1200x1200 plasma:peachpuff-sienna -gravity center -pointsize 72 -fill white -annotate 0 'Tovara QA\ntest upload' -quality 82 /tmp/work.jpg
           convert -size 800x800 gradient:sienna-peachpuff -gravity center -pointsize 60 -fill white -annotate 0 'QA profile\nphoto' -quality 82 /tmp/profile.jpg
           ls -l /tmp/work.jpg /tmp/profile.jpg
