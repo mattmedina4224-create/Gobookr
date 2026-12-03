@@ -1199,3 +1199,10 @@ td { border-bottom: 1px solid var(--gb-line); padding: 12px; vertical-align: top
 }
 @media (prefers-reduced-motion: reduce) { .gb-cat-rail { scroll-behavior: auto; } .gb-cat img { transition: none; } }
 .gb-cat-sub { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* Profile specialties and service descriptions (AI profile builder, Dec 2026) */
+.profile-specialties { margin-top: 16px; }
+.profile-specialties h3 { font-size: var(--gb-text-sm); font-weight: 600; margin: 0 0 8px; }
+.profile-specialties ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.profile-specialties li { font-size: var(--gb-text-sm); padding: 4px 10px; border-radius: var(--gb-r-pill); background: var(--gb-cloud); border: 1px solid var(--gb-line); }
+.service-row .service-desc { margin: 2px 0 4px; font-size: var(--gb-text-sm); line-height: 1.4; opacity: .8; }

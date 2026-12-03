@@ -21,6 +21,7 @@ require('./routes/auth')(router);
 require('./routes/become-pro')(router);
 require('./routes/google')(router);
 require('./routes/pro')(router);
+require('./routes/ai-profile')(router);
 require('./routes/onboarding')(router);
 require('./routes/pro-email-confirmation')(router);
 require('./routes/customer')(router);
