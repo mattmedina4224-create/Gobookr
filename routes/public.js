@@ -1,4 +1,5 @@
 'use strict';
+const { labelFor: specialtyLabel } = require('../lib/ai/specialties');
 const { recordSearch } = require('../lib/marketplace-events');
 const { isLikelyHuman } = require('../lib/shop-analytics');
 // Without a text query, owner-managed and more complete profiles come first (real signals only), then newest.
@@ -359,7 +360,7 @@ module.exports = function (router) {
     const ownProfile = ctx.currentUser && ctx.currentUser.role === 'pro' && db.prepare('SELECT id FROM pro_profiles WHERE user_id = ?').get(ctx.currentUser.id)?.id === pro.id;
     if (!ownProfile && !isProPubliclyVisible(pro.id)) return sendNotFound(ctx, 'pro');
     const categories = categoriesForPro(pro.id); const displayCategories = categories.length ? categories : [pro.category];
-    const services = db.prepare('SELECT * FROM services WHERE pro_id = ? ORDER BY price ASC').all(pro.id); const specialties = db.prepare('SELECT specialty FROM pro_specialties WHERE pro_id = ? ORDER BY specialty LIMIT 20').all(pro.id).map((r) => r.specialty); const portfolio = db.prepare('SELECT * FROM portfolio_items WHERE pro_id = ? ORDER BY id DESC').all(pro.id);
+    const services = db.prepare('SELECT * FROM services WHERE pro_id = ? ORDER BY price ASC').all(pro.id); const specialties = db.prepare('SELECT specialty FROM pro_specialties WHERE pro_id = ? ORDER BY specialty LIMIT 20').all(pro.id).map((r) => specialtyLabel(r.specialty)).filter(Boolean); const portfolio = db.prepare('SELECT * FROM portfolio_items WHERE pro_id = ? ORDER BY id DESC').all(pro.id);
     const reviews = db.prepare(`SELECT reviews.*, users.name AS customer_name FROM reviews JOIN users ON users.id = reviews.customer_id WHERE reviews.pro_id = ? ORDER BY reviews.created_at DESC`).all(pro.id);
     const rating = avgRating(reviews); const isOwnProfile = Boolean(ownProfile); const bookingUrl = directBookingUrl(pro.booking_url);
     let todayOpening = null;

@@ -52,9 +52,12 @@ test('claims are kept when the professional’s own source states them', () => {
   assert.equal(unquoted.yearsExperience, null);
 });
 
-test('specialties come only from the category vocabulary, with evidence marked by code', () => {
-  const out = builder.ground({ bio: '', specialties: ['Skin fade', 'Hot towel shave', 'Balayage', 'World’s best fade', 'Pompadour', 'skin fade'], service_descriptions: [], new_services: [], years_experience: { value: null, quote: '' } }, { factSheet, vocab, sourceText: SOURCE, existingSpecialties: ['Hot towel shave'] });
-  assert.deepEqual(out.specialties, [{ label: 'Skin fade', evidence: 'found' }, { label: 'Pompadour', evidence: 'idea' }]);
+test('specialties come only from Tovara’s curated list (database slugs), with evidence marked by code', () => {
+  const out = builder.ground({ bio: '', specialties: ['Skin fades', 'skin fade', 'Beard shaping', 'Balayage', 'World’s best fade', 'razor-fade'], service_descriptions: [], new_services: [], years_experience: { value: null, quote: '' } }, { factSheet, vocab, sourceText: SOURCE, existingSpecialties: ['beard-shaping'] });
+  assert.deepEqual(out.specialties, [{ slug: 'skin-fade', label: 'Skin fades', evidence: 'found' }, { slug: 'razor-fade', label: 'Razor fades', evidence: 'idea' }]);
+  const { SPECIALTIES } = require('../lib/ai/specialties');
+  // Must match the pro_specialties CHECK constraint in production exactly.
+  assert.deepEqual(SPECIALTIES.map((x) => x.slug).sort(), ['acrylic-nails','balayage','beard-shaping','black-gray-realism','blonding','braids','brazilian-wax','bridal-hair','bridal-makeup','brow-lamination','brow-shaping','color-correction','color-realism','curly-hair','deep-tissue','fine-line','gel-nails','hair-extensions','lash-extensions','lash-lift','nail-art','natural-hair','prenatal-massage','razor-fade','russian-manicure','skin-fade','sports-massage','sugaring','traditional-tattoos']);
 });
 
 test('service descriptions only attach to the professional’s own services and are claim-filtered', () => {
@@ -187,7 +190,7 @@ function load(file, deps) {
 const schema = `CREATE TABLE users (id BIGSERIAL PRIMARY KEY, name TEXT, email TEXT UNIQUE, role TEXT);
 CREATE TABLE pro_profiles (id BIGSERIAL PRIMARY KEY, user_id BIGINT REFERENCES users(id), business_name TEXT, workplace_name TEXT, category TEXT DEFAULT 'barber', city TEXT, state TEXT, street_address TEXT, zip_code TEXT, bio TEXT DEFAULT '', booking_url TEXT DEFAULT '', website_url TEXT DEFAULT '', years_experience INTEGER DEFAULT 0, price_min INTEGER DEFAULT 0, price_max INTEGER DEFAULT 0, license_number TEXT, profile_photo_url TEXT DEFAULT '', claim_status TEXT DEFAULT 'claimed', onboarding_completed INTEGER DEFAULT 1);
 CREATE TABLE pro_categories (pro_id BIGINT, category TEXT);
-CREATE TABLE pro_specialties (pro_id BIGINT, specialty TEXT);
+CREATE TABLE pro_specialties (pro_id BIGINT, specialty TEXT CHECK (specialty = ANY (ARRAY['skin-fade','razor-fade','beard-shaping','balayage'])), PRIMARY KEY (pro_id, specialty));
 CREATE TABLE services (id BIGSERIAL PRIMARY KEY, pro_id BIGINT, name TEXT, price INTEGER, duration_minutes INTEGER);
 CREATE TABLE portfolio_items (id BIGSERIAL PRIMARY KEY, pro_id BIGINT, image_url TEXT, caption TEXT);
 CREATE TABLE subscriptions (id BIGSERIAL PRIMARY KEY, pro_id BIGINT UNIQUE, status TEXT, trial_ends_at TIMESTAMPTZ, past_due_since TIMESTAMPTZ, updated_at TIMESTAMPTZ);
@@ -248,7 +251,7 @@ test('Postgres: draft, review, approve; other pros are locked out; limits apply'
     const payload = JSON.parse(row.payload_json);
     const fadeIndex = payload.newServices.findIndex((s) => s.name === 'Skin fade');
     const shaveIndex = payload.newServices.findIndex((s) => s.name === 'Hot towel shave');
-    const spIndex = payload.specialties.findIndex((s) => s.label === 'Skin fade');
+    const spIndex = payload.specialties.findIndex((s) => s.slug === 'skin-fade');
     // A ticked service without a real price saves nothing at all.
     res = await request('POST', '/dashboard/pro/ai/suggestions/:id/apply', { id, user: jordan, body: { use_bio: '1', bio: 'Edited by Jordan.', [`use_new_${shaveIndex}`]: '1', [`new_name_${shaveIndex}`]: 'Hot towel shave', [`new_price_${shaveIndex}`]: '' } });
     assert.match(decodeURIComponent(res.headers.Location), /Nothing was saved yet/);
@@ -257,7 +260,7 @@ test('Postgres: draft, review, approve; other pros are locked out; limits apply'
     res = await request('POST', '/dashboard/pro/ai/suggestions/:id/apply', { id, user: jordan, body: { use_bio: '1', bio: 'Edited by Jordan.', [`specialty_${spIndex}`]: '1', [`use_new_${fadeIndex}`]: '1', [`new_name_${fadeIndex}`]: 'Skin fade', [`new_price_${fadeIndex}`]: '45', [`new_duration_${fadeIndex}`]: '45', use_desc_0: '1', desc_0: 'Classic cut.' } });
     assert.match(decodeURIComponent(res.headers.Location), /^\/dashboard\/pro\/profile\?success=Saved bio/);
     assert.equal(db.prepare('SELECT bio FROM pro_profiles WHERE id = 10').get().bio, 'Edited by Jordan.');
-    assert.deepEqual(db.prepare('SELECT specialty FROM pro_specialties WHERE pro_id = 10').all().map((r) => r.specialty), ['Skin fade']);
+    assert.deepEqual(db.prepare('SELECT specialty FROM pro_specialties WHERE pro_id = 10').all().map((r) => r.specialty), ['skin-fade']);
     assert.equal(Number(db.prepare(`SELECT price FROM services WHERE pro_id = 10 AND name = 'Skin fade'`).get().price), 45);
     assert.equal(db.prepare('SELECT description FROM services WHERE id = 7').get().description, 'Classic cut.');
     assert.equal(db.prepare('SELECT description FROM services WHERE id = 8').get().description, '', 'other pro’s service untouched');

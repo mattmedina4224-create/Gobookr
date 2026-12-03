@@ -188,19 +188,18 @@ module.exports = function (router) {
       toAdd.push({ name, price, duration, description: String(b[`new_desc_${i}`] || '').replace(/\s+/g, ' ').trim().slice(0, 300) });
     });
     if (skipped.length) return go(ctx, `/dashboard/pro/ai/suggestions/${Number(s.id)}`, 'error', `Add a real price and length for: ${skipped.join(', ')}. Nothing was saved yet.`);
+    const allowedSlugs = new Set(vocab.entries.map((e) => e.slug));
+    const toSpecialties = (p.specialties || []).filter((sp, i) => b[`specialty_${i}`] === '1' && allowedSlugs.has(sp.slug)).map((sp) => sp.slug);
 
     if (b.use_bio === '1' && p.bio) {
       const bio = String(b.bio || '').replace(/\r/g, '').trim().slice(0, 3000);
       if (bio) { db.prepare('UPDATE pro_profiles SET bio = ? WHERE id = ?').run(bio, profile.id); done.push('bio'); }
     }
     let addedSpecialties = 0;
-    (p.specialties || []).forEach((sp, i) => {
-      if (b[`specialty_${i}`] !== '1') return;
-      const label = vocab.byKey.get(builder.norm(sp.label));
-      if (!label) return;
-      const r = db.prepare('INSERT INTO pro_specialties (pro_id, specialty) VALUES (?, ?) ON CONFLICT DO NOTHING').run(profile.id, label);
+    for (const slug of toSpecialties) {
+      const r = db.prepare('INSERT INTO pro_specialties (pro_id, specialty) VALUES (?, ?) ON CONFLICT DO NOTHING').run(profile.id, slug);
       addedSpecialties += Number(r.changes || r.rowCount || 0);
-    });
+    }
     if (addedSpecialties) done.push(`${addedSpecialties} specialt${addedSpecialties === 1 ? 'y' : 'ies'}`);
     let descs = 0;
     (p.serviceDescriptions || []).forEach((d, i) => {
