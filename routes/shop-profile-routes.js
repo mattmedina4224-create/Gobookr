@@ -93,12 +93,42 @@ function activityFor(shop, profile, team) {
   }
   return out.sort((a, b) => new Date(b.at) - new Date(a.at)).slice(0, 12);
 }
+// Reviews of the professionals on this business's team (Tovara has no business-page reviews). Two bounded
+// queries; customers are shown by first name only.
+function teamReviews(team) {
+  const ids = team.filter((m) => m.status === 'accepted').map((m) => Number(m.pro_id)).filter(Number.isInteger);
+  if (!ids.length) return { ok: true, rows: [], summary: [] };
+  try {
+    const list = ids.join(',');
+    const rows = db.prepare(P.FRESH + `SELECT r.rating, r.comment, r.created_at, p.business_name AS pro_name, split_part(trim(COALESCE(u.name, '')), ' ', 1) AS first_name
+      FROM reviews r JOIN pro_profiles p ON p.id = r.pro_id LEFT JOIN users u ON u.id = r.customer_id
+      WHERE r.pro_id = ANY(string_to_array(?, ',')::bigint[]) ORDER BY r.created_at DESC LIMIT 20`).all(list);
+    const summary = db.prepare(P.FRESH + `SELECT pro_id, COUNT(*)::int AS n, AVG(rating)::float AS avg FROM reviews WHERE pro_id = ANY(string_to_array(?, ',')::bigint[]) GROUP BY pro_id`).all(list);
+    return { ok: true, rows, summary };
+  } catch (err) {
+    console.error('[my-business] reviews unavailable', String(err && err.code || err && err.name || 'Error'));
+    return { ok: false, rows: [], summary: [] };
+  }
+}
+
+// Same check as lib/admin.js hasAdminAccess (live grant + live session), used only to show the Admin console
+// link in the account menu. Failure hides the link; it never grants anything.
+function isAdmin(ctx) {
+  if (!ctx.currentUser || !ctx.session?.token) return false;
+  try {
+    return Boolean(db.prepare(`WITH admin_access AS (SELECT a.user_id FROM public.admin_accounts a JOIN public.sessions s ON s.user_id = a.user_id
+      WHERE a.user_id = ? AND s.token = ? AND s.expires_at > CURRENT_TIMESTAMP) SELECT user_id FROM admin_access`).get(ctx.currentUser.id, ctx.session.token));
+  } catch (_) { return false; }
+}
+
 function render(ctx, shop, shops, { tab, step, flash, status = 200, extra } = {}) {
-  const data = dashboardData(ctx, shop, extra);
   const t = View.TABS.some(([id]) => id === tab) ? tab : 'overview';
   const s = Number(step) >= 1 && Number(step) <= 6 ? Number(step) : null;
-  send(ctx.res, layout({ title: `${shop.name} · Business dashboard`, currentUser: ctx.currentUser, session: ctx.session, robots: 'noindex,nofollow', app: 'business',
-    flash: flash || flashFromQuery(ctx.query), body: View.page({ shop, shops, tab: t, step: s, data }) }), status);
+  const data = dashboardData(ctx, shop, extra);
+  if (t === 'reviews' && !s) data.reviews = teamReviews(data.team);
+  data.admin = isAdmin(ctx);
+  const html = View.page({ shop, shops, tab: t, step: s, data, flash: flash || flashFromQuery(ctx.query) });
+  send(ctx.res, html, status);
 }
 
 // ---- profile fields --------------------------------------------------------------------------------------------
