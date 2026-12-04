@@ -47,8 +47,7 @@ async function ownerSweep(browser, kind) {
 
   const shop = Number(new URL(p.url()).searchParams.get('shop')) || Number(await p.locator('input[name="shop"]').first().getAttribute('value').catch(() => 0)) || 0;
   // Every section of the business that is shown, phone and desktop.
-  const current = await p.locator('.tb-switch[open], .tb-switch').first().innerText().catch(() => '');
-  const shopId = /Preview QA Barbers/.test(current) ? 3 : 4;
+  const shopId = 3; // the published test business, with recorded test visits
   for (const tab of TABS) {
     const res = await p.goto(`${BASE}/dashboard/shop?shop=${shopId}${tab === 'overview' ? '' : '&tab=' + tab}`, { waitUntil: 'networkidle' });
     const text = await p.locator('main').innerText();
@@ -98,6 +97,7 @@ async function ownerSweep(browser, kind) {
   const csrf = await p.locator('input[name="_csrf"]').first().getAttribute('value');
   const hijack = await ctx.request.post(`${BASE}/dashboard/shop/profile`, { form: { _csrf: csrf, shop: '6', section: 'about', description: 'Changed by another owner', specialties: '' }, maxRedirects: 0 });
   check(`[${kind}] writing to another owner's business is refused`, hijack.status() === 403, `status ${hijack.status()}`);
+  await p.goto(`${BASE}/dashboard/shop?shop=6`, { waitUntil: 'domcontentloaded' });
   await shot(p, `refused-${kind}`, false).catch(() => {});
 
   if (kind === 'desktop') {
