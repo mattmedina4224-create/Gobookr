@@ -140,6 +140,28 @@ test('only the owner of a claimed shop can open or change its dashboard', async 
   } finally { await h.db.close(); }
 });
 
+test('My Business: owners with several businesses switch only between their own', async () => {
+  const h = harness();
+  try {
+    h.db.exec("INSERT INTO shops (id, owner_user_id, name, city, state, street_address, zip_code, claim_status) VALUES (11, 1, 'Fixture Studio Two', 'Littleton', 'CO', '2 Main St', '80120', 'claimed')");
+    const first = await h.request('GET', '/dashboard/shop?shop=10', 1);
+    assert.equal(first.status, 200);
+    assert.match(first.body, /Your businesses \(2\)/);
+    assert.match(first.body, /href="\/dashboard\/shop\?shop=11"/);
+    assert.doesNotMatch(first.body, /Other Salon|shop=20/, 'another owner’s business is never listed');
+    const second = await h.request('GET', '/dashboard/shop?shop=11&tab=team', 1);
+    assert.equal(second.status, 200); assert.match(second.body, /<h1>Team<\/h1>/); assert.match(second.body, /name="shop" value="11"/);
+    assert.equal((await h.request('GET', '/dashboard/shop?shop=20', 1)).status, 403, 'switching to someone else’s business is refused');
+    assert.equal((await h.request('GET', '/dashboard/shop?shop=11', 5)).status, 403);
+    assert.equal((await h.request('GET', '/dashboard/shop', 2)).status, 403, 'team members (staff) have no business console');
+    for (const tab of ['profile', 'team', 'services', 'photos', 'reviews', 'analytics', 'ai', 'settings', 'account']) {
+      const res = await h.request('GET', `/dashboard/shop?shop=11&tab=${tab}`, 1);
+      assert.equal(res.status, 200, tab); assert.doesNotMatch(res.body, /undefined|NaN|\[object Object\]/, tab);
+    }
+    assert.equal((await h.request('POST', '/dashboard/shop/profile', 1, { shop: '20', section: 'about', description: 'hijack' })).status, 403);
+  } finally { await h.db.close(); }
+});
+
 test('profile editing saves, validates and keeps what the owner typed', async () => {
   const h = harness();
   try {

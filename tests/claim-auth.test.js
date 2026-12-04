@@ -94,8 +94,9 @@ function app(options = {}) {
   };
   auth.getSessionUser = req => state.sessions.get(String(req.headers.cookie || '').split('=')[1]) || null;
   const admin = load('lib/admin.js', { '../db': db, './http': httpHelpers });
-  const layout = load('lib/layout.js', { '../db': db, './util': require('../lib/util'), './admin': admin });
-  const common = { '../db': db, '../lib/http': httpHelpers, '../lib/util': require('../lib/util'), '../lib/layout': layout, '../lib/pro-categories': require('../lib/pro-categories') };
+  const landing = load('lib/landing.js', { '../db': db });
+  const layout = load('lib/layout.js', { '../db': db, './util': require('../lib/util'), './admin': admin, './landing': landing });
+  const common = { '../db': db, '../lib/http': httpHelpers, '../lib/util': require('../lib/util'), '../lib/layout': layout, '../lib/pro-categories': require('../lib/pro-categories'), '../lib/landing': landing };
   common['../lib/claims'] = load('lib/claims.js', { '../db': db, './http': httpHelpers });
   const authRoute = load('routes/auth.js', { ...common, '../lib/password-reset': require('../lib/password-reset'), '../lib/rate-limit': require('../lib/rate-limit'), '../lib/auth': auth, './onboarding': () => {}, './pro-entry': load('routes/pro-entry.js', common) }, {
     process: {env: {BUSINESS_TEAMS_ENABLED:options.businessTeams?'1':''}},
@@ -103,7 +104,7 @@ function app(options = {}) {
   });
   const claimRoute = load('routes/claim.js', common);
   const adminRoute = load('routes/admin.js', { ...common, '../lib/admin': admin, '../lib/admin-ui': require('../lib/admin-ui'), '../lib/admin-shell': { adminLayout: (_key, options) => common['../lib/layout'].layout(options) } }, { process: { env: { ADMIN_EMAIL: 'owner@example.test' } } });
-  const googleRoute = load('routes/google.js', { '../db': db, '../lib/auth': auth, '../lib/http': httpHelpers }, {
+  const googleRoute = load('routes/google.js', { '../db': db, '../lib/auth': auth, '../lib/http': httpHelpers, '../lib/landing': landing }, {
     process: { env: { GOOGLE_CLIENT_ID: 'test-client' } },
     fetch: async () => ({ ok: true, json: async () => ({ aud: 'test-client', email_verified: true, exp: Math.floor(Date.now() / 1000) + 300, email: 'existing0@example.test', sub: 'google-owner' }) }),
   });
