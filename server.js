@@ -29,6 +29,7 @@ require('./routes/admin')(router);
 require('./routes/admin-expansion')(router);
 require('./routes/admin-access')(router);
 require('./routes/marketplace-admin')(router);
+require('./routes/admin-console')(router);
 require('./routes/legal')(router);
 require('./routes/claim')(router);
 require('./routes/embedded-billing')(router);

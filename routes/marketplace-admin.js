@@ -6,49 +6,82 @@ const { send, redirect } = require('../lib/http');
 const { escapeHtml: e } = require('../lib/util');
 const { requireAdmin } = require('../lib/admin');
 const { adminLayout } = require('../lib/admin-shell');
-const ui = require('../lib/dashboard-ui');
+const ui = require('../lib/admin-ui');
+const data = require('../lib/admin-data');
 const events = require('../lib/marketplace-events');
 const reports = require('../lib/listing-reports');
 
 const fmt = (n) => Number(n || 0).toLocaleString('en-US');
-const pct = (a, b) => (b ? Math.round((a / b) * 100) + '%' : '—');
-const CATEGORY_LABELS = { barber: 'Barbers', stylist: 'Hairstylists', colorist: 'Colorists', nail_technician: 'Nail techs', eyelash_technician: 'Lash techs', eyebrow_technician: 'Brows', waxing_specialist: 'Waxing', tattoo_artist: 'Tattoo', massage_therapist: 'Massage', makeup_artist: 'Makeup', wedding_services: 'Wedding', esthetician: 'Skincare', permanent_makeup_artist: 'Permanent makeup', threading_specialist: 'Threading', spray_tan_specialist: 'Spray tan' };
 
 module.exports = function (router) {
   router.get('/admin', async (ctx) => {
     if (!requireAdmin(ctx)) return;
     const missing = events.missingTables();
-    const f = missing.length ? null : events.funnel();
+    const o = missing.length ? null : data.overview();
     let content;
     if (missing.length) {
-      content = ui.pageHeader({ title: 'Marketplace overview' }) + ui.card({ body: ui.emptyState({ iconName: 'activity', title: 'Database tables are missing', text: `Production is missing: ${e(missing.join(', '))}. Apply the matching migration in db/migrations. No numbers are shown until it is fixed.` }) });
-    } else if (!f) {
-      content = ui.pageHeader({ title: 'Marketplace overview' }) + ui.card({ body: ui.emptyState({ iconName: 'activity', title: 'Numbers are unavailable right now', text: 'The overview query failed. Check the server logs; no estimates are shown in its place.' }) });
+      content = ui.header({ title: 'Overview' }) + ui.card({ body: ui.empty('Database tables are missing', `Production is missing: ${e(missing.join(', '))}. Apply the matching migration in db/migrations. No numbers are shown until it is fixed.`) });
+    } else if (!o) {
+      content = ui.header({ title: 'Overview' }) + ui.card({ body: ui.empty('Numbers are unavailable right now', 'The overview query failed. Check the server logs; no estimates are shown in its place.') });
     } else {
-      const started = f.search_tracking_started ? new Date(f.search_tracking_started).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'America/Denver' }) : '';
-      const searchNote = started ? `Recorded since ${e(started)}` : 'Search tracking starts with this release';
-      const row = (label, key, note = '') => `<tr><th scope="row">${e(label)}</th><td>${fmt(f[key + '_7'])}</td><td>${fmt(f[key + '_30'])}</td><td class="muted">${note}</td></tr>`;
-      const top = events.topSearches(30, 10);
-      content = ui.pageHeader({ title: 'Marketplace overview', description: 'Real recorded events only. Booking clicks are people leaving for a booking site, not confirmed appointments.' })
-        + `<div class="gbd-stats">${[
-          ui.stat({ label: 'Open listing reports', value: fmt(f.reports_open), iconName: 'activity', href: '/admin/reports' }),
-          ui.stat({ label: 'Pending claims', value: fmt(f.shop_claims_pending + f.profile_claims_pending), note: `${fmt(f.shop_claims_pending)} business · ${fmt(f.profile_claims_pending)} profile`, iconName: 'store', href: '/admin/shop-claims' }),
-          ui.stat({ label: 'Professional listings', value: fmt(f.pros_total), note: `${fmt(f.pros_claimed)} claimed`, iconName: 'users' }),
-          ui.stat({ label: 'Paying Pro subscriptions', value: fmt(f.paid_active), note: 'Active Stripe subscriptions', iconName: 'verified' }),
-        ].join('')}</div>`
-        + ui.card({ title: 'Customer journey', description: 'Search → profile → Book click, with signups and claims.', body: `<div class="gbd-table-wrap"><table class="gbd-table"><thead><tr><th>Step</th><th>7 days</th><th>30 days</th><th></th></tr></thead><tbody>
-          ${row('Searches', 'searches', searchNote)}
-          ${row('Searches with results', 'searches_with_results', `${pct(f.searches_with_results_30, f.searches_30)} of searches (30 days)`)}
-          ${row('Professional profile views', 'pro_views')}
-          ${row('Business page views', 'shop_views')}
-          ${row('Booking-link clicks', 'booking_clicks', 'Clicks to external booking sites')}
-          ${row('Professional signups', 'pro_signups')}
-          ${row('Claims submitted', 'claims', 'Business and profile claims')}
-          ${row('New paid subscriptions', 'paid_new')}
-        </tbody></table></div><p class="muted gbd-footnote">Visits by owners and obvious crawlers are not counted. Professional views and clicks recorded before Nov 30, 2026 were not crawler-filtered and include automated traffic (large spikes Nov 24–26). Searches store only the service and place, never who searched.</p>` })
-        + ui.card({ title: 'Top searches (30 days)', description: 'Service and place combinations. "No results" shows where inventory is missing.', body: top.length ? `<div class="gbd-table-wrap"><table class="gbd-table"><thead><tr><th>Service</th><th>Place</th><th>Searches</th><th>No results</th></tr></thead><tbody>${top.map((t) => `<tr><td>${e(CATEGORY_LABELS[t.category] || t.category || 'Any')}</td><td>${e(t.place || 'Anywhere')}</td><td>${fmt(t.n)}</td><td>${fmt(t.empty)}</td></tr>`).join('')}</tbody></table></div>` : ui.emptyState({ iconName: 'chart', title: 'No searches recorded yet', text: 'Searches appear here once customers start using the new search tracking.' }) });
+      const counts = data.navCounts();
+      const weeks = data.weekly(12);
+      const label = (d) => new Date(d).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
+      const since = o.search_since ? ui.date(o.search_since) : '';
+      const attention = counts.claims + counts.licenses;
+      const trials = data.trialsEndingSoon(14);
+      const actions = (attention ? `<a class="ta-btn ta-btn-accent" href="${counts.profileClaims || counts.shopClaims ? (counts.profileClaims ? '/admin/profile-claims' : '/admin/shop-claims') : counts.reports ? '/admin/reports' : '/admin/licenses'}">Review ${fmt(attention)} item${attention === 1 ? '' : 's'}</a>` : '') + '<a class="ta-btn ta-btn-ghost" href="/admin/analytics">View analytics</a>';
+      const marketplace = `<div class="ta-kpis">${[
+        ui.kpi({ label: 'Professional listings', value: fmt(o.pros), note: `${fmt(o.pros_claimed)} claimed · ${fmt(o.pros_new_30)} added in 30 days`, href: '/admin/professionals' }),
+        ui.kpi({ label: 'Businesses', value: fmt(o.shops), note: `${fmt(o.shops_claimed)} claimed by their owners`, href: '/admin/businesses' }),
+        ui.kpi({ label: 'Paying Pro subscribers', value: fmt(o.paid_active), note: `${fmt(o.trialing)} in a free trial`, href: '/admin/subscriptions' }),
+        ui.kpi({ label: 'Needs attention', value: fmt(attention), note: `${fmt(counts.profileClaims + counts.shopClaims)} claims · ${fmt(counts.reports)} reports · ${fmt(counts.licenses)} credentials`, href: '/admin/profile-claims' }),
+      ].join('')}</div>`;
+      const engagement = `<div class="ta-kpis">${[
+        ui.kpi({ label: 'Searches', value: fmt(o.searches_30), change: ui.delta(o.searches_30, o.searches_prev), note: since ? `Last 30 days · recorded since ${e(since)}` : 'Last 30 days', href: '/admin/analytics' }),
+        ui.kpi({ label: 'Profile views', value: fmt(o.views_30), change: ui.delta(o.views_30, o.views_prev), note: 'Professionals and businesses, last 30 days', href: '/admin/analytics' }),
+        ui.kpi({ label: 'Booking-link clicks', value: fmt(o.clicks_30), change: ui.delta(o.clicks_30, o.clicks_prev), note: 'Visits to booking sites, not confirmed appointments', href: '/admin/analytics' }),
+        ui.kpi({ label: 'New professional accounts', value: fmt(o.signups_30), change: ui.delta(o.signups_30, o.signups_prev), note: 'Sign-ups in the last 30 days', href: '/admin/professionals?claim=claimed' }),
+      ].join('')}</div>`;
+      const chart = ui.card({ title: 'Weekly activity', description: 'Last 12 weeks, Monday to Sunday. Changes compare with the 30 days before.', action: '<a href="/admin/analytics">Analytics</a>',
+        body: ui.lineChart({ weeks: weeks.map((w) => label(w.wk)), series: [
+          { label: 'Profile views', values: weeks.map((w) => w.views), tone: 'ink' },
+          { label: 'Booking-link clicks', values: weeks.map((w) => w.clicks), tone: 'accent' },
+          { label: 'Searches', values: weeks.map((w) => w.searches), tone: 'muted' },
+        ], label: 'Profile views, booking-link clicks and searches per week' }) + '<p class="ta-footnote">Visits by owners and obvious crawlers are not counted. Views and clicks before Nov 30, 2026 were not crawler-filtered (spikes Nov 24–26).</p>' });
+      const todo = [
+        { n: counts.profileClaims, label: 'Professional claims to review', href: '/admin/profile-claims' },
+        { n: counts.shopClaims, label: 'Business claims to review', href: '/admin/shop-claims' },
+        { n: counts.reports, label: 'Open listing reports', href: '/admin/reports' },
+        { n: counts.licenses, label: 'Credentials to verify', href: '/admin/licenses' },
+        { n: trials.length, label: 'Free trials ending in 14 days', href: '/admin/subscriptions?state=trialing' },
+      ];
+      const attentionCard = ui.card({ title: 'Needs attention', body: todo.some((t) => t.n) ? `<ul class="ta-attention">${todo.filter((t) => t.n).map((t) => `<li><a href="${t.href}"><span>${e(t.label)}</span><strong>${fmt(t.n)}</strong></a></li>`).join('')}</ul>` : ui.empty('All caught up', 'No claims, reports or credentials are waiting.', 'check') });
+      const feed = data.recentActivity(10);
+      const feedItem = (a) => {
+        const name = e(a.name || 'a listing');
+        const map = {
+          profile_claim: ['user', `Professional claim for <a href="/pro/${Number(a.ref)}">${name}</a>`],
+          shop_claim: ['store', `Business claim for <a href="/shop/${Number(a.ref)}">${name}</a>`],
+          subscription: ['card', `<a href="/pro/${Number(a.ref)}">${name}</a> ${a.status === 'trial' ? 'started a free trial' : 'started Tovara Professional'}`],
+          report: ['flag', `Listing reported: <a href="/admin/reports">${e(reports.REASON_LABELS[a.name] || a.name || 'report')}</a>`],
+          signup: ['users', 'A new professional account was created'],
+        };
+        const [ic, text] = map[a.kind] || ['activity', 'Activity'];
+        const status = a.kind.endsWith('claim') ? ' ' + ui.badge(a.status, a.status === 'approved' ? 'good' : a.status === 'rejected' ? 'bad' : 'warn') : '';
+        return `<li><span class="ta-feed-icon">${ui.icon(ic, 16)}</span><span class="ta-feed-text">${text}${status}</span><time datetime="${e(new Date(a.at).toISOString())}">${e(ui.ago(a.at))}</time></li>`;
+      };
+      const activity = ui.card({ title: 'Recent activity', body: feed.length ? `<ul class="ta-feed">${feed.map(feedItem).join('')}</ul>` : ui.empty('No activity yet') });
+      const growth = ui.card({ title: 'Listings added per week', description: 'New professional listings, imported or self-created.',
+        body: ui.barList(weeks.slice(-8).reverse().map((w) => ({ label: `Week of ${label(w.wk)}`, value: w.listings, note: w.signups ? `${fmt(w.signups)} sign-up${Number(w.signups) === 1 ? '' : 's'}` : '' }))) });
+      const untracked = ui.card({ title: 'Not tracked in Tovara', body: `<dl class="ta-kv"><dt>Revenue</dt><dd>${ui.notTracked('In Stripe')} Payments are processed and reported by Stripe.</dd><dt>Appointments</dt><dd>${ui.notTracked('Not tracked')} Bookings happen on each professional’s own booking site; Tovara only sees the click.</dd></dl>` });
+      content = ui.header({ title: 'Overview', description: 'Live numbers from the Tovara database, counted when this page loads. Nothing here is estimated.', actions })
+        + '<h2 class="ta-sr">Marketplace</h2>' + marketplace
+        + '<h2 class="ta-sr">Last 30 days</h2>' + engagement
+        + `<div class="ta-cols-2">${chart}<div class="ta-stack">${attentionCard}${untracked}</div></div>`
+        + `<div class="ta-cols-2 ta-section-gap">${activity}${growth}</div>`;
     }
-    send(ctx.res, adminLayout('overview', { title: 'Admin overview', currentUser: ctx.currentUser, session: ctx.session, body: content }));
+    send(ctx.res, adminLayout('overview', { title: 'Overview', currentUser: ctx.currentUser, session: ctx.session, body: content, query: ctx.query }));
   });
 
   router.get('/admin/reports', async (ctx) => {
@@ -56,28 +89,18 @@ module.exports = function (router) {
     const status = ['open', 'resolved', 'dismissed'].includes(ctx.query.status) ? ctx.query.status : 'open';
     let rows = [];
     try { rows = reports.listReports(status); } catch (err) { console.error('[admin/reports]', String(err && err.message || err)); }
-    const tabs = ['open', 'resolved', 'dismissed'].map((s) => `<a class="gbd-tab${s === status ? ' is-active' : ''}" href="/admin/reports?status=${s}"${s === status ? ' aria-current="page"' : ''}>${s[0].toUpperCase() + s.slice(1)}</a>`).join('');
+    const tabs = ['open', 'resolved', 'dismissed'].map((s) => `<a class="ta-tab${s === status ? ' is-active' : ''}" href="/admin/reports?status=${s}"${s === status ? ' aria-current="page"' : ''}>${s[0].toUpperCase() + s.slice(1)}</a>`).join('');
     const csrf = e(ctx.session.csrf_token);
-    const list = rows.length ? `<ul class="gbd-report-list">${rows.map((r) => `<li class="gbd-report">
-        <div class="gbd-report-main">
-          <p class="gbd-report-title"><a href="/${r.listing_type === 'pro' ? 'pro' : 'shop'}/${Number(r.listing_id)}" target="_blank" rel="noopener">${e(r.listing_name || 'Deleted listing')}</a> ${ui.badge(r.listing_type === 'pro' ? 'Professional' : 'Business')}${r.listing_report_count > 1 ? ' ' + ui.badge(r.listing_report_count + ' reports', 'warn') : ''}</p>
-          <p class="muted">${e([r.city, r.state].filter(Boolean).join(', '))} · ${e(new Date(r.created_at).toLocaleString('en-US', { timeZone: 'America/Denver', dateStyle: 'medium', timeStyle: 'short' }))}</p>
-          <p><strong>${e(reports.REASON_LABELS[r.reason] || r.reason)}</strong>${r.details ? ' — ' + e(r.details) : ''}</p>
-          ${r.reporter_email ? `<p class="muted">Reply to: <a href="mailto:${e(r.reporter_email)}">${e(r.reporter_email)}</a></p>` : ''}
-          ${r.admin_note ? `<p class="muted">Note: ${e(r.admin_note)}</p>` : ''}
-        </div>
-        <form method="POST" action="/admin/reports/${Number(r.id)}/status" class="gbd-report-actions">
-          <input type="hidden" name="_csrf" value="${csrf}">
-          <label class="gbd-visually-hidden" for="note-${Number(r.id)}">Admin note</label>
-          <input id="note-${Number(r.id)}" name="note" maxlength="1000" placeholder="Note (optional)" value="${e(r.admin_note || '')}">
-          ${status !== 'resolved' ? '<button class="btn" name="status" value="resolved">Resolved</button>' : ''}
-          ${status !== 'dismissed' ? '<button class="btn secondary" name="status" value="dismissed">Dismiss</button>' : ''}
-          ${status !== 'open' ? '<button class="btn secondary" name="status" value="open">Reopen</button>' : ''}
-        </form>
-      </li>`).join('')}</ul>` : ui.emptyState({ iconName: 'check', title: status === 'open' ? 'No open reports' : `No ${status} reports`, text: 'Reports from the "Report this listing" link on profiles and business pages appear here.' });
-    const content = ui.pageHeader({ title: 'Listing reports', description: 'Fix the listing yourself, then mark the report resolved. Reports never change a listing automatically.' })
-      + `<nav class="gbd-tabs" aria-label="Report status">${tabs}</nav>` + ui.card({ body: list });
-    send(ctx.res, adminLayout('reports', { title: 'Listing reports', currentUser: ctx.currentUser, session: ctx.session, body: content }));
+    const table = ui.table([{ label: 'Listing' }, { label: 'Reason' }, { label: 'Reported' }, { label: 'Action', className: 'ta-actions' }], rows.map((r) => [
+      `<a href="/${r.listing_type === 'pro' ? 'pro' : 'shop'}/${Number(r.listing_id)}" target="_blank" rel="noopener">${e(r.listing_name || 'Deleted listing')}</a> ${ui.badge(r.listing_type === 'pro' ? 'Professional' : 'Business')}${r.listing_report_count > 1 ? ' ' + ui.badge(r.listing_report_count + ' reports', 'warn') : ''}<span class="ta-sub">${e([r.city, r.state].filter(Boolean).join(', '))}</span>`,
+      `<strong>${e(reports.REASON_LABELS[r.reason] || r.reason)}</strong>${r.details ? `<span class="ta-sub ta-evidence">${e(r.details)}</span>` : ''}${r.reporter_email ? `<span class="ta-sub">Reply to: <a href="mailto:${e(r.reporter_email)}">${e(r.reporter_email)}</a></span>` : ''}${r.admin_note ? `<span class="ta-sub">Note: ${e(r.admin_note)}</span>` : ''}`,
+      `${e(ui.date(r.created_at, true))}`,
+      `<form method="POST" action="/admin/reports/${Number(r.id)}/status"><input type="hidden" name="_csrf" value="${csrf}"><label class="ta-sr" for="note-${Number(r.id)}">Admin note</label><input class="ta-select" id="note-${Number(r.id)}" name="note" maxlength="1000" placeholder="Note (optional)" value="${e(r.admin_note || '')}">
+        ${status !== 'resolved' ? '<button class="ta-btn ta-btn-sm" name="status" value="resolved">Resolved</button>' : ''}${status !== 'dismissed' ? '<button class="ta-btn ta-btn-sm ta-btn-ghost" name="status" value="dismissed">Dismiss</button>' : ''}${status !== 'open' ? '<button class="ta-btn ta-btn-sm ta-btn-ghost" name="status" value="open">Reopen</button>' : ''}</form>`,
+    ]), { emptyTitle: status === 'open' ? 'No open reports' : `No ${status} reports`, emptyText: 'Reports from the “Report this listing” link on profiles and business pages appear here.' });
+    const content = ui.header({ title: 'Listing reports', description: 'Fix the listing yourself, then mark the report resolved. Reports never change a listing automatically.' })
+      + ui.card({ flush: true, body: `<nav class="ta-tabs" aria-label="Report status">${tabs}</nav>${table}` });
+    send(ctx.res, adminLayout('reports', { title: 'Listing reports', currentUser: ctx.currentUser, session: ctx.session, body: content, query: ctx.query }));
   });
 
   router.post('/admin/reports/:id/status', async (ctx) => {
