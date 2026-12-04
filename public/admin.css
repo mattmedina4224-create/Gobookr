@@ -262,7 +262,7 @@
 
 /* Review fixes (Dec 4): component rules that the shared icon-button and input styles were overriding. */
 .ta-topbar .ta-menubtn, .ta-sidebar .ta-drawer-close { display: none; }
-.ta-topbar .ta-search input { padding-left: 38px; }
+#ta-q { padding-left: 38px; padding-right: 14px; }
 .ta-chart-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
 .ta-bars-value small { color: var(--gb-ink-3); font-weight: 400; margin-right: 2px; }
 @media (min-width: 901px) {
