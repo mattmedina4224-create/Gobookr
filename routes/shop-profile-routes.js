@@ -38,7 +38,7 @@ function owner(ctx, { json = false } = {}) {
   const asked = ctx.body?.shop ?? ctx.query?.shop;
   if (asked != null && asked !== '' && Number(asked) !== Number(shop.id)) {
     if (json) sendJson(ctx.res, 403, { ok: false, error: 'You do not manage this business.' });
-    else send(ctx.res, layout({ title: 'Not allowed', currentUser: ctx.currentUser, session: ctx.session, body: '<section class="section container"><div class="panel"><h1>Not allowed</h1><p>You do not manage this business.</p></div></section>' }), 403);
+    else send(ctx.res, layout({ title: 'Not allowed', currentUser: ctx.currentUser, session: ctx.session, body: '<section class="section container"><div class="panel"><h1>Not allowed</h1><p>You do not manage this business.</p><a class="btn" href="/dashboard/shop">Back to My Business</a></div></section>' }), 403);
     return null;
   }
   return { shop: normalize(shop), shops };
