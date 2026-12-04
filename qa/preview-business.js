@@ -28,9 +28,11 @@ async function login(p, who, next = '') {
   return new URL(p.url());
 }
 async function logout(p) {
-  await p.evaluate(async () => { const f = document.querySelector('form[action="/logout"]'); if (f) f.submit(); });
-  await p.waitForLoadState('domcontentloaded').catch(() => {});
-  await p.waitForTimeout(500);
+  if (await p.locator('form[action="/logout"]').count()) {
+    await Promise.all([p.waitForNavigation({ waitUntil: 'domcontentloaded' }).catch(() => {}), p.evaluate(() => document.querySelector('form[action="/logout"]').submit())]);
+  }
+  const still = (await p.context().cookies()).some((c) => c.name === 'gobookr_session' && c.value);
+  if (still) throw new Error('sign-out did not finish');
 }
 
 async function ownerSweep(browser, kind) {
