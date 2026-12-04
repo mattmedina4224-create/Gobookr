@@ -10,8 +10,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          B=https://sb-2cax5mxs3mej.vercel.run/s6bfdb10389835d641a74e524
-          for f in ai-home-phone ai-review-ticked-phone after-apply-phone ai-home-desktop ai-review-desktop ai-home-desktop-after; do
+          B=https://sb-q60oepzcuitc.vercel.run/85a89a032c1473c65d59dfae
+          for f in overview-desktop overview-phone drawer-phone professionals-desktop professionals-phone businesses-desktop claims profile-claims-desktop shop-claims-phone subscriptions-desktop subscriptions-phone analytics-desktop analytics-phone ai-desktop imports-desktop duplicates-desktop expansion-desktop settings-desktop settings-phone search-desktop outreach-desktop new-pros-phone licenses-desktop reports-desktop notifications-desktop account-menu-desktop refused-customer; do
             curl -sf "$B/$f.jpg" -o /tmp/$f.jpg || { echo "MISSING $f"; continue; }
             echo "SHOT-BEGIN $f"; base64 -w 2000 /tmp/$f.jpg | sed 's/^/SHOT-DATA /'; echo "SHOT-END $f"
           done
