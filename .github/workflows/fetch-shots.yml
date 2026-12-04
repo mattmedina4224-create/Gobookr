@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          B=https://sb-46ws3uq9it2e.vercel.run/9093d7364263d6363a94e290
+          B=https://sb-46ws3uq9it2e.vercel.run/ee42a210859d57d792a0c508
           for f in login-desktop login-phone overview-desktop overview-phone profile-desktop team-desktop team-phone services-desktop photos-desktop reviews-desktop analytics-desktop ai-desktop settings-desktop account-desktop switcher-desktop switched-desktop switcher-phone drawer-phone notifications-desktop account-menu-desktop refused-desktop ownerpro-overview staff-workplaces customer-phone analytics-phone services-phone; do
             curl -sf "$B/$f.jpg" -o /tmp/$f.jpg || { echo "MISSING $f"; continue; }
             echo "SHOT-BEGIN $f"; base64 -w 2000 /tmp/$f.jpg | sed 's/^/SHOT-DATA /'; echo "SHOT-END $f"
