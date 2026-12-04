@@ -116,7 +116,7 @@
 .ta-section-gap { margin-top: 16px; }
 
 /* tables */
-.ta-table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.ta-table-wrap { position: relative; overflow-x: auto; -webkit-overflow-scrolling: touch; }
 .ta-table { width: 100%; border-collapse: collapse; font-size: 14px; font-variant-numeric: tabular-nums; }
 .ta-table th { text-align: left; font-size: 12.5px; font-weight: 600; color: var(--gb-ink-3); padding: 10px 12px; border-bottom: 1px solid var(--ta-border); white-space: nowrap; background: none; }
 .ta-table td { padding: 12px; border-bottom: 1px solid #F3EFEB; vertical-align: top; color: var(--gb-ink); }
