@@ -35,7 +35,7 @@ module.exports = function (router) {
         ui.kpi({ label: 'Professional listings', value: fmt(o.pros), note: `${fmt(o.pros_claimed)} claimed · ${fmt(o.pros_new_30)} added in 30 days`, href: '/admin/professionals' }),
         ui.kpi({ label: 'Businesses', value: fmt(o.shops), note: `${fmt(o.shops_claimed)} claimed by their owners`, href: '/admin/businesses' }),
         ui.kpi({ label: 'Paying Pro subscribers', value: fmt(o.paid_active), note: `${fmt(o.trialing)} in a free trial`, href: '/admin/subscriptions' }),
-        ui.kpi({ label: 'Needs attention', value: fmt(attention), note: `${fmt(counts.profileClaims + counts.shopClaims)} claims · ${fmt(counts.reports)} reports · ${fmt(counts.licenses)} credentials`, href: '/admin/profile-claims' }),
+        ui.kpi({ label: 'Needs attention', value: fmt(attention), note: [[counts.profileClaims + counts.shopClaims, 'claim'], [counts.reports, 'report'], [counts.licenses, 'credential']].map(([n, w]) => `${fmt(n)} ${w}${Number(n) === 1 ? '' : 's'}`).join(' · '), href: counts.profileClaims ? '/admin/profile-claims' : counts.shopClaims ? '/admin/shop-claims' : counts.reports ? '/admin/reports' : counts.licenses ? '/admin/licenses' : '/admin/profile-claims' }),
       ].join('')}</div>`;
       const engagement = `<div class="ta-kpis">${[
         ui.kpi({ label: 'Searches', value: fmt(o.searches_30), change: ui.delta(o.searches_30, o.searches_prev), note: since ? `Last 30 days · recorded since ${e(since)}` : 'Last 30 days', href: '/admin/analytics' }),
@@ -59,11 +59,11 @@ module.exports = function (router) {
       const attentionCard = ui.card({ title: 'Needs attention', body: todo.some((t) => t.n) ? `<ul class="ta-attention">${todo.filter((t) => t.n).map((t) => `<li><a href="${t.href}"><span>${e(t.label)}</span><strong>${fmt(t.n)}</strong></a></li>`).join('')}</ul>` : ui.empty('All caught up', 'No claims, reports or credentials are waiting.', 'check') });
       const feed = data.recentActivity(10);
       const feedItem = (a) => {
-        const name = e(a.name || 'a listing');
+        const name = e(a.name || 'Unnamed listing');
         const map = {
           profile_claim: ['user', `Professional claim for <a href="/pro/${Number(a.ref)}">${name}</a>`],
           shop_claim: ['store', `Business claim for <a href="/shop/${Number(a.ref)}">${name}</a>`],
-          subscription: ['card', `<a href="/pro/${Number(a.ref)}">${name}</a> ${a.status === 'trial' ? 'started a free trial' : 'started Tovara Professional'}`],
+          subscription: ['card', `${a.name ? `<a href="/pro/${Number(a.ref)}">${name}</a>` : `<a href="/pro/${Number(a.ref)}">A professional</a>`} ${a.status === 'trial' ? 'started a free trial' : 'started Tovara Professional'}`],
           report: ['flag', `Listing reported: <a href="/admin/reports">${e(reports.REASON_LABELS[a.name] || a.name || 'report')}</a>`],
           signup: ['users', 'A new professional account was created'],
         };
@@ -73,7 +73,7 @@ module.exports = function (router) {
       };
       const activity = ui.card({ title: 'Recent activity', body: feed.length ? `<ul class="ta-feed">${feed.map(feedItem).join('')}</ul>` : ui.empty('No activity yet') });
       const growth = ui.card({ title: 'Listings added per week', description: 'New professional listings, imported or self-created.',
-        body: ui.barList(weeks.slice(-8).reverse().map((w) => ({ label: `Week of ${label(w.wk)}`, value: w.listings, note: w.signups ? `${fmt(w.signups)} sign-up${Number(w.signups) === 1 ? '' : 's'}` : '' }))) });
+        body: ui.barList(weeks.slice(-8).reverse().map((w) => ({ label: `Week of ${label(w.wk)}`, value: w.listings, note: w.signups ? `${fmt(w.signups)} self-created · ` : '' }))) });
       const untracked = ui.card({ title: 'Not tracked in Tovara', body: `<dl class="ta-kv"><dt>Revenue</dt><dd>${ui.notTracked('In Stripe')} Payments are processed and reported by Stripe.</dd><dt>Appointments</dt><dd>${ui.notTracked('Not tracked')} Bookings happen on each professional’s own booking site; Tovara only sees the click.</dd></dl>` });
       content = ui.header({ title: 'Overview', description: 'Live numbers from the Tovara database, counted when this page loads. Nothing here is estimated.', actions })
         + '<h2 class="ta-sr">Marketplace</h2>' + marketplace

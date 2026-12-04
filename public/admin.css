@@ -233,9 +233,12 @@
 }
 @media (max-width: 520px) {
   .ta-search input { font-size: 16px; }
-  .ta-kpis { grid-template-columns: minmax(0, 1fr); }
-  .ta-filters { padding: 14px 16px; }
-  .ta-field, .ta-field-grow { flex: 1 1 100%; }
+  .ta-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .ta-kpi { padding: 12px 14px; }
+  .ta-kpi-value { font-size: 22px; margin-top: 6px; }
+  .ta-filters { padding: 14px 16px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .ta-field-grow, .ta-filter-actions { grid-column: 1 / -1; }
+  .ta-field, .ta-field-grow { min-width: 0; }
   .ta-field select, .ta-field input { width: 100%; }
   .ta-card-head, .ta-card-body { padding-left: 16px; padding-right: 16px; }
   .ta-card-flush .ta-table th:first-child, .ta-card-flush .ta-table td:first-child { padding-left: 16px; }
@@ -256,3 +259,19 @@
 .ta-content .section table:not(.ta-table) td { padding: 10px 12px; border-bottom: 1px solid #F3EFEB; }
 .ta-content .section .btn { display: inline-flex; align-items: center; min-height: 34px; padding: 0 12px; border-radius: 9px; background: var(--gb-midnight); color: var(--gb-white); border: 1px solid var(--gb-midnight); font-size: 13.5px; font-weight: 600; text-decoration: none; }
 .ta-content .section .btn.secondary { background: var(--gb-white); color: var(--gb-ink); border-color: var(--ta-border); }
+
+/* Review fixes (Dec 4): component rules that the shared icon-button and input styles were overriding. */
+.ta-topbar .ta-menubtn, .ta-sidebar .ta-drawer-close { display: none; }
+.ta-topbar .ta-search input { padding-left: 38px; }
+.ta-chart-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.ta-bars-value small { color: var(--gb-ink-3); font-weight: 400; margin-right: 2px; }
+@media (min-width: 901px) {
+  .ta-app { background: linear-gradient(90deg, var(--ta-side-bg) var(--ta-side-w), transparent var(--ta-side-w)); }
+}
+@media (max-width: 900px) {
+  .ta-topbar .ta-menubtn, .ta-sidebar .ta-drawer-close { display: grid; }
+}
+@media (max-width: 600px) {
+  .ta-chart { min-width: 560px; }
+}
+.ta-table td.ta-nowrap, .ta-table th.ta-nowrap { white-space: nowrap; }

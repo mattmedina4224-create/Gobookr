@@ -47,7 +47,7 @@ module.exports = function (router) {
       { type: 'select', name: 'license', label: 'Credentials', value: f.license, options: [['', 'Any'], ['submitted', 'Waiting for review'], ['verified', 'Verified']] },
       { type: 'select', name: 'booking', label: 'Booking link', value: f.booking, options: [['', 'Any'], ['has', 'Has a link'], ['missing', 'Missing']] },
     ]);
-    const table = ui.table([{ label: 'Professional' }, { label: 'Location' }, { label: 'Status' }, { label: 'Booking' }, { label: 'Credentials' }, { label: 'Source' }, { label: 'Added' }, { label: '', className: 'ta-actions' }], rows.map((r) => [
+    const table = ui.table([{ label: 'Professional' }, { label: 'Location' }, { label: 'Status' }, { label: 'Booking' }, { label: 'Credentials' }, { label: 'Source', className: 'ta-nowrap' }, { label: 'Added', className: 'ta-nowrap' }, { label: '', className: 'ta-actions' }], rows.map((r) => [
       `<a href="/pro/${Number(r.id)}" target="_blank" rel="noopener">${e(r.business_name || 'Unnamed')}</a><span class="ta-sub">#${Number(r.id)}${r.workplace_name ? ' · ' + e(r.workplace_name) : ''}${r.categories.length ? ' · ' + e(r.categories.map((c) => ui.CATEGORY_LABELS[c] || c).join(', ')) : ''}</span>`,
       e([r.city, r.state].filter(Boolean).join(', ') || '—'),
       claimBadge(r.claim_status) + (r.claim_status === 'claimed' && !Number(r.onboarding_completed) ? `<span class="ta-sub">Setup not finished</span>` : ''),
@@ -143,7 +143,7 @@ module.exports = function (router) {
     const row = (label, key, note = '') => [e(label), fmt(f[key + '_7']), fmt(f[key + '_30']), note];
     const funnel = ui.table([{ label: 'Step' }, { label: '7 days', className: 'ta-num' }, { label: '30 days', className: 'ta-num' }, { label: '' }], [
       row('Searches', 'searches', started ? `<span class="ta-sub">Recorded since ${e(started)}</span>` : ''),
-      row('Searches with results', 'searches_with_results', `<span class="ta-sub">${pct(f.searches_with_results_30, f.searches_30)} of searches (30 days)</span>`),
+      row('Searches with results', 'searches_with_results', f.searches_30 ? `<span class="ta-sub">${pct(f.searches_with_results_30, f.searches_30)} of searches (30 days)</span>` : ''),
       row('Professional profile views', 'pro_views'),
       row('Business page views', 'shop_views'),
       row('Booking-link clicks', 'booking_clicks', '<span class="ta-sub">Clicks to booking sites, not confirmed appointments</span>'),
@@ -151,7 +151,7 @@ module.exports = function (router) {
       row('Claims submitted', 'claims', '<span class="ta-sub">Business and profile claims</span>'),
       row('New paid subscriptions', 'paid_new'),
     ]);
-    const chart = ui.lineChart({ weeks: weeks.map((w) => weekLabel(w.wk)), series: [
+    const chart = ui.lineChart({ width: 1160, height: 260, weeks: weeks.map((w) => weekLabel(w.wk)), series: [
       { label: 'Profile views', values: weeks.map((w) => w.views), tone: 'ink' },
       { label: 'Booking-link clicks', values: weeks.map((w) => w.clicks), tone: 'accent' },
       { label: 'Searches', values: weeks.map((w) => w.searches), tone: 'muted' },
@@ -233,7 +233,7 @@ module.exports = function (router) {
     const audit = data.auditLog(25);
     const env = (k) => Boolean(String(process.env[k] || '').trim());
     const stripeKey = String(process.env.STRIPE_SECRET_KEY || '');
-    const stripeMode = /^sk_live_|^rk_live_/.test(stripeKey) ? ui.badge('Live mode', 'good') : /^sk_test_|^rk_test_/.test(stripeKey) ? ui.badge('Test mode', 'accent') : stripeKey ? ui.badge('Set, not a Stripe key', 'warn') : ui.badge('Not configured', 'warn');
+    const stripeMode = /^sk_live_|^rk_live_/.test(stripeKey) ? ui.badge('Live mode', 'good') : /^sk_test_|^rk_test_/.test(stripeKey) ? ui.badge('Test mode', 'accent') : stripeKey ? ui.badge('Disabled here (not a Stripe key)', 'neutral') : ui.badge('Not configured', 'warn');
     const yes = (k, label = 'Configured') => (env(k) ? ui.badge(label, 'good') : ui.badge('Not configured', 'warn'));
     const admins = ui.table([{ label: 'Administrator' }, { label: 'Email' }, { label: 'Admin since' }], list.map((a) => [`${e(a.name || 'Administrator')}${Number(a.user_id) === Number(ctx.currentUser.id) ? ' ' + ui.badge('You', 'accent') : ''}`, e(Number(a.user_id) === Number(ctx.currentUser.id) ? a.email : ui.maskEmail(a.email)), e(ui.date(a.granted_at))]), { emptyTitle: 'No administrators found' });
     const auditTable = audit === null ? ui.empty('Not tracked yet', 'The admin access audit table is not in this database.')
