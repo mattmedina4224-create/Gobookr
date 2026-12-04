@@ -102,3 +102,5 @@
   .tb-topbar .tb-switch-panel { left: 12px; right: 12px; width: auto; }
   .tb-review-head time { margin-left: 0; width: 100%; }
 }
+.tb-overview-cols .ta-stack > .ta-card { margin: 0; }
+.tb-overview-cols { margin-bottom: 16px; }
