@@ -94,7 +94,7 @@ async function phase1(browser) {
   // The invited professional accepts (consent), then leaves on their own.
   if (link) {
     ({ ctx, p } = await session(browser, 'phone', 'ownerpro'));
-    await p.goto(link, { waitUntil: 'domcontentloaded' });
+    await p.goto(BASE + new URL(link).pathname, { waitUntil: 'domcontentloaded' }); // links use the production address
     await shot(p, 'p1-invite-accept-phone', false);
     const accept = p.locator('form[action$="/accept"] button');
     if (await accept.count()) await Promise.all([p.waitForNavigation({ waitUntil: 'domcontentloaded' }), accept.first().click()]);
