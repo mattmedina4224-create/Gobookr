@@ -95,7 +95,7 @@ function data(extra = {}) {
 }
 
 test('My Business has the brief’s sections, in order, and every tab renders cleanly', () => {
-  assert.deepEqual(BC.NAV.map((s) => s.label), ['Overview', 'My Business Profile', 'My Team', 'Analytics', 'AI Assistant', 'Settings']);
+  assert.deepEqual(BC.NAV.map((s) => s.label), ['Overview', 'My Business Profile', 'My Team', 'Recruiting', 'Analytics', 'AI Assistant', 'Settings']);
   for (const tab of BC.TAB_KEYS) {
     const html = View.page({ shop: shopA, shops: [shopA], tab, step: null, data: data() });
     assert.doesNotMatch(html, /undefined|NaN|\[object Object\]/, tab);
@@ -174,4 +174,25 @@ test('My Business Profile page lists the checklist and links to the public page'
   const html = View.page({ shop: { ...shopA, profile_published_at: new Date() }, shops: [shopA], tab: 'listing', step: null, data: data() });
   for (const s of ['Completion checklist', 'Upload your logo', 'Open public page', 'Preview full page', 'Details &amp; description', 'Location, hours &amp; links', 'Photos &amp; branding', 'Services &amp; pricing']) assert.ok(html.includes(s), s);
   assert.match(html, /href="\/shop\/10"/);
+});
+
+test('Recruiting: input rules, no ranking, and every query scoped to the business or the applicant', () => {
+  const R = require(path.join(root, 'lib/recruiting'));
+  const ok = R.parsePost({ title: '  Barber  ', specialties: ['barber', 'esthetician', 'nope'], employment_type: 'booth_rental', compensation: '$250/week' });
+  assert.deepEqual(ok.specialties, ['barber', 'esthetician']); assert.equal(ok.status, 'open');
+  assert.throws(() => R.parsePost({ title: 'B', specialties: ['barber'], employment_type: 'commission' }), /title/);
+  assert.throws(() => R.parsePost({ title: 'Barber', specialties: [], employment_type: 'commission' }), /specialty/);
+  assert.throws(() => R.parsePost({ title: 'Barber', specialties: ['barber'], employment_type: 'unpaid' }), /paid or structured/);
+  assert.deepEqual(R.STATUSES, ['new', 'reviewing', 'interviewing', 'offered', 'closed']);
+  const src = read('lib/recruiting.js');
+  assert.doesNotMatch(src, /\b(score|rank|rating|age|gender|race|religion)\s*[:=(]/i, 'nothing scores applicants or reads protected attributes');
+  assert.match(src.slice(src.indexOf('function applicationsForShop'), src.indexOf('function statusCounts')), /ORDER BY a\.created_at DESC/);
+  for (const fn of ['postForShop', 'updatePost', 'setPostStatus', 'applicationForShop', 'setApplicationStatus']) assert.match(src.slice(src.indexOf(`function ${fn}`), src.indexOf(`function ${fn}`) + 700), /shop_id = \?/, fn);
+  for (const fn of ['applicationForApplicant', 'withdraw']) assert.match(src.slice(src.indexOf(`function ${fn}`), src.indexOf(`function ${fn}`) + 700), /applicant_user_id = \?/, fn);
+  const routes = read('routes/shop-profile-routes.js');
+  for (const [, route, first] of routes.matchAll(/router\.post\('(\/dashboard\/shop\/(?:jobs|applications)[^']*)', async \(ctx\) => \{\n\s*(.*)/g)) assert.match(first, /owner\(ctx\)/, route);
+  const pro = read('routes/recruiting.js');
+  for (const [, route, first] of pro.matchAll(/router\.(?:get|post)\('(\/(?:dashboard\/pro|jobs\/:id\/apply)[^']*)', async \(ctx\) => \{\n\s*(.*)/g)) assert.match(first, /proOnly\(ctx/, route);
+  const notify = src.slice(src.indexOf('async function notify'), src.indexOf('module.exports'));
+  assert.doesNotMatch(notify, /reply_to|replyTo/, 'notices never expose a reply address');
 });

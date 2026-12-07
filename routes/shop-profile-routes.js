@@ -111,6 +111,28 @@ function teamReviews(team) {
   }
 }
 
+// Recruiting section data for one business (already owner-checked). Every query is scoped to shop.id.
+function recruitingData(shop, q) {
+  const R = require('../lib/recruiting');
+  try {
+    if (q.new) return { view: 'new' };
+    if (q.edit) { const post = R.postForShop(shop.id, q.edit); return post ? { view: 'edit', post } : { view: 'list', ...recruitingList(R, shop, {}) }; }
+    if (q.app) {
+      const app = R.applicationForShop(shop.id, q.app);
+      if (app) { if (app.owner_unread) R.markRead(app.id, 'shop'); return { view: 'app', app, messages: R.messagesFor(app.id) }; }
+    }
+    return { view: 'list', ...recruitingList(R, shop, q) };
+  } catch (err) {
+    console.error('[my-business] recruiting unavailable', String(err && err.code || err && err.name || 'Error'));
+    return { unavailable: true };
+  }
+}
+function recruitingList(R, shop, q) {
+  const filterPost = Number(q.post) || null;
+  const filterStatus = R.STATUSES.includes(q.status) ? q.status : '';
+  return { posts: R.postsForShop(shop.id), counts: R.statusCounts(shop.id), apps: R.applicationsForShop(shop.id, { postId: filterPost, status: filterStatus }), filterPost, filterStatus };
+}
+
 // Same check as lib/admin.js hasAdminAccess (live grant + live session), used only to show the Admin console
 // link in the account menu. Failure hides the link; it never grants anything.
 function isAdmin(ctx) {
@@ -126,6 +148,8 @@ function render(ctx, shop, shops, { tab, step, flash, status = 200, extra } = {}
   const s = Number(step) >= 1 && Number(step) <= 6 ? Number(step) : null;
   const data = dashboardData(ctx, shop, extra);
   if (t === 'reviews' && !s) data.reviews = teamReviews(data.team);
+  if (t === 'recruiting' && !s) data.recruiting = recruitingData(shop, ctx.query || {});
+  try { data.newApplicants = Number((db.prepare(P.FRESH + "SELECT COUNT(*)::int AS n FROM job_applications WHERE shop_id = ? AND owner_unread AND withdrawn_at IS NULL").get(shop.id) || {}).n) || 0; } catch (_) { data.newApplicants = 0; }
   if (t === 'team' && !s) {
     const ids = data.team.filter((m) => m.status === 'accepted').map((m) => m.pro_id);
     data.memberProfiles = P.memberProfiles(ids);
@@ -334,6 +358,45 @@ module.exports = function (router) {
     const o = owner(ctx); if (!o) return;
     move('shop_services', o.shop.id, ctx.params.id, ctx.query?.dir === 'up' ? 'up' : 'down');
     back(ctx, o.shop, 'tab=services', 'Order updated.');
+  });
+
+  // ---- Recruiting (owner side). owner(ctx) checks the business first; every query is scoped to it. ----
+  const recBack = (ctx, shop, extra, message, type = 'success') => back(ctx, shop, 'tab=recruiting' + extra, message, type);
+  router.post('/dashboard/shop/jobs', async (ctx) => {
+    const o = owner(ctx); if (!o) return;
+    const R = require('../lib/recruiting');
+    try { const row = R.createPost(o.shop.id, ctx.currentUser.id, ctx.body); recBack(ctx, o.shop, `&post=${Number(row.id)}`, ctx.body.status === 'draft' ? 'Draft saved.' : 'Opening posted. It’s now on the Tovara job board.'); }
+    catch (err) { if (!(err instanceof R.InputError)) throw err; recBack(ctx, o.shop, '&new=1', err.message, 'error'); }
+  });
+  router.post('/dashboard/shop/jobs/:id', async (ctx) => {
+    const o = owner(ctx); if (!o) return;
+    const R = require('../lib/recruiting');
+    try { const row = R.updatePost(o.shop.id, Number(ctx.params.id), ctx.body); recBack(ctx, o.shop, '', row ? 'Opening updated.' : 'Opening not found.', row ? 'success' : 'error'); }
+    catch (err) { if (!(err instanceof R.InputError)) throw err; recBack(ctx, o.shop, `&edit=${Number(ctx.params.id)}`, err.message, 'error'); }
+  });
+  router.post('/dashboard/shop/jobs/:id/status', async (ctx) => {
+    const o = owner(ctx); if (!o) return;
+    const R = require('../lib/recruiting');
+    try { const row = R.setPostStatus(o.shop.id, Number(ctx.params.id), String(ctx.body.status || '')); recBack(ctx, o.shop, '', row ? (ctx.body.status === 'closed' ? `Closed “${row.title}”. It no longer accepts applications.` : `“${row.title}” is open again.`) : 'Opening not found.', row ? 'success' : 'error'); }
+    catch (err) { if (!(err instanceof R.InputError)) throw err; recBack(ctx, o.shop, '', err.message, 'error'); }
+  });
+  router.post('/dashboard/shop/applications/:id/status', async (ctx) => {
+    const o = owner(ctx); if (!o) return;
+    const R = require('../lib/recruiting');
+    try { const row = R.setApplicationStatus(o.shop.id, Number(ctx.params.id), String(ctx.body.status || '')); recBack(ctx, o.shop, `&app=${Number(ctx.params.id)}`, row ? 'Status updated.' : 'Application not found.', row ? 'success' : 'error'); }
+    catch (err) { if (!(err instanceof R.InputError)) throw err; recBack(ctx, o.shop, `&app=${Number(ctx.params.id)}`, err.message, 'error'); }
+  });
+  router.post('/dashboard/shop/applications/:id/messages', async (ctx) => {
+    const o = owner(ctx); if (!o) return;
+    const R = require('../lib/recruiting');
+    const app = R.applicationForShop(o.shop.id, Number(ctx.params.id));
+    if (!app) return recBack(ctx, o.shop, '', 'Application not found.', 'error');
+    try {
+      R.sendMessage({ application: app, userId: ctx.currentUser.id, role: 'shop', body: ctx.body.body });
+      const owned = db.prepare(P.FRESH + 'SELECT applicant_user_id FROM job_applications WHERE id = ? AND shop_id = ?').get(app.id, o.shop.id);
+      if (owned) await R.notify({ toUserId: owned.applicant_user_id, subject: `New message from ${o.shop.name}`, lines: [`${o.shop.name} sent you a message about “${app.post_title}”.`], link: `${origin(ctx)}/dashboard/pro/applications/${app.id}` });
+      recBack(ctx, o.shop, `&app=${app.id}`, 'Message sent.');
+    } catch (err) { if (!(err instanceof R.InputError)) throw err; recBack(ctx, o.shop, `&app=${app.id}`, err.message, 'error'); }
   });
 
   // Free team invitations.

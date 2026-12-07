@@ -76,11 +76,17 @@ function harness() {
   const util = require('../lib/util');
   const P = load('lib/shop-profile.js', { '../db': db });
   const PV = load('lib/shop-profile-view.js', { './shop-profile': P });
-  const DV = load('lib/shop-dashboard-view.js', { './shop-profile': P });
+  const rec = fs.readFileSync(path.join(__dirname, '../db/migrations/20261207_recruiting.sql'), 'utf8');
+  db.exec(rec); db.exec(rec);
+  db.exec("ALTER TABLE pro_profiles ADD COLUMN IF NOT EXISTS bio TEXT DEFAULT ''; ALTER TABLE pro_profiles ADD COLUMN IF NOT EXISTS years_experience INTEGER DEFAULT 0; CREATE TABLE IF NOT EXISTS pro_categories (pro_id BIGINT, category TEXT);");
+  const R = load('lib/recruiting.js', { '../db': db });
+  const RV = load('lib/recruiting-view.js', { './recruiting': R });
+  const DV = load('lib/shop-dashboard-view.js', { './shop-profile': P, './recruiting-view': RV });
   const layout = { layout: (x) => `<title>${x.title}</title><meta robots="${x.robots || ''}">${x.flash?.message ? `<flash>${x.flash.message}</flash>` : ''}${x.structuredData ? `<ld>${JSON.stringify(x.structuredData)}</ld>` : ''}${x.body}` };
   const http = { send: (res, html, status = 200) => { res.status = status; res.body = html; }, redirect: (res, loc) => { res.status = 302; res.location = loc; }, flashFromQuery: () => null };
   const routes = {}, router = { get: (p, f) => (routes['GET ' + p] = f), post: (p, f) => (routes['POST ' + p] = f) };
-  load('routes/shop-profile-routes.js', { '../db': db, '../lib/layout': layout, '../lib/http': http, '../lib/util': util, '../lib/shop-profile': P, '../lib/shop-dashboard-view': DV })(router);
+  load('routes/shop-profile-routes.js', { '../db': db, '../lib/layout': layout, '../lib/http': http, '../lib/util': util, '../lib/shop-profile': P, '../lib/shop-dashboard-view': DV, '../lib/recruiting': R })(router);
+  load('routes/recruiting.js', { '../db': db, '../lib/layout': layout, '../lib/http': http, '../lib/recruiting': R, '../lib/recruiting-view': RV })(router);
   load('routes/shops.js', { '../db': db, '../lib/layout': layout, '../lib/http': http, '../lib/util': util, '../lib/shop-profile': P, '../lib/shop-profile-view': PV })(router);
   function find(method, url) {
     for (const key of Object.keys(routes)) {
@@ -99,7 +105,7 @@ function harness() {
     await fn({ req: { url, headers: { host: 'gobookr.test', ...headers } }, res, params, query: Object.fromEntries(new URLSearchParams(qs || '')), body, currentUser: user, session: { csrf_token: 't' } });
     return res;
   }
-  return { db, P, PV, request };
+  return { db, P, PV, R, request };
 }
 
 // ---- pure validation ---------------------------------------------------------------------------------------------
@@ -196,6 +202,66 @@ test('My Team: invite existing professionals without exposing their email; title
     assert.match(page.body, /Senior stylist/); assert.doesNotMatch(page.body, /<b>/);
     assert.equal((await h.request('POST', `/dashboard/shop/members/${member.id}/move`, 1, { shop: '10', dir: 'up' })).status, 302);
     assert.equal(h.db.prepare('SELECT business_name FROM pro_profiles WHERE id = 13').get().business_name, 'Second Pro', 'the professional’s own profile is untouched');
+  } finally { await h.db.close(); }
+});
+
+test('Recruiting: owners post and manage only their own openings; applicants and owners only see their own threads', async () => {
+  const h = harness();
+  try {
+    const job = { shop: '10', title: 'Barber, full-time', specialties: ['barber'], employment_type: 'commission', compensation: '60% commission', schedule: 'Tue–Sat', qualifications: 'Colorado barber license', description: 'Busy shop' };
+    const created = await h.request('POST', '/dashboard/shop/jobs', 1, job);
+    assert.equal(created.status, 302); assert.match(decodeURIComponent(created.location), /Opening posted/);
+    const post = h.db.prepare('SELECT id, shop_id, status FROM shop_job_posts').get();
+    assert.equal(Number(post.shop_id), 10); assert.equal(post.status, 'open');
+    assert.equal((await h.request('POST', '/dashboard/shop/jobs', 5, { ...job })).status, 403, 'a shop id the account does not own is refused');
+    assert.match(decodeURIComponent((await h.request('POST', `/dashboard/shop/jobs/${post.id}/status`, 5, { shop: '20', status: 'closed' })).location), /Opening not found/, 'another owner can’t close it through their own business');
+    assert.equal(h.db.prepare('SELECT status FROM shop_job_posts WHERE id = ?').get(post.id).status, 'open');
+    assert.match((await h.request('POST', '/dashboard/shop/jobs', 1, { ...job, specialties: [] })).location, /error=/);
+
+    // Public board and applying (pro 12 / user 2). A customer can't apply.
+    assert.match((await h.request('GET', '/jobs', null)).body, /Barber, full-time/);
+    assert.equal((await h.request('POST', `/jobs/${post.id}/apply`, 3, { cover_note: 'hi' })).status, 403);
+    const applied = await h.request('POST', `/jobs/${post.id}/apply`, 2, { cover_note: 'Ten years of fades' });
+    assert.equal(applied.status, 302); assert.match(applied.location, /\/dashboard\/pro\/applications\/\d+/);
+    const app = h.db.prepare('SELECT id, shop_id, status, resume_snapshot FROM job_applications').get();
+    assert.equal(app.status, 'new'); assert.equal(Number(app.shop_id), 10);
+    assert.equal(JSON.parse(JSON.stringify(app.resume_snapshot)).name, 'First Pro', 'resume snapshot comes from the profile');
+    assert.match(decodeURIComponent((await h.request('POST', `/jobs/${post.id}/apply`, 2, {})).location), /already applied/);
+
+    // Owner view: applicant listed, private email never shown; another owner can't open the application.
+    const list = await h.request('GET', '/dashboard/shop?shop=10&tab=recruiting', 1);
+    assert.match(list.body, /First Pro/); assert.doesNotMatch(list.body, /pro@example\.com/);
+    assert.match(list.body, /never ranks, scores or rejects/);
+    const detail = await h.request('GET', `/dashboard/shop?shop=10&tab=recruiting&app=${app.id}`, 1);
+    assert.match(detail.body, /Ten years of fades/);
+    const snoop = await h.request('GET', `/dashboard/shop?shop=20&tab=recruiting&app=${app.id}`, 5);
+    assert.doesNotMatch(snoop.body, /Ten years of fades|First Pro/);
+    assert.equal((await h.request('GET', `/dashboard/shop?shop=10&tab=recruiting&app=${app.id}`, 5)).status, 403);
+
+    // Messages and status: only the two parties.
+    await h.request('POST', `/dashboard/shop/applications/${app.id}/messages`, 1, { shop: '10', body: 'Can you come in Tuesday?' });
+    await h.request('POST', `/dashboard/shop/applications/${app.id}/status`, 1, { shop: '10', status: 'interviewing' });
+    assert.equal(h.db.prepare('SELECT status FROM job_applications WHERE id = ?').get(app.id).status, 'interviewing');
+    assert.match(decodeURIComponent((await h.request('POST', `/dashboard/shop/applications/${app.id}/messages`, 5, { shop: '20', body: 'hijack' })).location), /Application not found/);
+    const mine = await h.request('GET', `/dashboard/pro/applications/${app.id}`, 2);
+    assert.match(mine.body, /Can you come in Tuesday/); assert.match(mine.body, /Interviewing/);
+    assert.equal((await h.request('GET', `/dashboard/pro/applications/${app.id}`, 4)).status, 404, 'another professional can’t read the thread');
+    assert.equal((await h.request('POST', `/dashboard/pro/applications/${app.id}/messages`, 4, { body: 'hijack' })).status, 404);
+    await h.request('POST', `/dashboard/pro/applications/${app.id}/messages`, 2, { body: 'Tuesday works' });
+    assert.equal(h.db.prepare("SELECT COUNT(*)::int AS n FROM application_messages WHERE application_id = ? AND body = 'hijack'").get(app.id).n, 0);
+    assert.equal(h.db.prepare('SELECT COUNT(*)::int AS n FROM application_messages WHERE application_id = ?').get(app.id).n, 2);
+    await h.request('POST', `/dashboard/pro/applications/${app.id}/withdraw`, 2, {});
+    assert.match(decodeURIComponent((await h.request('POST', `/dashboard/pro/applications/${app.id}/messages`, 2, { body: 'again' })).location), /withdrew/);
+
+    // Resume: saved additions, share link on/off.
+    await h.request('POST', '/dashboard/pro/resume', 2, { headline: 'Fade specialist', exp_role_0: 'Barber', exp_place_0: 'Old Shop', certifications: 'Straight razor course' });
+    const share = await h.request('POST', '/dashboard/pro/resume/share', 2, { on: '1' });
+    const token = (share.body.match(/\/resume\/([A-Za-z0-9_-]{20,64})/) || [])[1];
+    assert.ok(token, 'share link shown once');
+    const shared = await h.request('GET', `/resume/${token}`, null);
+    assert.match(shared.body, /Fade specialist/); assert.match(shared.body, /Self-reported/); assert.doesNotMatch(shared.body, /pro@example\.com/);
+    await h.request('POST', '/dashboard/pro/resume/share', 2, { on: '0' });
+    assert.equal((await h.request('GET', `/resume/${token}`, null)).status, 404, 'turning sharing off kills the link');
   } finally { await h.db.close(); }
 });
 
