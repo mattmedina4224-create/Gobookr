@@ -1,5 +1,5 @@
 'use strict';
-// Release check for the December admin + My Business release: the four new migrations apply cleanly on a
+// Release check for the December admin + My Business release (without the AI Profile Builder): the three new migrations apply cleanly on a
 // schema shaped like production, in either order, twice (idempotent), and keep existing rows unchanged.
 const test = require('node:test');
 const assert = require('node:assert/strict');
@@ -41,7 +41,7 @@ INSERT INTO services (pro_id, name, price) VALUES (1, 'Haircut', 45);
 INSERT INTO pro_specialties VALUES (1, 'fades'), (1, 'beard_trim');
 INSERT INTO shop_team_members (shop_id, pro_id, email, status) VALUES (1, 1, 'pro@example.test', 'accepted'), (1, NULL, 'new@example.test', 'pending');
 `;
-const FILES = ['20261203_ai_profile_builder.sql', '20261206_my_business_team.sql', '20261207_recruiting.sql', '20261208_business_ai_assistant.sql'];
+const FILES = ['20261206_my_business_team.sql', '20261207_recruiting.sql', '20261208_business_ai_assistant.sql'];
 const sql = Object.fromEntries(FILES.map((f) => [f, fs.readFileSync(path.join(__dirname, '../db/migrations', f), 'utf8')]));
 const snapshot = (db) => JSON.stringify({
   users: db.all('SELECT id, email, role FROM users ORDER BY id'),
@@ -52,7 +52,7 @@ const snapshot = (db) => JSON.stringify({
   team: db.all('SELECT id, shop_id, pro_id, email, status, sort_order FROM shop_team_members ORDER BY id'),
 });
 
-for (const [label, order] of [['filename order', FILES], ['business assistant before profile builder', [FILES[3], FILES[0], FILES[1], FILES[2]]]]) {
+for (const [label, order] of [['filename order', FILES], ['reverse order', [FILES[2], FILES[1], FILES[0]]]]) {
   test(`release migrations apply cleanly and idempotently (${label})`, () => {
     const db = database();
     try {
@@ -64,15 +64,13 @@ for (const [label, order] of [['filename order', FILES], ['business assistant be
       const feature = db.get("SELECT pg_get_constraintdef(oid) AS d FROM pg_constraint WHERE conname = 'ai_usage_feature_check'");
       for (const f of ['profile_builder', 'business_assistant']) assert.match(feature.d, new RegExp(f));
       assert.equal(db.get("SELECT count(*)::int AS n FROM pg_constraint WHERE conrelid = 'ai_usage'::regclass AND contype = 'c' AND pg_get_constraintdef(oid) LIKE '%feature%'").n, 1, 'one feature check');
-      for (const t of ['ai_usage', 'ai_profile_suggestions', 'business_ai_drafts', 'shop_job_posts', 'pro_resumes', 'job_applications', 'application_messages']) {
+      for (const t of ['ai_usage', 'business_ai_drafts', 'shop_job_posts', 'pro_resumes', 'job_applications', 'application_messages']) {
         assert.equal(db.get(`SELECT relrowsecurity AS r FROM pg_class WHERE oid = 'public.${t}'::regclass`).r, true, `${t} has RLS`);
         for (const role of ['anon', 'authenticated']) assert.equal(db.get(`SELECT has_table_privilege('${role}', 'public.${t}', 'SELECT') AS p`).p, false, `${role} cannot read ${t}`);
       }
       assert.deepEqual(db.all("SELECT title, invited_pro_id FROM shop_team_members ORDER BY id"), [{ title: '', invited_pro_id: null }, { title: '', invited_pro_id: null }]);
-      assert.equal(db.get("SELECT count(*)::int AS n FROM services WHERE description = ''").n, 1);
       // New constraints hold.
       assert.throws(() => db.exec(`UPDATE shop_team_members SET title = '${'x'.repeat(41)}' WHERE id = 1`));
-      assert.throws(() => db.exec("INSERT INTO pro_specialties VALUES (1, 'FADES')"), 'case-insensitive unique specialty');
       db.exec("INSERT INTO ai_usage (feature, status) VALUES ('business_assistant', 'ok'), ('profile_builder', 'ok')");
     } finally { db.close(); }
   });
@@ -87,10 +85,11 @@ test('pre-release snapshot copies every table once; schema rollback returns to t
     db.exec(PROD_SHAPE + 'CREATE TABLE sessions (token TEXT PRIMARY KEY, user_id BIGINT);');
     const before = snapshot(db), cols = shape(), idx = indexes();
     db.exec(read('2026-12-pre-release-backup.sql'));
-    const manifest = db.all('SELECT table_name, row_count::int AS n FROM release_backup_20261207._manifest ORDER BY 1');
+    const manifest = db.all('SELECT table_name, row_count::int AS n, (drop_after - copied_at::date) AS keep_days FROM release_backup_2026_12._manifest ORDER BY 1');
+    assert.ok(manifest.every((m) => m.keep_days === 14), 'retention recorded: 14 days');
     assert.deepEqual(manifest.map((m) => m.table_name), ['pro_profiles', 'pro_specialties', 'services', 'shop_team_members', 'shops', 'users']);
     assert.equal(manifest.find((m) => m.table_name === 'pro_profiles').n, 2);
-    assert.equal(db.get('SELECT count(*)::int AS n FROM release_backup_20261207.shop_team_members').n, 2);
+    assert.equal(db.get('SELECT count(*)::int AS n FROM release_backup_2026_12.shop_team_members').n, 2);
     assert.throws(() => db.exec(read('2026-12-pre-release-backup.sql')), /already exists/, 'never overwrites a snapshot');
     for (const f of FILES) db.exec(sql[f]);
     db.exec("INSERT INTO shop_job_posts (shop_id, title, employment_type) VALUES (1, 'Barber', 'commission')");
