@@ -172,3 +172,6 @@
   .tb-search { flex-direction: column; }
   .tb-claimlink { min-width: 200px; }
 }
+.tb-listed > li { flex-wrap: wrap; }
+.tb-listed .tb-claimlink { flex: 0 1 340px; }
+@media (max-width: 600px) { .tb-listed .tb-claimlink { flex: 1 1 100%; min-width: 0; } }
