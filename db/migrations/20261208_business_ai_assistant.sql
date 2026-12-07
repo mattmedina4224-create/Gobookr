@@ -38,3 +38,14 @@ CREATE TABLE IF NOT EXISTS public.business_ai_drafts (
 );
 CREATE INDEX IF NOT EXISTS idx_business_ai_drafts_shop ON public.business_ai_drafts (shop_id, created_at DESC);
 ALTER TABLE public.business_ai_drafts ENABLE ROW LEVEL SECURITY;
+
+-- No direct API access: the app's server role is the only reader/writer.
+DO $$
+DECLARE t text;
+BEGIN
+  FOREACH t IN ARRAY ARRAY['ai_usage', 'business_ai_drafts'] LOOP
+    EXECUTE format('REVOKE ALL ON TABLE public.%I FROM PUBLIC', t);
+    IF EXISTS (SELECT 1 FROM pg_roles WHERE rolname = 'anon') THEN EXECUTE format('REVOKE ALL ON TABLE public.%I FROM anon', t); END IF;
+    IF EXISTS (SELECT 1 FROM pg_roles WHERE rolname = 'authenticated') THEN EXECUTE format('REVOKE ALL ON TABLE public.%I FROM authenticated', t); END IF;
+  END LOOP;
+END $$;
