@@ -83,7 +83,7 @@ async function ownerSweep(browser, kind) {
     await p.goto(`${BASE}/dashboard/shop?shop=3`, { waitUntil: 'domcontentloaded' });
     await p.click('[data-ta-open]'); await p.waitForTimeout(400);
     check('[phone] menu opens the drawer', (await p.locator('#ta-sidebar').boundingBox()).x >= 0);
-    await p.locator('#ta-sidebar summary', { hasText: 'Services & Photos' }).click(); await p.waitForTimeout(200);
+    await p.locator('#ta-sidebar summary', { hasText: 'My Business Profile' }).click(); await p.waitForTimeout(200);
     await shot(p, 'drawer-phone', false);
     await Promise.all([p.waitForNavigation({ waitUntil: 'domcontentloaded' }), p.locator('#ta-sidebar a', { hasText: 'Photos & branding' }).click()]);
     check('[phone] drawer link opens the section', /tab=photos/.test(p.url()), p.url());
