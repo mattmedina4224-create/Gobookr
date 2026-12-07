@@ -126,6 +126,11 @@ function render(ctx, shop, shops, { tab, step, flash, status = 200, extra } = {}
   const s = Number(step) >= 1 && Number(step) <= 6 ? Number(step) : null;
   const data = dashboardData(ctx, shop, extra);
   if (t === 'reviews' && !s) data.reviews = teamReviews(data.team);
+  if (t === 'team' && !s) {
+    const ids = data.team.filter((m) => m.status === 'accepted').map((m) => m.pro_id);
+    data.memberProfiles = P.memberProfiles(ids);
+    data.listed = P.listedAtBusiness(shop, data.team.map((m) => m.pro_id).filter(Boolean));
+  }
   data.admin = isAdmin(ctx);
   const html = View.page({ shop, shops, tab: t, step: s, data, flash: flash || flashFromQuery(ctx.query) });
   send(ctx.res, html, status);
@@ -357,14 +362,48 @@ module.exports = function (router) {
   router.post('/dashboard/shop/invites/:id/resend', async (ctx) => {
     const o = owner(ctx); if (!o) return;
     try {
-      const { email, token } = P.refreshInvite(o.shop.id, Number(ctx.params.id));
+      const { email, token, name } = P.refreshInvite(o.shop.id, Number(ctx.params.id));
       const link = `${origin(ctx)}/team/invite/${token}`;
       const delivery = await P.sendInviteEmail({ to: email, shopName: o.shop.name, link });
-      render(ctx, o.shop, o.shops, { tab: 'team', flash: { type: 'success', message: `New invitation link for ${email}. The previous link no longer works.` }, extra: { inviteLinks: [{ email, link, emailed: delivery === 'sent' }] } });
+      // Invitations sent to an existing profile name the professional, never their private email.
+      const who = name || email;
+      render(ctx, o.shop, o.shops, { tab: 'team', flash: { type: 'success', message: `New invitation sent to ${who}. The previous link no longer works.` }, extra: { inviteLinks: [{ email: who, link, emailed: delivery === 'sent' }] } });
     } catch (err) {
       if (!(err instanceof P.InputError)) throw err;
       back(ctx, o.shop, 'tab=team', err.message, 'error');
     }
+  });
+  // Find an existing Tovara professional to invite (public profile fields only).
+  router.get('/dashboard/shop/team/find', async (ctx) => {
+    const o = owner(ctx); if (!o) return;
+    const q = String(ctx.query?.q || '').trim().slice(0, 80);
+    let rows = [];
+    try { rows = q.length >= 2 ? P.findInvitablePros(o.shop.id, q) : []; } catch (err) { console.error('[my-business] pro search failed', String(err && err.code || err && err.name || 'Error')); }
+    render(ctx, o.shop, o.shops, { tab: 'team', extra: { proSearch: { q, rows } } });
+  });
+  router.post('/dashboard/shop/team/invite-pro', async (ctx) => {
+    const o = owner(ctx); if (!o) return;
+    try {
+      const r = P.inviteExistingPro(o.shop.id, Number(ctx.body.pro_id), ctx.currentUser.id);
+      const why = { already_member: 'is already on your team', already_invited: 'already has an invitation from you', request_approved: 'had asked to join, so they are now on your team', declines_invitations: 'has chosen not to receive invitations from your business', team_full: 'can’t be added: your team is full' };
+      if (!r.token) return back(ctx, o.shop, 'tab=team', `${r.name} ${why[r.status] || 'could not be invited'}.`, r.status === 'request_approved' ? 'success' : 'error');
+      const link = `${origin(ctx)}/team/invite/${r.token}`;
+      const delivery = await P.sendInviteEmail({ to: r.email, shopName: o.shop.name, link });
+      render(ctx, o.shop, o.shops, { tab: 'team', flash: { type: 'success', message: `Invitation sent to ${r.name}. They join your page only if they accept.` }, extra: { inviteLinks: [{ email: r.name, link, emailed: delivery === 'sent' }] } });
+    } catch (err) {
+      if (!(err instanceof P.InputError)) throw err;
+      back(ctx, o.shop, 'tab=team', err.message, 'error');
+    }
+  });
+  router.post('/dashboard/shop/members/:id/title', async (ctx) => {
+    const o = owner(ctx); if (!o) return;
+    const row = P.setMemberTitle(o.shop.id, Number(ctx.params.id), ctx.body.title);
+    back(ctx, o.shop, 'tab=team', row ? 'Title saved. It shows next to their name on your page.' : 'Team member not found.', row ? 'success' : 'error');
+  });
+  router.post('/dashboard/shop/members/:id/move', async (ctx) => {
+    const o = owner(ctx); if (!o) return;
+    P.moveMember(o.shop.id, Number(ctx.params.id), ctx.body.dir === 'up' ? 'up' : 'down');
+    back(ctx, o.shop, 'tab=team', 'Team order updated.');
   });
   router.post('/dashboard/shop/invites/:id/cancel', async (ctx) => {
     const o = owner(ctx); if (!o) return;

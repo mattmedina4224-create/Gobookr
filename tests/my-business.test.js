@@ -94,8 +94,8 @@ function data(extra = {}) {
   };
 }
 
-test('My Business has the eight sections, in order, and every tab renders cleanly', () => {
-  assert.deepEqual(BC.NAV.map((s) => s.label), ['Overview', 'Business Profile', 'Team', 'Services & Photos', 'Reviews', 'Analytics', 'AI Tools', 'Settings']);
+test('My Business has the brief’s sections, in order, and every tab renders cleanly', () => {
+  assert.deepEqual(BC.NAV.map((s) => s.label), ['Overview', 'My Business Profile', 'My Team', 'Analytics', 'AI Assistant', 'Settings']);
   for (const tab of BC.TAB_KEYS) {
     const html = View.page({ shop: shopA, shops: [shopA], tab, step: null, data: data() });
     assert.doesNotMatch(html, /undefined|NaN|\[object Object\]/, tab);
@@ -139,7 +139,6 @@ test('reviews show real team reviews with first names only; AI page claims nothi
   const none = View.page({ shop: shopA, shops: [shopA], tab: 'reviews', step: null, data: data({ team: [] }) });
   assert.match(none, /No team members yet/);
   const ai = View.page({ shop: shopA, shops: [shopA], tab: 'ai', step: null, data: data() });
-  assert.match(ai, /No AI features are turned on for business pages yet/);
   assert.doesNotMatch(ai, /href="\/dashboard\/(pro|shop)\/ai/);
   const routes = read('routes/shop-profile-routes.js');
   assert.match(routes, /split_part\(trim\(COALESCE\(u\.name, ''\)\), ' ', 1\) AS first_name/);
@@ -151,4 +150,28 @@ test('metrics are never invented', () => {
   const down = View.page({ shop: shopA, shops: [shopA], tab: 'overview', step: null, data: data({ analytics: { ok: false, series: [] } }) });
   assert.match(down, /Unavailable right now/);
   assert.doesNotMatch(down, />12</);
+});
+
+test('My Team page: invited professionals by name, email invitations by address, every action owner-scoped', () => {
+  const team = [
+    { id: 1, status: 'accepted', pro_id: 4, business_name: 'Team Pro', category: 'barber', title: 'Senior', accepted_at: new Date() },
+    { id: 2, status: 'pending', pro_id: 7, business_name: 'Invited Pro', email: '', invited_at: new Date(), expires_at: new Date(Date.now() + 864e5) },
+    { id: 4, status: 'declined', email: 'typed@example.com', ended_at: new Date() },
+    { id: 5, status: 'left', pro_id: 8, business_name: 'Gone Pro', ended_at: new Date() },
+  ];
+  const html = View.page({ shop: shopA, shops: [shopA], tab: 'team', step: null, data: data({ team, memberProfiles: { 4: { missing: ['bio', 'services'] } }, listed: [{ id: 11, business_name: 'Listed One', has_account: false }] }) });
+  for (const s of ['Team Pro', 'value="Senior"', 'Missing: bio, services', 'Invited Pro', 'Tovara professional', 'Declined', 'Left your team on', 'Listed One', 'Copy claim page', 'Invite a Tovara professional', 'Invite by email']) assert.ok(html.includes(s), s);
+  for (const action of html.matchAll(/action="(\/dashboard\/shop\/[^"]+)"/g)) assert.ok(!/\?/.test(action[1]), action[1]);
+  const forms = [...html.matchAll(/<form([^>]*method="POST"[^>]*)>([\s\S]*?)<\/form>/g)].filter((f) => !/action="\/logout"/.test(f[1])).map((f) => [f[0], f[2]]);
+  assert.ok(forms.length >= 5, String(forms.length));
+  for (const f of forms) assert.match(f[1], /name="shop" value="10"/, 'every write names the business it is for');
+  const src = read('lib/shop-profile.js');
+  assert.match(src, /CASE WHEN m\.invited_pro_id IS NOT NULL AND m\.pro_id IS NULL THEN '' ELSE m\.email END AS email/);
+  for (const fn of ['setMemberTitle', 'moveMember', 'removeMember']) assert.match(src.slice(src.indexOf(`function ${fn}`), src.indexOf(`function ${fn}`) + 600), /shop_id = \?/, fn);
+});
+
+test('My Business Profile page lists the checklist and links to the public page', () => {
+  const html = View.page({ shop: { ...shopA, profile_published_at: new Date() }, shops: [shopA], tab: 'listing', step: null, data: data() });
+  for (const s of ['Completion checklist', 'Upload your logo', 'Open public page', 'Preview full page', 'Details &amp; description', 'Location, hours &amp; links', 'Photos &amp; branding', 'Services &amp; pricing']) assert.ok(html.includes(s), s);
+  assert.match(html, /href="\/shop\/10"/);
 });

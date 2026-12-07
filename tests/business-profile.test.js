@@ -71,6 +71,8 @@ function harness() {
   db.exec(SCHEMA);
   const migration = fs.readFileSync(path.join(__dirname, '../db/migrations/20261120_business_profiles.sql'), 'utf8');
   db.exec(migration); db.exec(migration); // forward-safe: applying twice is a no-op
+  const team = fs.readFileSync(path.join(__dirname, '../db/migrations/20261206_my_business_team.sql'), 'utf8');
+  db.exec(team); db.exec(team);
   const util = require('../lib/util');
   const P = load('lib/shop-profile.js', { '../db': db });
   const PV = load('lib/shop-profile-view.js', { './shop-profile': P });
@@ -150,15 +152,50 @@ test('My Business: owners with several businesses switch only between their own'
     assert.match(first.body, /href="\/dashboard\/shop\?shop=11"/);
     assert.doesNotMatch(first.body, /Other Salon|shop=20/, 'another owner’s business is never listed');
     const second = await h.request('GET', '/dashboard/shop?shop=11&tab=team', 1);
-    assert.equal(second.status, 200); assert.match(second.body, /<h1>Team<\/h1>/); assert.match(second.body, /name="shop" value="11"/);
+    assert.equal(second.status, 200); assert.match(second.body, /<h1>My Team<\/h1>/); assert.match(second.body, /name="shop" value="11"/);
     assert.equal((await h.request('GET', '/dashboard/shop?shop=20', 1)).status, 403, 'switching to someone else’s business is refused');
     assert.equal((await h.request('GET', '/dashboard/shop?shop=11', 5)).status, 403);
     assert.equal((await h.request('GET', '/dashboard/shop', 2)).status, 403, 'team members (staff) have no business console');
-    for (const tab of ['profile', 'team', 'services', 'photos', 'reviews', 'analytics', 'ai', 'settings', 'account']) {
+    for (const tab of ['listing', 'profile', 'team', 'services', 'photos', 'reviews', 'analytics', 'ai', 'settings', 'account']) {
       const res = await h.request('GET', `/dashboard/shop?shop=11&tab=${tab}`, 1);
       assert.equal(res.status, 200, tab); assert.doesNotMatch(res.body, /undefined|NaN|\[object Object\]/, tab);
     }
     assert.equal((await h.request('POST', '/dashboard/shop/profile', 1, { shop: '20', section: 'about', description: 'hijack' })).status, 403);
+  } finally { await h.db.close(); }
+});
+
+test('My Team: invite existing professionals without exposing their email; titles and order; owner-only', async () => {
+  const h = harness();
+  try {
+    h.db.exec("INSERT INTO pro_profiles (id, user_id, business_name, category, initials, city, state, workplace_name, claim_status) VALUES (15, NULL, 'Walk-in Barber', 'barber', 'WB', 'Denver', 'CO', 'Fixture Barbers', 'unclaimed')");
+    const found = await h.request('GET', '/dashboard/shop/team/find?shop=10&q=Second', 1);
+    assert.equal(found.status, 200);
+    assert.match(found.body, /Second Pro/);
+    assert.doesNotMatch(found.body, /second@example\.com/, 'search never shows a private email');
+    const invited = await h.request('POST', '/dashboard/shop/team/invite-pro', 1, { shop: '10', pro_id: '13' });
+    assert.equal(invited.status, 200);
+    assert.match(invited.body, /Invitation sent to Second Pro/);
+    assert.doesNotMatch(invited.body, /second@example\.com/);
+    const row = h.db.prepare("SELECT email, invited_pro_id, status, pro_id FROM shop_team_members WHERE shop_id = 10 AND invited_pro_id = 13").get();
+    assert.equal(row.status, 'pending'); assert.equal(row.pro_id, null, 'nobody is attached until they accept'); assert.equal(row.email, 'second@example.com');
+    const team = await h.request('GET', '/dashboard/shop?shop=10&tab=team', 1);
+    assert.match(team.body, /Second Pro/); assert.doesNotMatch(team.body, /second@example\.com/);
+    assert.match(team.body, /Walk-in Barber/); assert.match(team.body, /Not claimed yet/);
+    const noAccount = await h.request('POST', '/dashboard/shop/team/invite-pro', 1, { shop: '10', pro_id: '15' });
+    assert.match(decodeURIComponent(noAccount.location || ''), /doesn’t have a Tovara account/);
+    // Another owner can't touch this roster.
+    h.db.exec("UPDATE shop_team_members SET status = 'accepted', pro_id = 13, accepted_at = CURRENT_TIMESTAMP WHERE shop_id = 10 AND invited_pro_id = 13");
+    const member = h.db.prepare('SELECT id FROM shop_team_members WHERE shop_id = 10 AND pro_id = 13').get();
+    assert.equal((await h.request('POST', `/dashboard/shop/members/${member.id}/title`, 5, { shop: '10', title: 'Hijacked' })).status, 403);
+    await h.request('POST', `/dashboard/shop/members/${member.id}/title`, 5, { shop: '20', title: 'Hijacked' });
+    assert.equal(h.db.prepare('SELECT title FROM shop_team_members WHERE id = ?').get(member.id).title, '', 'a title can only be set by the business that owns the membership');
+    await h.request('POST', `/dashboard/shop/members/${member.id}/title`, 1, { shop: '10', title: '  Senior stylist <b>' });
+    assert.equal(h.db.prepare('SELECT title FROM shop_team_members WHERE id = ?').get(member.id).title.includes('Senior stylist'), true);
+    h.db.exec("UPDATE shops SET profile_published_at = CURRENT_TIMESTAMP WHERE id = 10");
+    const page = await h.request('GET', '/shop/10', null);
+    assert.match(page.body, /Senior stylist/); assert.doesNotMatch(page.body, /<b>/);
+    assert.equal((await h.request('POST', `/dashboard/shop/members/${member.id}/move`, 1, { shop: '10', dir: 'up' })).status, 302);
+    assert.equal(h.db.prepare('SELECT business_name FROM pro_profiles WHERE id = 13').get().business_name, 'Second Pro', 'the professional’s own profile is untouched');
   } finally { await h.db.close(); }
 });
 
