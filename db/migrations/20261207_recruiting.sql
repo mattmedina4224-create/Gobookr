@@ -69,3 +69,14 @@ ALTER TABLE public.shop_job_posts ENABLE ROW LEVEL SECURITY;
 ALTER TABLE public.pro_resumes ENABLE ROW LEVEL SECURITY;
 ALTER TABLE public.job_applications ENABLE ROW LEVEL SECURITY;
 ALTER TABLE public.application_messages ENABLE ROW LEVEL SECURITY;
+
+-- No direct API access: the app's server role is the only reader/writer.
+DO $$
+DECLARE t text;
+BEGIN
+  FOREACH t IN ARRAY ARRAY['shop_job_posts', 'pro_resumes', 'job_applications', 'application_messages'] LOOP
+    EXECUTE format('REVOKE ALL ON TABLE public.%I FROM PUBLIC', t);
+    IF EXISTS (SELECT 1 FROM pg_roles WHERE rolname = 'anon') THEN EXECUTE format('REVOKE ALL ON TABLE public.%I FROM anon', t); END IF;
+    IF EXISTS (SELECT 1 FROM pg_roles WHERE rolname = 'authenticated') THEN EXECUTE format('REVOKE ALL ON TABLE public.%I FROM authenticated', t); END IF;
+  END LOOP;
+END $$;
