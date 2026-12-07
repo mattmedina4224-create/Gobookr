@@ -34,10 +34,7 @@ async function verifyGoogleCredential(credential) {
   }
 }
 
-function safeLocalPath(value) {
-  const path = String(value || '');
-  return path.startsWith('/') && !path.startsWith('//') ? path : '';
-}
+const { homeFor, safeNext: safeLocalPath } = require('../lib/landing');
 
 module.exports = function (router) {
   router.post('/auth/google', async (ctx) => {
@@ -73,6 +70,6 @@ module.exports = function (router) {
     const token = createSession(user.id);
     setSessionCookie(ctx.res, token);
     if (next) return redirect(ctx.res, next);
-    return redirect(ctx.res, user.role === 'pro' ? '/dashboard/pro' : '/dashboard/customer');
+    return redirect(ctx.res, homeFor(user));
   });
 };

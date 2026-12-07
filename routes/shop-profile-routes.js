@@ -38,7 +38,7 @@ function owner(ctx, { json = false } = {}) {
   const asked = ctx.body?.shop ?? ctx.query?.shop;
   if (asked != null && asked !== '' && Number(asked) !== Number(shop.id)) {
     if (json) sendJson(ctx.res, 403, { ok: false, error: 'You do not manage this business.' });
-    else send(ctx.res, layout({ title: 'Not allowed', currentUser: ctx.currentUser, session: ctx.session, body: '<section class="section container"><div class="panel"><h1>Not allowed</h1><p>You do not manage this business.</p></div></section>' }), 403);
+    else send(ctx.res, layout({ title: 'Not allowed', currentUser: ctx.currentUser, session: ctx.session, body: '<section class="section container"><div class="panel"><h1>Not allowed</h1><p>You do not manage this business.</p><a class="btn" href="/dashboard/shop">Back to My Business</a></div></section>' }), 403);
     return null;
   }
   return { shop: normalize(shop), shops };
@@ -93,12 +93,81 @@ function activityFor(shop, profile, team) {
   }
   return out.sort((a, b) => new Date(b.at) - new Date(a.at)).slice(0, 12);
 }
+// Reviews of the professionals on this business's team (Tovara has no business-page reviews). Two bounded
+// queries; customers are shown by first name only.
+function teamReviews(team) {
+  const ids = team.filter((m) => m.status === 'accepted').map((m) => Number(m.pro_id)).filter(Number.isInteger);
+  if (!ids.length) return { ok: true, rows: [], summary: [] };
+  try {
+    const list = ids.join(',');
+    const rows = db.prepare(P.FRESH + `SELECT r.rating, r.comment, r.created_at, p.business_name AS pro_name, split_part(trim(COALESCE(u.name, '')), ' ', 1) AS first_name
+      FROM reviews r JOIN pro_profiles p ON p.id = r.pro_id LEFT JOIN users u ON u.id = r.customer_id
+      WHERE r.pro_id = ANY(string_to_array(?, ',')::bigint[]) ORDER BY r.created_at DESC LIMIT 20`).all(list);
+    const summary = db.prepare(P.FRESH + `SELECT pro_id, COUNT(*)::int AS n, AVG(rating)::float AS avg FROM reviews WHERE pro_id = ANY(string_to_array(?, ',')::bigint[]) GROUP BY pro_id`).all(list);
+    return { ok: true, rows, summary };
+  } catch (err) {
+    console.error('[my-business] reviews unavailable', String(err && err.code || err && err.name || 'Error'));
+    return { ok: false, rows: [], summary: [] };
+  }
+}
+
+// Recruiting section data for one business (already owner-checked). Every query is scoped to shop.id.
+function recruitingData(shop, q) {
+  const R = require('../lib/recruiting');
+  try {
+    if (q.new) return { view: 'new' };
+    if (q.edit) { const post = R.postForShop(shop.id, q.edit); return post ? { view: 'edit', post } : { view: 'list', ...recruitingList(R, shop, {}) }; }
+    if (q.app) {
+      const app = R.applicationForShop(shop.id, q.app);
+      if (app) { if (app.owner_unread) R.markRead(app.id, 'shop'); return { view: 'app', app, messages: R.messagesFor(app.id) }; }
+    }
+    return { view: 'list', ...recruitingList(R, shop, q) };
+  } catch (err) {
+    console.error('[my-business] recruiting unavailable', String(err && err.code || err && err.name || 'Error'));
+    return { unavailable: true };
+  }
+}
+function recruitingList(R, shop, q) {
+  const filterPost = Number(q.post) || null;
+  const filterStatus = R.STATUSES.includes(q.status) ? q.status : '';
+  return { posts: R.postsForShop(shop.id), counts: R.statusCounts(shop.id), apps: R.applicationsForShop(shop.id, { postId: filterPost, status: filterStatus }), filterPost, filterStatus };
+}
+
+// Same check as lib/admin.js hasAdminAccess (live grant + live session), used only to show the Admin console
+// link in the account menu. Failure hides the link; it never grants anything.
+function isAdmin(ctx) {
+  if (!ctx.currentUser || !ctx.session?.token) return false;
+  try {
+    return Boolean(db.prepare(`WITH admin_access AS (SELECT a.user_id FROM public.admin_accounts a JOIN public.sessions s ON s.user_id = a.user_id
+      WHERE a.user_id = ? AND s.token = ? AND s.expires_at > CURRENT_TIMESTAMP) SELECT user_id FROM admin_access`).get(ctx.currentUser.id, ctx.session.token));
+  } catch (_) { return false; }
+}
+
 function render(ctx, shop, shops, { tab, step, flash, status = 200, extra } = {}) {
-  const data = dashboardData(ctx, shop, extra);
   const t = View.TABS.some(([id]) => id === tab) ? tab : 'overview';
   const s = Number(step) >= 1 && Number(step) <= 6 ? Number(step) : null;
-  send(ctx.res, layout({ title: `${shop.name} · Business dashboard`, currentUser: ctx.currentUser, session: ctx.session, robots: 'noindex,nofollow', app: 'business',
-    flash: flash || flashFromQuery(ctx.query), body: View.page({ shop, shops, tab: t, step: s, data }) }), status);
+  const data = dashboardData(ctx, shop, extra);
+  if (t === 'reviews' && !s) data.reviews = teamReviews(data.team);
+  if (t === 'recruiting' && !s) data.recruiting = recruitingData(shop, ctx.query || {});
+  try { data.newApplicants = Number((db.prepare(P.FRESH + "SELECT COUNT(*)::int AS n FROM job_applications WHERE shop_id = ? AND owner_unread AND withdrawn_at IS NULL").get(shop.id) || {}).n) || 0; } catch (_) { data.newApplicants = 0; }
+  if (t === 'analytics' && !s) {
+    const ids = data.team.filter((m) => m.status === 'accepted').map((m) => m.pro_id);
+    data.businessAnalytics = require('../lib/business-analytics').report(shop.id, ids, Number(ctx.query?.range) || 30);
+    data.memberProfiles = P.memberProfiles(ids);
+  }
+  if (t === 'team' && !s) {
+    const ids = data.team.filter((m) => m.status === 'accepted').map((m) => m.pro_id);
+    data.memberProfiles = P.memberProfiles(ids);
+    data.listed = P.listedAtBusiness(shop, data.team.map((m) => m.pro_id).filter(Boolean));
+  }
+  if (t === 'ai' && !s) {
+    const AIB = require('../lib/business-ai');
+    data.ai = { mode: AIB.mode(), drafts: [], allowance: null }; data.query = { draft: ctx.query?.draft };
+    try { data.ai.drafts = AIB.drafts(shop.id); if (data.ai.mode !== 'off') data.ai.allowance = AIB.allowance(shop.id); } catch (_) { data.ai.unavailable = true; }
+  }
+  data.admin = isAdmin(ctx);
+  const html = View.page({ shop, shops, tab: t, step: s, data, flash: flash || flashFromQuery(ctx.query) });
+  send(ctx.res, html, status);
 }
 
 // ---- profile fields --------------------------------------------------------------------------------------------
@@ -177,6 +246,33 @@ module.exports = function (router) {
     }
     const o = owner(ctx); if (!o) return;
     render(ctx, o.shop, o.shops, { tab: ctx.query?.tab, step: ctx.query?.step });
+  });
+
+  // ---- AI Business Assistant: drafts only; nothing changes until the owner applies it ----
+  router.post('/dashboard/shop/ai/run', async (ctx) => {
+    const o = owner(ctx); if (!o) return;
+    const AIB = require('../lib/business-ai');
+    const kind = String(ctx.body.kind || '');
+    try {
+      const context = dashboardData(ctx, o.shop);
+      const r = await AIB.run({ shop: o.shop, userId: ctx.currentUser.id, kind, input: { topic: ctx.body.topic }, context });
+      return back(ctx, o.shop, `tab=ai&draft=${Number(r.id)}`, r.flagged.length ? 'Draft ready. Some numbers in it aren’t in your records, so check them before using it.' : 'Draft ready. Review it below; nothing has changed on your page.');
+    } catch (err) {
+      if (err instanceof AIB.InputError) return back(ctx, o.shop, 'tab=ai', err.message, 'error');
+      console.error('[business-ai] run failed', String(err && err.code || err && err.name || 'Error'));
+      return back(ctx, o.shop, 'tab=ai', 'The assistant couldn’t answer just now. Nothing was changed.', 'error');
+    }
+  });
+  router.post('/dashboard/shop/ai/drafts/:id/apply', async (ctx) => {
+    const o = owner(ctx); if (!o) return;
+    const AIB = require('../lib/business-ai');
+    try { AIB.applyDescription(o.shop, ctx.currentUser.id, ctx.params.id, ctx.body.description); return back(ctx, o.shop, 'tab=ai', 'Description updated on your business page.'); }
+    catch (err) { if (err instanceof AIB.InputError) return back(ctx, o.shop, 'tab=ai', err.message, 'error'); throw err; }
+  });
+  router.post('/dashboard/shop/ai/drafts/:id/dismiss', async (ctx) => {
+    const o = owner(ctx); if (!o) return;
+    const ok = require('../lib/business-ai').dismiss(o.shop.id, ctx.params.id);
+    return back(ctx, o.shop, 'tab=ai', ok ? 'Draft dismissed.' : 'That draft was already used or dismissed.', ok ? 'success' : 'error');
   });
 
   router.post('/dashboard/shop/profile', async (ctx) => {
@@ -301,6 +397,45 @@ module.exports = function (router) {
     back(ctx, o.shop, 'tab=services', 'Order updated.');
   });
 
+  // ---- Recruiting (owner side). owner(ctx) checks the business first; every query is scoped to it. ----
+  const recBack = (ctx, shop, extra, message, type = 'success') => back(ctx, shop, 'tab=recruiting' + extra, message, type);
+  router.post('/dashboard/shop/jobs', async (ctx) => {
+    const o = owner(ctx); if (!o) return;
+    const R = require('../lib/recruiting');
+    try { const row = R.createPost(o.shop.id, ctx.currentUser.id, ctx.body); recBack(ctx, o.shop, `&post=${Number(row.id)}`, ctx.body.status === 'draft' ? 'Draft saved.' : 'Opening posted. It’s now on the Tovara job board.'); }
+    catch (err) { if (!(err instanceof R.InputError)) throw err; recBack(ctx, o.shop, '&new=1', err.message, 'error'); }
+  });
+  router.post('/dashboard/shop/jobs/:id', async (ctx) => {
+    const o = owner(ctx); if (!o) return;
+    const R = require('../lib/recruiting');
+    try { const row = R.updatePost(o.shop.id, Number(ctx.params.id), ctx.body); recBack(ctx, o.shop, '', row ? 'Opening updated.' : 'Opening not found.', row ? 'success' : 'error'); }
+    catch (err) { if (!(err instanceof R.InputError)) throw err; recBack(ctx, o.shop, `&edit=${Number(ctx.params.id)}`, err.message, 'error'); }
+  });
+  router.post('/dashboard/shop/jobs/:id/status', async (ctx) => {
+    const o = owner(ctx); if (!o) return;
+    const R = require('../lib/recruiting');
+    try { const row = R.setPostStatus(o.shop.id, Number(ctx.params.id), String(ctx.body.status || '')); recBack(ctx, o.shop, '', row ? (ctx.body.status === 'closed' ? `Closed “${row.title}”. It no longer accepts applications.` : `“${row.title}” is open again.`) : 'Opening not found.', row ? 'success' : 'error'); }
+    catch (err) { if (!(err instanceof R.InputError)) throw err; recBack(ctx, o.shop, '', err.message, 'error'); }
+  });
+  router.post('/dashboard/shop/applications/:id/status', async (ctx) => {
+    const o = owner(ctx); if (!o) return;
+    const R = require('../lib/recruiting');
+    try { const row = R.setApplicationStatus(o.shop.id, Number(ctx.params.id), String(ctx.body.status || '')); recBack(ctx, o.shop, `&app=${Number(ctx.params.id)}`, row ? 'Status updated.' : 'Application not found.', row ? 'success' : 'error'); }
+    catch (err) { if (!(err instanceof R.InputError)) throw err; recBack(ctx, o.shop, `&app=${Number(ctx.params.id)}`, err.message, 'error'); }
+  });
+  router.post('/dashboard/shop/applications/:id/messages', async (ctx) => {
+    const o = owner(ctx); if (!o) return;
+    const R = require('../lib/recruiting');
+    const app = R.applicationForShop(o.shop.id, Number(ctx.params.id));
+    if (!app) return recBack(ctx, o.shop, '', 'Application not found.', 'error');
+    try {
+      R.sendMessage({ application: app, userId: ctx.currentUser.id, role: 'shop', body: ctx.body.body });
+      const owned = db.prepare(P.FRESH + 'SELECT applicant_user_id FROM job_applications WHERE id = ? AND shop_id = ?').get(app.id, o.shop.id);
+      if (owned) await R.notify({ toUserId: owned.applicant_user_id, subject: `New message from ${o.shop.name}`, lines: [`${o.shop.name} sent you a message about “${app.post_title}”.`], link: `${origin(ctx)}/dashboard/pro/applications/${app.id}` });
+      recBack(ctx, o.shop, `&app=${app.id}`, 'Message sent.');
+    } catch (err) { if (!(err instanceof R.InputError)) throw err; recBack(ctx, o.shop, `&app=${app.id}`, err.message, 'error'); }
+  });
+
   // Free team invitations.
   router.post('/dashboard/shop/invites', async (ctx) => {
     const o = owner(ctx); if (!o) return;
@@ -327,14 +462,48 @@ module.exports = function (router) {
   router.post('/dashboard/shop/invites/:id/resend', async (ctx) => {
     const o = owner(ctx); if (!o) return;
     try {
-      const { email, token } = P.refreshInvite(o.shop.id, Number(ctx.params.id));
+      const { email, token, name } = P.refreshInvite(o.shop.id, Number(ctx.params.id));
       const link = `${origin(ctx)}/team/invite/${token}`;
       const delivery = await P.sendInviteEmail({ to: email, shopName: o.shop.name, link });
-      render(ctx, o.shop, o.shops, { tab: 'team', flash: { type: 'success', message: `New invitation link for ${email}. The previous link no longer works.` }, extra: { inviteLinks: [{ email, link, emailed: delivery === 'sent' }] } });
+      // Invitations sent to an existing profile name the professional, never their private email.
+      const who = name || email;
+      render(ctx, o.shop, o.shops, { tab: 'team', flash: { type: 'success', message: `New invitation sent to ${who}. The previous link no longer works.` }, extra: { inviteLinks: [{ email: who, link, emailed: delivery === 'sent' }] } });
     } catch (err) {
       if (!(err instanceof P.InputError)) throw err;
       back(ctx, o.shop, 'tab=team', err.message, 'error');
     }
+  });
+  // Find an existing Tovara professional to invite (public profile fields only).
+  router.get('/dashboard/shop/team/find', async (ctx) => {
+    const o = owner(ctx); if (!o) return;
+    const q = String(ctx.query?.q || '').trim().slice(0, 80);
+    let rows = [];
+    try { rows = q.length >= 2 ? P.findInvitablePros(o.shop.id, q) : []; } catch (err) { console.error('[my-business] pro search failed', String(err && err.code || err && err.name || 'Error')); }
+    render(ctx, o.shop, o.shops, { tab: 'team', extra: { proSearch: { q, rows } } });
+  });
+  router.post('/dashboard/shop/team/invite-pro', async (ctx) => {
+    const o = owner(ctx); if (!o) return;
+    try {
+      const r = P.inviteExistingPro(o.shop.id, Number(ctx.body.pro_id), ctx.currentUser.id);
+      const why = { already_member: 'is already on your team', already_invited: 'already has an invitation from you', request_approved: 'had asked to join, so they are now on your team', declines_invitations: 'has chosen not to receive invitations from your business', team_full: 'can’t be added: your team is full' };
+      if (!r.token) return back(ctx, o.shop, 'tab=team', `${r.name} ${why[r.status] || 'could not be invited'}.`, r.status === 'request_approved' ? 'success' : 'error');
+      const link = `${origin(ctx)}/team/invite/${r.token}`;
+      const delivery = await P.sendInviteEmail({ to: r.email, shopName: o.shop.name, link });
+      render(ctx, o.shop, o.shops, { tab: 'team', flash: { type: 'success', message: `Invitation sent to ${r.name}. They join your page only if they accept.` }, extra: { inviteLinks: [{ email: r.name, link, emailed: delivery === 'sent' }] } });
+    } catch (err) {
+      if (!(err instanceof P.InputError)) throw err;
+      back(ctx, o.shop, 'tab=team', err.message, 'error');
+    }
+  });
+  router.post('/dashboard/shop/members/:id/title', async (ctx) => {
+    const o = owner(ctx); if (!o) return;
+    const row = P.setMemberTitle(o.shop.id, Number(ctx.params.id), ctx.body.title);
+    back(ctx, o.shop, 'tab=team', row ? 'Title saved. It shows next to their name on your page.' : 'Team member not found.', row ? 'success' : 'error');
+  });
+  router.post('/dashboard/shop/members/:id/move', async (ctx) => {
+    const o = owner(ctx); if (!o) return;
+    P.moveMember(o.shop.id, Number(ctx.params.id), ctx.body.dir === 'up' ? 'up' : 'down');
+    back(ctx, o.shop, 'tab=team', 'Team order updated.');
   });
   router.post('/dashboard/shop/invites/:id/cancel', async (ctx) => {
     const o = owner(ctx); if (!o) return;

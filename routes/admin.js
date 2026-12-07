@@ -7,49 +7,33 @@ const { escapeHtml } = require('../lib/util');
 
 const { requireAdmin } = require('../lib/admin');
 const { adminLayout } = require('../lib/admin-shell');
+const ui = require('../lib/admin-ui');
 
 module.exports = function (router) {
   router.get('/admin/licenses', async (ctx) => {
     if (!requireAdmin(ctx)) return;
-
+    const status = ctx.query.status === 'verified' ? 'verified' : 'pending';
     const pros = db.prepare(`
       SELECT id, business_name, city, state,
              license_number, license_state, license_verified
       FROM pro_profiles
-      WHERE license_number IS NOT NULL AND trim(license_number) != ''
-      ORDER BY license_verified ASC, business_name ASC
-    `).all();
-
-    const rows = pros.map((pro) => `
-      <tr>
-        <td>${escapeHtml(pro.business_name)}</td>
-        <td>${escapeHtml(pro.city || '')}, ${escapeHtml(pro.state || '')}</td>
-        <td>${escapeHtml(pro.license_number || '')}</td>
-        <td>${escapeHtml(pro.license_state || '')}</td>
-        <td>${pro.license_verified ? 'Verified' : 'Pending'}</td>
-        <td>${String(pro.license_state || '').toUpperCase() === 'CO' ? `<a href="https://www.colorado.gov/myverification/" target="_blank" rel="noopener noreferrer">Open DORA</a> ` : ''}${pro.license_verified ? '' : `<form method="POST" action="/admin/licenses/${pro.id}/verify" style="display:inline"><input type="hidden" name="_csrf" value="${escapeHtml(ctx.session.csrf_token)}" /><button type="submit">Verify</button></form>`}</td>
-      </tr>
-    `).join('');
-
-    const body = `
-      <section class="section container">
-        <h1>License Verification</h1>
-        <p class="muted">Review professional licenses submitted to Tovara.</p>
-        ${rows ? `<table>
-          <thead><tr><th>Professional</th><th>Location</th><th>License #</th><th>State</th><th>Status</th><th>Action</th></tr></thead>
-          <tbody>${rows}</tbody>
-        </table>` : '<div class="panel"><p class="muted" style="margin:0;">No licenses are waiting for review.</p></div>'}
-      </section>
-    `;
-
-    send(ctx.res, adminLayout('licenses', {
-      title: 'License Verification',
-      currentUser: ctx.currentUser,
-      session: ctx.session,
-      body,
-    }));
+      WHERE license_number IS NOT NULL AND trim(license_number) != '' AND COALESCE(license_verified, 0) = ?
+      ORDER BY business_name ASC LIMIT 200
+    `).all(status === 'verified' ? 1 : 0);
+    const csrf = ui.csrfField(ctx.session);
+    const rows = pros.map((pro) => [
+      `<a href="/pro/${Number(pro.id)}" target="_blank" rel="noopener">${escapeHtml(pro.business_name)}</a><span class="ta-sub">#${Number(pro.id)}</span>`,
+      `${escapeHtml(pro.city || '')}, ${escapeHtml(pro.state || '')}`,
+      escapeHtml(pro.license_number || ''),
+      escapeHtml(pro.license_state || ''),
+      pro.license_verified ? ui.badge('Verified', 'good') : ui.badge('Pending', 'warn'),
+      `${String(pro.license_state || '').toUpperCase() === 'CO' ? `<a class="ta-btn ta-btn-sm ta-btn-ghost" href="https://www.colorado.gov/myverification/" target="_blank" rel="noopener noreferrer">Open DORA</a> ` : ''}${pro.license_verified ? '' : `<form method="POST" action="/admin/licenses/${pro.id}/verify">${csrf}<button class="ta-btn ta-btn-sm" type="submit">Mark verified</button></form>`}`,
+    ]);
+    const tabs = `<nav class="ta-tabs" aria-label="License status"><a class="ta-tab${status === 'pending' ? ' is-active' : ''}" href="/admin/licenses">Waiting for review</a><a class="ta-tab${status === 'verified' ? ' is-active' : ''}" href="/admin/licenses?status=verified">Verified</a></nav>`;
+    const body = ui.header({ title: 'Credentials', description: 'License numbers professionals submitted. Check each one with the state board before marking it verified.' })
+      + ui.card({ flush: true, body: tabs + ui.table([{ label: 'Professional' }, { label: 'Location' }, { label: 'License #' }, { label: 'State' }, { label: 'Status' }, { label: 'Action', className: 'ta-actions' }], rows, { emptyTitle: status === 'pending' ? 'No licenses are waiting for review' : 'No verified licenses yet', caption: 'Licenses' }) });
+    send(ctx.res, adminLayout('licenses', { title: 'Credentials', currentUser: ctx.currentUser, session: ctx.session, body, query: ctx.query }));
   });
-
   router.post('/admin/licenses/:id/verify', async (ctx) => {
     if (!requireAdmin(ctx)) return;
     const proId = Number(ctx.params.id);
@@ -59,14 +43,22 @@ module.exports = function (router) {
   });
   router.get('/admin/shop-claims', async (ctx) => {
     if (!requireAdmin(ctx)) return;
-    const claims = db.prepare(`SELECT sc.id, sc.shop_id, sc.claimant_user_id, sc.status, sc.requested_at,
+    const claims = db.prepare(`SELECT sc.id, sc.shop_id, sc.claimant_user_id, sc.status, sc.requested_at, sc.verification_note,
       s.name AS shop_name, s.city, s.state, u.name AS claimant_name, u.email AS claimant_email
       FROM shop_claims sc JOIN shops s ON s.id=sc.shop_id JOIN users u ON u.id=sc.claimant_user_id
-      WHERE sc.status='pending' ORDER BY sc.requested_at ASC`).all();
-    const rows = claims.map(x => `<tr><td><a href="/shop/${x.shop_id}">${escapeHtml(x.shop_name)}</a></td><td>${escapeHtml(x.city)}, ${escapeHtml(x.state)}</td><td>${escapeHtml(x.claimant_name || '')}<br><span class="muted">${escapeHtml(x.claimant_email || '')}</span></td><td>${escapeHtml(String(x.requested_at || ''))}</td><td><form method="POST" action="/admin/shop-claims/${x.id}/approve" style="display:inline"><input type="hidden" name="_csrf" value="${escapeHtml(ctx.session.csrf_token)}"><button class="btn small" type="submit">Approve</button></form> <form method="POST" action="/admin/shop-claims/${x.id}/reject" style="display:inline"><input type="hidden" name="_csrf" value="${escapeHtml(ctx.session.csrf_token)}"><button class="btn ghost small" type="submit">Reject</button></form></td></tr>`).join('');
-    send(ctx.res, adminLayout('shop-claims', {title:'Business account claims',currentUser:ctx.currentUser,session:ctx.session,body:`<section class="section container"><h1>Business Account Claim Requests</h1><p class="muted">Verify business ownership before approving access.</p>${rows ? `<table><thead><tr><th>Shop</th><th>Location</th><th>Claimant</th><th>Requested</th><th>Action</th></tr></thead><tbody>${rows}</tbody></table>` : '<div class="panel"><p class="muted" style="margin:0;">No business account claims are waiting for review.</p></div>'}</section>`}));
+      WHERE sc.status='pending' ORDER BY sc.requested_at ASC LIMIT 200`).all();
+    const csrf = ui.csrfField(ctx.session);
+    const rows = claims.map((x) => [
+      `<a href="/shop/${x.shop_id}" target="_blank" rel="noopener">${escapeHtml(x.shop_name)}</a><span class="ta-sub">${escapeHtml(x.city)}, ${escapeHtml(x.state)}</span>`,
+      `${escapeHtml(x.claimant_name || '')}<span class="ta-sub">${escapeHtml(x.claimant_email || '')}</span>`,
+      x.verification_note ? `<span class="ta-evidence">${escapeHtml(x.verification_note)}</span>` : '<span class="ta-sub">No note</span>',
+      `${escapeHtml(ui.date(x.requested_at, true))}<span class="ta-sub">${escapeHtml(ui.ago(x.requested_at))}</span>`,
+      `<form method="POST" action="/admin/shop-claims/${x.id}/approve">${csrf}<button class="ta-btn ta-btn-sm" type="submit">Approve</button></form> <form method="POST" action="/admin/shop-claims/${x.id}/reject">${csrf}<button class="ta-btn ta-btn-sm ta-btn-danger" type="submit">Reject</button></form>`,
+    ]);
+    const body = ui.header({ title: 'Business claims', description: 'Verify business ownership before approving. Approving gives the claimant control of the business page; other pending claims for it are rejected.' })
+      + ui.card({ flush: true, body: ui.table([{ label: 'Business' }, { label: 'Claimant' }, { label: 'Ownership note' }, { label: 'Requested' }, { label: 'Decision', className: 'ta-actions' }], rows, { emptyTitle: 'No business claims are waiting', emptyText: 'New claims appear here as soon as an owner submits one.', caption: 'Pending business claims' }) });
+    send(ctx.res, adminLayout('shop-claims', { title: 'Business claims', currentUser: ctx.currentUser, session: ctx.session, body, query: ctx.query }));
   });
-
   router.post('/admin/shop-claims/:id/approve', async (ctx) => {
     if (!requireAdmin(ctx)) return;
     const id=Number(ctx.params.id); if(!Number.isInteger(id)||id<=0) return redirect(ctx.res,'/admin/shop-claims');
@@ -95,11 +87,20 @@ module.exports = function (router) {
       pc.verification_evidence, pc.requested_at, p.business_name, p.workplace_name, p.city, p.state,
       u.name AS claimant_name, u.email AS claimant_email
       FROM profile_claims pc JOIN pro_profiles p ON p.id=pc.pro_id JOIN users u ON u.id=pc.claimant_user_id
-      WHERE pc.status='pending' ORDER BY pc.requested_at ASC`).all();
-    const rows = claims.map(x => `<tr><td><a href="/pro/${x.pro_id}"><strong>${escapeHtml(x.business_name)}</strong></a>${x.workplace_name ? '<br><span class="muted">'+escapeHtml(x.workplace_name)+'</span>' : ''}<br><span class="muted">${escapeHtml(x.city || '')}, ${escapeHtml(x.state || '')}</span></td><td>${escapeHtml(x.claimant_name || '')}<br><span class="muted">${escapeHtml(x.claimant_email || '')}</span></td><td><strong>${escapeHtml(String(x.verification_method || '').replaceAll('_',' '))}</strong><br>${escapeHtml(x.verification_evidence || '')}</td><td>${escapeHtml(String(x.requested_at || ''))}</td><td><form method="POST" action="/admin/profile-claims/${x.id}/approve" style="display:inline"><input type="hidden" name="_csrf" value="${escapeHtml(ctx.session.csrf_token)}"><button class="btn small" type="submit">Approve</button></form> <form method="POST" action="/admin/profile-claims/${x.id}/reject" style="display:inline"><input type="hidden" name="_csrf" value="${escapeHtml(ctx.session.csrf_token)}"><button class="btn ghost small" type="submit">Reject</button></form></td></tr>`).join('');
-    send(ctx.res, adminLayout('profile-claims', {title:'Professional profile claims',currentUser:ctx.currentUser,session:ctx.session,body:`<section class="section container"><h1>Professional Claim Requests</h1><p class="muted">Review ownership evidence before giving a claimant control of an imported professional profile.</p>${rows ? `<div style="overflow-x:auto"><table><thead><tr><th>Profile</th><th>Claimant</th><th>Evidence</th><th>Requested</th><th>Action</th></tr></thead><tbody>${rows}</tbody></table></div>` : '<div class="panel"><p class="muted" style="margin:0;">No professional claims are waiting for review.</p></div>'}</section>`}));
+      WHERE pc.status='pending' ORDER BY pc.requested_at ASC LIMIT 200`).all();
+    const csrf = ui.csrfField(ctx.session);
+    const METHOD = { booking_profile: 'Booking profile or website', social_account: 'Professional social account', business_contact: 'Business contact', license: 'License', other: 'Other' };
+    const rows = claims.map((x) => [
+      `<a href="/pro/${x.pro_id}" target="_blank" rel="noopener">${escapeHtml(x.business_name)}</a>${x.workplace_name ? `<span class="ta-sub">${escapeHtml(x.workplace_name)}</span>` : ''}<span class="ta-sub">${escapeHtml(x.city || '')}${x.state ? ', ' + escapeHtml(x.state) : ''}</span>`,
+      `${escapeHtml(x.claimant_name || '')}<span class="ta-sub">${escapeHtml(x.claimant_email || '')}</span>`,
+      `<strong>${escapeHtml(METHOD[x.verification_method] || x.verification_method || '')}</strong><span class="ta-sub ta-evidence">${escapeHtml(x.verification_evidence || '')}</span>`,
+      `${escapeHtml(ui.date(x.requested_at, true))}<span class="ta-sub">${escapeHtml(ui.ago(x.requested_at))}</span>`,
+      `<form method="POST" action="/admin/profile-claims/${x.id}/approve">${csrf}<button class="ta-btn ta-btn-sm" type="submit">Approve</button></form> <form method="POST" action="/admin/profile-claims/${x.id}/reject">${csrf}<button class="ta-btn ta-btn-sm ta-btn-danger" type="submit">Reject</button></form>`,
+    ]);
+    const body = ui.header({ title: 'Professional claims', description: 'Review ownership evidence before approving. Approving links the profile to the claimant’s account and starts their 30-day free trial.' })
+      + ui.card({ flush: true, body: ui.table([{ label: 'Profile' }, { label: 'Claimant' }, { label: 'Evidence' }, { label: 'Requested' }, { label: 'Decision', className: 'ta-actions' }], rows, { emptyTitle: 'No professional claims are waiting', emptyText: 'New claims appear here as soon as a professional submits one.', caption: 'Pending professional claims' }) });
+    send(ctx.res, adminLayout('profile-claims', { title: 'Professional claims', currentUser: ctx.currentUser, session: ctx.session, body, query: ctx.query }));
   });
-
   router.post('/admin/profile-claims/:id/approve', async (ctx) => {
     if (!requireAdmin(ctx)) return;
     const id = Number(ctx.params.id);
@@ -163,29 +164,37 @@ module.exports = function (router) {
     const allowed = new Set(['not_contacted','contacted','replied','claimed','do_not_contact']);
     const status = allowed.has(String(ctx.query.status || '')) ? String(ctx.query.status) : '';
     const q = String(ctx.query.q || '').trim().slice(0, 100);
-    let sql = `SELECT id, name, city, state, contact_email, contact_email_source_url, contact_email_checked_at,
-      outreach_status, outreach_last_contacted_at, outreach_notes, claim_status
-      FROM shops WHERE 1=1`;
-    const args = [];
-    if (status) { sql += ' AND outreach_status = ?'; args.push(status); }
-    if (q) { sql += ' AND (name LIKE ? OR city LIKE ? OR contact_email LIKE ?)'; const like = '%' + q.replace(/[\\%_]/g, '\\$&') + '%'; args.push(like, like, like); }
-    sql += ' ORDER BY CASE outreach_status WHEN \'replied\' THEN 1 WHEN \'not_contacted\' THEN 2 WHEN \'contacted\' THEN 3 WHEN \'claimed\' THEN 4 ELSE 5 END, name ASC';
-    let businesses = [];
-    try { businesses = db.prepare(sql).all(...args); } catch (err) { console.error('Outreach list unavailable', err); }
+    const page = Math.max(1, Math.min(10000, Number.parseInt(ctx.query.page, 10) || 1));
+    const PER = 50;
+    // Paginated: this table holds every business page (tens of thousands), so only one page is read.
+    let where = ' WHERE 1=1'; const args = [];
+    if (status) { where += ' AND outreach_status = ?'; args.push(status); }
+    if (q) { where += " AND (name ILIKE ? ESCAPE '\\' OR city ILIKE ? ESCAPE '\\' OR contact_email ILIKE ? ESCAPE '\\')"; const like = '%' + q.replace(/[\\%_]/g, '\\$&') + '%'; args.push(like, like, like); }
+    const order = ' ORDER BY CASE outreach_status WHEN \'replied\' THEN 1 WHEN \'not_contacted\' THEN 2 WHEN \'contacted\' THEN 3 WHEN \'claimed\' THEN 4 ELSE 5 END, name ASC';
+    let businesses = []; let total = 0;
+    try {
+      total = Number((db.prepare('SELECT COUNT(*)::int AS n FROM shops' + where).get(...args) || {}).n) || 0;
+      businesses = db.prepare(`SELECT id, name, city, state, contact_email, contact_email_source_url, contact_email_checked_at,
+        outreach_status, outreach_last_contacted_at, outreach_notes, claim_status FROM shops` + where + order + ` LIMIT ${PER} OFFSET ${(page - 1) * PER}`).all(...args);
+    } catch (err) { console.error('Outreach list unavailable', err); }
     const counts = {};
-    try { db.prepare('SELECT outreach_status, COUNT(*) AS total FROM shops GROUP BY outreach_status').all().forEach(x => { counts[x.outreach_status] = x.total; }); } catch {}
+    try { db.prepare('SELECT outreach_status, COUNT(*) AS total FROM shops GROUP BY outreach_status').all().forEach(x => { counts[x.outreach_status] = Number(x.total) || 0; }); } catch {}
     const labels = {not_contacted:'Not contacted',contacted:'Contacted',replied:'Replied',claimed:'Claimed',do_not_contact:'Do not contact'};
-    const tabs = ['',...allowed].map(s => `<a class="btn small ${status===s?'':'secondary'}" href="/admin/outreach${s?'?status='+s:''}">${s ? labels[s] + ' (' + (counts[s] || 0) + ')' : 'All (' + businesses.length + ')'}</a>`).join(' ');
-    const rows = businesses.map(x => `<tr>
-      <td><a href="/shop/${x.id}"><strong>${escapeHtml(x.name)}</strong></a><br><span class="muted">${escapeHtml(x.city || '')}, ${escapeHtml(x.state || '')}</span></td>
-      <td>${x.contact_email ? '<a href="mailto:'+escapeHtml(x.contact_email)+'">'+escapeHtml(x.contact_email)+'</a>' : '<span class="muted">Not found</span>'}${x.contact_email_source_url ? '<br><a class="muted" target="_blank" rel="noopener noreferrer" href="'+escapeHtml(x.contact_email_source_url)+'">Source</a>' : ''}</td>
-      <td><strong>${escapeHtml(labels[x.outreach_status] || x.outreach_status)}</strong>${x.outreach_last_contacted_at ? '<br><span class="muted">'+escapeHtml(String(x.outreach_last_contacted_at))+'</span>' : ''}</td>
-      <td><form method="POST" action="/admin/outreach/${x.id}/status" style="display:flex;gap:6px;align-items:center"><input type="hidden" name="_csrf" value="${escapeHtml(ctx.session.csrf_token)}"><select name="status" style="min-width:140px">${Object.entries(labels).map(([v,l])=>'<option value="'+v+'"'+(x.outreach_status===v?' selected':'')+'>'+l+'</option>').join('')}</select><button class="btn small" type="submit">Save</button></form></td>
-    </tr>`).join('');
-    const body = `<section class="section container"><h1>Business Outreach</h1><p class="muted">Public business contact emails and Tovara outreach progress.</p><div style="display:flex;gap:8px;flex-wrap:wrap;margin:18px 0">${tabs}</div><form method="GET" action="/admin/outreach" style="display:flex;gap:8px;max-width:520px;margin-bottom:18px"><input name="q" value="${escapeHtml(q)}" placeholder="Search business, city, or email"><button class="btn small">Search</button></form>${rows ? `<div style="overflow-x:auto"><table><thead><tr><th>Business</th><th>Email</th><th>Status</th><th>Update</th></tr></thead><tbody>${rows}</tbody></table></div>` : '<div class="panel"><p class="muted" style="margin:0;">No businesses match this filter.</p></div>'}</section>`;
-    send(ctx.res, adminLayout('outreach', {title:'Business Outreach',currentUser:ctx.currentUser,session:ctx.session,body}));
+    const all = Object.values(counts).reduce((a, b) => a + b, 0);
+    const tabs = `<nav class="ta-tabs" aria-label="Outreach status">${['', ...allowed].map((s) => `<a class="ta-tab${status === s ? ' is-active' : ''}" href="/admin/outreach${s ? '?status=' + s : ''}">${s ? labels[s] : 'All'}<small>${ui.fmt(s ? counts[s] || 0 : all)}</small></a>`).join('')}</nav>`;
+    const csrf = ui.csrfField(ctx.session);
+    const rows = businesses.map((x) => [
+      `<a href="/shop/${x.id}" target="_blank" rel="noopener">${escapeHtml(x.name)}</a><span class="ta-sub">${escapeHtml(x.city || '')}, ${escapeHtml(x.state || '')}</span>`,
+      `${x.contact_email ? '<a href="mailto:' + escapeHtml(x.contact_email) + '">' + escapeHtml(x.contact_email) + '</a>' : '<span class="ta-sub">Not found</span>'}${x.contact_email_source_url ? '<span class="ta-sub"><a target="_blank" rel="noopener noreferrer" href="' + escapeHtml(x.contact_email_source_url) + '">Public source</a></span>' : ''}`,
+      `${ui.badge(labels[x.outreach_status] || x.outreach_status || 'Unknown', x.outreach_status === 'replied' ? 'accent' : x.outreach_status === 'claimed' ? 'good' : x.outreach_status === 'do_not_contact' ? 'bad' : 'neutral')}${x.outreach_last_contacted_at ? '<span class="ta-sub">Contacted ' + escapeHtml(ui.date(x.outreach_last_contacted_at)) + '</span>' : ''}`,
+      `<form method="POST" action="/admin/outreach/${x.id}/status">${csrf}<label class="ta-sr" for="os-${x.id}">Status</label><select class="ta-select" id="os-${x.id}" name="status">${Object.entries(labels).map(([v, l]) => '<option value="' + v + '"' + (x.outreach_status === v ? ' selected' : '') + '>' + l + '</option>').join('')}</select><button class="ta-btn ta-btn-sm ta-btn-ghost" type="submit">Save</button></form>`,
+    ]);
+    const filterBar = `<form class="ta-filters" method="GET" action="/admin/outreach">${status ? '<input type="hidden" name="status" value="' + escapeHtml(status) + '">' : ''}<label class="ta-field ta-field-grow"><span>Search</span><input type="search" name="q" value="${escapeHtml(q)}" maxlength="100" placeholder="Business, city or email"></label><div class="ta-filter-actions"><button class="ta-btn" type="submit">Search</button><a class="ta-btn ta-btn-ghost" href="/admin/outreach">Reset</a></div></form>`;
+    const query = {}; if (status) query.status = status; if (q) query.q = q;
+    const body = ui.header({ title: 'Business outreach', description: 'Public business contact emails and Tovara outreach progress. Emails are only shown when a public source lists them.' })
+      + ui.card({ flush: true, body: tabs + filterBar + ui.table([{ label: 'Business' }, { label: 'Public email' }, { label: 'Status' }, { label: 'Update', className: 'ta-actions' }], rows, { emptyTitle: 'No businesses match', caption: 'Business outreach' }) + ui.pager('/admin/outreach', query, page, PER, total) });
+    send(ctx.res, adminLayout('outreach', { title: 'Business outreach', currentUser: ctx.currentUser, session: ctx.session, body, query: ctx.query }));
   });
-
   router.post('/admin/outreach/:id/status', async (ctx) => {
     if (!requireAdmin(ctx)) return;
     const id = Number(ctx.params.id); const status = String(ctx.body.status || '');
@@ -201,33 +210,42 @@ module.exports = function (router) {
     const allowed = new Set(['not_contacted','contacted','replied','claimed','do_not_contact']);
     const status = allowed.has(String(ctx.query.status || '')) ? String(ctx.query.status) : '';
     const q = String(ctx.query.q || '').trim().slice(0, 100);
-    let sql = `SELECT p.id, p.business_name, p.workplace_name, p.city, p.state, p.created_at,
-      p.contact_email, p.contact_phone, p.contact_email_source_url, p.contact_phone_source_url,
-      p.contact_checked_at, p.outreach_status, p.outreach_last_contacted_at, p.claim_status,
-      COALESCE(string_agg(DISTINCT pc.category, ', '), '') AS categories
-      FROM pro_profiles p LEFT JOIN pro_categories pc ON pc.pro_id=p.id
-      WHERE p.user_id IS NULL`;
-    const args = [];
-    if (status) { sql += ' AND p.outreach_status = ?'; args.push(status); }
+    const page = Math.max(1, Math.min(10000, Number.parseInt(ctx.query.page, 10) || 1));
+    const PER = 50;
+    let where = ' WHERE p.user_id IS NULL'; const args = [];
+    if (status) { where += ' AND p.outreach_status = ?'; args.push(status); }
     if (q) {
-      sql += ' AND (p.business_name ILIKE ? OR p.workplace_name ILIKE ? OR p.city ILIKE ? OR p.contact_email ILIKE ? OR p.contact_phone ILIKE ?)';
-      const like = '%' + q + '%';
+      where += " AND (p.business_name ILIKE ? ESCAPE '\\' OR p.workplace_name ILIKE ? ESCAPE '\\' OR p.city ILIKE ? ESCAPE '\\' OR p.contact_email ILIKE ? ESCAPE '\\' OR p.contact_phone ILIKE ? ESCAPE '\\')";
+      const like = '%' + q.replace(/[\\%_]/g, '\\$&') + '%';
       args.push(like, like, like, like, like);
     }
-    sql += ' GROUP BY p.id ORDER BY p.created_at DESC, p.id DESC LIMIT 1000';
-    let pros=[]; try { pros=db.prepare(sql).all(...args); } catch(err) { console.error('New professional outreach list unavailable',err); }
-    const labels={not_contacted:'Not contacted',contacted:'Contacted',replied:'Replied',claimed:'Claimed',do_not_contact:'Do not contact'};
-    const rows=pros.map(x=>`<tr>
-      <td><a href="/pro/${x.id}"><strong>${escapeHtml(x.business_name)}</strong></a>${x.workplace_name && x.workplace_name!==x.business_name?'<br><span class="muted">'+escapeHtml(x.workplace_name)+'</span>':''}<br><span class="muted">${escapeHtml(x.categories||'')}</span></td>
-      <td>${escapeHtml(x.city||'')}, ${escapeHtml(x.state||'')}<br><span class="muted">${escapeHtml(String(x.created_at||''))}</span></td>
-      <td>${x.contact_email?'<a href="mailto:'+escapeHtml(x.contact_email)+'">'+escapeHtml(x.contact_email)+'</a>':'<span class="muted">No public email found</span>'}${x.contact_email_source_url?'<br><a class="muted" target="_blank" rel="noopener noreferrer" href="'+escapeHtml(x.contact_email_source_url)+'">Email source</a>':''}</td>
-      <td>${x.contact_phone?'<a href="tel:'+escapeHtml(x.contact_phone)+'">'+escapeHtml(x.contact_phone)+'</a>':'<span class="muted">No public phone found</span>'}${x.contact_phone_source_url?'<br><a class="muted" target="_blank" rel="noopener noreferrer" href="'+escapeHtml(x.contact_phone_source_url)+'">Phone source</a>':''}</td>
-      <td><form method="POST" action="/admin/new-pros/${x.id}/status" style="display:flex;gap:6px;align-items:center"><input type="hidden" name="_csrf" value="${escapeHtml(ctx.session.csrf_token)}"><select name="status">${Object.entries(labels).map(([v,l])=>'<option value="'+v+'"'+(x.outreach_status===v?' selected':'')+'>'+l+'</option>').join('')}</select><button class="btn small" type="submit">Save</button></form></td>
-    </tr>`).join('');
-    const body=`<section class="section container"><h1>New Pros</h1><p class="muted">New unclaimed professionals and publicly listed business contact information. Email and phone are only shown when a public source provides them.</p><form method="GET" action="/admin/new-pros" style="display:flex;gap:8px;max-width:620px;margin:18px 0"><input name="q" value="${escapeHtml(q)}" placeholder="Search name, city, email, or phone"><button class="btn small">Search</button></form>${rows?`<div style="overflow-x:auto"><table><thead><tr><th>Professional</th><th>Location / Added</th><th>Public email</th><th>Public phone</th><th>Outreach</th></tr></thead><tbody>${rows}</tbody></table></div>`:'<div class="panel"><p class="muted" style="margin:0;">No professionals match this filter.</p></div>'}</section>`;
-    send(ctx.res,adminLayout('new-pros', {title:'New Pros',currentUser:ctx.currentUser,session:ctx.session,body}));
+    let pros = []; let total = 0;
+    try {
+      total = Number((db.prepare('SELECT COUNT(*)::int AS n FROM pro_profiles p' + where).get(...args) || {}).n) || 0;
+      pros = db.prepare(`SELECT p.id, p.business_name, p.workplace_name, p.city, p.state, p.created_at,
+        p.contact_email, p.contact_phone, p.contact_email_source_url, p.contact_phone_source_url,
+        p.contact_checked_at, p.outreach_status, p.outreach_last_contacted_at, p.claim_status,
+        COALESCE((SELECT string_agg(pc.category, ', ' ORDER BY pc.category) FROM pro_categories pc WHERE pc.pro_id = p.id), '') AS categories
+        FROM pro_profiles p` + where + ` ORDER BY p.created_at DESC, p.id DESC LIMIT ${PER} OFFSET ${(page - 1) * PER}`).all(...args);
+    } catch (err) { console.error('New professional outreach list unavailable', err); }
+    const labels = {not_contacted:'Not contacted',contacted:'Contacted',replied:'Replied',claimed:'Claimed',do_not_contact:'Do not contact'};
+    const csrf = ui.csrfField(ctx.session);
+    const rows = pros.map((x) => [
+      `<a href="/pro/${x.id}" target="_blank" rel="noopener">${escapeHtml(x.business_name)}</a>${x.workplace_name && x.workplace_name !== x.business_name ? '<span class="ta-sub">' + escapeHtml(x.workplace_name) + '</span>' : ''}<span class="ta-sub">${escapeHtml(String(x.categories || '').split(', ').filter(Boolean).map((c) => ui.CATEGORY_LABELS[c] || c).join(', '))}</span>`,
+      `${escapeHtml(x.city || '')}, ${escapeHtml(x.state || '')}<span class="ta-sub">Added ${escapeHtml(ui.date(x.created_at))}</span>`,
+      `${x.contact_email ? '<a href="mailto:' + escapeHtml(x.contact_email) + '">' + escapeHtml(x.contact_email) + '</a>' : '<span class="ta-sub">No public email found</span>'}${x.contact_email_source_url ? '<span class="ta-sub"><a target="_blank" rel="noopener noreferrer" href="' + escapeHtml(x.contact_email_source_url) + '">Email source</a></span>' : ''}`,
+      `${x.contact_phone ? '<a href="tel:' + escapeHtml(x.contact_phone) + '">' + escapeHtml(x.contact_phone) + '</a>' : '<span class="ta-sub">No public phone found</span>'}${x.contact_phone_source_url ? '<span class="ta-sub"><a target="_blank" rel="noopener noreferrer" href="' + escapeHtml(x.contact_phone_source_url) + '">Phone source</a></span>' : ''}`,
+      `<form method="POST" action="/admin/new-pros/${x.id}/status">${csrf}<label class="ta-sr" for="ps-${x.id}">Status</label><select class="ta-select" id="ps-${x.id}" name="status">${Object.entries(labels).map(([v, l]) => '<option value="' + v + '"' + (x.outreach_status === v ? ' selected' : '') + '>' + l + '</option>').join('')}</select><button class="ta-btn ta-btn-sm ta-btn-ghost" type="submit">Save</button></form>`,
+    ]);
+    const filterBar = ui.filters('/admin/new-pros', [
+      { type: 'search', name: 'q', label: 'Search', value: q, placeholder: 'Name, workplace, city, email or phone' },
+      { type: 'select', name: 'status', label: 'Outreach', value: status, options: [['', 'Any'], ...Object.entries(labels)] },
+    ]);
+    const query = {}; if (status) query.status = status; if (q) query.q = q;
+    const body = ui.header({ title: 'Unclaimed outreach', description: 'Unclaimed professionals, newest first, with publicly listed contact details. Email and phone are only shown when a public source provides them.' })
+      + ui.card({ flush: true, body: filterBar + ui.table([{ label: 'Professional' }, { label: 'Location' }, { label: 'Public email' }, { label: 'Public phone' }, { label: 'Outreach', className: 'ta-actions' }], rows, { emptyTitle: 'No unclaimed professionals match', caption: 'Unclaimed professionals' }) + ui.pager('/admin/new-pros', query, page, PER, total) });
+    send(ctx.res, adminLayout('new-pros', { title: 'Unclaimed outreach', currentUser: ctx.currentUser, session: ctx.session, body, query: ctx.query }));
   });
-
   router.post('/admin/new-pros/:id/status', async (ctx) => {
     if (!requireAdmin(ctx)) return;
     const id=Number(ctx.params.id); const status=String(ctx.body.status||'');

@@ -94,22 +94,23 @@ function app(options = {}) {
   };
   auth.getSessionUser = req => state.sessions.get(String(req.headers.cookie || '').split('=')[1]) || null;
   const admin = load('lib/admin.js', { '../db': db, './http': httpHelpers });
-  const layout = load('lib/layout.js', { '../db': db, './util': require('../lib/util'), './admin': admin });
-  const common = { '../db': db, '../lib/http': httpHelpers, '../lib/util': require('../lib/util'), '../lib/layout': layout, '../lib/pro-categories': require('../lib/pro-categories') };
+  const landing = load('lib/landing.js', { '../db': db });
+  const layout = load('lib/layout.js', { '../db': db, './util': require('../lib/util'), './admin': admin, './landing': landing });
+  const common = { '../db': db, '../lib/http': httpHelpers, '../lib/util': require('../lib/util'), '../lib/layout': layout, '../lib/pro-categories': require('../lib/pro-categories'), '../lib/landing': landing };
   common['../lib/claims'] = load('lib/claims.js', { '../db': db, './http': httpHelpers });
   const authRoute = load('routes/auth.js', { ...common, '../lib/password-reset': require('../lib/password-reset'), '../lib/rate-limit': require('../lib/rate-limit'), '../lib/auth': auth, './onboarding': () => {}, './pro-entry': load('routes/pro-entry.js', common) }, {
     process: {env: {BUSINESS_TEAMS_ENABLED:options.businessTeams?'1':''}},
     fetch: async () => { if (options.claimOnly) throw new Error('Claim signup must not geocode'); return { ok: true, json: async () => [] }; },
   });
   const claimRoute = load('routes/claim.js', common);
-  const adminRoute = load('routes/admin.js', { ...common, '../lib/admin': admin, '../lib/admin-shell': { adminLayout: (_key, options) => common['../lib/layout'].layout(options) } }, { process: { env: { ADMIN_EMAIL: 'owner@example.test' } } });
-  const googleRoute = load('routes/google.js', { '../db': db, '../lib/auth': auth, '../lib/http': httpHelpers }, {
+  const adminRoute = load('routes/admin.js', { ...common, '../lib/admin': admin, '../lib/admin-ui': require('../lib/admin-ui'), '../lib/admin-shell': { adminLayout: (_key, options) => common['../lib/layout'].layout(options) } }, { process: { env: { ADMIN_EMAIL: 'owner@example.test' } } });
+  const googleRoute = load('routes/google.js', { '../db': db, '../lib/auth': auth, '../lib/http': httpHelpers, '../lib/landing': landing }, {
     process: { env: { GOOGLE_CLIENT_ID: 'test-client' } },
     fetch: async () => ({ ok: true, json: async () => ({ aud: 'test-client', email_verified: true, exp: Math.floor(Date.now() / 1000) + 300, email: 'existing0@example.test', sub: 'google-owner' }) }),
   });
   const dependencies = { './routes/admin': adminRoute, './routes/google': googleRoute, './routes/auth': authRoute, './routes/claim': claimRoute, './lib/auth': auth, './lib/layout': common['../lib/layout'],
     './lib/pro-billing-banner': { installBillingBanner() {} }, './lib/square-dashboard-card': { installSquareDashboardCard() {} }, './lib/rate-limit': { checkAuthRateLimit: () => ({ allowed: true }) } };
-  for (const file of ['pro-email-confirmation', 'meta-connect', 'public', 'become-pro', 'pro', 'onboarding', 'customer', 'following', 'legal', 'embedded-billing', 'billing', 'square', 'shops', 'shop-dashboard', 'shop-billing', 'business-account', 'business-team', 'admin-expansion', 'shop-profile-routes', 'admin-access', 'marketplace-admin']) dependencies[`./routes/${file}`] = () => {};
+  for (const file of ['pro-email-confirmation', 'meta-connect', 'public', 'become-pro', 'pro', 'onboarding', 'customer', 'following', 'legal', 'embedded-billing', 'billing', 'square', 'shops', 'shop-dashboard', 'shop-billing', 'business-account', 'business-team', 'admin-expansion', 'shop-profile-routes', 'admin-access', 'marketplace-admin', 'admin-console', 'recruiting']) dependencies[`./routes/${file}`] = () => {};
   dependencies['./lib/router'] = load('lib/router.js', { '../routes/home': () => {} });
   let handle;
   dependencies['node:http'] = { createServer(fn) { handle = fn; return { listen() {} }; } };
