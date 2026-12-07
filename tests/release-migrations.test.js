@@ -77,3 +77,26 @@ for (const [label, order] of [['filename order', FILES], ['business assistant be
     } finally { db.close(); }
   });
 }
+
+test('pre-release snapshot copies every table once; schema rollback returns to the production shape', () => {
+  const db = database();
+  const read = (f) => fs.readFileSync(path.join(__dirname, '../db/release', f), 'utf8');
+  const shape = () => JSON.stringify(db.all("SELECT table_name, column_name FROM information_schema.columns WHERE table_schema = 'public' ORDER BY 1, 2"));
+  const indexes = () => JSON.stringify(db.all("SELECT indexname FROM pg_indexes WHERE schemaname = 'public' ORDER BY 1"));
+  try {
+    db.exec(PROD_SHAPE + 'CREATE TABLE sessions (token TEXT PRIMARY KEY, user_id BIGINT);');
+    const before = snapshot(db), cols = shape(), idx = indexes();
+    db.exec(read('2026-12-pre-release-backup.sql'));
+    const manifest = db.all('SELECT table_name, row_count::int AS n FROM release_backup_20261207._manifest ORDER BY 1');
+    assert.deepEqual(manifest.map((m) => m.table_name), ['pro_profiles', 'pro_specialties', 'services', 'shop_team_members', 'shops', 'users']);
+    assert.equal(manifest.find((m) => m.table_name === 'pro_profiles').n, 2);
+    assert.equal(db.get('SELECT count(*)::int AS n FROM release_backup_20261207.shop_team_members').n, 2);
+    assert.throws(() => db.exec(read('2026-12-pre-release-backup.sql')), /already exists/, 'never overwrites a snapshot');
+    for (const f of FILES) db.exec(sql[f]);
+    db.exec("INSERT INTO shop_job_posts (shop_id, title, employment_type) VALUES (1, 'Barber', 'commission')");
+    db.exec(read('2026-12-rollback-schema.sql'));
+    assert.equal(shape(), cols, 'columns back to the production shape');
+    assert.equal(indexes(), idx, 'indexes back to the production shape');
+    assert.equal(snapshot(db), before, 'existing rows untouched by migrate + rollback');
+  } finally { db.close(); }
+});
