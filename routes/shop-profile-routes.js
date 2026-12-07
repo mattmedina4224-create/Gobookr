@@ -150,6 +150,11 @@ function render(ctx, shop, shops, { tab, step, flash, status = 200, extra } = {}
   if (t === 'reviews' && !s) data.reviews = teamReviews(data.team);
   if (t === 'recruiting' && !s) data.recruiting = recruitingData(shop, ctx.query || {});
   try { data.newApplicants = Number((db.prepare(P.FRESH + "SELECT COUNT(*)::int AS n FROM job_applications WHERE shop_id = ? AND owner_unread AND withdrawn_at IS NULL").get(shop.id) || {}).n) || 0; } catch (_) { data.newApplicants = 0; }
+  if (t === 'analytics' && !s) {
+    const ids = data.team.filter((m) => m.status === 'accepted').map((m) => m.pro_id);
+    data.businessAnalytics = require('../lib/business-analytics').report(shop.id, ids, Number(ctx.query?.range) || 30);
+    data.memberProfiles = P.memberProfiles(ids);
+  }
   if (t === 'team' && !s) {
     const ids = data.team.filter((m) => m.status === 'accepted').map((m) => m.pro_id);
     data.memberProfiles = P.memberProfiles(ids);

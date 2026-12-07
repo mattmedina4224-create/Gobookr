@@ -196,3 +196,17 @@ test('Recruiting: input rules, no ranking, and every query scoped to the busines
   const notify = src.slice(src.indexOf('async function notify'), src.indexOf('module.exports'));
   assert.doesNotMatch(notify, /reply_to|replyTo/, 'notices never expose a reply address');
 });
+
+test('Analytics: bounded aggregate queries only, nothing claimed beyond clicks', () => {
+  const src = read('lib/business-analytics.js');
+  const sqls = [...src.matchAll(/`([^`]*SELECT[^`]*)`/g)].map((m) => m[1]);
+  assert.ok(sqls.length >= 3);
+  for (const q of sqls.filter((x) => /FROM (shop_events|pro_events)/.test(x) && !/MIN\(created_at\)/.test(x))) {
+    assert.match(q, /COUNT\(\*\)/); assert.match(q, /GROUP BY/); assert.match(q, /created_at > CURRENT_TIMESTAMP/);
+    assert.match(q, /shop_id = \?|pro_id = ANY/);
+  }
+  const page = read('lib/business-console.js');
+  const fn = page.slice(page.indexOf('function analyticsPage'), page.indexOf('// ---- Reviews'));
+  assert.doesNotMatch(fn, /revenue[^<]*\$|appointments booked|bookings made/i);
+  assert.match(fn, /not confirmed appointments/);
+});

@@ -265,6 +265,34 @@ test('Recruiting: owners post and manage only their own openings; applicants and
   } finally { await h.db.close(); }
 });
 
+test('Business analytics: only this business’s events, team visits only when they started on its page', async () => {
+  const h = harness();
+  try {
+    h.db.exec(`CREATE TABLE IF NOT EXISTS shop_events (id BIGSERIAL PRIMARY KEY, shop_id BIGINT, event_type TEXT, created_at TIMESTAMPTZ DEFAULT now());
+      CREATE TABLE IF NOT EXISTS pro_events (id BIGSERIAL PRIMARY KEY, pro_id BIGINT, event_type TEXT, actor_user_id BIGINT, source TEXT, created_at TIMESTAMPTZ DEFAULT now());
+      INSERT INTO shop_team_members (shop_id, pro_id, email, status, accepted_at) VALUES (10, 12, 'pro@example.com', 'accepted', now());
+      INSERT INTO shop_events (shop_id, event_type, created_at) VALUES (10, 'profile_view', now() - interval '1 day'), (10, 'profile_view', now() - interval '2 days'), (10, 'booking_click', now() - interval '1 day'),
+        (10, 'profile_view', now() - interval '20 days'), (10, 'profile_view', now() - interval '40 days'), (20, 'profile_view', now() - interval '1 day'), (20, 'booking_click', now());
+      INSERT INTO pro_events (pro_id, event_type, source, created_at) VALUES (12, 'profile_view', 'shop-10', now() - interval '1 day'), (12, 'booking_click', 'shop-10', now() - interval '1 day'),
+        (12, 'profile_view', 'marketplace', now()), (12, 'profile_view', 'shop-20', now()), (13, 'profile_view', 'shop-10', now());`);
+    const A = load('lib/business-analytics.js', { '../db': h.db });
+    const r7 = plain(A.report(10, [12], 7));
+    assert.equal(r7.ok, true);
+    assert.deepEqual([r7.totals.views, r7.totals.clicks, r7.totals.teamViews, r7.totals.teamClicks], [2, 1, 1, 1], 'other businesses, other sources and non-team profiles are never counted');
+    const r30 = plain(A.report(10, [12], 30));
+    assert.equal(r30.totals.views, 3); assert.equal(r30.totals.prevViews, 1);
+    assert.equal(r30.series.length, 30);
+    assert.equal(plain(A.report(10, [12], 999)).range, 30, 'unknown ranges fall back to 30 days');
+    const page = await h.request('GET', '/dashboard/shop?shop=10&tab=analytics&range=7', 1);
+    assert.equal(page.status, 200);
+    assert.match(page.body, /Business page views/); assert.match(page.body, /Most-clicked booking links/); assert.match(page.body, /not confirmed appointments/);
+    assert.equal((await h.request('GET', '/dashboard/shop?shop=10&tab=analytics', 5)).status, 403);
+    h.db.exec("UPDATE shops SET profile_published_at = now() WHERE id = 10");
+    const pub = await h.request('GET', '/shop/10', null);
+    assert.match(pub.body, /href="\/pro\/12\?source=shop-10"/, 'team links on the business page carry its source tag');
+  } finally { await h.db.close(); }
+});
+
 test('profile editing saves, validates and keeps what the owner typed', async () => {
   const h = harness();
   try {
