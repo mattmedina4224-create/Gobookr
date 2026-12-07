@@ -17,8 +17,9 @@ module.exports = async function phase4({ browser, session, pageCheck, check, sho
   await p.goto(BASE + '/dashboard/shop?shop=3&tab=ai', { waitUntil: 'domcontentloaded' });
   await p.fill('form.tb-ai-run:has(input[value="captions"]) input[name="topic"]', 'New Saturday hours');
   await Promise.all([p.waitForNavigation(), p.locator('form.tb-ai-run:has(input[value="captions"]) button').click()]);
-  text = await p.locator('main').innerText();
-  check('[desktop] captions draft shows the public page link', /\/shop\/3/.test(text) && !/\{\{LINK\}\}/.test(text));
+  const cap = await p.locator('.tb-ai-copy textarea').first().inputValue().catch(() => '');
+  check('[desktop] captions draft shows the public page link', /\/shop\/3\b/.test(cap) && !/\{\{LINK\}\}/.test(cap), cap);
+  await shot(p, 'p4-ai-captions-desktop');
 
   // Apply an edited description.
   const form = p.locator('form[action$="/apply"]').first();
