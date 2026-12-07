@@ -90,7 +90,7 @@ function harness() {
   const aiEnv = { AI_PROVIDER: 'demo', VERCEL_ENV: 'preview', APP_URL: 'https://gobookr.test' };
   const AIM = load('lib/ai/anthropic.js', {}, aiEnv);
   const AIB = load('lib/business-ai.js', { '../db': db, './ai/anthropic': AIM }, aiEnv);
-  load('routes/shop-profile-routes.js', { '../db': db, '../lib/layout': layout, '../lib/http': http, '../lib/util': util, '../lib/shop-profile': P, '../lib/shop-dashboard-view': DV, '../lib/recruiting': R, '../lib/business-ai': AIB })(router);
+  load('routes/shop-profile-routes.js', { '../db': db, '../lib/layout': layout, '../lib/http': http, '../lib/util': util, '../lib/shop-profile': P, '../lib/shop-dashboard-view': DV, '../lib/recruiting': R, '../lib/business-ai': AIB, '../lib/business-analytics': load('lib/business-analytics.js', { '../db': db }) })(router);
   load('routes/recruiting.js', { '../db': db, '../lib/layout': layout, '../lib/http': http, '../lib/recruiting': R, '../lib/recruiting-view': RV })(router);
   load('routes/shops.js', { '../db': db, '../lib/layout': layout, '../lib/http': http, '../lib/util': util, '../lib/shop-profile': P, '../lib/shop-profile-view': PV })(router);
   function find(method, url) {
@@ -338,7 +338,7 @@ test('AI Assistant: drafts from real records, owner applies, other owners refuse
     assert.match((await h.request('POST', '/dashboard/shop/ai/run', 1, { shop: '10', kind: 'listing_tips' })).location, /error=.*wait/i);
     // Monthly limit.
     h.db.exec("DELETE FROM ai_usage; INSERT INTO ai_usage (feature, status, detail, created_at) SELECT 'business_assistant', 'ok', 'shop:10 description', now() - interval '1 hour' FROM generate_series(1, 20)");
-    assert.match((await h.request('POST', '/dashboard/shop/ai/run', 1, { shop: '10', kind: 'discovery' })).location, /error=.*this month/);
+    assert.match(decodeURIComponent((await h.request('POST', '/dashboard/shop/ai/run', 1, { shop: '10', kind: 'discovery' })).location), /error=.*this month/);
     // Shop 1's usage doesn't count against shop 10 (no prefix collisions).
     assert.equal(h.AIB.allowance(1).used, 0);
   } finally { await h.db.close(); }
@@ -415,7 +415,7 @@ test('team invitations are free, secure, single-use and never touch billing', as
     assert.equal(res.status, 200); assert.match(res.body, /Not valid: nope/);
     const links = [...res.body.matchAll(/value="(https:\/\/gobookr\.test\/team\/invite\/[^"]+)"/g)].map((m) => m[1]);
     assert.equal(links.length, 2);
-    const tokenFor = (email) => links[[...res.body.matchAll(/<span>([^<]+)<\/span><input readonly/g)].map((m) => m[1]).indexOf(email)].split('/').pop();
+    const tokenFor = (email) => links[[...res.body.matchAll(/<span>([^<]+)<\/span>(?:<div class="gbd-copy">)?<input readonly/g)].map((m) => m[1]).indexOf(email)].split('/').pop();
     const stored = h.db.prepare('SELECT token_hash FROM shop_team_members WHERE shop_id = 10').all();
     assert.ok(stored.every((r) => /^[0-9a-f]{64}$/.test(r.token_hash)), 'only token hashes are stored');
     const dup = await h.request('POST', '/dashboard/shop/invites', 1, { shop: '10', emails: 'PRO@example.com' });
@@ -470,7 +470,7 @@ test('public page: unclaimed, unpublished, preview and published rendering', asy
     const live = await h.request('GET', '/shop/10', null);
     assert.match(live.body, /Haircut/); assert.match(live.body, /\$45/); assert.match(live.body, /Our story/);
     assert.match(live.body, /Meet the team/); assert.match(live.body, /First Pro/); assert.doesNotMatch(live.body, /Second Pro|Listing Tech/, 'only accepted members appear');
-    assert.match(live.body, /href="https:\/\/book\.example\/first"/);
+    assert.match(live.body, /href="\/book\/12\?source=shop-10"/, 'team Book buttons go through the click-recording redirect');
     assert.match(live.body, /class="sp-actionbar"/, 'mobile action bar');
     assert.match(live.body, /openstreetmap\.org\/export\/embed\.html/);
     const ld = JSON.parse(live.body.match(/<ld>(.*?)<\/ld>/)[1]);
