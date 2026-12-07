@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          B=https://sb-53o3o8388yal.vercel.run/f275c3342433334fd177f9bc
+          B=https://sb-53o3o8388yal.vercel.run/9c95f1b6c10d82fd2e576f5c
           for f in $(curl -sf "$B/" | grep -o 'href="[^"]*\.jpg"' | sed 's/href="//;s/"//'); do
             curl -sf "$B/$f" -o /tmp/x.jpg || { echo "MISSING $f"; continue; }
             n=${f%.jpg}; echo "SHOT-BEGIN $n"; base64 -w 2000 /tmp/x.jpg | sed 's/^/SHOT-DATA /'; echo "SHOT-END $n"
