@@ -21,8 +21,14 @@ module.exports = async function release({ browser, session, pageCheck, check, sh
   }
   {
     const { ctx, p } = await session(browser, 'desktop', 'staff');
-    const text = await pageCheck(p, 'pro', '/dashboard/pro/ai', 'rel-ai-off-pro');
-    check('[pro] AI profile builder says suggestions are not switched on', /aren’t switched on yet/.test(text));
+    // The AI Profile Builder (#326) is not in this release: no page, no nav item.
+    const ai = await ctx.request.get(`${BASE}/dashboard/pro/ai`, { maxRedirects: 0 });
+    check('[pro] AI profile builder is not in this release', ai.status() === 404, `status ${ai.status()}`);
+    await p.goto(BASE + '/dashboard/pro', { waitUntil: 'domcontentloaded' });
+    check('[pro] pro dashboard opens', /\/dashboard\/pro/.test(p.url()), p.url());
+    check('[pro] no AI profile builder in the pro navigation', (await p.locator('a[href="/dashboard/pro/ai"]').count()) === 0);
+    check('[pro] pro cannot open My Business for a shop it does not own', (await ctx.request.get(`${BASE}/dashboard/shop?shop=3`, { maxRedirects: 0 })).status() === 403);
+    check('[pro] pro cannot open the admin console', (await ctx.request.get(`${BASE}/admin`, { maxRedirects: 0 })).status() === 403);
     // Subscription page for a professional.
     const bill = await pageCheck(p, 'pro', '/dashboard/pro/billing', 'rel-billing-pro');
     check('[pro] billing page shows the $20/month plan', /\$20/.test(bill), bill.slice(0, 200));
