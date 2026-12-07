@@ -71,14 +71,27 @@ function harness() {
   db.exec(SCHEMA);
   const migration = fs.readFileSync(path.join(__dirname, '../db/migrations/20261120_business_profiles.sql'), 'utf8');
   db.exec(migration); db.exec(migration); // forward-safe: applying twice is a no-op
+  const team = fs.readFileSync(path.join(__dirname, '../db/migrations/20261206_my_business_team.sql'), 'utf8');
+  db.exec(team); db.exec(team);
   const util = require('../lib/util');
   const P = load('lib/shop-profile.js', { '../db': db });
   const PV = load('lib/shop-profile-view.js', { './shop-profile': P });
-  const DV = load('lib/shop-dashboard-view.js', { './shop-profile': P });
+  const rec = fs.readFileSync(path.join(__dirname, '../db/migrations/20261207_recruiting.sql'), 'utf8');
+  db.exec(rec); db.exec(rec);
+  db.exec("ALTER TABLE pro_profiles ADD COLUMN IF NOT EXISTS bio TEXT DEFAULT ''; ALTER TABLE pro_profiles ADD COLUMN IF NOT EXISTS years_experience INTEGER DEFAULT 0; CREATE TABLE IF NOT EXISTS pro_categories (pro_id BIGINT, category TEXT);");
+  const R = load('lib/recruiting.js', { '../db': db });
+  const RV = load('lib/recruiting-view.js', { './recruiting': R });
+  const DV = load('lib/shop-dashboard-view.js', { './shop-profile': P, './recruiting-view': RV });
   const layout = { layout: (x) => `<title>${x.title}</title><meta robots="${x.robots || ''}">${x.flash?.message ? `<flash>${x.flash.message}</flash>` : ''}${x.structuredData ? `<ld>${JSON.stringify(x.structuredData)}</ld>` : ''}${x.body}` };
   const http = { send: (res, html, status = 200) => { res.status = status; res.body = html; }, redirect: (res, loc) => { res.status = 302; res.location = loc; }, flashFromQuery: () => null };
   const routes = {}, router = { get: (p, f) => (routes['GET ' + p] = f), post: (p, f) => (routes['POST ' + p] = f) };
-  load('routes/shop-profile-routes.js', { '../db': db, '../lib/layout': layout, '../lib/http': http, '../lib/util': util, '../lib/shop-profile': P, '../lib/shop-dashboard-view': DV })(router);
+  const ai = fs.readFileSync(path.join(__dirname, '../db/migrations/20261208_business_ai_assistant.sql'), 'utf8');
+  db.exec(ai); db.exec(ai);
+  const aiEnv = { AI_PROVIDER: 'demo', VERCEL_ENV: 'preview', APP_URL: 'https://gobookr.test' };
+  const AIM = load('lib/ai/anthropic.js', {}, aiEnv);
+  const AIB = load('lib/business-ai.js', { '../db': db, './ai/anthropic': AIM }, aiEnv);
+  load('routes/shop-profile-routes.js', { '../db': db, '../lib/layout': layout, '../lib/http': http, '../lib/util': util, '../lib/shop-profile': P, '../lib/shop-dashboard-view': DV, '../lib/recruiting': R, '../lib/business-ai': AIB, '../lib/business-analytics': load('lib/business-analytics.js', { '../db': db }) })(router);
+  load('routes/recruiting.js', { '../db': db, '../lib/layout': layout, '../lib/http': http, '../lib/recruiting': R, '../lib/recruiting-view': RV })(router);
   load('routes/shops.js', { '../db': db, '../lib/layout': layout, '../lib/http': http, '../lib/util': util, '../lib/shop-profile': P, '../lib/shop-profile-view': PV })(router);
   function find(method, url) {
     for (const key of Object.keys(routes)) {
@@ -97,7 +110,7 @@ function harness() {
     await fn({ req: { url, headers: { host: 'gobookr.test', ...headers } }, res, params, query: Object.fromEntries(new URLSearchParams(qs || '')), body, currentUser: user, session: { csrf_token: 't' } });
     return res;
   }
-  return { db, P, PV, request };
+  return { db, P, PV, R, AIB, request };
 }
 
 // ---- pure validation ---------------------------------------------------------------------------------------------
@@ -150,15 +163,184 @@ test('My Business: owners with several businesses switch only between their own'
     assert.match(first.body, /href="\/dashboard\/shop\?shop=11"/);
     assert.doesNotMatch(first.body, /Other Salon|shop=20/, 'another owner’s business is never listed');
     const second = await h.request('GET', '/dashboard/shop?shop=11&tab=team', 1);
-    assert.equal(second.status, 200); assert.match(second.body, /<h1>Team<\/h1>/); assert.match(second.body, /name="shop" value="11"/);
+    assert.equal(second.status, 200); assert.match(second.body, /<h1>My Team<\/h1>/); assert.match(second.body, /name="shop" value="11"/);
     assert.equal((await h.request('GET', '/dashboard/shop?shop=20', 1)).status, 403, 'switching to someone else’s business is refused');
     assert.equal((await h.request('GET', '/dashboard/shop?shop=11', 5)).status, 403);
     assert.equal((await h.request('GET', '/dashboard/shop', 2)).status, 403, 'team members (staff) have no business console');
-    for (const tab of ['profile', 'team', 'services', 'photos', 'reviews', 'analytics', 'ai', 'settings', 'account']) {
+    for (const tab of ['listing', 'profile', 'team', 'services', 'photos', 'reviews', 'analytics', 'ai', 'settings', 'account']) {
       const res = await h.request('GET', `/dashboard/shop?shop=11&tab=${tab}`, 1);
       assert.equal(res.status, 200, tab); assert.doesNotMatch(res.body, /undefined|NaN|\[object Object\]/, tab);
     }
     assert.equal((await h.request('POST', '/dashboard/shop/profile', 1, { shop: '20', section: 'about', description: 'hijack' })).status, 403);
+  } finally { await h.db.close(); }
+});
+
+test('My Team: invite existing professionals without exposing their email; titles and order; owner-only', async () => {
+  const h = harness();
+  try {
+    h.db.exec("INSERT INTO pro_profiles (id, user_id, business_name, category, initials, city, state, workplace_name, claim_status) VALUES (15, NULL, 'Walk-in Barber', 'barber', 'WB', 'Denver', 'CO', 'Fixture Barbers', 'unclaimed')");
+    const found = await h.request('GET', '/dashboard/shop/team/find?shop=10&q=Second', 1);
+    assert.equal(found.status, 200);
+    assert.match(found.body, /Second Pro/);
+    assert.doesNotMatch(found.body, /second@example\.com/, 'search never shows a private email');
+    const invited = await h.request('POST', '/dashboard/shop/team/invite-pro', 1, { shop: '10', pro_id: '13' });
+    assert.equal(invited.status, 200);
+    assert.match(invited.body, /Invitation sent to Second Pro/);
+    assert.doesNotMatch(invited.body, /second@example\.com/);
+    const row = h.db.prepare("SELECT email, invited_pro_id, status, pro_id FROM shop_team_members WHERE shop_id = 10 AND invited_pro_id = 13").get();
+    assert.equal(row.status, 'pending'); assert.equal(row.pro_id, null, 'nobody is attached until they accept'); assert.equal(row.email, 'second@example.com');
+    const team = await h.request('GET', '/dashboard/shop?shop=10&tab=team', 1);
+    assert.match(team.body, /Second Pro/); assert.doesNotMatch(team.body, /second@example\.com/);
+    assert.match(team.body, /Walk-in Barber/); assert.match(team.body, /Not claimed yet/);
+    const noAccount = await h.request('POST', '/dashboard/shop/team/invite-pro', 1, { shop: '10', pro_id: '15' });
+    assert.match(decodeURIComponent(noAccount.location || ''), /doesn’t have a Tovara account/);
+    // Another owner can't touch this roster.
+    h.db.exec("UPDATE shop_team_members SET status = 'accepted', pro_id = 13, accepted_at = CURRENT_TIMESTAMP WHERE shop_id = 10 AND invited_pro_id = 13");
+    const member = h.db.prepare('SELECT id FROM shop_team_members WHERE shop_id = 10 AND pro_id = 13').get();
+    assert.equal((await h.request('POST', `/dashboard/shop/members/${member.id}/title`, 5, { shop: '10', title: 'Hijacked' })).status, 403);
+    await h.request('POST', `/dashboard/shop/members/${member.id}/title`, 5, { shop: '20', title: 'Hijacked' });
+    assert.equal(h.db.prepare('SELECT title FROM shop_team_members WHERE id = ?').get(member.id).title, '', 'a title can only be set by the business that owns the membership');
+    await h.request('POST', `/dashboard/shop/members/${member.id}/title`, 1, { shop: '10', title: '  Senior stylist <b>' });
+    assert.equal(h.db.prepare('SELECT title FROM shop_team_members WHERE id = ?').get(member.id).title.includes('Senior stylist'), true);
+    h.db.exec("UPDATE shops SET profile_published_at = CURRENT_TIMESTAMP WHERE id = 10");
+    const page = await h.request('GET', '/shop/10', null);
+    assert.match(page.body, /Senior stylist/); assert.doesNotMatch(page.body, /<b>/);
+    assert.equal((await h.request('POST', `/dashboard/shop/members/${member.id}/move`, 1, { shop: '10', dir: 'up' })).status, 302);
+    assert.equal(h.db.prepare('SELECT business_name FROM pro_profiles WHERE id = 13').get().business_name, 'Second Pro', 'the professional’s own profile is untouched');
+  } finally { await h.db.close(); }
+});
+
+test('Recruiting: owners post and manage only their own openings; applicants and owners only see their own threads', async () => {
+  const h = harness();
+  try {
+    const job = { shop: '10', title: 'Barber, full-time', specialties: ['barber'], employment_type: 'commission', compensation: '60% commission', schedule: 'Tue–Sat', qualifications: 'Colorado barber license', description: 'Busy shop' };
+    const created = await h.request('POST', '/dashboard/shop/jobs', 1, job);
+    assert.equal(created.status, 302); assert.match(decodeURIComponent(created.location), /Opening posted/);
+    const post = h.db.prepare('SELECT id, shop_id, status FROM shop_job_posts').get();
+    assert.equal(Number(post.shop_id), 10); assert.equal(post.status, 'open');
+    assert.equal((await h.request('POST', '/dashboard/shop/jobs', 5, { ...job })).status, 403, 'a shop id the account does not own is refused');
+    assert.match(decodeURIComponent((await h.request('POST', `/dashboard/shop/jobs/${post.id}/status`, 5, { shop: '20', status: 'closed' })).location), /Opening not found/, 'another owner can’t close it through their own business');
+    assert.equal(h.db.prepare('SELECT status FROM shop_job_posts WHERE id = ?').get(post.id).status, 'open');
+    assert.match((await h.request('POST', '/dashboard/shop/jobs', 1, { ...job, specialties: [] })).location, /error=/);
+
+    // Public board and applying (pro 12 / user 2). A customer can't apply.
+    assert.match((await h.request('GET', '/jobs', null)).body, /Barber, full-time/);
+    assert.equal((await h.request('POST', `/jobs/${post.id}/apply`, 3, { cover_note: 'hi' })).status, 403);
+    const applied = await h.request('POST', `/jobs/${post.id}/apply`, 2, { cover_note: 'Ten years of fades' });
+    assert.equal(applied.status, 302); assert.match(applied.location, /\/dashboard\/pro\/applications\/\d+/);
+    const app = h.db.prepare('SELECT id, shop_id, status, resume_snapshot FROM job_applications').get();
+    assert.equal(app.status, 'new'); assert.equal(Number(app.shop_id), 10);
+    assert.equal(JSON.parse(JSON.stringify(app.resume_snapshot)).name, 'First Pro', 'resume snapshot comes from the profile');
+    assert.match(decodeURIComponent((await h.request('POST', `/jobs/${post.id}/apply`, 2, {})).location), /already applied/);
+
+    // Owner view: applicant listed, private email never shown; another owner can't open the application.
+    const list = await h.request('GET', '/dashboard/shop?shop=10&tab=recruiting', 1);
+    assert.match(list.body, /First Pro/); assert.doesNotMatch(list.body, /pro@example\.com/);
+    assert.match(list.body, /never ranks, scores or rejects/);
+    const detail = await h.request('GET', `/dashboard/shop?shop=10&tab=recruiting&app=${app.id}`, 1);
+    assert.match(detail.body, /Ten years of fades/);
+    const snoop = await h.request('GET', `/dashboard/shop?shop=20&tab=recruiting&app=${app.id}`, 5);
+    assert.doesNotMatch(snoop.body, /Ten years of fades|First Pro/);
+    assert.equal((await h.request('GET', `/dashboard/shop?shop=10&tab=recruiting&app=${app.id}`, 5)).status, 403);
+
+    // Messages and status: only the two parties.
+    await h.request('POST', `/dashboard/shop/applications/${app.id}/messages`, 1, { shop: '10', body: 'Can you come in Tuesday?' });
+    await h.request('POST', `/dashboard/shop/applications/${app.id}/status`, 1, { shop: '10', status: 'interviewing' });
+    assert.equal(h.db.prepare('SELECT status FROM job_applications WHERE id = ?').get(app.id).status, 'interviewing');
+    assert.match(decodeURIComponent((await h.request('POST', `/dashboard/shop/applications/${app.id}/messages`, 5, { shop: '20', body: 'hijack' })).location), /Application not found/);
+    const mine = await h.request('GET', `/dashboard/pro/applications/${app.id}`, 2);
+    assert.match(mine.body, /Can you come in Tuesday/); assert.match(mine.body, /Interviewing/);
+    assert.equal((await h.request('GET', `/dashboard/pro/applications/${app.id}`, 4)).status, 404, 'another professional can’t read the thread');
+    assert.equal((await h.request('POST', `/dashboard/pro/applications/${app.id}/messages`, 4, { body: 'hijack' })).status, 404);
+    await h.request('POST', `/dashboard/pro/applications/${app.id}/messages`, 2, { body: 'Tuesday works' });
+    assert.equal(h.db.prepare("SELECT COUNT(*)::int AS n FROM application_messages WHERE application_id = ? AND body = 'hijack'").get(app.id).n, 0);
+    assert.equal(h.db.prepare('SELECT COUNT(*)::int AS n FROM application_messages WHERE application_id = ?').get(app.id).n, 2);
+    await h.request('POST', `/dashboard/pro/applications/${app.id}/withdraw`, 2, {});
+    assert.match(decodeURIComponent((await h.request('POST', `/dashboard/pro/applications/${app.id}/messages`, 2, { body: 'again' })).location), /withdrew/);
+
+    // Resume: saved additions, share link on/off.
+    await h.request('POST', '/dashboard/pro/resume', 2, { headline: 'Fade specialist', exp_role_0: 'Barber', exp_place_0: 'Old Shop', certifications: 'Straight razor course' });
+    const share = await h.request('POST', '/dashboard/pro/resume/share', 2, { on: '1' });
+    const token = (share.body.match(/\/resume\/([A-Za-z0-9_-]{20,64})/) || [])[1];
+    assert.ok(token, 'share link shown once');
+    const shared = await h.request('GET', `/resume/${token}`, null);
+    assert.match(shared.body, /Fade specialist/); assert.match(shared.body, /Self-reported/); assert.doesNotMatch(shared.body, /pro@example\.com/);
+    await h.request('POST', '/dashboard/pro/resume/share', 2, { on: '0' });
+    assert.equal((await h.request('GET', `/resume/${token}`, null)).status, 404, 'turning sharing off kills the link');
+  } finally { await h.db.close(); }
+});
+
+test('Business analytics: only this business’s events, team visits only when they started on its page', async () => {
+  const h = harness();
+  try {
+    h.db.exec(`CREATE TABLE IF NOT EXISTS shop_events (id BIGSERIAL PRIMARY KEY, shop_id BIGINT, event_type TEXT, created_at TIMESTAMPTZ DEFAULT now());
+      CREATE TABLE IF NOT EXISTS pro_events (id BIGSERIAL PRIMARY KEY, pro_id BIGINT, event_type TEXT, actor_user_id BIGINT, source TEXT, created_at TIMESTAMPTZ DEFAULT now());
+      INSERT INTO shop_team_members (shop_id, pro_id, email, status, accepted_at) VALUES (10, 12, 'pro@example.com', 'accepted', now());
+      INSERT INTO shop_events (shop_id, event_type, created_at) VALUES (10, 'profile_view', now() - interval '1 day'), (10, 'profile_view', now() - interval '2 days'), (10, 'booking_click', now() - interval '1 day'),
+        (10, 'profile_view', now() - interval '20 days'), (10, 'profile_view', now() - interval '40 days'), (20, 'profile_view', now() - interval '1 day'), (20, 'booking_click', now());
+      INSERT INTO pro_events (pro_id, event_type, source, created_at) VALUES (12, 'profile_view', 'shop-10', now() - interval '1 day'), (12, 'booking_click', 'shop-10', now() - interval '1 day'),
+        (12, 'profile_view', 'marketplace', now()), (12, 'profile_view', 'shop-20', now()), (13, 'profile_view', 'shop-10', now());`);
+    const A = load('lib/business-analytics.js', { '../db': h.db });
+    const r7 = plain(A.report(10, [12], 7));
+    assert.equal(r7.ok, true);
+    assert.deepEqual([r7.totals.views, r7.totals.clicks, r7.totals.teamViews, r7.totals.teamClicks], [2, 1, 1, 1], 'other businesses, other sources and non-team profiles are never counted');
+    const r30 = plain(A.report(10, [12], 30));
+    assert.equal(r30.totals.views, 3); assert.equal(r30.totals.prevViews, 1);
+    assert.equal(r30.series.length, 30);
+    assert.equal(plain(A.report(10, [12], 999)).range, 30, 'unknown ranges fall back to 30 days');
+    const page = await h.request('GET', '/dashboard/shop?shop=10&tab=analytics&range=7', 1);
+    assert.equal(page.status, 200);
+    assert.match(page.body, /Business page views/); assert.match(page.body, /Most-clicked booking links/); assert.match(page.body, /not confirmed appointments/);
+    assert.equal((await h.request('GET', '/dashboard/shop?shop=10&tab=analytics', 5)).status, 403);
+    h.db.exec("UPDATE shops SET profile_published_at = now() WHERE id = 10");
+    const pub = await h.request('GET', '/shop/10', null);
+    assert.match(pub.body, /href="\/pro\/12\?source=shop-10"/, 'team links on the business page carry its source tag');
+  } finally { await h.db.close(); }
+});
+
+test('AI Assistant: drafts from real records, owner applies, other owners refused, limits hold', async () => {
+  const h = harness();
+  try {
+    h.db.exec("UPDATE shops SET description = 'Original words' WHERE id = 10");
+    const run = await h.request('POST', '/dashboard/shop/ai/run', 1, { shop: '10', kind: 'description' });
+    assert.equal(run.status, 302); assert.match(run.location, /tab=ai&draft=\d+/);
+    const draft = h.db.prepare("SELECT * FROM business_ai_drafts WHERE shop_id = 10").get();
+    assert.equal(draft.kind, 'description'); assert.equal(draft.provider, 'demo'); assert.equal(draft.status, 'pending');
+    assert.equal(h.db.prepare('SELECT description FROM shops WHERE id = 10').get().description, 'Original words', 'a draft changes nothing on the page');
+    assert.equal(h.db.prepare("SELECT COUNT(*)::int AS n FROM ai_usage WHERE feature = 'business_assistant' AND detail LIKE 'shop:10 %'").get().n, 1, 'every request is logged');
+    // Another owner can't run, apply or dismiss for this business.
+    assert.equal((await h.request('POST', '/dashboard/shop/ai/run', 5, { shop: '10', kind: 'description' })).status, 403);
+    assert.equal((await h.request('POST', `/dashboard/shop/ai/drafts/${draft.id}/apply`, 5, { shop: '10', description: 'Hijacked description text' })).status, 403);
+    assert.equal((await h.request('POST', `/dashboard/shop/ai/drafts/${draft.id}/dismiss`, 5, { shop: '10' })).status, 403);
+    // The page shows the draft for review.
+    const page = await h.request('GET', '/dashboard/shop?shop=10&tab=ai', 1);
+    assert.equal(page.status, 200); assert.match(page.body, /Preview mode/); assert.match(page.body, new RegExp(`drafts/${draft.id}/apply`));
+    assert.equal((await h.request('GET', '/dashboard/shop?shop=10&tab=ai', 5)).status, 403);
+    // Owner edits and applies; only the description changes.
+    const before = h.db.prepare('SELECT name, tagline, booking_url FROM shops WHERE id = 10').get();
+    const ok = await h.request('POST', `/dashboard/shop/ai/drafts/${draft.id}/apply`, 1, { shop: '10', description: 'Owner-approved description for the page.' });
+    assert.equal(ok.status, 302); assert.match(ok.location, /success=/);
+    const after = h.db.prepare('SELECT name, tagline, booking_url, description FROM shops WHERE id = 10').get();
+    assert.equal(after.description, 'Owner-approved description for the page.');
+    assert.deepEqual({ name: after.name, tagline: after.tagline, booking_url: after.booking_url }, before);
+    const again = await h.request('POST', `/dashboard/shop/ai/drafts/${draft.id}/apply`, 1, { shop: '10', description: 'Second time around text' });
+    assert.match(again.location, /error=/, 'a draft is used once');
+    // A non-description draft can never be applied.
+    h.db.exec("DELETE FROM ai_usage");
+    await h.request('POST', '/dashboard/shop/ai/run', 1, { shop: '10', kind: 'discovery' });
+    const tip = h.db.prepare("SELECT id FROM business_ai_drafts WHERE shop_id = 10 AND kind = 'discovery'").get();
+    assert.match((await h.request('POST', `/dashboard/shop/ai/drafts/${tip.id}/apply`, 1, { shop: '10', description: 'Should not be applied ever' })).location, /error=/);
+    assert.equal(h.db.prepare('SELECT description FROM shops WHERE id = 10').get().description, 'Owner-approved description for the page.');
+    // Captions need a topic; cooldown blocks rapid repeats.
+    h.db.exec("DELETE FROM ai_usage");
+    assert.match((await h.request('POST', '/dashboard/shop/ai/run', 1, { shop: '10', kind: 'captions', topic: '' })).location, /error=/);
+    await h.request('POST', '/dashboard/shop/ai/run', 1, { shop: '10', kind: 'captions', topic: 'New Saturday hours' });
+    assert.match((await h.request('POST', '/dashboard/shop/ai/run', 1, { shop: '10', kind: 'listing_tips' })).location, /error=.*wait/i);
+    // Monthly limit.
+    h.db.exec("DELETE FROM ai_usage; INSERT INTO ai_usage (feature, status, detail, created_at) SELECT 'business_assistant', 'ok', 'shop:10 description', now() - interval '1 hour' FROM generate_series(1, 20)");
+    assert.match(decodeURIComponent((await h.request('POST', '/dashboard/shop/ai/run', 1, { shop: '10', kind: 'discovery' })).location), /error=.*this month/);
+    // Shop 1's usage doesn't count against shop 10 (no prefix collisions).
+    assert.equal(h.AIB.allowance(1).used, 0);
   } finally { await h.db.close(); }
 });
 
@@ -233,7 +415,7 @@ test('team invitations are free, secure, single-use and never touch billing', as
     assert.equal(res.status, 200); assert.match(res.body, /Not valid: nope/);
     const links = [...res.body.matchAll(/value="(https:\/\/gobookr\.test\/team\/invite\/[^"]+)"/g)].map((m) => m[1]);
     assert.equal(links.length, 2);
-    const tokenFor = (email) => links[[...res.body.matchAll(/<span>([^<]+)<\/span><input readonly/g)].map((m) => m[1]).indexOf(email)].split('/').pop();
+    const tokenFor = (email) => links[[...res.body.matchAll(/<span>([^<]+)<\/span>(?:<div class="gbd-copy">)?<input readonly/g)].map((m) => m[1]).indexOf(email)].split('/').pop();
     const stored = h.db.prepare('SELECT token_hash FROM shop_team_members WHERE shop_id = 10').all();
     assert.ok(stored.every((r) => /^[0-9a-f]{64}$/.test(r.token_hash)), 'only token hashes are stored');
     const dup = await h.request('POST', '/dashboard/shop/invites', 1, { shop: '10', emails: 'PRO@example.com' });
@@ -288,7 +470,7 @@ test('public page: unclaimed, unpublished, preview and published rendering', asy
     const live = await h.request('GET', '/shop/10', null);
     assert.match(live.body, /Haircut/); assert.match(live.body, /\$45/); assert.match(live.body, /Our story/);
     assert.match(live.body, /Meet the team/); assert.match(live.body, /First Pro/); assert.doesNotMatch(live.body, /Second Pro|Listing Tech/, 'only accepted members appear');
-    assert.match(live.body, /href="https:\/\/book\.example\/first"/);
+    assert.match(live.body, /href="\/book\/12\?source=shop-10"/, 'team Book buttons go through the click-recording redirect');
     assert.match(live.body, /class="sp-actionbar"/, 'mobile action bar');
     assert.match(live.body, /openstreetmap\.org\/export\/embed\.html/);
     const ld = JSON.parse(live.body.match(/<ld>(.*?)<\/ld>/)[1]);

@@ -22,7 +22,7 @@
 
   // Copy buttons next to read-only inputs.
   document.querySelectorAll('[data-copy]').forEach((btn) => btn.addEventListener('click', async () => {
-    const input = btn.parentElement.querySelector('input');
+    const input = btn.parentElement.querySelector('input, textarea');
     try { await navigator.clipboard.writeText(input.value); } catch (_) { input.select(); document.execCommand('copy'); }
     const label = btn.textContent; btn.textContent = 'Copied'; setTimeout(() => { btn.textContent = label; }, 1600);
   }));
