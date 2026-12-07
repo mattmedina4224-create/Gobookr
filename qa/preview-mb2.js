@@ -125,6 +125,7 @@ async function phase1(browser) {
     if (PHASES.includes(2) && fs.existsSync(path.join(__dirname, 'preview-mb2-phase2.js'))) await require('./preview-mb2-phase2.js')({ browser, session, pageCheck, check, shot, csrfOf, BASE, A });
     if (PHASES.includes(3) && fs.existsSync(path.join(__dirname, 'preview-mb2-phase3.js'))) await require('./preview-mb2-phase3.js')({ browser, session, pageCheck, check, shot, csrfOf, BASE, A });
     if (PHASES.includes(4) && fs.existsSync(path.join(__dirname, 'preview-mb2-phase4.js'))) await require('./preview-mb2-phase4.js')({ browser, session, pageCheck, check, shot, csrfOf, BASE, A });
+    if (PHASES.includes(5) && fs.existsSync(path.join(__dirname, 'preview-mb2-release.js'))) await require('./preview-mb2-release.js')({ browser, session, pageCheck, check, shot, csrfOf, BASE, A });
   } catch (err) { check('run finished', false, err.stack); }
   await browser.close();
   const failed = results.filter((r) => !r).length;
