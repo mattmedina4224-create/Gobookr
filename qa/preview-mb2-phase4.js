@@ -13,7 +13,8 @@ module.exports = async function phase4({ browser, session, pageCheck, check, sho
   check('[desktop] creating a draft leaves the public page unchanged', desc(before) === desc(after));
   await shot(p, 'p4-ai-draft-desktop');
 
-  await p.waitForTimeout(16000); // cooldown
+  await p.waitForTimeout(16000); // cooldown, then reload so the buttons are enabled again
+  await p.goto(BASE + '/dashboard/shop?shop=3&tab=ai', { waitUntil: 'domcontentloaded' });
   await p.fill('form.tb-ai-run:has(input[value="captions"]) input[name="topic"]', 'New Saturday hours');
   await Promise.all([p.waitForNavigation(), p.locator('form.tb-ai-run:has(input[value="captions"]) button').click()]);
   text = await p.locator('main').innerText();
