@@ -210,3 +210,54 @@ test('Analytics: bounded aggregate queries only, nothing claimed beyond clicks',
   assert.doesNotMatch(fn, /revenue[^<]*\$|appointments booked|bookings made/i);
   assert.match(fn, /not confirmed appointments/);
 });
+
+test('AI Assistant: off unless switched on, demo never in production, drafts need the owner', () => {
+  const AIB = require(path.join(root, 'lib/business-ai'));
+  const saved = { ...process.env };
+  try {
+    delete process.env.ANTHROPIC_API_KEY; delete process.env.AI_PROVIDER; delete process.env.BUSINESS_AI_ENABLED;
+    assert.strictEqual(AIB.mode(), 'off');
+    process.env.ANTHROPIC_API_KEY = 'x';
+    assert.strictEqual(AIB.mode(), 'off', 'a key alone does not switch on paid business AI');
+    process.env.BUSINESS_AI_ENABLED = '1';
+    assert.strictEqual(AIB.mode(), 'live');
+    delete process.env.ANTHROPIC_API_KEY; process.env.AI_PROVIDER = 'demo'; process.env.VERCEL_ENV = 'production';
+    assert.strictEqual(AIB.mode(), 'off', 'demo output never reaches production');
+    process.env.VERCEL_ENV = 'preview';
+    assert.strictEqual(AIB.mode(), 'demo');
+  } finally { for (const k of ['ANTHROPIC_API_KEY', 'AI_PROVIDER', 'BUSINESS_AI_ENABLED', 'VERCEL_ENV']) { if (k in saved) process.env[k] = saved[k]; else delete process.env[k]; } }
+
+  // Numbers that are not in the facts are flagged.
+  assert.deepStrictEqual(AIB.ungroundedNumbers('Over 500 happy clients and 12 views', { views: 12 }), ['500']);
+  // The model is told not to invent the things the brief lists.
+  for (const w of ['customer counts', 'bookings', 'revenue', 'licenses', 'qualifications']) assert.match(AIB.SYSTEM, new RegExp(w));
+  // Facts never include email addresses or contact details of team members.
+  const f = AIB.facts({ name: 'A', city: 'Denver', state: 'CO', hours: {} }, { profile: { categories: [], services: [], photos: [] }, team: [{ status: 'accepted', business_name: 'Ann', email: 'ann@example.com' }], completion: { next: [] }, analytics: { ok: false } });
+  assert.doesNotMatch(JSON.stringify(f), /@/);
+
+  const src = read('lib/business-ai.js');
+  // Only description drafts change the page, only the description column, only for the claimed owner.
+  assert.match(src, /kind = 'description' AND status = 'pending'/);
+  assert.match(src, /UPDATE shops SET description = \?[^"]*WHERE id = \? AND owner_user_id = \? AND claim_status = 'claimed'/);
+  assert.strictEqual((src.match(/UPDATE shops/g) || []).length, 1);
+  // Every draft query is scoped to the business.
+  for (const q of src.match(/business_ai_drafts[^`"]*/g) || []) if (/WHERE/.test(q)) assert.match(q, /shop_id = \?/);
+
+  const routes = read('routes/shop-profile-routes.js');
+  for (const r of ['/dashboard/shop/ai/run', '/dashboard/shop/ai/drafts/:id/apply', '/dashboard/shop/ai/drafts/:id/dismiss']) {
+    const at = routes.indexOf(`router.post('${r}'`); assert.ok(at > 0, r);
+    assert.match(routes.slice(at, at + 200), /const o = owner\(ctx\); if \(!o\) return;/);
+  }
+
+  const off = View.page({ shop: shopA, shops: [shopA], tab: 'ai', step: null, data: data({ ai: { mode: 'off', drafts: [] } }) });
+  assert.match(off, /isn’t switched on yet/); assert.doesNotMatch(off, /\/dashboard\/shop\/ai\/run/);
+  const demo = View.page({ shop: shopA, shops: [shopA], tab: 'ai', step: null, data: data({ ai: { mode: 'demo', allowance: { allowed: true, used: 1, limit: 20 }, drafts: [
+    { id: 9, kind: 'description', provider: 'demo', input_topic: '', output_json: { draft: 'Hello there, a draft.' }, flagged: '500', status: 'pending', created_at: new Date() },
+    { id: 8, kind: 'captions', provider: 'demo', input_topic: 'new hours', output_json: { captions: [{ channel: 'Instagram', text: 'See us {{LINK}}' }] }, flagged: '', status: 'pending', created_at: new Date() },
+  ] } }) });
+  assert.match(demo, /Preview mode/); assert.match(demo, /not real AI output/);
+  assert.match(demo, /action="\/dashboard\/shop\/ai\/drafts\/9\/apply"/);
+  assert.match(demo, /Check these numbers/);
+  assert.match(demo, /\/shop\/\d+"?/); assert.doesNotMatch(demo, /\{\{LINK\}\}/);
+  assert.strictEqual((demo.match(/\/dashboard\/shop\/ai\/run/g) || []).length, 5);
+});

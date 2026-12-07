@@ -160,6 +160,11 @@ function render(ctx, shop, shops, { tab, step, flash, status = 200, extra } = {}
     data.memberProfiles = P.memberProfiles(ids);
     data.listed = P.listedAtBusiness(shop, data.team.map((m) => m.pro_id).filter(Boolean));
   }
+  if (t === 'ai' && !s) {
+    const AIB = require('../lib/business-ai');
+    data.ai = { mode: AIB.mode(), drafts: [], allowance: null }; data.query = { draft: ctx.query?.draft };
+    try { data.ai.drafts = AIB.drafts(shop.id); if (data.ai.mode !== 'off') data.ai.allowance = AIB.allowance(shop.id); } catch (_) { data.ai.unavailable = true; }
+  }
   data.admin = isAdmin(ctx);
   const html = View.page({ shop, shops, tab: t, step: s, data, flash: flash || flashFromQuery(ctx.query) });
   send(ctx.res, html, status);
@@ -241,6 +246,33 @@ module.exports = function (router) {
     }
     const o = owner(ctx); if (!o) return;
     render(ctx, o.shop, o.shops, { tab: ctx.query?.tab, step: ctx.query?.step });
+  });
+
+  // ---- AI Business Assistant: drafts only; nothing changes until the owner applies it ----
+  router.post('/dashboard/shop/ai/run', async (ctx) => {
+    const o = owner(ctx); if (!o) return;
+    const AIB = require('../lib/business-ai');
+    const kind = String(ctx.body.kind || '');
+    try {
+      const context = dashboardData(ctx, o.shop);
+      const r = await AIB.run({ shop: o.shop, userId: ctx.currentUser.id, kind, input: { topic: ctx.body.topic }, context });
+      return back(ctx, o.shop, `tab=ai&draft=${Number(r.id)}`, r.flagged.length ? 'Draft ready. Some numbers in it aren’t in your records, so check them before using it.' : 'Draft ready. Review it below; nothing has changed on your page.');
+    } catch (err) {
+      if (err instanceof AIB.InputError) return back(ctx, o.shop, 'tab=ai', err.message, 'error');
+      console.error('[business-ai] run failed', String(err && err.code || err && err.name || 'Error'));
+      return back(ctx, o.shop, 'tab=ai', 'The assistant couldn’t answer just now. Nothing was changed.', 'error');
+    }
+  });
+  router.post('/dashboard/shop/ai/drafts/:id/apply', async (ctx) => {
+    const o = owner(ctx); if (!o) return;
+    const AIB = require('../lib/business-ai');
+    try { AIB.applyDescription(o.shop, ctx.currentUser.id, ctx.params.id, ctx.body.description); return back(ctx, o.shop, 'tab=ai', 'Description updated on your business page.'); }
+    catch (err) { if (err instanceof AIB.InputError) return back(ctx, o.shop, 'tab=ai', err.message, 'error'); throw err; }
+  });
+  router.post('/dashboard/shop/ai/drafts/:id/dismiss', async (ctx) => {
+    const o = owner(ctx); if (!o) return;
+    const ok = require('../lib/business-ai').dismiss(o.shop.id, ctx.params.id);
+    return back(ctx, o.shop, 'tab=ai', ok ? 'Draft dismissed.' : 'That draft was already used or dismissed.', ok ? 'success' : 'error');
   });
 
   router.post('/dashboard/shop/profile', async (ctx) => {

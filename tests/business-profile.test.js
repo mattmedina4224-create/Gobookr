@@ -85,7 +85,12 @@ function harness() {
   const layout = { layout: (x) => `<title>${x.title}</title><meta robots="${x.robots || ''}">${x.flash?.message ? `<flash>${x.flash.message}</flash>` : ''}${x.structuredData ? `<ld>${JSON.stringify(x.structuredData)}</ld>` : ''}${x.body}` };
   const http = { send: (res, html, status = 200) => { res.status = status; res.body = html; }, redirect: (res, loc) => { res.status = 302; res.location = loc; }, flashFromQuery: () => null };
   const routes = {}, router = { get: (p, f) => (routes['GET ' + p] = f), post: (p, f) => (routes['POST ' + p] = f) };
-  load('routes/shop-profile-routes.js', { '../db': db, '../lib/layout': layout, '../lib/http': http, '../lib/util': util, '../lib/shop-profile': P, '../lib/shop-dashboard-view': DV, '../lib/recruiting': R })(router);
+  const ai = fs.readFileSync(path.join(__dirname, '../db/migrations/20261208_business_ai_assistant.sql'), 'utf8');
+  db.exec(ai); db.exec(ai);
+  const aiEnv = { AI_PROVIDER: 'demo', VERCEL_ENV: 'preview', APP_URL: 'https://gobookr.test' };
+  const AIM = load('lib/ai/anthropic.js', {}, aiEnv);
+  const AIB = load('lib/business-ai.js', { '../db': db, './ai/anthropic': AIM }, aiEnv);
+  load('routes/shop-profile-routes.js', { '../db': db, '../lib/layout': layout, '../lib/http': http, '../lib/util': util, '../lib/shop-profile': P, '../lib/shop-dashboard-view': DV, '../lib/recruiting': R, '../lib/business-ai': AIB })(router);
   load('routes/recruiting.js', { '../db': db, '../lib/layout': layout, '../lib/http': http, '../lib/recruiting': R, '../lib/recruiting-view': RV })(router);
   load('routes/shops.js', { '../db': db, '../lib/layout': layout, '../lib/http': http, '../lib/util': util, '../lib/shop-profile': P, '../lib/shop-profile-view': PV })(router);
   function find(method, url) {
@@ -105,7 +110,7 @@ function harness() {
     await fn({ req: { url, headers: { host: 'gobookr.test', ...headers } }, res, params, query: Object.fromEntries(new URLSearchParams(qs || '')), body, currentUser: user, session: { csrf_token: 't' } });
     return res;
   }
-  return { db, P, PV, R, request };
+  return { db, P, PV, R, AIB, request };
 }
 
 // ---- pure validation ---------------------------------------------------------------------------------------------
@@ -290,6 +295,52 @@ test('Business analytics: only this business’s events, team visits only when t
     h.db.exec("UPDATE shops SET profile_published_at = now() WHERE id = 10");
     const pub = await h.request('GET', '/shop/10', null);
     assert.match(pub.body, /href="\/pro\/12\?source=shop-10"/, 'team links on the business page carry its source tag');
+  } finally { await h.db.close(); }
+});
+
+test('AI Assistant: drafts from real records, owner applies, other owners refused, limits hold', async () => {
+  const h = harness();
+  try {
+    h.db.exec("UPDATE shops SET description = 'Original words' WHERE id = 10");
+    const run = await h.request('POST', '/dashboard/shop/ai/run', 1, { shop: '10', kind: 'description' });
+    assert.equal(run.status, 302); assert.match(run.location, /tab=ai&draft=\d+/);
+    const draft = h.db.prepare("SELECT * FROM business_ai_drafts WHERE shop_id = 10").get();
+    assert.equal(draft.kind, 'description'); assert.equal(draft.provider, 'demo'); assert.equal(draft.status, 'pending');
+    assert.equal(h.db.prepare('SELECT description FROM shops WHERE id = 10').get().description, 'Original words', 'a draft changes nothing on the page');
+    assert.equal(h.db.prepare("SELECT COUNT(*)::int AS n FROM ai_usage WHERE feature = 'business_assistant' AND detail LIKE 'shop:10 %'").get().n, 1, 'every request is logged');
+    // Another owner can't run, apply or dismiss for this business.
+    assert.equal((await h.request('POST', '/dashboard/shop/ai/run', 5, { shop: '10', kind: 'description' })).status, 403);
+    assert.equal((await h.request('POST', `/dashboard/shop/ai/drafts/${draft.id}/apply`, 5, { shop: '10', description: 'Hijacked description text' })).status, 403);
+    assert.equal((await h.request('POST', `/dashboard/shop/ai/drafts/${draft.id}/dismiss`, 5, { shop: '10' })).status, 403);
+    // The page shows the draft for review.
+    const page = await h.request('GET', '/dashboard/shop?shop=10&tab=ai', 1);
+    assert.equal(page.status, 200); assert.match(page.body, /Preview mode/); assert.match(page.body, new RegExp(`drafts/${draft.id}/apply`));
+    assert.equal((await h.request('GET', '/dashboard/shop?shop=10&tab=ai', 5)).status, 403);
+    // Owner edits and applies; only the description changes.
+    const before = h.db.prepare('SELECT name, tagline, booking_url FROM shops WHERE id = 10').get();
+    const ok = await h.request('POST', `/dashboard/shop/ai/drafts/${draft.id}/apply`, 1, { shop: '10', description: 'Owner-approved description for the page.' });
+    assert.equal(ok.status, 302); assert.match(ok.location, /success=/);
+    const after = h.db.prepare('SELECT name, tagline, booking_url, description FROM shops WHERE id = 10').get();
+    assert.equal(after.description, 'Owner-approved description for the page.');
+    assert.deepEqual({ name: after.name, tagline: after.tagline, booking_url: after.booking_url }, before);
+    const again = await h.request('POST', `/dashboard/shop/ai/drafts/${draft.id}/apply`, 1, { shop: '10', description: 'Second time around text' });
+    assert.match(again.location, /error=/, 'a draft is used once');
+    // A non-description draft can never be applied.
+    h.db.exec("DELETE FROM ai_usage");
+    await h.request('POST', '/dashboard/shop/ai/run', 1, { shop: '10', kind: 'discovery' });
+    const tip = h.db.prepare("SELECT id FROM business_ai_drafts WHERE shop_id = 10 AND kind = 'discovery'").get();
+    assert.match((await h.request('POST', `/dashboard/shop/ai/drafts/${tip.id}/apply`, 1, { shop: '10', description: 'Should not be applied ever' })).location, /error=/);
+    assert.equal(h.db.prepare('SELECT description FROM shops WHERE id = 10').get().description, 'Owner-approved description for the page.');
+    // Captions need a topic; cooldown blocks rapid repeats.
+    h.db.exec("DELETE FROM ai_usage");
+    assert.match((await h.request('POST', '/dashboard/shop/ai/run', 1, { shop: '10', kind: 'captions', topic: '' })).location, /error=/);
+    await h.request('POST', '/dashboard/shop/ai/run', 1, { shop: '10', kind: 'captions', topic: 'New Saturday hours' });
+    assert.match((await h.request('POST', '/dashboard/shop/ai/run', 1, { shop: '10', kind: 'listing_tips' })).location, /error=.*wait/i);
+    // Monthly limit.
+    h.db.exec("DELETE FROM ai_usage; INSERT INTO ai_usage (feature, status, detail, created_at) SELECT 'business_assistant', 'ok', 'shop:10 description', now() - interval '1 hour' FROM generate_series(1, 20)");
+    assert.match((await h.request('POST', '/dashboard/shop/ai/run', 1, { shop: '10', kind: 'discovery' })).location, /error=.*this month/);
+    // Shop 1's usage doesn't count against shop 10 (no prefix collisions).
+    assert.equal(h.AIB.allowance(1).used, 0);
   } finally { await h.db.close(); }
 });
 
