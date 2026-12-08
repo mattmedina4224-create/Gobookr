@@ -2,14 +2,14 @@
  "state": "AR",
  "state_name": "Arkansas",
  "wave": 9,
- "created_at": "2026-12-02T12:18:20.473Z",
+ "created_at": "2026-12-08T23:03:06.668Z",
  "staging_only": true,
  "sources": [
   {
    "name": "OpenStreetMap (Overpass)",
    "url": "https://overpass-api.de/api/interpreter",
    "status": "processed",
-   "records": 455,
+   "records": 496,
    "parts_ok": 4,
    "parts_total": 4
   },
@@ -17,7 +17,7 @@
    "name": "U.S. Census Geocoder (place containing map point)",
    "url": "https://geocoding.geo.census.gov/",
    "status": "processed",
-   "records": 198
+   "records": 209
   }
  ],
  "license_records_scanned": 0,
@@ -28,28 +28,28 @@
  "license_type_counts": [],
  "license_type_lookup": [],
  "census_city_lookup": {
-  "attempted": 199,
-  "filled": 198,
+  "attempted": 210,
+  "filled": 209,
   "failed": 0
  },
- "mapped_beauty_places": 455,
+ "mapped_beauty_places": 496,
  "overpass_endpoint": "https://overpass-api.de/api/interpreter",
- "total_candidates": 425,
- "with_websites": 102,
+ "total_candidates": 465,
+ "with_websites": 110,
  "category_counts": {
-  "hair": 191,
+  "hair": 200,
   "barber": 35,
   "salon_suites": 1,
   "lashes": 7,
-  "massage": 16,
+  "massage": 35,
   "nails": 113,
-  "makeup": 13,
+  "skincare": 15,
+  "waxing": 7,
+  "makeup": 14,
   "spray_tanning": 14,
-  "skincare": 14,
-  "waxing": 6,
   "brows": 3,
   "permanent_makeup": 1,
-  "tattoo": 11
+  "tattoo": 20
  },
  "errors": [],
  "note": "A license record or map listing alone does not prove a business is open. The importer publishes only rows that meet its rules; the rest are held.",
