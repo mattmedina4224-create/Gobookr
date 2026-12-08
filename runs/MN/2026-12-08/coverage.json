@@ -1,0 +1,650 @@
+{
+ "state": "MN",
+ "census_places": 907,
+ "places_covered": 54,
+ "place_coverage_pct": 6,
+ "census_counties": 87,
+ "counties_covered": 29,
+ "counties_uncovered": [
+  "Brown County",
+  "Chippewa County",
+  "Clearwater County",
+  "Cook County",
+  "Cottonwood County",
+  "Dodge County",
+  "Douglas County",
+  "Faribault County",
+  "Fillmore County",
+  "Freeborn County",
+  "Goodhue County",
+  "Grant County",
+  "Houston County",
+  "Hubbard County",
+  "Isanti County",
+  "Itasca County",
+  "Jackson County",
+  "Kanabec County",
+  "Kandiyohi County",
+  "Kittson County",
+  "Koochiching County",
+  "Lac qui Parle County",
+  "Lake County",
+  "Lake of the Woods County",
+  "Lincoln County",
+  "Mahnomen County",
+  "Marshall County",
+  "Martin County",
+  "McLeod County",
+  "Meeker County",
+  "Morrison County",
+  "Mower County",
+  "Murray County",
+  "Nobles County",
+  "Norman County",
+  "Otter Tail County",
+  "Pennington County",
+  "Pine County",
+  "Pipestone County",
+  "Pope County",
+  "Red Lake County",
+  "Redwood County",
+  "Renville County",
+  "Rock County",
+  "Roseau County",
+  "Sibley County",
+  "Steele County",
+  "Stevens County",
+  "Swift County",
+  "Todd County",
+  "Traverse County",
+  "Wabasha County",
+  "Wadena County",
+  "Waseca County",
+  "Watonwan County",
+  "Wilkin County",
+  "Winona County",
+  "Yellow Medicine County"
+ ],
+ "communities_outside_census_places": [],
+ "top_covered_places": [
+  {
+   "name": "Minneapolis",
+   "shops": 49
+  },
+  {
+   "name": "St. Paul",
+   "shops": 16
+  },
+  {
+   "name": "Edina",
+   "shops": 13
+  },
+  {
+   "name": "St. Louis Park",
+   "shops": 11
+  },
+  {
+   "name": "Duluth",
+   "shops": 10
+  },
+  {
+   "name": "Maple Grove",
+   "shops": 10
+  },
+  {
+   "name": "Shakopee",
+   "shops": 4
+  },
+  {
+   "name": "Minnetonka",
+   "shops": 4
+  },
+  {
+   "name": "Rochester",
+   "shops": 3
+  },
+  {
+   "name": "Roseville",
+   "shops": 3
+  },
+  {
+   "name": "Woodbury",
+   "shops": 3
+  },
+  {
+   "name": "Marshall",
+   "shops": 3
+  },
+  {
+   "name": "St. Cloud",
+   "shops": 2
+  },
+  {
+   "name": "Blaine",
+   "shops": 2
+  },
+  {
+   "name": "Cottage Grove",
+   "shops": 2
+  },
+  {
+   "name": "Bloomington",
+   "shops": 2
+  },
+  {
+   "name": "Brooklyn Park",
+   "shops": 2
+  },
+  {
+   "name": "Eagan",
+   "shops": 2
+  },
+  {
+   "name": "Mankato",
+   "shops": 2
+  },
+  {
+   "name": "Center City",
+   "shops": 2
+  },
+  {
+   "name": "Lino Lakes",
+   "shops": 2
+  },
+  {
+   "name": "Moorhead",
+   "shops": 2
+  },
+  {
+   "name": "Burnsville",
+   "shops": 1
+  },
+  {
+   "name": "Chanhassen",
+   "shops": 1
+  },
+  {
+   "name": "Waite Park",
+   "shops": 1
+  },
+  {
+   "name": "Eden Prairie",
+   "shops": 1
+  },
+  {
+   "name": "Lake Elmo",
+   "shops": 1
+  },
+  {
+   "name": "Clearwater",
+   "shops": 1
+  },
+  {
+   "name": "Little Canada",
+   "shops": 1
+  },
+  {
+   "name": "Chaska",
+   "shops": 1
+  },
+  {
+   "name": "East Grand Forks",
+   "shops": 1
+  },
+  {
+   "name": "Apple Valley",
+   "shops": 1
+  },
+  {
+   "name": "Oakdale",
+   "shops": 1
+  },
+  {
+   "name": "Aitkin",
+   "shops": 1
+  },
+  {
+   "name": "Shoreview",
+   "shops": 1
+  },
+  {
+   "name": "Onamia",
+   "shops": 1
+  },
+  {
+   "name": "Coon Rapids",
+   "shops": 1
+  },
+  {
+   "name": "Hopkins",
+   "shops": 1
+  },
+  {
+   "name": "Hastings",
+   "shops": 1
+  },
+  {
+   "name": "Faribault",
+   "shops": 1
+  }
+ ],
+ "uncovered_places_with_held_candidates": [
+  {
+   "name": "Lakeville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 8
+  },
+  {
+   "name": "Cambridge",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "New Hope",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Oak Park Heights",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Buffalo",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "International Falls",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Northfield",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "West St. Paul",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Crystal",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Glencoe",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Hutchinson",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Monticello",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Plymouth",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Richfield",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Rogers",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Stillwater",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "White Bear Lake",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Fergus Falls",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Mendota Heights",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Sartell",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "St. Anthony",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Wayzata",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Albert Lea",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Alexandria",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Avon",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Big Lake",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Champlin",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Crookston",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "New Brighton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Nisswa",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Pequot Lakes",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Pine River",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Scandia",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Shorewood",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "South St. Paul",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "St. Paul Park",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Vadnais Heights",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Winona",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Albertville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Aurora",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Austin",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Bagley",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Beaver Bay",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Brainerd",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Canby",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Ely",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Excelsior",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Falcon Heights",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Foley",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Frazee",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Golden Valley",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Henning",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Hilltop",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Hoyt Lakes",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Jordan",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Long Lake",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Medford",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Menahga",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Nevis",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "North Branch",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Osseo",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Otsego",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Plainview",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Preston",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Ramsey",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Red Wing",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Roseau",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Rosemount",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Sandstone",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Sauk Rapids",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Sebeka",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Slayton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Sleepy Eye",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Spicer",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Spring Lake Park",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "St. Joseph",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Stephen",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Stewartville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Thief River Falls",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Turtle River",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Waconia",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Waseca",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Willmar",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  }
+ ],
+ "uncovered_places_without_candidates": 770,
+ "source": "U.S. Census Bureau 2020 place-by-county and county code files"
+}
