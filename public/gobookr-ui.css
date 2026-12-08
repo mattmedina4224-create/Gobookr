@@ -655,7 +655,8 @@ td { border-bottom: 1px solid var(--gb-line); padding: 12px; vertical-align: top
   .gb-mosaic { order: 2; }
   .gb-mosaic-grid { aspect-ratio: auto; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-rows: repeat(4, 96px); }
   .gb-mosaic-weekdays { display: none; }
-  .gb-pro-band { grid-template-columns: 1fr; }
+  /* Same selector as the desktop rule so the home band (higher specificity) stacks too. */
+  .gb-pro-band, .home-shell .gb-pro-band.home-pro-claim-entry { grid-template-columns: minmax(0, 1fr); }
   .gb-split { grid-template-columns: 1fr; }
   .gb-steps { grid-template-columns: 1fr; }
 }
@@ -688,7 +689,11 @@ td { border-bottom: 1px solid var(--gb-line); padding: 12px; vertical-align: top
 
   .gb-city-list { grid-template-columns: 1fr; }
   .gb-claim-card .home-claim-form { grid-template-columns: 1fr; }
-  .gb-pro-band { border-radius: var(--gb-r-lg); margin: 0 calc(-1 * clamp(6px, 2vw, 12px)); }
+  .gb-pro-band, .home-shell .gb-pro-band.home-pro-claim-entry { border-radius: var(--gb-r-lg); margin: 0; padding: clamp(18px, 5.5vw, 28px); gap: 24px; }
+  .gb-claim-card { min-width: 0; padding: clamp(16px, 5vw, 22px); }
+  .gb-claim-card .home-claim-form > * { min-width: 0; width: 100%; box-sizing: border-box; }
+  /* Long labels wrap inside the card instead of running past it. */
+  .gb-claim-card .home-claim-button.btn, .gb-claim-card .home-create-profile.btn { width: 100%; white-space: normal; text-align: center; line-height: 1.25; padding-top: 12px; padding-bottom: 12px; overflow-wrap: anywhere; }
 }
 
 /* 7. Discovery, profiles, businesses -------------------------------------- */
