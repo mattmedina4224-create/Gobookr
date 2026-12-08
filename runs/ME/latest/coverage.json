@@ -1,17 +1,16 @@
 {
  "state": "ME",
  "census_places": 155,
- "places_covered": 22,
- "place_coverage_pct": 14.2,
+ "places_covered": 23,
+ "place_coverage_pct": 14.8,
  "census_counties": 16,
- "counties_covered": 9,
+ "counties_covered": 10,
  "counties_uncovered": [
   "Franklin County",
   "Knox County",
   "Lincoln County",
   "Piscataquis County",
   "Sagadahoc County",
-  "Somerset County",
   "Washington County"
  ],
  "communities_outside_census_places": [
@@ -108,6 +107,10 @@
   {
    "name": "Biddeford",
    "shops": 1
+  },
+  {
+   "name": "Skowhegan",
+   "shops": 1
   }
  ],
  "uncovered_places_with_held_candidates": [
@@ -157,6 +160,11 @@
    "held_candidates": 3
   },
   {
+   "name": "Turner",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 3
+  },
+  {
    "name": "Auburn",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
@@ -164,6 +172,11 @@
   {
    "name": "Bath",
    "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Damariscotta",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 2
   },
   {
@@ -262,17 +275,17 @@
    "held_candidates": 1
   },
   {
-   "name": "Damariscotta",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Falmouth",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
    "name": "Fort Fairfield",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Greene",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
@@ -322,11 +335,6 @@
    "held_candidates": 1
   },
   {
-   "name": "Skowhegan",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Standish",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
@@ -342,6 +350,6 @@
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 87,
+ "uncovered_places_without_candidates": 85,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
