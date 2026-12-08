@@ -1,10 +1,10 @@
 {
  "state": "NE",
  "census_places": 590,
- "places_covered": 10,
- "place_coverage_pct": 1.7,
+ "places_covered": 9,
+ "place_coverage_pct": 1.5,
  "census_counties": 93,
- "counties_covered": 8,
+ "counties_covered": 7,
  "counties_uncovered": [
   "Antelope County",
   "Arthur County",
@@ -56,6 +56,7 @@
   "Keya Paha County",
   "Kimball County",
   "Knox County",
+  "Lincoln County",
   "Logan County",
   "Loup County",
   "Madison County",
@@ -96,15 +97,11 @@
  "top_covered_places": [
   {
    "name": "Lincoln",
-   "shops": 33
+   "shops": 31
   },
   {
    "name": "Omaha",
-   "shops": 20
-  },
-  {
-   "name": "Bellevue",
-   "shops": 2
+   "shops": 17
   },
   {
    "name": "Plattsmouth",
@@ -123,7 +120,7 @@
    "shops": 1
   },
   {
-   "name": "North Platte",
+   "name": "Bellevue",
    "shops": 1
   },
   {
@@ -139,12 +136,17 @@
   {
    "name": "Kearney",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 10
+   "held_candidates": 8
   },
   {
    "name": "Gering",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 6
+   "held_candidates": 5
+  },
+  {
+   "name": "North Platte",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
   },
   {
    "name": "Scottsbluff",
@@ -152,17 +154,7 @@
    "held_candidates": 5
   },
   {
-   "name": "Wahoo",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 4
-  },
-  {
    "name": "Alliance",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Ashland",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
@@ -177,37 +169,17 @@
    "held_candidates": 3
   },
   {
-   "name": "Waverly",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
    "name": "Wisner",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
   {
+   "name": "Ashland",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
    "name": "Broken Bow",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Nebraska City",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Sidney",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Wayne",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Wood River",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -247,11 +219,6 @@
    "held_candidates": 1
   },
   {
-   "name": "Chadron",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Crete",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
@@ -282,17 +249,17 @@
    "held_candidates": 1
   },
   {
-   "name": "Hickman",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Holdrege",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
    "name": "Malcolm",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Nebraska City",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -317,7 +284,7 @@
    "held_candidates": 1
   },
   {
-   "name": "Springfield",
+   "name": "Sidney",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -327,16 +294,26 @@
    "held_candidates": 1
   },
   {
-   "name": "Waterloo",
+   "name": "Wahoo",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Wausa",
+   "name": "Waverly",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Wayne",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Wood River",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 540,
+ "uncovered_places_without_candidates": 545,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
