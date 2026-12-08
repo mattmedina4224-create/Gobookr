@@ -2,14 +2,14 @@
  "state": "IL",
  "state_name": "Illinois",
  "wave": 3,
- "created_at": "2026-12-02T08:31:24.779Z",
+ "created_at": "2026-12-08T21:59:20.471Z",
  "staging_only": true,
  "sources": [
   {
    "name": "OpenStreetMap (Overpass)",
    "url": "https://overpass-api.de/api/interpreter",
    "status": "processed",
-   "records": 2711,
+   "records": 2726,
    "parts_ok": 4,
    "parts_total": 4
   },
@@ -17,7 +17,7 @@
    "name": "U.S. Census Geocoder (place containing map point)",
    "url": "https://geocoding.geo.census.gov/",
    "status": "processed",
-   "records": 853
+   "records": 858
   }
  ],
  "license_records_scanned": 0,
@@ -28,26 +28,26 @@
  "license_type_counts": [],
  "license_type_lookup": [],
  "census_city_lookup": {
-  "attempted": 857,
-  "filled": 853,
+  "attempted": 862,
+  "filled": 858,
   "failed": 0
  },
- "mapped_beauty_places": 2711,
+ "mapped_beauty_places": 2726,
  "overpass_endpoint": "https://overpass-api.de/api/interpreter",
- "total_candidates": 2516,
- "with_websites": 751,
+ "total_candidates": 2526,
+ "with_websites": 757,
  "category_counts": {
-  "hair": 1175,
-  "nails": 510,
+  "hair": 1177,
+  "nails": 511,
   "barber": 235,
   "salon_suites": 17,
   "brows": 15,
   "spray_tanning": 50,
-  "makeup": 116,
-  "skincare": 59,
+  "makeup": 117,
+  "skincare": 63,
   "waxing": 32,
   "lashes": 35,
-  "massage": 156,
+  "massage": 158,
   "tattoo": 116
  },
  "errors": [],

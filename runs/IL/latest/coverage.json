@@ -1,10 +1,10 @@
 {
  "state": "IL",
  "census_places": 1460,
- "places_covered": 123,
- "place_coverage_pct": 8.4,
+ "places_covered": 121,
+ "place_coverage_pct": 8.3,
  "census_counties": 102,
- "counties_covered": 29,
+ "counties_covered": 28,
  "counties_uncovered": [
   "Adams County",
   "Alexander County",
@@ -44,6 +44,7 @@
   "LaSalle County",
   "Livingston County",
   "Logan County",
+  "Macon County",
   "Macoupin County",
   "Marion County",
   "Marshall County",
@@ -84,7 +85,7 @@
  "top_covered_places": [
   {
    "name": "Chicago",
-   "shops": 146
+   "shops": 149
   },
   {
    "name": "Champaign",
@@ -92,7 +93,7 @@
   },
   {
    "name": "Naperville",
-   "shops": 53
+   "shops": 54
   },
   {
    "name": "Springfield",
@@ -100,7 +101,7 @@
   },
   {
    "name": "Evanston",
-   "shops": 18
+   "shops": 17
   },
   {
    "name": "Peoria",
@@ -111,10 +112,6 @@
    "shops": 9
   },
   {
-   "name": "Arlington Heights",
-   "shops": 8
-  },
-  {
    "name": "Rockford",
    "shops": 7
   },
@@ -123,15 +120,15 @@
    "shops": 7
   },
   {
+   "name": "Arlington Heights",
+   "shops": 7
+  },
+  {
    "name": "Urbana",
    "shops": 6
   },
   {
    "name": "Edwardsville",
-   "shops": 6
-  },
-  {
-   "name": "Niles",
    "shops": 6
   },
   {
@@ -147,6 +144,14 @@
    "shops": 6
   },
   {
+   "name": "Aurora",
+   "shops": 6
+  },
+  {
+   "name": "Niles",
+   "shops": 5
+  },
+  {
    "name": "Oswego",
    "shops": 5
   },
@@ -156,10 +161,6 @@
   },
   {
    "name": "Rantoul",
-   "shops": 5
-  },
-  {
-   "name": "Aurora",
    "shops": 5
   },
   {
@@ -199,7 +200,15 @@
    "shops": 3
   },
   {
+   "name": "Park Ridge",
+   "shops": 3
+  },
+  {
    "name": "Dixon",
+   "shops": 3
+  },
+  {
+   "name": "Mattoon",
    "shops": 3
   },
   {
@@ -223,23 +232,15 @@
    "shops": 2
   },
   {
+   "name": "Belleville",
+   "shops": 2
+  },
+  {
    "name": "Belvidere",
    "shops": 2
   },
   {
    "name": "Homer Glen",
-   "shops": 2
-  },
-  {
-   "name": "Glenview",
-   "shops": 2
-  },
-  {
-   "name": "Lake Forest",
-   "shops": 2
-  },
-  {
-   "name": "Merrionette Park",
    "shops": 2
   }
  ],
@@ -257,7 +258,7 @@
   {
    "name": "Countryside",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 15
+   "held_candidates": 13
   },
   {
    "name": "Grayslake",
@@ -293,6 +294,11 @@
    "name": "Woodridge",
    "type": "INCORPORATED PLACE",
    "held_candidates": 8
+  },
+  {
+   "name": "Decatur",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 7
   },
   {
    "name": "Mascoutah",
@@ -431,6 +437,11 @@
   },
   {
    "name": "Round Lake Beach",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "St. Charles",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
@@ -815,6 +826,11 @@
    "held_candidates": 1
   },
   {
+   "name": "Crete",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Dupo",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
@@ -1085,6 +1101,6 @@
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 1169,
+ "uncovered_places_without_candidates": 1168,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
