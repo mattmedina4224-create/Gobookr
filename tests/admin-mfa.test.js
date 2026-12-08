@@ -96,7 +96,7 @@ test('admin two-step sign-in: setup, verify, single-use codes, recovery, lockout
     assert.equal(mfa.verify(user, fresh, codeAt(clock.t)).ok, true);
     assert.equal(mfa.state(user, fresh), 'ok');
     // Verification expires after 12 hours.
-    clock.t += 12 * 3600 * 1000 + 1000;
+    db.exec("UPDATE sessions SET mfa_verified_at = now() - interval '12 hours 1 minute' WHERE token = 's-new'");
     assert.equal(mfa.state(user, fresh), 'verify');
 
     // Recovery codes: each works once; wrong ones are counted.
@@ -150,9 +150,9 @@ test('admin-grant functions get a pinned search_path and the grant workflow stil
     assert.equal(before, 5, 'all five functions start with a mutable search_path');
     db.exec(migration('20261209_pin_admin_function_search_path.sql'));
     db.exec(migration('20261209_pin_admin_function_search_path.sql')); // idempotent
-    const pinned = db.prepare("SELECT proname, proconfig::text AS cfg, prosecdef FROM pg_proc WHERE proname LIKE 'admin_grant%' ORDER BY proname").all();
+    const pinned = db.prepare(`SELECT proname, 'search_path=""' = ANY(proconfig) AS pinned, prosecdef FROM pg_proc WHERE proname LIKE 'admin_grant%' ORDER BY proname`).all();
     assert.equal(pinned.length, 5);
-    for (const p of pinned) { assert.match(p.cfg, /search_path=""/, p.proname); assert.equal(p.prosecdef, false, 'security model unchanged'); }
+    for (const p of pinned) { assert.equal(p.pinned, true, p.proname); assert.equal(p.prosecdef, false, 'security model unchanged'); }
 
     // A caller-controlled schema with look-alike tables first in the path must not be used.
     db.exec(`CREATE SCHEMA hostile; CREATE TABLE hostile.admin_accounts (user_id BIGINT); CREATE TABLE hostile.admin_grant_requests (id BIGINT);

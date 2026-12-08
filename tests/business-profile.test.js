@@ -354,7 +354,7 @@ test('Authorization regression: an owner reaches only their own shop’s team, a
       INSERT INTO shop_events (shop_id, event_type, created_at) SELECT 10, 'profile_view', now() - interval '1 day' FROM generate_series(1, 7);
       INSERT INTO pro_events (pro_id, event_type, source, created_at) VALUES (12, 'profile_view', 'shop-10', now() - interval '1 day');`);
     await h.request('POST', '/dashboard/shop/invites', 1, { shop: '10', emails: 'newhire@example.com' });
-    await h.request('POST', '/dashboard/shop/jobs', 1, { shop: '10', title: 'Colorist', specialties: ['colorist'], employment_type: 'booth_rent', compensation: 'Booth rent $250/week', location: 'Denver', schedule: 'Flexible', qualifications: 'License', description: 'Join us' });
+    await h.request('POST', '/dashboard/shop/jobs', 1, { shop: '10', title: 'Colorist', specialties: ['colorist'], employment_type: 'booth_rental', compensation: 'Booth rent $250/week', location: 'Denver', schedule: 'Flexible', qualifications: 'License', description: 'Join us' });
     const post = h.db.prepare('SELECT id FROM shop_job_posts WHERE shop_id = 10').get();
     await h.request('POST', `/jobs/${post.id}/apply`, 2, { cover_note: 'Private cover note for shop ten' });
     const app = h.db.prepare('SELECT id FROM job_applications WHERE shop_id = 10').get();
