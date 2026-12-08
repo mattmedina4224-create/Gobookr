@@ -1,8 +1,8 @@
 {
  "state": "GA",
  "census_places": 672,
- "places_covered": 70,
- "place_coverage_pct": 10.4,
+ "places_covered": 71,
+ "place_coverage_pct": 10.6,
  "census_counties": 159,
  "counties_covered": 36,
  "counties_uncovered": [
@@ -23,12 +23,12 @@
   "Calhoun County",
   "Candler County",
   "Carroll County",
-  "Catoosa County",
   "Charlton County",
   "Chattahoochee County",
   "Chattooga County",
   "Clarke County",
   "Clay County",
+  "Clayton County",
   "Clinch County",
   "Coffee County",
   "Cook County",
@@ -155,38 +155,38 @@
  "top_covered_places": [
   {
    "name": "Atlanta",
-   "shops": 77
+   "shops": 86
   },
   {
    "name": "Marietta",
-   "shops": 64
+   "shops": 71
   },
   {
    "name": "Kennesaw",
-   "shops": 24
+   "shops": 25
   },
   {
    "name": "Savannah",
-   "shops": 13
+   "shops": 15
   },
   {
    "name": "Woodstock",
-   "shops": 12
+   "shops": 13
   },
   {
    "name": "Alpharetta",
-   "shops": 10
+   "shops": 11
   },
   {
    "name": "Smyrna",
-   "shops": 7
+   "shops": 8
   },
   {
    "name": "Buford",
    "shops": 7
   },
   {
-   "name": "Cumming",
+   "name": "Evans",
    "shops": 7
   },
   {
@@ -194,15 +194,19 @@
    "shops": 7
   },
   {
-   "name": "Evans",
-   "shops": 6
+   "name": "Pooler",
+   "shops": 7
   },
   {
-   "name": "Pooler",
+   "name": "Cumming",
    "shops": 6
   },
   {
    "name": "Vinings",
+   "shops": 5
+  },
+  {
+   "name": "Roswell",
    "shops": 5
   },
   {
@@ -211,10 +215,30 @@
   },
   {
    "name": "Braselton",
-   "shops": 4
+   "shops": 5
+  },
+  {
+   "name": "Snellville",
+   "shops": 5
   },
   {
    "name": "Canton",
+   "shops": 5
+  },
+  {
+   "name": "Decatur",
+   "shops": 5
+  },
+  {
+   "name": "Dunwoody",
+   "shops": 4
+  },
+  {
+   "name": "Sandy Springs",
+   "shops": 4
+  },
+  {
+   "name": "Avondale Estates",
    "shops": 4
   },
   {
@@ -222,19 +246,11 @@
    "shops": 4
   },
   {
-   "name": "Snellville",
+   "name": "Duluth",
    "shops": 4
   },
   {
-   "name": "Dunwoody",
-   "shops": 3
-  },
-  {
    "name": "Cartersville",
-   "shops": 3
-  },
-  {
-   "name": "Roswell",
    "shops": 3
   },
   {
@@ -242,24 +258,16 @@
    "shops": 3
   },
   {
-   "name": "Sandy Springs",
+   "name": "Grovetown",
+   "shops": 3
+  },
+  {
+   "name": "Peachtree City",
    "shops": 3
   },
   {
    "name": "Loganville",
    "shops": 3
-  },
-  {
-   "name": "Decatur",
-   "shops": 3
-  },
-  {
-   "name": "Avondale Estates",
-   "shops": 3
-  },
-  {
-   "name": "Jasper",
-   "shops": 2
   },
   {
    "name": "McDonough",
@@ -282,19 +290,7 @@
    "shops": 2
   },
   {
-   "name": "Duluth",
-   "shops": 2
-  },
-  {
    "name": "Tucker",
-   "shops": 2
-  },
-  {
-   "name": "Peachtree City",
-   "shops": 2
-  },
-  {
-   "name": "Grovetown",
    "shops": 2
   },
   {
@@ -310,7 +306,11 @@
    "shops": 1
   },
   {
-   "name": "Morrow",
+   "name": "Waycross",
+   "shops": 1
+  },
+  {
+   "name": "Auburn",
    "shops": 1
   }
  ],
@@ -331,14 +331,14 @@
    "held_candidates": 16
   },
   {
+   "name": "Morrow",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 16
+  },
+  {
    "name": "Carrollton",
    "type": "INCORPORATED PLACE",
    "held_candidates": 15
-  },
-  {
-   "name": "Johns Creek",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 13
   },
   {
    "name": "Forest Park",
@@ -351,7 +351,17 @@
    "held_candidates": 10
   },
   {
+   "name": "Royston",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 10
+  },
+  {
    "name": "Austell",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 8
+  },
+  {
+   "name": "Macon-Bibb County",
    "type": "INCORPORATED PLACE",
    "held_candidates": 8
   },
@@ -361,17 +371,12 @@
    "held_candidates": 8
   },
   {
-   "name": "Royston",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 8
-  },
-  {
    "name": "South Fulton",
    "type": "INCORPORATED PLACE",
    "held_candidates": 8
   },
   {
-   "name": "Macon-Bibb County",
+   "name": "Winder",
    "type": "INCORPORATED PLACE",
    "held_candidates": 7
   },
@@ -379,6 +384,16 @@
    "name": "Griffin",
    "type": "INCORPORATED PLACE",
    "held_candidates": 6
+  },
+  {
+   "name": "Jonesboro",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Fayetteville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
   },
   {
    "name": "Folkston",
@@ -391,27 +406,12 @@
    "held_candidates": 5
   },
   {
-   "name": "Jonesboro",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 5
-  },
-  {
-   "name": "Ringgold",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 5
-  },
-  {
    "name": "Statham",
    "type": "INCORPORATED PLACE",
    "held_candidates": 5
   },
   {
    "name": "Sugar Hill",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 5
-  },
-  {
-   "name": "Winder",
    "type": "INCORPORATED PLACE",
    "held_candidates": 5
   },
@@ -452,6 +452,11 @@
   },
   {
    "name": "Barnesville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Clarkston",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
@@ -586,11 +591,6 @@
    "held_candidates": 2
   },
   {
-   "name": "Fayetteville",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
    "name": "Harlem",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
@@ -616,6 +616,11 @@
    "held_candidates": 2
   },
   {
+   "name": "Temple",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
    "name": "Thomson",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
@@ -628,11 +633,6 @@
   {
    "name": "Watkinsville",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Wilmington Island",
-   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 2
   },
   {
@@ -672,11 +672,6 @@
   },
   {
    "name": "Chatsworth",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Clarkston",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -796,6 +791,11 @@
    "held_candidates": 1
   },
   {
+   "name": "Scottdale",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Social Circle",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
@@ -812,11 +812,6 @@
   },
   {
    "name": "Talbotton",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Temple",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -851,7 +846,12 @@
    "held_candidates": 1
   },
   {
-   "name": "Whitemarsh Island",
+   "name": "Waynesboro",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Wilmington Island",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
@@ -861,6 +861,6 @@
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 493,
+ "uncovered_places_without_candidates": 492,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
