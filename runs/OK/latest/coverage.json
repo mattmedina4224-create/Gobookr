@@ -1,10 +1,10 @@
 {
  "state": "OK",
  "census_places": 837,
- "places_covered": 24,
- "place_coverage_pct": 2.9,
+ "places_covered": 26,
+ "place_coverage_pct": 3.1,
  "census_counties": 77,
- "counties_covered": 17,
+ "counties_covered": 19,
  "counties_uncovered": [
   "Adair County",
   "Alfalfa County",
@@ -25,7 +25,6 @@
   "Delaware County",
   "Dewey County",
   "Ellis County",
-  "Garfield County",
   "Garvin County",
   "Grady County",
   "Grant County",
@@ -36,6 +35,7 @@
   "Hughes County",
   "Jackson County",
   "Jefferson County",
+  "Johnston County",
   "Kingfisher County",
   "Kiowa County",
   "Latimer County",
@@ -50,8 +50,6 @@
   "Murray County",
   "Noble County",
   "Nowata County",
-  "Okfuskee County",
-  "Okmulgee County",
   "Ottawa County",
   "Pawnee County",
   "Pittsburg County",
@@ -76,34 +74,46 @@
  "top_covered_places": [
   {
    "name": "Tulsa",
-   "shops": 19
+   "shops": 27
   },
   {
    "name": "Oklahoma City",
-   "shops": 12
+   "shops": 20
+  },
+  {
+   "name": "Norman",
+   "shops": 6
   },
   {
    "name": "Edmond",
-   "shops": 6
+   "shops": 5
   },
   {
    "name": "Owasso",
    "shops": 4
   },
   {
-   "name": "Jenks",
+   "name": "Moore",
    "shops": 3
   },
   {
-   "name": "Norman",
-   "shops": 3
-  },
-  {
-   "name": "Stillwater",
+   "name": "Broken Arrow",
    "shops": 3
   },
   {
    "name": "Muskogee",
+   "shops": 3
+  },
+  {
+   "name": "Jenks",
+   "shops": 3
+  },
+  {
+   "name": "Catoosa",
+   "shops": 2
+  },
+  {
+   "name": "Midwest City",
    "shops": 2
   },
   {
@@ -111,23 +121,23 @@
    "shops": 2
   },
   {
-   "name": "Ponca City",
+   "name": "Stillwater",
    "shops": 2
   },
   {
-   "name": "Lawton",
-   "shops": 2
+   "name": "Enid",
+   "shops": 1
+  },
+  {
+   "name": "Nichols Hills",
+   "shops": 1
+  },
+  {
+   "name": "Okmulgee",
+   "shops": 1
   },
   {
    "name": "Warr Acres",
-   "shops": 1
-  },
-  {
-   "name": "Broken Arrow",
-   "shops": 1
-  },
-  {
-   "name": "Catoosa",
    "shops": 1
   },
   {
@@ -155,7 +165,7 @@
    "shops": 1
   },
   {
-   "name": "Moore",
+   "name": "Ponca City",
    "shops": 1
   },
   {
@@ -163,57 +173,63 @@
    "shops": 1
   },
   {
-   "name": "Midwest City",
-   "shops": 1
-  },
-  {
-   "name": "Tishomingo",
+   "name": "Lawton",
    "shops": 1
   }
  ],
  "uncovered_places_with_held_candidates": [
   {
+   "name": "Coweta",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 21
+  },
+  {
    "name": "Durant",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 10
+   "held_candidates": 13
   },
   {
    "name": "Altus",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 9
-  },
-  {
-   "name": "Coweta",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 8
-  },
-  {
-   "name": "Choctaw",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "Broken Bow",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
+   "held_candidates": 12
   },
   {
    "name": "Henryetta",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 3
+   "held_candidates": 7
   },
   {
-   "name": "McAlester",
+   "name": "Newcastle",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 3
+   "held_candidates": 6
   },
   {
    "name": "Sand Springs",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 3
+   "held_candidates": 6
   },
   {
    "name": "Sapulpa",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Choctaw",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Guthrie",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Idabel",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Roland",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
@@ -223,22 +239,37 @@
    "held_candidates": 3
   },
   {
-   "name": "Calera",
+   "name": "Ada",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Enid",
+   "name": "Broken Bow",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Guthrie",
+   "name": "Elk City",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Idabel",
+   "name": "McAlester",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Morris",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Noble",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Perkins",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -248,7 +279,7 @@
    "held_candidates": 2
   },
   {
-   "name": "Roland",
+   "name": "Stigler",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -258,7 +289,22 @@
    "held_candidates": 2
   },
   {
-   "name": "Ada",
+   "name": "Wilburton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Allen",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Arcadia",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Atoka",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -298,17 +344,42 @@
    "held_candidates": 1
   },
   {
-   "name": "Elk City",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Eufaula",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Hartshorne",
+   "name": "Fort Gibson",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Guymon",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Haileyville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Haskell",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Hugo",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Kiefer",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Lindsay",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -318,22 +389,17 @@
    "held_candidates": 1
   },
   {
-   "name": "Medicine Park",
+   "name": "Muldrow",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Morris",
+   "name": "Paden",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Newcastle",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Perkins",
+   "name": "Poteau",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -353,21 +419,26 @@
    "held_candidates": 1
   },
   {
+   "name": "Sperry",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Texanna",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Texhoma",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "The Village",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "West Siloam Springs",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Wilburton",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 774,
+ "uncovered_places_without_candidates": 759,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
