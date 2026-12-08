@@ -2,14 +2,14 @@
  "state": "MO",
  "state_name": "Missouri",
  "wave": 6,
- "created_at": "2026-12-02T10:31:55.150Z",
+ "created_at": "2026-12-08T22:35:59.685Z",
  "staging_only": true,
  "sources": [
   {
    "name": "OpenStreetMap (Overpass)",
-   "url": "https://overpass-api.de/api/interpreter",
+   "url": "https://overpass.private.coffee/api/interpreter",
    "status": "processed",
-   "records": 1172,
+   "records": 1033,
    "parts_ok": 4,
    "parts_total": 4
   },
@@ -17,7 +17,7 @@
    "name": "U.S. Census Geocoder (place containing map point)",
    "url": "https://geocoding.geo.census.gov/",
    "status": "processed",
-   "records": 462
+   "records": 415
   }
  ],
  "license_records_scanned": 0,
@@ -28,26 +28,26 @@
  "license_type_counts": [],
  "license_type_lookup": [],
  "census_city_lookup": {
-  "attempted": 473,
-  "filled": 462,
+  "attempted": 424,
+  "filled": 415,
   "failed": 0
  },
- "mapped_beauty_places": 1172,
- "overpass_endpoint": "https://overpass-api.de/api/interpreter",
- "total_candidates": 1097,
- "with_websites": 262,
+ "mapped_beauty_places": 1033,
+ "overpass_endpoint": "https://overpass.private.coffee/api/interpreter",
+ "total_candidates": 964,
+ "with_websites": 222,
  "category_counts": {
-  "hair": 545,
-  "barber": 109,
-  "nails": 200,
-  "tattoo": 90,
+  "hair": 508,
+  "barber": 97,
+  "nails": 199,
+  "tattoo": 35,
   "salon_suites": 6,
-  "massage": 54,
+  "massage": 24,
   "skincare": 24,
   "spray_tanning": 30,
-  "brows": 8,
-  "makeup": 22,
+  "makeup": 24,
   "waxing": 3,
+  "brows": 8,
   "lashes": 6
  },
  "errors": [],
