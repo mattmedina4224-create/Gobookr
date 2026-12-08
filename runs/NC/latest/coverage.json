@@ -1,55 +1,36 @@
 {
  "state": "NC",
  "census_places": 774,
- "places_covered": 17,
- "place_coverage_pct": 2.2,
+ "places_covered": 72,
+ "place_coverage_pct": 9.3,
  "census_counties": 100,
- "counties_covered": 13,
+ "counties_covered": 48,
  "counties_uncovered": [
-  "Alamance County",
   "Alexander County",
   "Alleghany County",
   "Anson County",
   "Ashe County",
-  "Avery County",
   "Beaufort County",
   "Bertie County",
   "Bladen County",
-  "Brunswick County",
-  "Camden County",
-  "Carteret County",
   "Caswell County",
-  "Chatham County",
   "Cherokee County",
   "Chowan County",
   "Clay County",
   "Columbus County",
-  "Craven County",
-  "Cumberland County",
   "Currituck County",
-  "Dare County",
-  "Davidson County",
-  "Davie County",
   "Duplin County",
-  "Durham County",
   "Edgecombe County",
-  "Forsyth County",
-  "Franklin County",
   "Gates County",
   "Graham County",
   "Granville County",
   "Greene County",
-  "Guilford County",
   "Halifax County",
-  "Harnett County",
   "Henderson County",
-  "Hertford County",
   "Hoke County",
   "Hyde County",
   "Jackson County",
-  "Johnston County",
   "Jones County",
-  "Lee County",
   "Lenoir County",
   "Lincoln County",
   "Macon County",
@@ -58,37 +39,21 @@
   "McDowell County",
   "Mitchell County",
   "Montgomery County",
-  "Moore County",
   "Nash County",
-  "New Hanover County",
   "Northampton County",
-  "Onslow County",
-  "Orange County",
   "Pamlico County",
-  "Pasquotank County",
   "Pender County",
   "Perquimans County",
-  "Person County",
-  "Pitt County",
   "Polk County",
-  "Randolph County",
-  "Richmond County",
-  "Robeson County",
   "Rockingham County",
-  "Rowan County",
   "Rutherford County",
   "Sampson County",
   "Scotland County",
-  "Stanly County",
-  "Stokes County",
-  "Swain County",
   "Transylvania County",
   "Tyrrell County",
   "Vance County",
-  "Wake County",
   "Warren County",
   "Washington County",
-  "Wayne County",
   "Wilkes County",
   "Wilson County",
   "Yadkin County",
@@ -102,35 +67,139 @@
  ],
  "top_covered_places": [
   {
+   "name": "Greensboro",
+   "shops": 100
+  },
+  {
    "name": "Charlotte",
-   "shops": 23
+   "shops": 48
+  },
+  {
+   "name": "Raleigh",
+   "shops": 31
+  },
+  {
+   "name": "Cary",
+   "shops": 26
+  },
+  {
+   "name": "Southern Pines",
+   "shops": 22
+  },
+  {
+   "name": "Durham",
+   "shops": 13
   },
   {
    "name": "Boone",
-   "shops": 6
+   "shops": 10
   },
   {
    "name": "Mooresville",
+   "shops": 10
+  },
+  {
+   "name": "Asheville",
+   "shops": 9
+  },
+  {
+   "name": "Carrboro",
+   "shops": 7
+  },
+  {
+   "name": "Morrisville",
+   "shops": 7
+  },
+  {
+   "name": "Chapel Hill",
+   "shops": 7
+  },
+  {
+   "name": "Wake Forest",
+   "shops": 7
+  },
+  {
+   "name": "Winston-Salem",
+   "shops": 7
+  },
+  {
+   "name": "Fayetteville",
    "shops": 6
+  },
+  {
+   "name": "Carthage",
+   "shops": 6
+  },
+  {
+   "name": "Apex",
+   "shops": 5
   },
   {
    "name": "Mint Hill",
    "shops": 5
   },
   {
+   "name": "High Point",
+   "shops": 4
+  },
+  {
+   "name": "Garner",
+   "shops": 4
+  },
+  {
    "name": "Concord",
    "shops": 4
   },
   {
-   "name": "Asheville",
+   "name": "Aberdeen",
    "shops": 4
+  },
+  {
+   "name": "Matthews",
+   "shops": 3
+  },
+  {
+   "name": "Clayton",
+   "shops": 3
   },
   {
    "name": "Huntersville",
    "shops": 3
   },
   {
+   "name": "Jamestown",
+   "shops": 3
+  },
+  {
+   "name": "Albemarle",
+   "shops": 3
+  },
+  {
+   "name": "Gastonia",
+   "shops": 3
+  },
+  {
+   "name": "Pinehurst",
+   "shops": 3
+  },
+  {
+   "name": "Sanford",
+   "shops": 3
+  },
+  {
+   "name": "Hillsborough",
+   "shops": 2
+  },
+  {
+   "name": "Lexington",
+   "shops": 2
+  },
+  {
    "name": "Hickory",
+   "shops": 2
+  },
+  {
+   "name": "Clemmons",
    "shops": 2
   },
   {
@@ -138,53 +207,71 @@
    "shops": 2
   },
   {
-   "name": "Matthews",
+   "name": "Greenville",
    "shops": 2
   },
   {
-   "name": "Mount Airy",
-   "shops": 1
+   "name": "Mebane",
+   "shops": 2
   },
   {
-   "name": "Indian Trail",
-   "shops": 1
+   "name": "King",
+   "shops": 2
   },
   {
-   "name": "Gastonia",
-   "shops": 1
+   "name": "Burlington",
+   "shops": 2
   },
   {
-   "name": "Waynesville",
-   "shops": 1
-  },
-  {
-   "name": "Cherryville",
-   "shops": 1
-  },
-  {
-   "name": "Conover",
-   "shops": 1
-  },
-  {
-   "name": "Newton",
-   "shops": 1
+   "name": "Wilmington",
+   "shops": 2
   }
  ],
  "uncovered_places_with_held_candidates": [
   {
+   "name": "Thomasville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 38
+  },
+  {
+   "name": "Jacksonville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 21
+  },
+  {
+   "name": "New Bern",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 21
+  },
+  {
+   "name": "Smithfield",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 21
+  },
+  {
+   "name": "Fuquay-Varina",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 19
+  },
+  {
    "name": "Pineville",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 18
+   "held_candidates": 19
   },
   {
    "name": "Marion",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 16
+   "held_candidates": 17
   },
   {
    "name": "Morganton",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 12
+   "held_candidates": 14
+  },
+  {
+   "name": "Selma",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 14
   },
   {
    "name": "Weaverville",
@@ -192,9 +279,54 @@
    "held_candidates": 12
   },
   {
-   "name": "Mocksville",
+   "name": "Murphy",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 11
+  },
+  {
+   "name": "Roanoke Rapids",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 11
+  },
+  {
+   "name": "Asheboro",
    "type": "INCORPORATED PLACE",
    "held_candidates": 9
+  },
+  {
+   "name": "Spruce Pine",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 9
+  },
+  {
+   "name": "Mocksville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 8
+  },
+  {
+   "name": "Warrenton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 8
+  },
+  {
+   "name": "Angier",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Dunn",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Emerald Isle",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Forest City",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 7
   },
   {
    "name": "Harrisburg",
@@ -202,17 +334,32 @@
    "held_candidates": 7
   },
   {
-   "name": "Murphy",
+   "name": "Hendersonville",
    "type": "INCORPORATED PLACE",
    "held_candidates": 7
   },
   {
-   "name": "Forest City",
+   "name": "Oak Island",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Plymouth",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Wendell",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Archdale",
    "type": "INCORPORATED PLACE",
    "held_candidates": 6
   },
   {
-   "name": "Hendersonville",
+   "name": "Louisburg",
    "type": "INCORPORATED PLACE",
    "held_candidates": 6
   },
@@ -227,17 +374,37 @@
    "held_candidates": 6
   },
   {
-   "name": "Spruce Pine",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 6
-  },
-  {
-   "name": "Newland",
+   "name": "Clinton",
    "type": "INCORPORATED PLACE",
    "held_candidates": 5
   },
   {
-   "name": "Black Mountain",
+   "name": "Norlina",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Southport",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Warsaw",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Youngsville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Ayden",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Bostic",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
@@ -247,9 +414,69 @@
    "held_candidates": 4
   },
   {
-   "name": "Spindale",
+   "name": "Faison",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
+  },
+  {
+   "name": "Farmville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Holly Springs",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Nashville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Pinetops",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Raeford",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Richfield",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Sneads Ferry",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Vanceboro",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Walnut Cove",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Washington",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Whiteville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Alliance",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
   },
   {
    "name": "Bakersville",
@@ -257,7 +484,17 @@
    "held_candidates": 3
   },
   {
-   "name": "Bostic",
+   "name": "Belmont",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Biscoe",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Broadway",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
@@ -267,17 +504,42 @@
    "held_candidates": 3
   },
   {
+   "name": "Buxton",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 3
+  },
+  {
    "name": "Cherokee",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "Cornelius",
+   "name": "Chocowinity",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "Elkin",
+   "name": "Lucama",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Madison",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Newton Grove",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Oriental",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Roseboro",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
@@ -292,7 +554,27 @@
    "held_candidates": 3
   },
   {
-   "name": "Belmont",
+   "name": "Whitsett",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Atlantic Beach",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Avon",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Bailey",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Bolivia",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -302,7 +584,62 @@
    "held_candidates": 2
   },
   {
+   "name": "Claremont",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Coats",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Columbia",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
    "name": "Columbus",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Elkin",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Franklin",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Fremont",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Frisco",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Graham",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Granite Falls",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Harmony",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Henderson",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -312,7 +649,27 @@
    "held_candidates": 2
   },
   {
+   "name": "Jackson",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
    "name": "Lenoir",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Liberty",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Manns Harbor",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Marshall",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -322,7 +679,17 @@
    "held_candidates": 2
   },
   {
+   "name": "Middlesex",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
    "name": "Monroe",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "New London",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -332,9 +699,104 @@
    "held_candidates": 2
   },
   {
+   "name": "Pilot Mountain",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Princeton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Ramseur",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Red Springs",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Rockwell",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Rolesville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Salemburg",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Seaboard",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "South Mills",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Southern Shores",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Spindale",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Spring Lake",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Summerfield",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Walkertown",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Wallace",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Waves",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
    "name": "Wilkesboro",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
+  },
+  {
+   "name": "Zebulon",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Beulaville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Black Creek",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
   },
   {
    "name": "Blowing Rock",
@@ -342,7 +804,22 @@
    "held_candidates": 1
   },
   {
-   "name": "Bryson City",
+   "name": "Boiling Spring Lakes",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Bridgeton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Buies Creek",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Cape Carteret",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -352,7 +829,22 @@
    "held_candidates": 1
   },
   {
-   "name": "Claremont",
+   "name": "Centerville",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Clarkton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Creedmoor",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Creswell",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -362,12 +854,62 @@
    "held_candidates": 1
   },
   {
+   "name": "Davidson",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Denton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Dobson",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
+   "name": "Eden",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Edenton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Elizabethtown",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Elk Park",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Ellerbe",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Erwin",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Fairview",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Flat Rock",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Fontana Dam",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -377,23 +919,63 @@
    "held_candidates": 1
   },
   {
-   "name": "Franklin",
+   "name": "Four Oaks",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Granite Falls",
+   "name": "Franklinton",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Harmony",
+   "name": "Garysburg",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Gatesville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Grandy",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Granite Quarry",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Grantsboro",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Havelock",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
    "name": "Hays",
    "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Hertford",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Hildebran",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Hope Mills",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
@@ -412,8 +994,33 @@
    "held_candidates": 1
   },
   {
-   "name": "Lake Junaluska",
-   "type": "CENSUS DESIGNATED PLACE",
+   "name": "Kenly",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Kill Devil Hills",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Kinston",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "La Grange",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Lake Waccamaw",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Laurinburg",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
@@ -422,7 +1029,17 @@
    "held_candidates": 1
   },
   {
-   "name": "Marshall",
+   "name": "Manteo",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "McLeansville",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Micro",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -432,7 +1049,102 @@
    "held_candidates": 1
   },
   {
+   "name": "Mount Olive",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Murfreesboro",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Norwood",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Pantego",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Pembroke",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Pikeville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Pine Level",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Reidsville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Rich Square",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Richlands",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Robbinsville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Rockingham",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Rocky Point",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Roper",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Rougemont",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Salvo",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Sharpsburg",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Siler City",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Sparta",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Spring Hope",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -442,7 +1154,32 @@
    "held_candidates": 1
   },
   {
+   "name": "Stedman",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Stoneville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Surf City",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Sylva",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Tabor City",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Tar Heel",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -452,7 +1189,7 @@
    "held_candidates": 1
   },
   {
-   "name": "Troutman",
+   "name": "Troy",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -467,16 +1204,31 @@
    "held_candidates": 1
   },
   {
+   "name": "Weddington",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Welcome",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Weldon",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "West Jefferson",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Woodfin",
+   "name": "Wilson",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 696,
+ "uncovered_places_without_candidates": 500,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
