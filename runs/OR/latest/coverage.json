@@ -1,17 +1,19 @@
 {
  "state": "OR",
  "census_places": 425,
- "places_covered": 49,
- "place_coverage_pct": 11.5,
+ "places_covered": 41,
+ "place_coverage_pct": 9.6,
  "census_counties": 36,
- "counties_covered": 20,
+ "counties_covered": 18,
  "counties_uncovered": [
   "Baker County",
+  "Coos County",
   "Crook County",
   "Curry County",
   "Gilliam County",
   "Grant County",
   "Harney County",
+  "Hood River County",
   "Jefferson County",
   "Lake County",
   "Malheur County",
@@ -31,71 +33,55 @@
   {
    "city": "Pleasant Hill",
    "shops": 1
-  },
-  {
-   "city": "Gleneden Beach",
-   "shops": 1
-  },
-  {
-   "city": "Lake Grove",
-   "shops": 1
   }
  ],
  "top_covered_places": [
   {
    "name": "Portland",
-   "shops": 251
+   "shops": 188
   },
   {
    "name": "Beaverton",
-   "shops": 42
+   "shops": 35
   },
   {
    "name": "Bend",
-   "shops": 36
+   "shops": 32
   },
   {
    "name": "Medford",
-   "shops": 30
-  },
-  {
-   "name": "Hillsboro",
-   "shops": 27
+   "shops": 26
   },
   {
    "name": "Lake Oswego",
-   "shops": 27
+   "shops": 24
+  },
+  {
+   "name": "Hillsboro",
+   "shops": 23
   },
   {
    "name": "Tigard",
-   "shops": 25
+   "shops": 23
   },
   {
    "name": "Eugene",
-   "shops": 20
+   "shops": 14
   },
   {
    "name": "West Linn",
-   "shops": 13
+   "shops": 11
   },
   {
    "name": "Salem",
-   "shops": 12
-  },
-  {
-   "name": "Happy Valley",
    "shops": 10
   },
   {
-   "name": "Gresham",
+   "name": "Happy Valley",
    "shops": 9
   },
   {
-   "name": "Corvallis",
-   "shops": 7
-  },
-  {
-   "name": "Sherwood",
+   "name": "Gresham",
    "shops": 7
   },
   {
@@ -103,31 +89,35 @@
    "shops": 7
   },
   {
+   "name": "Corvallis",
+   "shops": 6
+  },
+  {
    "name": "Wilsonville",
    "shops": 6
   },
   {
-   "name": "Cottage Grove",
+   "name": "Sherwood",
    "shops": 6
   },
   {
    "name": "Tualatin",
-   "shops": 5
-  },
-  {
-   "name": "Springfield",
-   "shops": 5
+   "shops": 6
   },
   {
    "name": "Ashland",
    "shops": 4
   },
   {
-   "name": "Astoria",
+   "name": "Oak Grove",
    "shops": 3
   },
   {
-   "name": "Canby",
+   "name": "Troutdale",
+   "shops": 3
+  },
+  {
+   "name": "Cottage Grove",
    "shops": 3
   },
   {
@@ -139,15 +129,15 @@
    "shops": 2
   },
   {
-   "name": "Oak Grove",
-   "shops": 2
-  },
-  {
-   "name": "Grants Pass",
+   "name": "Astoria",
    "shops": 2
   },
   {
    "name": "The Dalles",
+   "shops": 2
+  },
+  {
+   "name": "Canby",
    "shops": 2
   },
   {
@@ -159,15 +149,23 @@
    "shops": 2
   },
   {
-   "name": "Troutdale",
-   "shops": 2
-  },
-  {
    "name": "Roseburg",
    "shops": 2
   },
   {
+   "name": "Springfield",
+   "shops": 2
+  },
+  {
    "name": "Forest Grove",
+   "shops": 1
+  },
+  {
+   "name": "McMinnville",
+   "shops": 1
+  },
+  {
+   "name": "Grants Pass",
    "shops": 1
   },
   {
@@ -197,52 +195,38 @@
   {
    "name": "Florence",
    "shops": 1
-  },
-  {
-   "name": "Scappoose",
-   "shops": 1
   }
  ],
  "uncovered_places_with_held_candidates": [
   {
    "name": "Sisters",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 17
+   "held_candidates": 11
+  },
+  {
+   "name": "Redmond",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 10
+  },
+  {
+   "name": "Seaside",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 10
   },
   {
    "name": "Gladstone",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 9
+   "held_candidates": 8
   },
   {
    "name": "Milwaukie",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 9
+   "held_candidates": 8
   },
   {
    "name": "Creswell",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 7
-  },
-  {
-   "name": "Eagle Point",
-   "type": "INCORPORATED PLACE",
    "held_candidates": 6
-  },
-  {
-   "name": "Brookings",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 5
-  },
-  {
-   "name": "Central Point",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 5
-  },
-  {
-   "name": "McMinnville",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 5
   },
   {
    "name": "Prineville",
@@ -250,27 +234,22 @@
    "held_candidates": 5
   },
   {
-   "name": "Woodburn",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 5
-  },
-  {
-   "name": "Banks",
+   "name": "Brookings",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
   {
-   "name": "Four Corners",
-   "type": "CENSUS DESIGNATED PLACE",
+   "name": "Central Point",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Coquille",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
   {
    "name": "Jacksonville",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "Manzanita",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
@@ -285,12 +264,42 @@
    "held_candidates": 4
   },
   {
+   "name": "Woodburn",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Banks",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
    "name": "Dallas",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
   {
+   "name": "Eagle Point",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Four Corners",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Hood River",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
    "name": "Junction City",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "La Pine",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
@@ -320,6 +329,11 @@
    "held_candidates": 2
   },
   {
+   "name": "Manzanita",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
    "name": "Myrtle Point",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
@@ -335,19 +349,9 @@
    "held_candidates": 2
   },
   {
-   "name": "Tillamook",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
    "name": "Toledo",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
-  },
-  {
-   "name": "Aloha",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
   },
   {
    "name": "Altamont",
@@ -372,6 +376,11 @@
   {
    "name": "Boring",
    "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Brownsville",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
@@ -410,7 +419,7 @@
    "held_candidates": 1
   },
   {
-   "name": "Dundee",
+   "name": "Drain",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -530,11 +539,6 @@
    "held_candidates": 1
   },
   {
-   "name": "Stayton",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Sunriver",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
@@ -546,6 +550,11 @@
   },
   {
    "name": "Talent",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Tillamook",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -568,13 +577,8 @@
    "name": "Winston",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
-  },
-  {
-   "name": "Yachats",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 302,
+ "uncovered_places_without_candidates": 308,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
