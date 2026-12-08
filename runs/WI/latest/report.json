@@ -2,14 +2,14 @@
  "state": "WI",
  "state_name": "Wisconsin",
  "wave": 6,
- "created_at": "2026-12-02T10:29:05.674Z",
+ "created_at": "2026-12-08T22:38:33.752Z",
  "staging_only": true,
  "sources": [
   {
    "name": "OpenStreetMap (Overpass)",
    "url": "https://overpass-api.de/api/interpreter",
    "status": "processed",
-   "records": 1612,
+   "records": 1512,
    "parts_ok": 4,
    "parts_total": 4
   },
@@ -17,7 +17,7 @@
    "name": "U.S. Census Geocoder (place containing map point)",
    "url": "https://geocoding.geo.census.gov/",
    "status": "processed",
-   "records": 547
+   "records": 513
   }
  ],
  "license_records_scanned": 0,
@@ -28,28 +28,27 @@
  "license_type_counts": [],
  "license_type_lookup": [],
  "census_city_lookup": {
-  "attempted": 586,
-  "filled": 547,
+  "attempted": 545,
+  "filled": 513,
   "failed": 0
  },
- "mapped_beauty_places": 1612,
+ "mapped_beauty_places": 1512,
  "overpass_endpoint": "https://overpass-api.de/api/interpreter",
- "total_candidates": 1475,
- "with_websites": 339,
+ "total_candidates": 1391,
+ "with_websites": 312,
  "category_counts": {
-  "hair": 757,
+  "hair": 701,
   "barber": 113,
-  "nails": 255,
-  "spray_tanning": 54,
-  "brows": 10,
-  "salon_suites": 10,
-  "skincare": 35,
-  "lashes": 12,
-  "makeup": 27,
-  "massage": 83,
-  "permanent_makeup": 1,
-  "waxing": 11,
-  "tattoo": 107
+  "nails": 237,
+  "spray_tanning": 52,
+  "brows": 9,
+  "salon_suites": 9,
+  "skincare": 31,
+  "lashes": 7,
+  "makeup": 21,
+  "massage": 89,
+  "waxing": 9,
+  "tattoo": 113
  },
  "errors": [],
  "note": "A license record or map listing alone does not prove a business is open. The importer publishes only rows that meet its rules; the rest are held.",
