@@ -1,10 +1,10 @@
 {
  "state": "WY",
  "census_places": 204,
- "places_covered": 5,
- "place_coverage_pct": 2.5,
+ "places_covered": 3,
+ "place_coverage_pct": 1.5,
  "census_counties": 23,
- "counties_covered": 5,
+ "counties_covered": 3,
  "counties_uncovered": [
   "Albany County",
   "Big Horn County",
@@ -15,10 +15,12 @@
   "Goshen County",
   "Hot Springs County",
   "Johnson County",
+  "Natrona County",
   "Niobrara County",
   "Park County",
   "Platte County",
   "Sheridan County",
+  "Sublette County",
   "Sweetwater County",
   "Teton County",
   "Uinta County",
@@ -29,7 +31,7 @@
  "top_covered_places": [
   {
    "name": "Gillette",
-   "shops": 5
+   "shops": 4
   },
   {
    "name": "Cheyenne",
@@ -38,31 +40,28 @@
   {
    "name": "Afton",
    "shops": 2
-  },
-  {
-   "name": "Casper",
-   "shops": 2
-  },
-  {
-   "name": "Pinedale",
-   "shops": 1
   }
  ],
  "uncovered_places_with_held_candidates": [
   {
-   "name": "Laramie",
+   "name": "Pinedale",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 8
+   "held_candidates": 11
   },
   {
-   "name": "Jackson",
+   "name": "Laramie",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 4
+   "held_candidates": 6
   },
   {
    "name": "Thayne",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
+  },
+  {
+   "name": "Jackson",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
   },
   {
    "name": "Rock Springs",
@@ -71,11 +70,6 @@
   },
   {
    "name": "Kemmerer",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Lander",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -93,18 +87,8 @@
    "name": "Alpine",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
-  },
-  {
-   "name": "Cody",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Sheridan",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 188,
+ "uncovered_places_without_candidates": 192,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }

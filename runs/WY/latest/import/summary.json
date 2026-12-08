@@ -1,55 +1,48 @@
 {
  "state": "WY",
- "checked_at": "2026-12-02",
- "candidates": 95,
+ "checked_at": "2026-12-08",
+ "candidates": 77,
  "existing_compared": 0,
- "publish": 14,
- "review": 81,
+ "publish": 10,
+ "review": 67,
  "skipped": 0,
  "enrich_existing": 0,
- "publish_with_website": 14,
- "publish_with_street": 12,
- "publish_with_phone": 10,
+ "publish_with_website": 10,
+ "publish_with_street": 9,
+ "publish_with_phone": 8,
  "review_reasons": {
-  "map_only_without_website": 76,
-  "map_website_not_confirmed_live": 5
+  "map_only_without_website": 64,
+  "map_website_not_confirmed_live": 3
  },
  "skipped_reasons": {},
  "publish_categories": {
   "stylist": 5,
   "barber": 1,
   "makeup_artist": 1,
-  "massage_therapist": 2,
-  "tattoo_artist": 2,
   "spray_tan_specialist": 1,
   "nail_technician": 2
  },
  "publish_sources": {
-  "OpenStreetMap contributors": 14
+  "OpenStreetMap contributors": 10
  },
  "publish_cities": {
-  "Gillette": 5,
+  "Gillette": 4,
   "Cheyenne": 4,
-  "Afton": 2,
-  "Casper": 2,
-  "Pinedale": 1
+  "Afton": 2
  },
  "review_cities": {
-  "Gillette": 24,
+  "Gillette": 19,
   "Pinedale": 11,
-  "Cheyenne": 11,
-  "Laramie": 8,
+  "Cheyenne": 9,
+  "Laramie": 6,
   "Afton": 5,
-  "Jackson": 4,
   "Thayne": 4,
+  "Jackson": 3,
   "Rock Springs": 3,
   "Lusk": 2,
   "Torrington": 2,
   "Kemmerer": 2,
-  "Lander": 2,
-  "Alpine": 1,
-  "Sheridan": 1,
-  "Cody": 1
+  "Alpine": 1
  },
  "batches": 1
 }
