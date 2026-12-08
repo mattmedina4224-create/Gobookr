@@ -1,0 +1,177 @@
+{
+ "state": "NV",
+ "census_places": 133,
+ "places_covered": 12,
+ "place_coverage_pct": 9,
+ "census_counties": 17,
+ "counties_covered": 5,
+ "counties_uncovered": [
+  "Carson City",
+  "Churchill County",
+  "Esmeralda County",
+  "Eureka County",
+  "Humboldt County",
+  "Lander County",
+  "Lincoln County",
+  "Lyon County",
+  "Mineral County",
+  "Pershing County",
+  "Storey County",
+  "White Pine County"
+ ],
+ "communities_outside_census_places": [
+  {
+   "city": "Carson City",
+   "shops": 1
+  }
+ ],
+ "top_covered_places": [
+  {
+   "name": "Las Vegas",
+   "shops": 53
+  },
+  {
+   "name": "Henderson",
+   "shops": 19
+  },
+  {
+   "name": "Reno",
+   "shops": 9
+  },
+  {
+   "name": "Paradise",
+   "shops": 5
+  },
+  {
+   "name": "Sparks",
+   "shops": 4
+  },
+  {
+   "name": "Spring Valley",
+   "shops": 3
+  },
+  {
+   "name": "Elko",
+   "shops": 2
+  },
+  {
+   "name": "North Las Vegas",
+   "shops": 2
+  },
+  {
+   "name": "Mesquite",
+   "shops": 1
+  },
+  {
+   "name": "Enterprise",
+   "shops": 1
+  },
+  {
+   "name": "Pahrump",
+   "shops": 1
+  },
+  {
+   "name": "Stateline",
+   "shops": 1
+  }
+ ],
+ "uncovered_places_with_held_candidates": [
+  {
+   "name": "Boulder City",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Sunrise Manor",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Winnemucca",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Gardnerville",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Ely",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Winchester",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Fernley",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Indian Hills",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Caliente",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Hawthorne",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Battle Mountain",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Incline Village",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Laughlin",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Panaca",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Pioche",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Round Hill Village",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Spring Creek",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Sun Valley",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Tonopah",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  }
+ ],
+ "uncovered_places_without_candidates": 102,
+ "source": "U.S. Census Bureau 2020 place-by-county and county code files"
+}
