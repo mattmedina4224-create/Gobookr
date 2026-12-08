@@ -1,10 +1,10 @@
 {
  "state": "UT",
  "census_places": 332,
- "places_covered": 43,
- "place_coverage_pct": 13,
+ "places_covered": 44,
+ "place_coverage_pct": 13.3,
  "census_counties": 29,
- "counties_covered": 12,
+ "counties_covered": 13,
  "counties_uncovered": [
   "Beaver County",
   "Box Elder County",
@@ -18,7 +18,6 @@
   "Millard County",
   "Morgan County",
   "Piute County",
-  "Rich County",
   "San Juan County",
   "Sanpete County",
   "Sevier County",
@@ -41,7 +40,7 @@
   },
   {
    "name": "American Fork",
-   "shops": 23
+   "shops": 24
   },
   {
    "name": "Pleasant Grove",
@@ -49,10 +48,14 @@
   },
   {
    "name": "St. George",
-   "shops": 11
+   "shops": 13
   },
   {
    "name": "Lehi",
+   "shops": 9
+  },
+  {
+   "name": "Orem",
    "shops": 9
   },
   {
@@ -76,23 +79,27 @@
    "shops": 7
   },
   {
-   "name": "West Jordan",
+   "name": "Taylorsville",
    "shops": 6
   },
   {
-   "name": "Taylorsville",
-   "shops": 5
+   "name": "Riverton",
+   "shops": 6
+  },
+  {
+   "name": "West Jordan",
+   "shops": 6
   },
   {
    "name": "Layton",
    "shops": 5
   },
   {
-   "name": "Orem",
+   "name": "Logan",
    "shops": 5
   },
   {
-   "name": "Riverton",
+   "name": "South Jordan",
    "shops": 5
   },
   {
@@ -100,15 +107,7 @@
    "shops": 4
   },
   {
-   "name": "Logan",
-   "shops": 4
-  },
-  {
    "name": "Centerville",
-   "shops": 4
-  },
-  {
-   "name": "South Jordan",
    "shops": 4
   },
   {
@@ -125,6 +124,10 @@
   },
   {
    "name": "Highland",
+   "shops": 3
+  },
+  {
+   "name": "Ogden",
    "shops": 3
   },
   {
@@ -148,7 +151,7 @@
    "shops": 2
   },
   {
-   "name": "Ogden",
+   "name": "Millcreek",
    "shops": 2
   },
   {
@@ -168,6 +171,10 @@
    "shops": 1
   },
   {
+   "name": "Garden City",
+   "shops": 1
+  },
+  {
    "name": "Vernal",
    "shops": 1
   },
@@ -184,15 +191,7 @@
    "shops": 1
   },
   {
-   "name": "Millcreek",
-   "shops": 1
-  },
-  {
    "name": "North Logan",
-   "shops": 1
-  },
-  {
-   "name": "Farmington",
    "shops": 1
   }
  ],
@@ -210,7 +209,7 @@
   {
    "name": "South Salt Lake",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 13
+   "held_candidates": 14
   },
   {
    "name": "Park City",
@@ -225,7 +224,7 @@
   {
    "name": "Price",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 6
+   "held_candidates": 7
   },
   {
    "name": "South Ogden",
@@ -233,12 +232,17 @@
    "held_candidates": 6
   },
   {
+   "name": "Payson",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
    "name": "West Haven",
    "type": "INCORPORATED PLACE",
    "held_candidates": 5
   },
   {
-   "name": "Payson",
+   "name": "Richfield",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
@@ -264,11 +268,6 @@
   },
   {
    "name": "Perry",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Richfield",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
@@ -373,6 +372,6 @@
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 254,
+ "uncovered_places_without_candidates": 253,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }

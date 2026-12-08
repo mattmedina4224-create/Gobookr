@@ -2,14 +2,14 @@
  "state": "UT",
  "state_name": "Utah",
  "wave": 1,
- "created_at": "2026-12-02T07:28:26.453Z",
+ "created_at": "2026-12-08T21:36:35.397Z",
  "staging_only": true,
  "sources": [
   {
    "name": "OpenStreetMap (Overpass)",
-   "url": "https://overpass.private.coffee/api/interpreter",
+   "url": "https://overpass-api.de/api/interpreter",
    "status": "processed",
-   "records": 1133,
+   "records": 1147,
    "parts_ok": 4,
    "parts_total": 4
   },
@@ -17,7 +17,7 @@
    "name": "U.S. Census Geocoder (place containing map point)",
    "url": "https://geocoding.geo.census.gov/",
    "status": "processed",
-   "records": 421
+   "records": 419
   }
  ],
  "license_records_scanned": 0,
@@ -28,20 +28,20 @@
  "license_type_counts": [],
  "license_type_lookup": [],
  "census_city_lookup": {
-  "attempted": 421,
-  "filled": 421,
+  "attempted": 419,
+  "filled": 419,
   "failed": 0
  },
- "mapped_beauty_places": 1133,
- "overpass_endpoint": "https://overpass.private.coffee/api/interpreter",
- "total_candidates": 1049,
- "with_websites": 309,
+ "mapped_beauty_places": 1147,
+ "overpass_endpoint": "https://overpass-api.de/api/interpreter",
+ "total_candidates": 1069,
+ "with_websites": 322,
  "category_counts": {
-  "hair": 437,
-  "nails": 226,
-  "barber": 104,
+  "hair": 449,
+  "nails": 224,
+  "barber": 113,
   "brows": 13,
-  "salon_suites": 11,
+  "salon_suites": 12,
   "makeup": 32,
   "lashes": 21,
   "waxing": 16,
