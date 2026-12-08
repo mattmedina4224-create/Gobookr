@@ -1,19 +1,17 @@
 {
  "state": "VT",
  "census_places": 180,
- "places_covered": 10,
- "place_coverage_pct": 5.6,
+ "places_covered": 13,
+ "place_coverage_pct": 7.2,
  "census_counties": 14,
- "counties_covered": 6,
+ "counties_covered": 8,
  "counties_uncovered": [
-  "Caledonia County",
   "Essex County",
   "Franklin County",
   "Grand Isle County",
   "Orange County",
   "Orleans County",
-  "Rutland County",
-  "Windham County"
+  "Rutland County"
  ],
  "communities_outside_census_places": [
   {
@@ -28,26 +26,38 @@
  "top_covered_places": [
   {
    "name": "Burlington",
-   "shops": 7
+   "shops": 9
   },
   {
    "name": "White River Junction",
-   "shops": 7
+   "shops": 8
   },
   {
    "name": "South Burlington",
-   "shops": 3
+   "shops": 5
   },
   {
    "name": "Essex Junction",
-   "shops": 3
+   "shops": 4
   },
   {
    "name": "Montpelier",
-   "shops": 2
+   "shops": 3
   },
   {
    "name": "Middlebury",
+   "shops": 2
+  },
+  {
+   "name": "Quechee",
+   "shops": 2
+  },
+  {
+   "name": "Manchester Center",
+   "shops": 2
+  },
+  {
+   "name": "Wilmington",
    "shops": 2
   },
   {
@@ -55,11 +65,11 @@
    "shops": 1
   },
   {
-   "name": "Quechee",
+   "name": "Windsor",
    "shops": 1
   },
   {
-   "name": "Manchester Center",
+   "name": "Hardwick",
    "shops": 1
   },
   {
@@ -71,6 +81,11 @@
   {
    "name": "Barre",
    "type": "INCORPORATED PLACE",
+   "held_candidates": 12
+  },
+  {
+   "name": "St. Johnsbury",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 6
   },
   {
@@ -79,8 +94,13 @@
    "held_candidates": 4
   },
   {
-   "name": "St. Johnsbury",
-   "type": "CENSUS DESIGNATED PLACE",
+   "name": "Jeffersonville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Winooski",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
   {
@@ -89,13 +109,13 @@
    "held_candidates": 3
   },
   {
-   "name": "Bennington",
+   "name": "Springfield",
    "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 2
+   "held_candidates": 3
   },
   {
-   "name": "Jeffersonville",
-   "type": "INCORPORATED PLACE",
+   "name": "Bennington",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 2
   },
   {
@@ -116,11 +136,6 @@
   {
    "name": "Waterbury",
    "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Winooski",
-   "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
@@ -154,21 +169,11 @@
    "held_candidates": 1
   },
   {
-   "name": "Springfield",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Windsor",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Woodstock",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 150,
+ "uncovered_places_without_candidates": 148,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }

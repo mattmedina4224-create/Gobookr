@@ -1,0 +1,179 @@
+{
+ "state": "VT",
+ "census_places": 180,
+ "places_covered": 13,
+ "place_coverage_pct": 7.2,
+ "census_counties": 14,
+ "counties_covered": 8,
+ "counties_uncovered": [
+  "Essex County",
+  "Franklin County",
+  "Grand Isle County",
+  "Orange County",
+  "Orleans County",
+  "Rutland County"
+ ],
+ "communities_outside_census_places": [
+  {
+   "city": "Williston",
+   "shops": 1
+  },
+  {
+   "city": "Colchester",
+   "shops": 1
+  }
+ ],
+ "top_covered_places": [
+  {
+   "name": "Burlington",
+   "shops": 9
+  },
+  {
+   "name": "White River Junction",
+   "shops": 8
+  },
+  {
+   "name": "South Burlington",
+   "shops": 5
+  },
+  {
+   "name": "Essex Junction",
+   "shops": 4
+  },
+  {
+   "name": "Montpelier",
+   "shops": 3
+  },
+  {
+   "name": "Middlebury",
+   "shops": 2
+  },
+  {
+   "name": "Quechee",
+   "shops": 2
+  },
+  {
+   "name": "Manchester Center",
+   "shops": 2
+  },
+  {
+   "name": "Wilmington",
+   "shops": 2
+  },
+  {
+   "name": "Stowe",
+   "shops": 1
+  },
+  {
+   "name": "Windsor",
+   "shops": 1
+  },
+  {
+   "name": "Hardwick",
+   "shops": 1
+  },
+  {
+   "name": "Milton",
+   "shops": 1
+  }
+ ],
+ "uncovered_places_with_held_candidates": [
+  {
+   "name": "Barre",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 12
+  },
+  {
+   "name": "St. Johnsbury",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Brattleboro",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Jeffersonville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Winooski",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Johnson",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Springfield",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Bennington",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Norwich",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Rutland",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Vergennes",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Waterbury",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Derby Line",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Hartland",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "North Clarendon",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Northfield",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Proctorsville",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Shelburne",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Woodstock",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  }
+ ],
+ "uncovered_places_without_candidates": 148,
+ "source": "U.S. Census Bureau 2020 place-by-county and county code files"
+}

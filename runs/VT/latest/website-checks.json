@@ -1,188 +1,286 @@
 {
- "https://www.rapunzelinc.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 219
- },
  "http://www.salonsalonwinooski.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 224
+  "ms": 263
+ },
+ "https://www.rapunzelinc.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 354
  },
  "http://www.saloncruz.com/": {
   "status": "dead",
   "http_status": 404,
-  "ms": 326
- },
- "https://christianroysalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 358
+  "ms": 364
  },
  "https://app.salonrunner.com/customer/login.htm": {
   "status": "live",
   "http_status": 200,
-  "ms": 457
+  "ms": 441
  },
  "https://www.scouthairdesign.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 501
+  "ms": 516
  },
  "https://www.urbansalonteam.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://urbansalonteam.com/",
-  "ms": 642
+  "ms": 647
  },
  "https://greenmountainclippers.com/": {
   "status": "error",
   "error": "ECONNRESET",
-  "ms": 580
+  "ms": 342
  },
  "https://thebarbertodd.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 709
- },
- "https://www.supercuts.com/locations/nearme/haircut/vt/essex/lowes-plaza-haircuts/83305": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 683
- },
- "https://www.tulipandtonic.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 286
- },
- "https://www.jubilancesalon.com/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 210
- },
- "https://www.ouellettesdohair.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 247
- },
- "http://www.mensroomvt.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 985
- },
- "https://www.kimmckinstry.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 237
- },
- "https://www.associatesinhaircutting.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 439
- },
- "http://luxburlington.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 284
- },
- "https://www.hairrepublicvt.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 299
- },
- "https://hairgraphixsalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 418
- },
- "https://www.vagaro.com/roninmenssalon": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://mysite.vagaro.com/roninmenssalon",
-  "ms": 2142
+  "ms": 412
  },
  "https://salonvermont.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 2059
+  "ms": 604
  },
- "https://www.lakeshorehair.com/": {
+ "https://www.supercuts.com/locations/nearme/haircut/vt/essex/lowes-plaza-haircuts/83305": {
   "status": "live",
   "http_status": 200,
-  "ms": 500
+  "ms": 405
  },
- "https://www.standardcompanytattoo.com/": {
+ "https://christianroysalon.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 160
+  "ms": 1185
  },
- "https://touchchi.net/": {
+ "https://www.tulipandtonic.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 466
+  "ms": 275
+ },
+ "http://www.mensroomvt.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 449
+ },
+ "https://www.jubilancesalon.com/": {
+  "status": "error",
+  "error": "UND_ERR_SOCKET",
+  "ms": 437
+ },
+ "https://www.associatesinhaircutting.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 664
+ },
+ "https://www.ouellettesdohair.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 556
+ },
+ "https://www.kimmckinstry.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 790
  },
  "https://www.salonvermont.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://salonvermont.com/",
-  "ms": 2296
+  "ms": 1657
  },
- "http://www.coreyunger.massagetherapy.com/home": {
+ "http://luxburlington.com/": {
   "status": "live",
   "http_status": 200,
-  "final_url": "https://www.abmpmembers.com/profile/CoreyLUnger",
-  "ms": 520
+  "ms": 581
+ },
+ "https://www.hairrepublicvt.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 535
+ },
+ "https://hairgraphixsalon.com/": {
+  "status": "error",
+  "http_status": 503,
+  "ms": 894
+ },
+ "http://www.danielleshairhavenvt.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 111
+ },
+ "https://www.tamisheadlines.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 280
+ },
+ "https://clipjointco.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 182
+ },
+ "https://www.lakeshorehair.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 601
+ },
+ "https://www.nailspaandtanning.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 78
+ },
+ "http://salonbecci.com/": {
+  "status": "error",
+  "http_status": 409,
+  "ms": 84
+ },
+ "https://cyntheaspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 427
+ },
+ "https://www.mirrormirrorvt.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://mirrormirrorvt.com/",
+  "ms": 720
+ },
+ "https://www.vagaro.com/roninmenssalon": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://mysite.vagaro.com/roninmenssalon",
+  "ms": 2977
+ },
+ "https://flourishbeautylab.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 505
+ },
+ "https://www.splashnaturals.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 527
+ },
+ "https://stephenandburns.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 502
+ },
+ "https://www.adorenailsvt.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 292
+ },
+ "https://booking.gocheckin.net/v2/12747": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 252
+ },
+ "https://www.whisperhill.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 825
+ },
+ "https://www.purplesagevt.com/": {
+  "status": "dead",
+  "error": "EAI_AGAIN",
+  "ms": 1046
+ },
+ "https://bijoubluspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.bijoubluspa.com/",
+  "ms": 1250
+ },
+ "https://www.merlenorman.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.merlenorman.com/homepage",
+  "ms": 1213
+ },
+ "https://www.twinvalleycreations.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1020
+ },
+ "https://envisionvt.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 217
+ },
+ "https://www.anewyoudayspavt.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 432
+ },
+ "https://www.vermonthairaffair.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 3633
+ },
+ "https://www.standardcompanytattoo.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 357
+ },
+ "https://touchchi.net/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 679
  },
  "https://www.massageeminence.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 240
+  "ms": 177
  },
  "http://www.frogalleytattoo.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.frogalleytattoo.com/",
-  "ms": 814
+  "ms": 730
  },
- "https://www.theprik.me/": {
+ "http://www.coreyunger.massagetherapy.com/home": {
   "status": "live",
   "http_status": 200,
-  "ms": 347
+  "final_url": "https://www.abmpmembers.com/profile/CoreyLUnger",
+  "ms": 608
+ },
+ "https://www.hazelbeautyvt.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1910
  },
  "https://www.thealtarvt.com/": {
   "status": "live",
   "http_status": 200,
   "ms": 127
  },
- "https://www.nailspaandtanning.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 74
+ "https://www.theprik.me/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 474
  },
  "https://susanward.amtamembers.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 347
- },
- "https://booking.gocheckin.net/v2/12747": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 319
- },
- "https://www.vermonthairaffair.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1723
+  "ms": 326
  },
  "https://www.aartisticink.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.pebbel.co/chicago",
-  "ms": 1353
+  "ms": 1439
+ },
+ "https://www.lift-medical.com/": {
+  "status": "error",
+  "error": "TypeError",
+  "ms": 11251
  },
  "https://valshairtrends.com/": {
   "status": "error",
-  "error": "ECONNREFUSED",
-  "ms": 8596
+  "error": "TimeoutError",
+  "ms": 15001
  }
 }
