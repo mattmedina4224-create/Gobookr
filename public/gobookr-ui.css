@@ -1199,3 +1199,33 @@ td { border-bottom: 1px solid var(--gb-line); padding: 12px; vertical-align: top
 }
 @media (prefers-reduced-motion: reduce) { .gb-cat-rail { scroll-behavior: auto; } .gb-cat img { transition: none; } }
 .gb-cat-sub { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+
+/* Stack the homepage claim form on narrow screens. */
+@media (max-width: 760px) {
+  .home-shell .gb-pro-band.home-pro-claim-entry {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: clamp(16px, 6vw, 32px);
+  }
+
+  .home-pro-claim-entry .gb-claim-card,
+  .home-pro-claim-entry .home-claim-form {
+    min-width: 0;
+  }
+
+  .home-pro-claim-entry .home-claim-input,
+  .home-pro-claim-entry .home-claim-button,
+  .home-pro-claim-entry .home-create-profile {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .home-pro-claim-entry .home-claim-button,
+  .home-pro-claim-entry .home-create-profile {
+    white-space: normal;
+    text-align: center;
+  }
+}
