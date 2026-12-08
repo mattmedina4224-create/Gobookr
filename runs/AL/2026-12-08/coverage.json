@@ -1,0 +1,401 @@
+{
+ "state": "AL",
+ "census_places": 591,
+ "places_covered": 30,
+ "place_coverage_pct": 5.1,
+ "census_counties": 67,
+ "counties_covered": 27,
+ "counties_uncovered": [
+  "Barbour County",
+  "Bibb County",
+  "Bullock County",
+  "Butler County",
+  "Calhoun County",
+  "Chambers County",
+  "Cherokee County",
+  "Chilton County",
+  "Choctaw County",
+  "Clarke County",
+  "Clay County",
+  "Cleburne County",
+  "Coffee County",
+  "Conecuh County",
+  "Coosa County",
+  "Covington County",
+  "Crenshaw County",
+  "Dallas County",
+  "DeKalb County",
+  "Escambia County",
+  "Fayette County",
+  "Franklin County",
+  "Geneva County",
+  "Greene County",
+  "Hale County",
+  "Jackson County",
+  "Lamar County",
+  "Lawrence County",
+  "Lowndes County",
+  "Macon County",
+  "Marengo County",
+  "Marion County",
+  "Perry County",
+  "Pickens County",
+  "Randolph County",
+  "Sumter County",
+  "Tallapoosa County",
+  "Walker County",
+  "Washington County",
+  "Wilcox County"
+ ],
+ "communities_outside_census_places": [
+  {
+   "city": "Tusclaoosa",
+   "shops": 1
+  },
+  {
+   "city": "Hoover Hoover",
+   "shops": 1
+  }
+ ],
+ "top_covered_places": [
+  {
+   "name": "Huntsville",
+   "shops": 12
+  },
+  {
+   "name": "Birmingham",
+   "shops": 9
+  },
+  {
+   "name": "Madison",
+   "shops": 6
+  },
+  {
+   "name": "Tuscaloosa",
+   "shops": 5
+  },
+  {
+   "name": "Auburn",
+   "shops": 4
+  },
+  {
+   "name": "Opelika",
+   "shops": 4
+  },
+  {
+   "name": "Dothan",
+   "shops": 3
+  },
+  {
+   "name": "Phenix City",
+   "shops": 2
+  },
+  {
+   "name": "Oneonta",
+   "shops": 2
+  },
+  {
+   "name": "Guntersville",
+   "shops": 2
+  },
+  {
+   "name": "Foley",
+   "shops": 2
+  },
+  {
+   "name": "Daphne",
+   "shops": 2
+  },
+  {
+   "name": "Troy",
+   "shops": 2
+  },
+  {
+   "name": "Cullman",
+   "shops": 1
+  },
+  {
+   "name": "Alabaster",
+   "shops": 1
+  },
+  {
+   "name": "Albertville",
+   "shops": 1
+  },
+  {
+   "name": "Fultondale",
+   "shops": 1
+  },
+  {
+   "name": "Monroeville",
+   "shops": 1
+  },
+  {
+   "name": "Trussville",
+   "shops": 1
+  },
+  {
+   "name": "Northport",
+   "shops": 1
+  },
+  {
+   "name": "Montgomery",
+   "shops": 1
+  },
+  {
+   "name": "Spanish Fort",
+   "shops": 1
+  },
+  {
+   "name": "Mobile",
+   "shops": 1
+  },
+  {
+   "name": "Florence",
+   "shops": 1
+  },
+  {
+   "name": "Prattville",
+   "shops": 1
+  },
+  {
+   "name": "Talladega",
+   "shops": 1
+  },
+  {
+   "name": "Addison",
+   "shops": 1
+  },
+  {
+   "name": "Gadsden",
+   "shops": 1
+  },
+  {
+   "name": "Homewood",
+   "shops": 1
+  },
+  {
+   "name": "Muscle Shoals",
+   "shops": 1
+  }
+ ],
+ "uncovered_places_with_held_candidates": [
+  {
+   "name": "Hoover",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 14
+  },
+  {
+   "name": "Orange Beach",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 13
+  },
+  {
+   "name": "Gulf Shores",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 9
+  },
+  {
+   "name": "Rainsville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Greensboro",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Alexander City",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Athens",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Decatur",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Helena",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Bessemer",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Centre",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Childersburg",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Clanton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Eufaula",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Hazel Green",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Jasper",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Oxford",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Ozark",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Sylacauga",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Tarrant",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Brent",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Chatom",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Chelsea",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Clay",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Enterprise",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Grayson Valley",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Hartford",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Harvest",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Jemison",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Leeds",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Moundville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Mountain Brook",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Odenville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Pelham",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Pell City",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Pleasant Grove",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Saraland",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Scottsboro",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Selma",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Springville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Stapleton",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Tallassee",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Vestavia Hills",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  }
+ ],
+ "uncovered_places_without_candidates": 518,
+ "source": "U.S. Census Bureau 2020 place-by-county and county code files"
+}

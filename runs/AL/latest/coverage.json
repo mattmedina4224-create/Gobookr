@@ -1,10 +1,10 @@
 {
  "state": "AL",
  "census_places": 591,
- "places_covered": 33,
- "place_coverage_pct": 5.6,
+ "places_covered": 30,
+ "place_coverage_pct": 5.1,
  "census_counties": 67,
- "counties_covered": 23,
+ "counties_covered": 27,
  "counties_uncovered": [
   "Barbour County",
   "Bibb County",
@@ -19,7 +19,6 @@
   "Clay County",
   "Cleburne County",
   "Coffee County",
-  "Colbert County",
   "Conecuh County",
   "Coosa County",
   "Covington County",
@@ -27,7 +26,6 @@
   "Dallas County",
   "DeKalb County",
   "Escambia County",
-  "Etowah County",
   "Fayette County",
   "Franklin County",
   "Geneva County",
@@ -43,67 +41,65 @@
   "Perry County",
   "Pickens County",
   "Randolph County",
-  "St. Clair County",
   "Sumter County",
   "Tallapoosa County",
   "Walker County",
   "Washington County",
-  "Wilcox County",
-  "Winston County"
+  "Wilcox County"
  ],
  "communities_outside_census_places": [
   {
    "city": "Tusclaoosa",
    "shops": 1
+  },
+  {
+   "city": "Hoover Hoover",
+   "shops": 1
   }
  ],
  "top_covered_places": [
-  {
-   "name": "Birmingham",
-   "shops": 13
-  },
   {
    "name": "Huntsville",
    "shops": 12
   },
   {
-   "name": "Auburn",
-   "shops": 10
-  },
-  {
-   "name": "Tuscaloosa",
+   "name": "Birmingham",
    "shops": 9
   },
   {
    "name": "Madison",
-   "shops": 9
+   "shops": 6
+  },
+  {
+   "name": "Tuscaloosa",
+   "shops": 5
+  },
+  {
+   "name": "Auburn",
+   "shops": 4
   },
   {
    "name": "Opelika",
-   "shops": 7
-  },
-  {
-   "name": "Oneonta",
-   "shops": 3
-  },
-  {
-   "name": "Alabaster",
-   "shops": 3
+   "shops": 4
   },
   {
    "name": "Dothan",
    "shops": 3
   },
   {
-   "name": "Montgomery",
+   "name": "Phenix City",
    "shops": 2
   },
   {
-   "name": "Hoover",
+   "name": "Oneonta",
    "shops": 2
   },
   {
-   "name": "Mobile",
+   "name": "Guntersville",
+   "shops": 2
+  },
+  {
+   "name": "Foley",
    "shops": 2
   },
   {
@@ -111,43 +107,19 @@
    "shops": 2
   },
   {
-   "name": "Orange Beach",
-   "shops": 1
-  },
-  {
-   "name": "Mountain Brook",
-   "shops": 1
-  },
-  {
-   "name": "Gardendale",
-   "shops": 1
-  },
-  {
-   "name": "Homewood",
-   "shops": 1
-  },
-  {
-   "name": "Vestavia Hills",
-   "shops": 1
-  },
-  {
-   "name": "Athens",
-   "shops": 1
-  },
-  {
-   "name": "Harvest",
-   "shops": 1
+   "name": "Troy",
+   "shops": 2
   },
   {
    "name": "Cullman",
    "shops": 1
   },
   {
-   "name": "Albertville",
+   "name": "Alabaster",
    "shops": 1
   },
   {
-   "name": "Phenix City",
+   "name": "Albertville",
    "shops": 1
   },
   {
@@ -159,7 +131,7 @@
    "shops": 1
   },
   {
-   "name": "Guntersville",
+   "name": "Trussville",
    "shops": 1
   },
   {
@@ -167,11 +139,15 @@
    "shops": 1
   },
   {
-   "name": "Foley",
+   "name": "Montgomery",
    "shops": 1
   },
   {
    "name": "Spanish Fort",
+   "shops": 1
+  },
+  {
+   "name": "Mobile",
    "shops": 1
   },
   {
@@ -183,34 +159,41 @@
    "shops": 1
   },
   {
-   "name": "Troy",
+   "name": "Talladega",
    "shops": 1
   },
   {
-   "name": "Talladega",
+   "name": "Addison",
+   "shops": 1
+  },
+  {
+   "name": "Gadsden",
+   "shops": 1
+  },
+  {
+   "name": "Homewood",
+   "shops": 1
+  },
+  {
+   "name": "Muscle Shoals",
    "shops": 1
   }
  ],
  "uncovered_places_with_held_candidates": [
   {
-   "name": "Trussville",
+   "name": "Hoover",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 21
+   "held_candidates": 14
+  },
+  {
+   "name": "Orange Beach",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 13
   },
   {
    "name": "Gulf Shores",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 10
-  },
-  {
-   "name": "Greensboro",
-   "type": "INCORPORATED PLACE",
    "held_candidates": 9
-  },
-  {
-   "name": "Gadsden",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 8
   },
   {
    "name": "Rainsville",
@@ -218,34 +201,9 @@
    "held_candidates": 6
   },
   {
-   "name": "Decatur",
+   "name": "Greensboro",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "Jemison",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "Oxford",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "Prichard",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "Sylacauga",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "Tarrant",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 4
+   "held_candidates": 5
   },
   {
    "name": "Alexander City",
@@ -253,7 +211,12 @@
    "held_candidates": 3
   },
   {
-   "name": "Enterprise",
+   "name": "Athens",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Decatur",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
@@ -263,32 +226,7 @@
    "held_candidates": 3
   },
   {
-   "name": "Jasper",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Pell City",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Wetumpka",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Andalusia",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Brantley",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Brent",
+   "name": "Bessemer",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -303,7 +241,7 @@
    "held_candidates": 2
   },
   {
-   "name": "Clay",
+   "name": "Clanton",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -313,52 +251,37 @@
    "held_candidates": 2
   },
   {
-   "name": "Fairhope",
+   "name": "Hazel Green",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Jasper",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Greenville",
+   "name": "Oxford",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Selma",
+   "name": "Ozark",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Springville",
+   "name": "Sylacauga",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Anniston",
+   "name": "Tarrant",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 1
+   "held_candidates": 2
   },
   {
-   "name": "Ardmore",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Bessemer",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Brilliant",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Carrollton",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Centreville",
+   "name": "Brent",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -373,23 +296,18 @@
    "held_candidates": 1
   },
   {
-   "name": "Clanton",
+   "name": "Clay",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Eclectic",
+   "name": "Enterprise",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Elkmont",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Fort Payne",
-   "type": "INCORPORATED PLACE",
+   "name": "Grayson Valley",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
@@ -398,32 +316,12 @@
    "held_candidates": 1
   },
   {
-   "name": "Hazel Green",
+   "name": "Harvest",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Hokes Bluff",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Irondale",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Jacksonville",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Killen",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Kinston",
+   "name": "Jemison",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -433,27 +331,12 @@
    "held_candidates": 1
   },
   {
-   "name": "Midfield",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Midland City",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Montevallo",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Moundville",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Muscle Shoals",
+   "name": "Mountain Brook",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -463,17 +346,12 @@
    "held_candidates": 1
   },
   {
-   "name": "Owens Cross Roads",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Ozark",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Pelham",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Pell City",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -483,22 +361,7 @@
    "held_candidates": 1
   },
   {
-   "name": "Red Bay",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Reform",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Russellville",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Samson",
+   "name": "Saraland",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -508,8 +371,18 @@
    "held_candidates": 1
   },
   {
-   "name": "Sylvan Springs",
+   "name": "Selma",
    "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Springville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Stapleton",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
@@ -518,11 +391,11 @@
    "held_candidates": 1
   },
   {
-   "name": "Woodstock",
+   "name": "Vestavia Hills",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 492,
+ "uncovered_places_without_candidates": 518,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
