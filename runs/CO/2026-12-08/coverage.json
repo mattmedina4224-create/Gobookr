@@ -1,0 +1,346 @@
+{
+ "state": "CO",
+ "census_places": 479,
+ "places_covered": 188,
+ "place_coverage_pct": 39.2,
+ "census_counties": 64,
+ "counties_covered": 57,
+ "counties_uncovered": [
+  "Gilpin County",
+  "Hinsdale County",
+  "Jackson County",
+  "Kiowa County",
+  "Mineral County",
+  "San Juan County",
+  "Sedgwick County"
+ ],
+ "communities_outside_census_places": [
+  {
+   "city": "Conifer",
+   "shops": 11
+  },
+  {
+   "city": "Falcon",
+   "shops": 5
+  },
+  {
+   "city": "Colorado Spgs",
+   "shops": 4
+  },
+  {
+   "city": "Grand Jct",
+   "shops": 2
+  },
+  {
+   "city": "Eckert",
+   "shops": 2
+  },
+  {
+   "city": "Whitewater",
+   "shops": 1
+  },
+  {
+   "city": "Security",
+   "shops": 1
+  },
+  {
+   "city": "Aravada",
+   "shops": 1
+  },
+  {
+   "city": "Mesa",
+   "shops": 1
+  }
+ ],
+ "top_covered_places": [
+  {
+   "name": "Denver",
+   "shops": 736
+  },
+  {
+   "name": "Colorado Springs",
+   "shops": 520
+  },
+  {
+   "name": "Aurora",
+   "shops": 245
+  },
+  {
+   "name": "Fort Collins",
+   "shops": 188
+  },
+  {
+   "name": "Littleton",
+   "shops": 155
+  },
+  {
+   "name": "Grand Junction",
+   "shops": 154
+  },
+  {
+   "name": "Lakewood",
+   "shops": 151
+  },
+  {
+   "name": "Westminster",
+   "shops": 128
+  },
+  {
+   "name": "Centennial",
+   "shops": 116
+  },
+  {
+   "name": "Loveland",
+   "shops": 113
+  },
+  {
+   "name": "Arvada",
+   "shops": 107
+  },
+  {
+   "name": "Boulder",
+   "shops": 103
+  },
+  {
+   "name": "Thornton",
+   "shops": 99
+  },
+  {
+   "name": "Pueblo",
+   "shops": 95
+  },
+  {
+   "name": "Parker",
+   "shops": 88
+  },
+  {
+   "name": "Longmont",
+   "shops": 85
+  },
+  {
+   "name": "Greeley",
+   "shops": 77
+  },
+  {
+   "name": "Lone Tree",
+   "shops": 66
+  },
+  {
+   "name": "Castle Rock",
+   "shops": 66
+  },
+  {
+   "name": "Englewood",
+   "shops": 66
+  },
+  {
+   "name": "Highlands Ranch",
+   "shops": 61
+  },
+  {
+   "name": "Greenwood Village",
+   "shops": 61
+  },
+  {
+   "name": "Wheat Ridge",
+   "shops": 60
+  },
+  {
+   "name": "Broomfield",
+   "shops": 52
+  },
+  {
+   "name": "Brighton",
+   "shops": 45
+  },
+  {
+   "name": "Durango",
+   "shops": 40
+  },
+  {
+   "name": "Lafayette",
+   "shops": 34
+  },
+  {
+   "name": "Northglenn",
+   "shops": 32
+  },
+  {
+   "name": "Montrose",
+   "shops": 30
+  },
+  {
+   "name": "Golden",
+   "shops": 28
+  },
+  {
+   "name": "Windsor",
+   "shops": 27
+  },
+  {
+   "name": "Louisville",
+   "shops": 25
+  },
+  {
+   "name": "Pueblo West",
+   "shops": 23
+  },
+  {
+   "name": "Evergreen",
+   "shops": 23
+  },
+  {
+   "name": "Commerce City",
+   "shops": 20
+  },
+  {
+   "name": "Johnstown",
+   "shops": 20
+  },
+  {
+   "name": "Delta",
+   "shops": 19
+  },
+  {
+   "name": "Cañon City",
+   "shops": 18
+  },
+  {
+   "name": "Monument",
+   "shops": 17
+  },
+  {
+   "name": "Salida",
+   "shops": 17
+  }
+ ],
+ "uncovered_places_with_held_candidates": [
+  {
+   "name": "Columbine",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Ken Caryl",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Del Norte",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Grand Lake",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Kiowa",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Kit Carson",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Larkspur",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Applewood",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Black Hawk",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Deer Trail",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Eads",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Fort Carson",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Fowler",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Granada",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Howard",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Idalia",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Julesburg",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "La Jara",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Manitou Springs",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Manzanola",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Moffat",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Olathe",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Olney Springs",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "South Fork",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Tabernash",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  }
+ ],
+ "uncovered_places_without_candidates": 266,
+ "source": "U.S. Census Bureau 2020 place-by-county and county code files"
+}
