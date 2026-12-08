@@ -2,22 +2,22 @@
  "state": "NJ",
  "state_name": "New Jersey",
  "wave": 3,
- "created_at": "2026-12-02T09:14:49.105Z",
+ "created_at": "2026-12-08T22:31:41.639Z",
  "staging_only": true,
  "sources": [
   {
    "name": "OpenStreetMap (Overpass)",
    "url": "https://overpass-api.de/api/interpreter",
    "status": "processed",
-   "records": 2328,
+   "records": 2398,
    "parts_ok": 4,
    "parts_total": 4
   },
   {
    "name": "U.S. Census Geocoder (place containing map point)",
    "url": "https://geocoding.geo.census.gov/",
-   "status": "processed",
-   "records": 772
+   "status": "failed",
+   "records": 0
   }
  ],
  "license_records_scanned": 0,
@@ -28,24 +28,24 @@
  "license_type_counts": [],
  "license_type_lookup": [],
  "census_city_lookup": {
-  "attempted": 1012,
-  "filled": 772,
-  "failed": 0
+  "attempted": 1007,
+  "filled": 0,
+  "failed": 1007
  },
- "mapped_beauty_places": 2328,
+ "mapped_beauty_places": 2398,
  "overpass_endpoint": "https://overpass-api.de/api/interpreter",
- "total_candidates": 2189,
- "with_websites": 373,
+ "total_candidates": 2257,
+ "with_websites": 413,
  "category_counts": {
-  "hair": 998,
-  "barber": 284,
-  "nails": 480,
-  "makeup": 63,
-  "skincare": 33,
-  "waxing": 30,
-  "salon_suites": 6,
+  "hair": 1025,
+  "barber": 292,
+  "nails": 496,
+  "makeup": 70,
+  "skincare": 35,
+  "waxing": 32,
+  "salon_suites": 7,
   "brows": 11,
-  "lashes": 29,
+  "lashes": 34,
   "spray_tanning": 33,
   "massage": 142,
   "tattoo": 80
