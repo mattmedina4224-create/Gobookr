@@ -64,7 +64,10 @@ const WIDTHS = [320, 375, 390, 430, 1440];
         check(`${tag} results page shows results`, (await p.locator('.gb-pro-card, .pro-card, a[href^="/pro/"]').count()) > 0);
         await p.goto(BASE + '/', { waitUntil: 'domcontentloaded' });
         await Promise.all([p.waitForNavigation({ waitUntil: 'domcontentloaded' }), p.click('.home-create-profile')]);
-        check(`${tag} "Create a new profile" opens signup`, /\/(join|signup|become-pro)/.test(new URL(p.url()).pathname) && (await p.locator('form').count()) > 0, new URL(p.url()).pathname);
+        // /join is the signup flow's first step: choose individual or business, then the signup form.
+        check(`${tag} "Create a new profile" opens the signup flow`, new URL(p.url()).pathname === '/join' && /Join as a professional/.test(await p.locator('h1').first().innerText()), new URL(p.url()).pathname);
+        await Promise.all([p.waitForNavigation({ waitUntil: 'domcontentloaded' }), p.click('a[href="/join/individual"]')]);
+        check(`${tag} signup flow continues to the individual signup form`, (await p.locator('form input[type="email"], form input[name="email"]').count()) > 0, new URL(p.url()).pathname);
       }
       await ctx.close();
     }
