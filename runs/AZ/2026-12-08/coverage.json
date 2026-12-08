@@ -1,0 +1,350 @@
+{
+ "state": "AZ",
+ "census_places": 464,
+ "places_covered": 32,
+ "place_coverage_pct": 6.9,
+ "census_counties": 15,
+ "counties_covered": 10,
+ "counties_uncovered": [
+  "Apache County",
+  "Gila County",
+  "Greenlee County",
+  "La Paz County",
+  "Navajo County"
+ ],
+ "communities_outside_census_places": [
+  {
+   "city": "Peoria;Glendale",
+   "shops": 1
+  }
+ ],
+ "top_covered_places": [
+  {
+   "name": "Phoenix",
+   "shops": 43
+  },
+  {
+   "name": "Tucson",
+   "shops": 28
+  },
+  {
+   "name": "Scottsdale",
+   "shops": 19
+  },
+  {
+   "name": "Mesa",
+   "shops": 13
+  },
+  {
+   "name": "Surprise",
+   "shops": 12
+  },
+  {
+   "name": "Gilbert",
+   "shops": 7
+  },
+  {
+   "name": "Oro Valley",
+   "shops": 7
+  },
+  {
+   "name": "Tempe",
+   "shops": 6
+  },
+  {
+   "name": "Chandler",
+   "shops": 6
+  },
+  {
+   "name": "Glendale",
+   "shops": 5
+  },
+  {
+   "name": "Prescott",
+   "shops": 5
+  },
+  {
+   "name": "Peoria",
+   "shops": 5
+  },
+  {
+   "name": "Queen Creek",
+   "shops": 4
+  },
+  {
+   "name": "Avondale",
+   "shops": 4
+  },
+  {
+   "name": "Flagstaff",
+   "shops": 4
+  },
+  {
+   "name": "Apache Junction",
+   "shops": 3
+  },
+  {
+   "name": "Yuma",
+   "shops": 3
+  },
+  {
+   "name": "Anthem",
+   "shops": 3
+  },
+  {
+   "name": "Goodyear",
+   "shops": 2
+  },
+  {
+   "name": "Sierra Vista",
+   "shops": 2
+  },
+  {
+   "name": "Sedona",
+   "shops": 2
+  },
+  {
+   "name": "Casa Grande",
+   "shops": 2
+  },
+  {
+   "name": "Cave Creek",
+   "shops": 1
+  },
+  {
+   "name": "Prescott Valley",
+   "shops": 1
+  },
+  {
+   "name": "Nogales",
+   "shops": 1
+  },
+  {
+   "name": "Buckeye",
+   "shops": 1
+  },
+  {
+   "name": "Safford",
+   "shops": 1
+  },
+  {
+   "name": "Green Valley",
+   "shops": 1
+  },
+  {
+   "name": "Willcox",
+   "shops": 1
+  },
+  {
+   "name": "Bullhead City",
+   "shops": 1
+  },
+  {
+   "name": "Sun City",
+   "shops": 1
+  },
+  {
+   "name": "Litchfield Park",
+   "shops": 1
+  }
+ ],
+ "uncovered_places_with_held_candidates": [
+  {
+   "name": "San Tan Valley",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 12
+  },
+  {
+   "name": "Carefree",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 9
+  },
+  {
+   "name": "Marana",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 9
+  },
+  {
+   "name": "Fountain Hills",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 8
+  },
+  {
+   "name": "Casas Adobes",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Page",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Catalina Foothills",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Coolidge",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Cottonwood",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Globe",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Lake Havasu City",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Show Low",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Tolleson",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Wickenburg",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Kingman",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Sun City West",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Catalina",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Fort Mohave",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "St. Johns",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Sun Lakes",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Tuba City",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Village of Oak Creek (Big Park)",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Benson",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Chino Valley",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Drexel Heights",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Flowing Wells",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Gold Canyon",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Guadalupe",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Heber-Overgaard",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Maricopa",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Meadview",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Oracle",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Paradise Valley",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Patagonia",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Quartzsite",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Sahuarita",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "San Manuel",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "South Tucson",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Tombstone",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  }
+ ],
+ "uncovered_places_without_candidates": 393,
+ "source": "U.S. Census Bureau 2020 place-by-county and county code files"
+}
