@@ -1,0 +1,62 @@
+{
+ "state": "SD",
+ "checked_at": "2026-12-08",
+ "candidates": 101,
+ "existing_compared": 0,
+ "publish": 22,
+ "review": 79,
+ "skipped": 0,
+ "enrich_existing": 0,
+ "publish_with_website": 22,
+ "publish_with_street": 21,
+ "publish_with_phone": 20,
+ "review_reasons": {
+  "map_only_without_website": 73,
+  "map_website_not_confirmed_live": 4,
+  "website_shared_with_other_business": 2
+ },
+ "skipped_reasons": {},
+ "publish_categories": {
+  "stylist": 9,
+  "nail_technician": 4,
+  "makeup_artist": 1,
+  "esthetician": 1,
+  "tattoo_artist": 5,
+  "massage_therapist": 3
+ },
+ "publish_sources": {
+  "OpenStreetMap contributors": 22
+ },
+ "publish_cities": {
+  "Sioux Falls": 7,
+  "Rapid City": 6,
+  "Brookings": 2,
+  "Parkston": 1,
+  "Freeman": 1,
+  "Clear Lake": 1,
+  "Watertown": 1,
+  "Colome": 1,
+  "Sturgis": 1,
+  "Deadwood": 1
+ },
+ "review_cities": {
+  "Rapid City": 28,
+  "Sioux Falls": 22,
+  "Aberdeen": 4,
+  "Brookings": 4,
+  "Vermillion": 3,
+  "Pierre": 3,
+  "Watertown": 3,
+  "Spearfish": 2,
+  "Sturgis": 2,
+  "Belle Fourche": 1,
+  "Yankton": 1,
+  "Gregory": 1,
+  "Garretson": 1,
+  "Warner": 1,
+  "Mitchell": 1,
+  "Parkston": 1,
+  "Madison": 1
+ },
+ "batches": 1
+}

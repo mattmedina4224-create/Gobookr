@@ -1,16 +1,15 @@
 {
  "state": "SD",
  "census_places": 484,
- "places_covered": 7,
- "place_coverage_pct": 1.4,
+ "places_covered": 10,
+ "place_coverage_pct": 2.1,
  "census_counties": 66,
- "counties_covered": 8,
+ "counties_covered": 11,
  "counties_uncovered": [
   "Aurora County",
   "Beadle County",
   "Bennett County",
   "Bon Homme County",
-  "Brookings County",
   "Brown County",
   "Brule County",
   "Buffalo County",
@@ -23,7 +22,6 @@
   "Custer County",
   "Davison County",
   "Day County",
-  "Deuel County",
   "Dewey County",
   "Douglas County",
   "Edmunds County",
@@ -44,7 +42,6 @@
   "Kingsbury County",
   "Lake County",
   "Lyman County",
-  "Marshall County",
   "McCook County",
   "McPherson County",
   "Mellette County",
@@ -69,11 +66,31 @@
  "top_covered_places": [
   {
    "name": "Sioux Falls",
-   "shops": 5
+   "shops": 7
   },
   {
    "name": "Rapid City",
-   "shops": 5
+   "shops": 6
+  },
+  {
+   "name": "Brookings",
+   "shops": 2
+  },
+  {
+   "name": "Parkston",
+   "shops": 1
+  },
+  {
+   "name": "Freeman",
+   "shops": 1
+  },
+  {
+   "name": "Clear Lake",
+   "shops": 1
+  },
+  {
+   "name": "Watertown",
+   "shops": 1
   },
   {
    "name": "Colome",
@@ -86,24 +103,16 @@
   {
    "name": "Deadwood",
    "shops": 1
-  },
-  {
-   "name": "Freeman",
-   "shops": 1
-  },
-  {
-   "name": "Watertown",
-   "shops": 1
   }
  ],
  "uncovered_places_with_held_candidates": [
   {
-   "name": "Brookings",
+   "name": "Aberdeen",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
   {
-   "name": "Aberdeen",
+   "name": "Pierre",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
@@ -111,6 +120,26 @@
    "name": "Vermillion",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
+  },
+  {
+   "name": "Spearfish",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Belle Fourche",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Garretson",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Gregory",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
   },
   {
    "name": "Madison",
@@ -123,7 +152,7 @@
    "held_candidates": 1
   },
   {
-   "name": "Parkston",
+   "name": "Warner",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -133,6 +162,6 @@
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 470,
+ "uncovered_places_without_candidates": 463,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
