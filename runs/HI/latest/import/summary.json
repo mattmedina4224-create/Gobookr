@@ -1,17 +1,17 @@
 {
  "state": "HI",
- "checked_at": "2026-12-02",
- "candidates": 303,
+ "checked_at": "2026-12-08",
+ "candidates": 304,
  "existing_compared": 0,
- "publish": 66,
- "review": 237,
+ "publish": 69,
+ "review": 235,
  "skipped": 0,
  "enrich_existing": 0,
- "publish_with_website": 66,
- "publish_with_street": 65,
- "publish_with_phone": 58,
+ "publish_with_website": 69,
+ "publish_with_street": 68,
+ "publish_with_phone": 60,
  "review_reasons": {
-  "map_only_without_website": 217,
+  "map_only_without_website": 215,
   "map_website_not_confirmed_live": 15,
   "missing_city": 1,
   "school_or_training_facility": 4
@@ -19,21 +19,21 @@
  "skipped_reasons": {},
  "publish_categories": {
   "stylist": 27,
-  "barber": 7,
+  "barber": 9,
   "massage_therapist": 13,
-  "nail_technician": 6,
+  "nail_technician": 7,
   "waxing_specialist": 1,
   "eyebrow_technician": 1,
   "esthetician": 4,
   "tattoo_artist": 10
  },
  "publish_sources": {
-  "OpenStreetMap contributors": 66
+  "OpenStreetMap contributors": 69
  },
  "publish_cities": {
-  "Honolulu": 15,
+  "Honolulu": 16,
   "Aiea": 10,
-  "Hilo": 7,
+  "Hilo": 9,
   "Pearl City": 5,
   "Lahaina": 4,
   "Mililani": 3,
@@ -57,9 +57,9 @@
   "Waialua": 1
  },
  "review_cities": {
-  "Urban Honolulu": 41,
+  "Urban Honolulu": 40,
   "Honolulu": 35,
-  "Hilo": 27,
+  "Hilo": 26,
   "Wahiawa": 17,
   "Kihei": 15,
   "Kailua": 12,
