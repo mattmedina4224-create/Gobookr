@@ -67,7 +67,7 @@ const WIDTHS = [320, 375, 390, 430, 1440];
         // /join is the signup flow's first step: choose individual or business, then the signup form.
         check(`${tag} "Create a new profile" opens the signup flow`, new URL(p.url()).pathname === '/join' && /Join as a professional/.test(await p.locator('h1').first().innerText()), new URL(p.url()).pathname);
         await Promise.all([p.waitForNavigation({ waitUntil: 'domcontentloaded' }), p.click('a[href="/join/individual"]')]);
-        check(`${tag} signup flow continues to the individual step (find or create)`, new URL(p.url()).pathname === '/join/individual' && (await p.locator('form[action="/join/individual"]').count()) > 0 && (await p.locator('a[href="/signup?role=pro"], form[action="/join/create"]').count()) > 0, new URL(p.url()).pathname);
+        check(`${tag} signup flow continues to the individual step (find or create)`, new URL(p.url()).pathname === '/join/individual' && (await p.locator('form[action="/join/individual"]').count()) > 0 && (await p.locator('a[href^="/signup?role=pro"], form[action="/join/create"]').count()) > 0, new URL(p.url()).pathname);
       }
       await ctx.close();
     }
