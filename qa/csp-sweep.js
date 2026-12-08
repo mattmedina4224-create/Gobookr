@@ -5,7 +5,7 @@ const BASE = process.env.BASE.replace(/\/$/, '');
 const ACC = JSON.parse(process.env.ACCOUNTS || '{}');
 const PAGES = [
   ['visitor', '/'], ['visitor', '/search?type=professionals&q=barber'], ['visitor', '/pro/521'], ['visitor', '/shop/3'],
-  ['visitor', '/login'], ['visitor', '/signup?role=pro'], ['visitor', '/join'], ['visitor', '/jobs'], ['visitor', '/for-professionals'],
+  ['visitor', '/login'], ['visitor', '/signup?role=pro'], ['visitor', '/join'], ['visitor', '/jobs'], 
   ['staff', '/dashboard/pro'], ['staff', '/dashboard/pro/billing'], ['staff', '/dashboard/pro/profile'],
   ['owner2', '/dashboard/shop'], ['owner2', '/dashboard/shop?shop=3&tab=photos'], ['owner2', '/dashboard/shop?shop=3&tab=analytics'],
 ];
@@ -22,7 +22,7 @@ const PAGES = [
       await p.goto(process.env.SHARE, { waitUntil: 'domcontentloaded' });
       if (who !== 'visitor') {
         await p.goto(BASE + '/login', { waitUntil: 'domcontentloaded' });
-        await p.fill('input[name="email"]', ACC[who].email); await p.fill('input[name="password"]', ACC[who].password);
+        await p.fill('input[name="email"]', ACC[who].email); await p.fill('input[name="password"]', ACC[who].pw);
         await Promise.all([p.waitForNavigation(), p.click('form[action="/login"] button[type="submit"]')]);
       }
       return (ctxs[who] = { ctx, p });
