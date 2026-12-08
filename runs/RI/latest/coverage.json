@@ -4,14 +4,15 @@
  "places_covered": 6,
  "place_coverage_pct": 16.7,
  "census_counties": 5,
- "counties_covered": 4,
+ "counties_covered": 3,
  "counties_uncovered": [
-  "Bristol County"
+  "Bristol County",
+  "Washington County"
  ],
  "communities_outside_census_places": [
   {
    "city": "East Greenwich",
-   "shops": 6
+   "shops": 4
   },
   {
    "city": "Wakefield",
@@ -24,24 +25,20 @@
   {
    "city": "North Providence",
    "shops": 1
-  },
-  {
-   "city": "Smithfield",
-   "shops": 1
-  },
-  {
-   "city": "Middletown",
-   "shops": 1
   }
  ],
  "top_covered_places": [
+  {
+   "name": "Providence",
+   "shops": 4
+  },
   {
    "name": "Cranston",
    "shops": 3
   },
   {
-   "name": "Providence",
-   "shops": 3
+   "name": "Newport",
+   "shops": 2
   },
   {
    "name": "Warwick",
@@ -52,36 +49,27 @@
    "shops": 1
   },
   {
-   "name": "Kingston",
-   "shops": 1
-  },
-  {
-   "name": "Newport",
+   "name": "East Providence",
    "shops": 1
   }
  ],
  "uncovered_places_with_held_candidates": [
   {
-   "name": "East Providence",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "Central Falls",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Newport East",
    "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
+   "held_candidates": 2
   },
   {
    "name": "Westerly",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
+  },
+  {
+   "name": "Woonsocket",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 26,
+ "uncovered_places_without_candidates": 27,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }

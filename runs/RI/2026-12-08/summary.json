@@ -1,0 +1,63 @@
+{
+ "state": "RI",
+ "checked_at": "2026-12-08",
+ "candidates": 138,
+ "existing_compared": 0,
+ "publish": 19,
+ "review": 119,
+ "skipped": 0,
+ "enrich_existing": 0,
+ "publish_with_website": 19,
+ "publish_with_street": 19,
+ "publish_with_phone": 15,
+ "review_reasons": {
+  "map_only_without_website": 85,
+  "missing_city": 26,
+  "map_website_not_confirmed_live": 7,
+  "school_or_training_facility": 1
+ },
+ "skipped_reasons": {},
+ "publish_categories": {
+  "stylist": 10,
+  "barber": 1,
+  "massage_therapist": 4,
+  "tattoo_artist": 4
+ },
+ "publish_sources": {
+  "OpenStreetMap contributors": 19
+ },
+ "publish_cities": {
+  "East Greenwich": 4,
+  "Providence": 4,
+  "Cranston": 3,
+  "Newport": 2,
+  "Warwick": 1,
+  "Wakefield": 1,
+  "Pawtucket": 1,
+  "Narragansett": 1,
+  "North Providence": 1,
+  "East Providence": 1
+ },
+ "review_cities": {
+  "(no city)": 26,
+  "Providence": 24,
+  "East Greenwich": 20,
+  "Warwick": 9,
+  "Cranston": 7,
+  "Johnston": 6,
+  "North Kingstown": 4,
+  "Middletown": 4,
+  "Newport": 3,
+  "East Providence": 3,
+  "North Providence": 3,
+  "Newport East": 2,
+  "Wakefield": 2,
+  "Westerly": 1,
+  "Bristol": 1,
+  "Jamestown": 1,
+  "Smithfield": 1,
+  "Barrington": 1,
+  "Woonsocket": 1
+ },
+ "batches": 1
+}
