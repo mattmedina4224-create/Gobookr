@@ -2,803 +2,707 @@
  "http://thehairemporiumabilene.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 95
+  "ms": 64
  },
  "http://www.creativehairlines.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 126
+  "ms": 83
  },
  "https://www.greatclips.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 234
- },
- "https://www.hairkrafters.com/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 277
+  "ms": 129
  },
  "https://www.luxetopeka.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 243
- },
- "https://www.hairslingers.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://hairslingers.com/",
-  "ms": 473
+  "ms": 123
  },
  "https://salons.greatclips.com/us/ks/lawrence/4801-bauer-farm-dr": {
   "status": "live",
   "http_status": 200,
-  "ms": 519
+  "ms": 207
  },
  "https://haircutmenlawrenceks.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 205
+  "ms": 22
  },
  "https://www.integritysalonandspa.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://integritysalonandspa.com/",
-  "ms": 578
+  "ms": 262
+ },
+ "https://www.hairslingers.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://hairslingers.com/",
+  "ms": 304
  },
  "https://www.salonlunamidwest.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 312
+  "ms": 161
+ },
+ "https://www.hairkrafters.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 354
  },
  "https://parexsalonce.com/locations/college-village.html": {
   "status": "live",
   "http_status": 200,
-  "ms": 419
- },
- "https://salons.greatclips.com/us/ks/lawrence/3514-clinton-pkwy": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 109
+  "ms": 270
  },
  "https://salons.greatclips.com/us/ks/overland-park/10154-w-119th-st": {
   "status": "dead",
   "http_status": 404,
-  "ms": 152
- },
- "https://salons.greatclips.com/us/ks/hays/4315-vine-st": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 20
+  "ms": 81
  },
  "https://www.supercuts.com/locations/ks/topeka/west-ridge-plaza-haircuts-82883.html": {
   "status": "live",
   "http_status": 200,
-  "ms": 200
+  "final_url": "https://www.supercuts.com/locations/nearme/haircut/ks/topeka/west/82883",
+  "ms": 64
+ },
+ "https://salons.greatclips.com/us/ks/lawrence/3514-clinton-pkwy": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 131
+ },
+ "https://salons.greatclips.com/us/ks/hays/4315-vine-st": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 59
  },
  "http://www.thehairmill-ks.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 157
+  "ms": 11
+ },
+ "https://www.kutzfamilyhaircare.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://harkerheightsdaycare.com/gallery",
+  "ms": 420
+ },
+ "https://www.silverclipperlawrence.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 83
+ },
+ "https://salons.greatclips.com/us/ks/topeka/2919-sw-wanamaker-rd": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 138
+ },
+ "https://www.supercuts.com/locations/ks/lawrence/hyvee-shops-haircuts-82886.html": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.supercuts.com/locations/nearme/haircut/ks/lawrence/hyvee/82886",
+  "ms": 50
  },
  "https://paisleyandstripe.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.paisleyandstripe.com/",
-  "ms": 381
- },
- "https://salons.greatclips.com/us/ks/topeka/2919-sw-wanamaker-rd": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 126
+  "ms": 346
  },
  "https://www.salonbrandsbeauty.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 447
- },
- "https://salons.greatclips.com/us/ks/lawrence/520-w-23rd-st": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 22
- },
- "https://www.supercuts.com/locations/ks/lawrence/hyvee-shops-haircuts-82886.html": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 237
- },
- "https://www.silverclipperlawrence.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 299
- },
- "https://www.kutzfamilyhaircare.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.cascadasilver.gold/news/",
-  "ms": 1105
+  "ms": 273
  },
  "https://www.zhairacademy.com/contact-lawrence/": {
   "status": "error",
   "error": "UND_ERR_SOCKET",
-  "ms": 99
- },
- "https://www.trilogyhaircompany.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 133
+  "ms": 83
  },
  "https://www.volume-studio.net/": {
   "status": "live",
   "http_status": 200,
-  "ms": 420
+  "ms": 268
  },
- "https://www.bijinsalon.com/": {
+ "https://www.trilogyhaircompany.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 246
+  "ms": 78
  },
- "https://louandcosalon.com/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 275
+ "https://salons.greatclips.com/us/ks/lawrence/520-w-23rd-st": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 191
  },
  "https://estetica-d-pelos.poi.place/": {
   "status": "blocked",
   "http_status": 403,
   "final_url": "https://estetica-d-pelos.edan.io/",
-  "ms": 444
+  "ms": 101
  },
  "https://albinbarbershop.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 89
+  "ms": 30
  },
- "http://www.colorstudioonline.com/": {
+ "https://www.bijinsalon.com/": {
   "status": "live",
   "http_status": 200,
-  "final_url": "https://anewthinghb.net/",
-  "ms": 1271
+  "ms": 90
+ },
+ "https://sdimarco.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 984
+ },
+ "https://louandcosalon.com/": {
+  "status": "error",
+  "error": "UND_ERR_SOCKET",
+  "ms": 220
  },
  "https://haircutmen6thandwakarusalawrenceks.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 43
- },
- "http://norms-barbershop.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 241
+  "ms": 17
  },
  "https://www.thesalonlawrence.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 180
+  "ms": 67
  },
  "https://www.wamegofamilyhaircutters.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 208
+  "ms": 142
  },
- "https://salons.greatclips.com/us/ks/wichita/8641-west-13th-st-n": {
+ "http://norms-barbershop.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 20
- },
- "https://www.themaneonmainstreetsalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.jessithestylistllc.com/",
-  "ms": 696
+  "ms": 207
  },
  "https://www.fantasticsams.com/about/regions/kansas-city-mo/fantastic-sams-kansas-city-ks": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.fantasticsams.com/salons/fantastic-sams-kansas-city-ks",
-  "ms": 188
- },
- "https://sportclips.com/us-ks-topeka-ks301": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 119
+  "ms": 88
  },
  "https://app.greatclips.com/salon/2089/": {
   "status": "live",
   "http_status": 200,
-  "ms": 315
+  "ms": 121
  },
- "https://hareandcrow.com/": {
+ "https://the-wright-hair-salon.business.site/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 234
+ },
+ "https://salons.greatclips.com/us/ks/wichita/8641-west-13th-st-n": {
   "status": "live",
   "http_status": 200,
-  "ms": 90
+  "ms": 261
+ },
+ "https://www.ericfishersalon.com/": {
+  "status": "error",
+  "error": "UND_ERR_SOCKET",
+  "ms": 159
  },
  "https://redefinebarbershop.glossgenius.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://glossgenius.com/",
-  "ms": 455
+  "ms": 380
  },
- "https://www.ericfishersalon.com/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 203
+ "https://sportclips.com/us-ks-topeka-ks301": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 355
+ },
+ "https://curlupanddyeottawaks.glossgenius.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 479
  },
  "https://hometownbarbershop.schedulista.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 212
- },
- "https://the-wright-hair-salon.business.site/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 710
+  "ms": 151
  },
  "https://stylemeuphair.salon/": {
   "status": "live",
   "http_status": 200,
-  "ms": 275
+  "ms": 142
  },
- "https://www.manehaussalon.com/": {
+ "https://hareandcrow.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 91
- },
- "https://www.stationsalonkc.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 105
- },
- "https://thehairport.webs.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 53
+  "ms": 340
  },
  "https://rizosbarberstudio.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 547
+  "ms": 288
  },
- "https://square.site/book/0Y3E9EAAWDMCZ/salon-memoir-llc-wichita-ks": {
+ "https://www.manehaussalon.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 405
+  "ms": 66
+ },
+ "https://thehairport.webs.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 12
+ },
+ "https://www.stationsalonkc.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 72
  },
  "https://www.imagessalon.org/": {
   "status": "live",
   "http_status": 200,
-  "ms": 93
+  "ms": 108
  },
- "https://www.salonexpose.com/": {
+ "https://www.themaneonmainstreetsalon.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 73
- },
- "https://www.herringbonebarbers.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 85
- },
- "https://ash-orchid-hair-studio.square.site/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 639
- },
- "https://www.beautynailhairsalons.com/US/Hays/845230535512818/Studio8---Deb-Fall---Full-Service-Salon": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 88
+  "final_url": "https://www.jessithestylistllc.com/",
+  "ms": 1247
  },
  "https://saloncitrinelawrence.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1992
+  "ms": 1466
  },
- "https://haircutmenwestvillageolatheks.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 13
- },
- "https://kcbarber.com/": {
+ "https://www.herringbonebarbers.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 160
- },
- "https://salons.greatclips.com/us/ks/olathe/1068-west-santa-fe": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 26
- },
- "https://salons.greatclips.com/us/ks/olathe/18114-w-119th-st": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 17
+  "ms": 81
  },
  "http://www.buffalomane.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "http://buffalomane.com/",
-  "ms": 290
+  "ms": 135
  },
- "https://salons.greatclips.com/us/ks/leavenworth/1110-w-eisenhower-rd": {
+ "https://square.site/book/0Y3E9EAAWDMCZ/salon-memoir-llc-wichita-ks": {
   "status": "live",
   "http_status": 200,
-  "ms": 18
+  "ms": 329
+ },
+ "https://www.stylesbyayre.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 31
+ },
+ "https://haircutmenwestvillageolatheks.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 10
+ },
+ "https://ash-orchid-hair-studio.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 467
+ },
+ "https://www.beautynailhairsalons.com/US/Hays/845230535512818/Studio8---Deb-Fall---Full-Service-Salon": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 57
  },
  "https://salons.greatclips.com/us/ks/overland-park/8069-w-159th-st": {
   "status": "live",
   "http_status": 200,
-  "ms": 17
+  "ms": 28
  },
- "https://salons.greatclips.com/us/ks/lenexa/19609-w-101st-st": {
+ "https://www.salonexpose.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 63
+  "ms": 191
  },
- "https://salons.greatclips.com/us/ks/kansas-city/10814-parallel-pkwy": {
+ "https://salons.greatclips.com/us/ks/leavenworth/1110-w-eisenhower-rd": {
   "status": "live",
   "http_status": 200,
-  "ms": 66
+  "ms": 93
  },
  "https://hairsalonlawrence.com/": {
   "status": "blocked",
   "http_status": 403,
-  "ms": 87
+  "ms": 54
+ },
+ "https://kcbarber.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 152
+ },
+ "https://salons.greatclips.com/us/ks/olathe/1068-west-santa-fe": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 119
  },
  "https://salons.greatclips.com/us/ks/lenexa/14904-w-87th-st-pkwy": {
   "status": "live",
   "http_status": 200,
-  "ms": 20
+  "ms": 17
  },
- "https://www.stylesbyayre.com/": {
+ "https://salons.greatclips.com/us/ks/olathe/18114-w-119th-st": {
   "status": "live",
   "http_status": 200,
-  "ms": 234
+  "ms": 161
  },
- "https://curlupanddyeottawaks.glossgenius.com/": {
+ "https://salons.greatclips.com/us/ks/kansas-city/10814-parallel-pkwy": {
   "status": "live",
   "http_status": 200,
-  "ms": 1403
+  "ms": 65
+ },
+ "https://salons.greatclips.com/us/ks/lenexa/19609-w-101st-st": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 161
  },
  "https://www.gravitywellnessspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 138
+  "ms": 144
  },
  "https://scissorsscotch.com/locations/ks/lenexa/lenexa-city-center/": {
   "status": "live",
   "http_status": 200,
-  "ms": 335
- },
- "https://thewarehouzsalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 493
+  "ms": 232
  },
  "https://salon5thirty5.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://theperfectsalon.com/",
-  "ms": 444
+  "ms": 140
  },
- "https://www.ulta.com/stores/overland-park-ks-641": {
+ "https://thewarehouzsalon.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 290
- },
- "https://www.mysticsalonandspa.net/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 52
- },
- "https://www.ulta.com/stores/manhattan-ks-1306": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 276
- },
- "https://locations.waxcenter.com/ks/leawood/leawood-0187.html": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 821
- },
- "https://www.bathandbodyworks.com/": {
-  "status": "error",
-  "http_status": 307,
-  "ms": 100
- },
- "https://happy-nails-spa.edan.io/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 51
- },
- "https://nailcitilawrence.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 189
- },
- "https://www.nailworldtopeka.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 166
- },
- "https://lillianphillips.avonrepresentative.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.avon.com/?rep=lillianphillips",
-  "ms": 1025
- },
- "https://www.beautybrands.com/store-locator/lawrence.do": {
-  "status": "error",
-  "http_status": 400,
-  "ms": 143
+  "ms": 357
  },
  "http://www.salonspice.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.salonspice.com/Default.asp",
-  "ms": 1031
+  "ms": 259
+ },
+ "https://www.mysticsalonandspa.net/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 8
+ },
+ "https://lillianphillips.avonrepresentative.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.avon.com/?rep=lillianphillips",
+  "ms": 441
+ },
+ "https://www.ulta.com/stores/manhattan-ks-1306": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 240
+ },
+ "https://happy-nails-spa.edan.io/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 25
+ },
+ "https://www.nailworldtopeka.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 56
+ },
+ "https://locations.waxcenter.com/ks/leawood/leawood-0187.html": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 660
+ },
+ "https://nailcitilawrence.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 181
+ },
+ "https://www.bathandbodyworks.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 321
+ },
+ "http://www.colorstudioonline.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://anewthinghb.net/",
+  "ms": 2805
+ },
+ "https://www.beautybrands.com/store-locator/lawrence.do": {
+  "status": "error",
+  "http_status": 400,
+  "ms": 45
  },
  "https://www.egossalonanddayspa.net/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 40
+  "ms": 44
  },
  "https://nailartslawrence.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 248
- },
- "https://www.solasalonstudios.com/locations/topeka": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 419
+  "ms": 165
  },
  "https://midwestfloat.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 49
+  "ms": 13
  },
- "https://www.infinitytopeka.com/": {
+ "https://www.solasalonstudios.com/locations/topeka": {
   "status": "live",
   "http_status": 200,
-  "ms": 238
+  "ms": 378
+ },
+ "https://www.ulta.com/stores/overland-park-ks-641": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 777
  },
  "https://www.suntancity.com/find-a-salon/kansas/lawrence/iowa-street/": {
   "status": "live",
   "http_status": 200,
-  "ms": 536
- },
- "https://www.ulta.com/stores/topeka-ks-1443": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 274
- },
- "https://www.ultimatetanlawrence.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 116
- },
- "https://www.ulta.com/stores/lawrence-ks-1190": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 239
- },
- "https://kctan.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 98
- },
- "http://www.bellasalontopeka.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 443
+  "ms": 471
  },
  "https://perfectbrowbar.com/stores/wanamaker-south-shopping-center/": {
   "status": "dead",
   "http_status": 404,
-  "ms": 497
+  "ms": 300
+ },
+ "https://kctan.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 39
+ },
+ "https://www.ultimatetanlawrence.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 64
+ },
+ "https://www.ulta.com/stores/topeka-ks-1443": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 267
+ },
+ "http://www.bellasalontopeka.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 446
+ },
+ "https://www.stemhairandbody.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1488
  },
  "https://lerevenailsolathe.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 191
+  "ms": 164
  },
- "https://www.ulta.com/stores/wichita-ks-472": {
+ "https://www.ulta.com/stores/lawrence-ks-1190": {
   "status": "live",
   "http_status": 200,
-  "ms": 155
+  "ms": 414
  },
  "https://milanlaserlawrence.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 346
+  "ms": 390
  },
  "https://www.salonlotuslawrence.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 128
+  "ms": 123
  },
  "https://www.adornedgold.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 77
+  "ms": 58
+ },
+ "https://www.atrevive.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 56
  },
  "https://lovebeaumonde.com/west/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://beaumondewestspa.com/",
-  "ms": 240
- },
- "https://www.atrevive.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 121
+  "ms": 221
  },
  "https://lawrencenailsalon.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 80
- },
- "https://www.ulta.com/stores/derby-ks-1502": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 157
- },
- "https://salonmission.net/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 81
+  "ms": 55
  },
  "https://minksprolashes.com/": {
   "status": "error",
   "error": "ECONNRESET",
-  "ms": 58
+  "ms": 20
  },
- "https://www.essentiasalonandspa.com/": {
+ "https://salonmission.net/": {
   "status": "live",
   "http_status": 200,
-  "ms": 125
+  "ms": 44
+ },
+ "https://www.ulta.com/stores/wichita-ks-472": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 304
+ },
+ "https://trishasstudio24.business.site/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 557
  },
  "http://www.kctan.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://kctan.com/",
-  "ms": 186
+  "ms": 110
+ },
+ "https://www.essentiasalonandspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 126
  },
  "https://sokomedspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 191
+  "ms": 123
  },
  "https://www.sensoraspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 136
+  "ms": 127
  },
  "https://www.milagromidwesternspa.com/": {
   "status": "dead",
   "http_status": 404,
-  "ms": 129
+  "ms": 91
  },
- "https://trishasstudio24.business.site/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 1068
- },
- "https://www.aspirewellnesshutch.com/": {
+ "https://www.infinitytopeka.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 96
+  "ms": 1236
  },
  "https://www.thephoeniciansalon.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 178
+  "ms": 55
+ },
+ "https://www.aspirewellnesshutch.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 127
+ },
+ "https://www.sunfusionmhk.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 47
+ },
+ "https://www.beautybrands.com/store-locator/topeka.do": {
+  "status": "error",
+  "http_status": 400,
+  "ms": 9
+ },
+ "https://solariumsunsprayspa.com/solarium-shawnee/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 51
+ },
+ "https://www.xtremetanningks.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 181
+ },
+ "https://www.fit-massage-studio.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 522
+ },
+ "https://beautybydesignstudios.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 51
+ },
+ "https://www.suntancity.com/find-a-salon/kansas/Shawnee/mission-parkway?salonId=307": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 289
+ },
+ "https://www.ulta.com/stores/derby-ks-1502": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 818
+ },
+ "https://recreatingrays.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 49
  },
  "https://completeglow.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://bodyshopspa.info/",
-  "ms": 524
- },
- "https://www.beautybrands.com/store-locator/topeka.do": {
-  "status": "error",
-  "http_status": 400,
-  "ms": 10
- },
- "https://www.sunfusionmhk.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 78
- },
- "https://solariumsunsprayspa.com/solarium-shawnee/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 99
- },
- "https://www.fit-massage-studio.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 460
- },
- "https://beautybydesignstudios.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 77
- },
- "https://www.suntancity.com/find-a-salon/kansas/Shawnee/mission-parkway?salonId=307": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 187
+  "ms": 716
  },
  "https://www.ulta.com/stores/garden-city-ks-525": {
   "status": "live",
   "http_status": 200,
-  "ms": 203
- },
- "https://recreatingrays.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 98
+  "ms": 295
  },
  "https://angelnails-waxolathe.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 157
+  "ms": 130
+ },
+ "https://milanlaser.com/locations/mo/kansas-city/18577-east-151st-st": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 882
+ },
+ "https://luvmynails.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 174
  },
  "http://www.glacenails.net/index.html": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.glacenails.net/index.html",
-  "ms": 664
+  "ms": 274
+ },
+ "https://electricsuntanning.net/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 128
  },
  "http://bellanailsnow.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.bellanailsnow.com/",
-  "ms": 719
+  "ms": 578
  },
  "https://www.browart23.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 2357
- },
- "https://electricsuntanning.net/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 142
- },
- "https://luvmynails.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 219
+  "ms": 1782
  },
  "https://www.poshnailsop.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 911
- },
- "https://nbgad2022.wixsite.com/sunshine-massage-ks": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 73
- },
- "https://www.manhattansyndicate.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 157
- },
- "https://maymassageks.wix.com/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 98
- },
- "https://locations.massageenvy.com/kansas/topeka/2130-sw-wanamaker-road.html": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 221
- },
- "https://locations.massageenvy.com/kansas/lawrence/4931-w-6th-street.html": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 69
- },
- "https://milanlaser.com/locations/mo/kansas-city/18577-east-151st-st": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 2109
- },
- "https://www.lawrencetattoo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 127
- },
- "https://www.sunjoymassage.us/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 127
+  "ms": 784
  },
  "http://www.platinumsalonandspa-kc.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 994
- },
- "https://healing-hands-llc.square.site/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 356
- },
- "https://massagebook.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.massagebook.com/",
-  "ms": 379
- },
- "https://www.millertattoo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 247
- },
- "https://www.olathemassage.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 46
- },
- "https://lawrencethaimassage.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1048
- },
- "https://www.massagebook.com/Olathe~Massage~FullFocusMassageTherapy": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 63
- },
- "https://www.lavitabelladayspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 263
- },
- "https://www.sanomassage.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1466
- },
- "https://massageluxe.com/locations/overland-park-ks/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 187
- },
- "https://risingphoenix.massagetherapy.com/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 463
- },
- "https://ginasmassage.business.site/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 1090
- },
- "https://www.intouchtherapeuticmassageop.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://intouchtherapeuticmassageop.com/",
-  "ms": 1477
- },
- "https://redfivetattoo.ink/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://red5tattoo.ink/",
-  "ms": 4479
- },
- "https://www.stemhairandbody.com/": {
-  "status": "error",
-  "error": "UND_ERR_CONNECT_TIMEOUT",
-  "ms": 10210
- },
- "https://sdimarco.com/": {
-  "status": "error",
-  "error": "TimeoutError",
-  "ms": 15001
+  "ms": 2738
  },
  "https://www.watsonsbarbershop.com/": {
   "status": "error",

@@ -96,43 +96,43 @@
  "top_covered_places": [
   {
    "name": "Lawrence",
-   "shops": 31
+   "shops": 26
   },
   {
    "name": "Overland Park",
-   "shops": 14
+   "shops": 12
   },
   {
    "name": "Topeka",
-   "shops": 11
-  },
-  {
-   "name": "Olathe",
    "shops": 10
   },
   {
    "name": "Wichita",
+   "shops": 9
+  },
+  {
+   "name": "Olathe",
    "shops": 8
   },
   {
    "name": "Lenexa",
-   "shops": 7
-  },
-  {
-   "name": "Manhattan",
-   "shops": 4
-  },
-  {
-   "name": "Hays",
-   "shops": 4
-  },
-  {
-   "name": "Shawnee",
-   "shops": 4
+   "shops": 8
   },
   {
    "name": "Hutchinson",
    "shops": 4
+  },
+  {
+   "name": "Manhattan",
+   "shops": 3
+  },
+  {
+   "name": "Hays",
+   "shops": 3
+  },
+  {
+   "name": "Shawnee",
+   "shops": 3
   },
   {
    "name": "Kansas City",
@@ -147,7 +147,15 @@
    "shops": 2
   },
   {
+   "name": "Derby",
+   "shops": 2
+  },
+  {
    "name": "McPherson",
+   "shops": 1
+  },
+  {
+   "name": "Emporia",
    "shops": 1
   },
   {
@@ -189,26 +197,13 @@
   {
    "name": "Atchison",
    "shops": 1
-  },
-  {
-   "name": "Derby",
-   "shops": 1
-  },
-  {
-   "name": "Emporia",
-   "shops": 1
   }
  ],
  "uncovered_places_with_held_candidates": [
   {
    "name": "Arkansas City",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 6
-  },
-  {
-   "name": "Mission",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 6
+   "held_candidates": 5
   },
   {
    "name": "Paola",
@@ -221,17 +216,12 @@
    "held_candidates": 5
   },
   {
-   "name": "Hiawatha",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 4
-  },
-  {
    "name": "Hillsboro",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
   {
-   "name": "Merriam",
+   "name": "Mission",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
@@ -246,6 +236,11 @@
    "held_candidates": 3
   },
   {
+   "name": "Hiawatha",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
    "name": "Junction City",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
@@ -256,12 +251,12 @@
    "held_candidates": 3
   },
   {
-   "name": "Abilene",
+   "name": "Merriam",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 2
+   "held_candidates": 3
   },
   {
-   "name": "Augusta",
+   "name": "Abilene",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -306,17 +301,17 @@
    "held_candidates": 2
   },
   {
+   "name": "Augusta",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Axtell",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
    "name": "Basehor",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Bonner Springs",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -372,11 +367,6 @@
   },
   {
    "name": "Frontenac",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Garnett",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -496,6 +486,6 @@
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 655,
+ "uncovered_places_without_candidates": 657,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
