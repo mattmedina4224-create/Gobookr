@@ -71,11 +71,11 @@
    "shops": 2
   },
   {
-   "name": "Charleston",
+   "name": "Vienna",
    "shops": 2
   },
   {
-   "name": "Vienna",
+   "name": "Charleston",
    "shops": 2
   },
   {
@@ -87,15 +87,15 @@
    "shops": 1
   },
   {
-   "name": "Beckley",
-   "shops": 1
-  },
-  {
    "name": "Bridgeport",
    "shops": 1
   },
   {
    "name": "Westover",
+   "shops": 1
+  },
+  {
+   "name": "Beckley",
    "shops": 1
   }
  ],
@@ -103,22 +103,22 @@
   {
    "name": "Huntington",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 31
-  },
-  {
-   "name": "Barboursville",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 15
+   "held_candidates": 16
   },
   {
    "name": "South Charleston",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 15
+   "held_candidates": 9
   },
   {
    "name": "Wheeling",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 7
+   "held_candidates": 6
+  },
+  {
+   "name": "Barboursville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
   },
   {
    "name": "Clarksburg",
@@ -138,12 +138,7 @@
   {
    "name": "Ceredo",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "Kenova",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 4
+   "held_candidates": 3
   },
   {
    "name": "Charles Town",
@@ -152,11 +147,6 @@
   },
   {
    "name": "Milton",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "St. Albans",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
@@ -171,12 +161,12 @@
    "held_candidates": 2
   },
   {
-   "name": "Mineralwells",
-   "type": "CENSUS DESIGNATED PLACE",
+   "name": "Kenova",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Pea Ridge",
+   "name": "Mineralwells",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 2
   },
@@ -187,6 +177,11 @@
   },
   {
    "name": "Romney",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "St. Albans",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -213,11 +208,6 @@
   {
    "name": "Bath (Berkeley Springs)",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Beaver",
-   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
@@ -296,22 +286,12 @@
    "held_candidates": 1
   },
   {
-   "name": "Nitro",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Parsons",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
    "name": "Petersburg",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Peterstown",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -359,13 +339,8 @@
    "name": "Weston",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
-  },
-  {
-   "name": "Whitesville",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 377,
+ "uncovered_places_without_candidates": 382,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
