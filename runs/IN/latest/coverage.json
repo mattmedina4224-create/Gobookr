@@ -83,7 +83,7 @@
  "top_covered_places": [
   {
    "name": "Indianapolis",
-   "shops": 13
+   "shops": 11
   },
   {
    "name": "Carmel",
@@ -98,11 +98,11 @@
    "shops": 10
   },
   {
-   "name": "Evansville",
-   "shops": 9
+   "name": "Noblesville",
+   "shops": 8
   },
   {
-   "name": "Noblesville",
+   "name": "Evansville",
    "shops": 8
   },
   {
@@ -130,7 +130,7 @@
    "shops": 4
   },
   {
-   "name": "Lafayette",
+   "name": "Bedford",
    "shops": 4
   },
   {
@@ -150,6 +150,10 @@
    "shops": 3
   },
   {
+   "name": "Lafayette",
+   "shops": 3
+  },
+  {
    "name": "Lowell",
    "shops": 3
   },
@@ -162,19 +166,11 @@
    "shops": 2
   },
   {
-   "name": "Bedford",
-   "shops": 2
-  },
-  {
    "name": "Schererville",
    "shops": 2
   },
   {
    "name": "Jeffersonville",
-   "shops": 2
-  },
-  {
-   "name": "Frankfort",
    "shops": 2
   },
   {
@@ -240,6 +236,10 @@
   {
    "name": "Kokomo",
    "shops": 1
+  },
+  {
+   "name": "Chesterton",
+   "shops": 1
   }
  ],
  "uncovered_places_with_held_candidates": [
@@ -271,7 +271,7 @@
   {
    "name": "Zionsville",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 9
+   "held_candidates": 10
   },
   {
    "name": "Auburn",
@@ -344,6 +344,11 @@
    "held_candidates": 4
   },
   {
+   "name": "Brazil",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
    "name": "Brookville",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
@@ -360,11 +365,6 @@
   },
   {
    "name": "Beech Grove",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Brazil",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
