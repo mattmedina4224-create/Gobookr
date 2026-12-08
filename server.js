@@ -28,6 +28,8 @@ require('./routes/following')(router);
 require('./routes/admin')(router);
 require('./routes/admin-expansion')(router);
 require('./routes/admin-access')(router);
+require('./routes/account-security')(router);
+require('./routes/csp-report')(router);
 require('./routes/marketplace-admin')(router);
 require('./routes/admin-console')(router);
 require('./routes/legal')(router);
@@ -45,7 +47,7 @@ require('./routes/business-account')(router);
 require('./routes/business-team')(router);
 const PORT = process.env.PORT || 3000;
 const PUBLIC_DIR = path.join(__dirname, 'public');
-const CSRF_EXEMPT_POST_PATHS = new Set(['/login', '/signup', '/forgot-password', '/reset-password']);
+const CSRF_EXEMPT_POST_PATHS = new Set(['/login', '/signup', '/forgot-password', '/reset-password', '/csp-report']);
 
 function getSessionUserSafe(req) {
   if (typeof authModule.getSessionUser !== 'function') {
