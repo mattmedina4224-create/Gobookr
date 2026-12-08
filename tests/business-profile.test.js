@@ -344,6 +344,68 @@ test('AI Assistant: drafts from real records, owner applies, other owners refuse
   } finally { await h.db.close(); }
 });
 
+test('Authorization regression: an owner reaches only their own shop’s team, applications and analytics', async () => {
+  const h = harness();
+  try {
+    // Shop 10 (owner 1) has a team member, a pending invite, an opening, an application with a message, and events.
+    h.db.exec(`CREATE TABLE IF NOT EXISTS shop_events (id BIGSERIAL PRIMARY KEY, shop_id BIGINT, event_type TEXT, created_at TIMESTAMPTZ DEFAULT now());
+      CREATE TABLE IF NOT EXISTS pro_events (id BIGSERIAL PRIMARY KEY, pro_id BIGINT, event_type TEXT, actor_user_id BIGINT, source TEXT, created_at TIMESTAMPTZ DEFAULT now());
+      INSERT INTO shop_team_members (shop_id, pro_id, email, status, accepted_at, title) VALUES (10, 12, 'pro@example.com', 'accepted', now(), 'Senior barber');
+      INSERT INTO shop_events (shop_id, event_type, created_at) SELECT 10, 'profile_view', now() - interval '1 day' FROM generate_series(1, 7);
+      INSERT INTO pro_events (pro_id, event_type, source, created_at) VALUES (12, 'profile_view', 'shop-10', now() - interval '1 day');`);
+    await h.request('POST', '/dashboard/shop/invites', 1, { shop: '10', emails: 'newhire@example.com' });
+    await h.request('POST', '/dashboard/shop/jobs', 1, { shop: '10', title: 'Colorist', specialties: ['colorist'], employment_type: 'booth_rental', compensation: 'Booth rent $250/week', location: 'Denver', schedule: 'Flexible', qualifications: 'License', description: 'Join us' });
+    const post = h.db.prepare('SELECT id FROM shop_job_posts WHERE shop_id = 10').get();
+    await h.request('POST', `/jobs/${post.id}/apply`, 2, { cover_note: 'Private cover note for shop ten' });
+    const app = h.db.prepare('SELECT id FROM job_applications WHERE shop_id = 10').get();
+    await h.request('POST', `/dashboard/shop/applications/${app.id}/messages`, 1, { shop: '10', body: 'Private owner message' });
+    const member = h.db.prepare("SELECT id FROM shop_team_members WHERE shop_id = 10 AND status = 'accepted'").get();
+    const invite = h.db.prepare("SELECT id FROM shop_team_members WHERE shop_id = 10 AND status = 'pending'").get();
+    assert.ok(post && app && member && invite, 'fixture rows exist');
+    const snapshot = () => JSON.stringify({
+      team: h.db.prepare('SELECT id, status, title, sort_order, pro_id FROM shop_team_members WHERE shop_id = 10 ORDER BY id').all(),
+      posts: h.db.prepare('SELECT id, status, title FROM shop_job_posts WHERE shop_id = 10 ORDER BY id').all(),
+      apps: h.db.prepare('SELECT id, status FROM job_applications WHERE shop_id = 10 ORDER BY id').all(),
+      msgs: h.db.prepare('SELECT count(*)::int AS n FROM application_messages').get().n,
+    });
+    const before = snapshot();
+
+    // Reading shop 10: another owner, a professional, a customer with a pending claim, and a signed-out visitor.
+    for (const tab of ['overview', 'team', 'recruiting', 'analytics', 'ai', 'listing']) {
+      for (const uid of [5, 2, 3]) {
+        const r = await h.request('GET', `/dashboard/shop?shop=10&tab=${tab}`, uid);
+        assert.ok([302, 403].includes(r.status), `user ${uid} ${tab}: ${r.status}`);
+        assert.doesNotMatch(r.body || '', /Fixture Barbers|Private cover note|Senior barber|newhire@/, `user ${uid} ${tab} leaks nothing`);
+      }
+      assert.equal((await h.request('GET', `/dashboard/shop?shop=10&tab=${tab}`, null)).status, 302, 'signed out → sign in');
+    }
+    for (const q of [`tab=recruiting&app=${app.id}`, `tab=recruiting&post=${post.id}`]) {
+      assert.equal((await h.request('GET', `/dashboard/shop?shop=10&${q}`, 5)).status, 403);
+      const own = await h.request('GET', `/dashboard/shop?shop=20&${q}`, 5);
+      assert.doesNotMatch(own.body, /Private cover note|Private owner message|First Pro|Colorist/, `shop 20 view of shop 10's ${q} leaks nothing`);
+    }
+    // Analytics are this shop's only: owner 5 sees none of shop 10's 7 views.
+    const a20 = await h.request('GET', '/dashboard/shop?shop=20&tab=analytics&range=7', 5);
+    assert.equal(a20.status, 200);
+    assert.doesNotMatch(a20.body, /First Pro/);
+    // Writing shop 10's team, openings and applications: refused with shop=10, not found with the owner's own shop.
+    const writes = [
+      [`/dashboard/shop/members/${member.id}/title`, { title: 'Hijacked' }], [`/dashboard/shop/members/${member.id}/move`, { dir: 'down' }],
+      [`/dashboard/shop/members/${member.id}/remove`, {}], [`/dashboard/shop/invites/${invite.id}/cancel`, {}], [`/dashboard/shop/invites/${invite.id}/resend`, {}],
+      [`/dashboard/shop/jobs/${post.id}`, { title: 'Hijacked', specialties: ['barber'], employment_type: 'commission' }], [`/dashboard/shop/jobs/${post.id}/status`, { status: 'closed' }],
+      [`/dashboard/shop/applications/${app.id}/status`, { status: 'closed' }], [`/dashboard/shop/applications/${app.id}/messages`, { body: 'hijack' }],
+      ['/dashboard/shop/team/invite-pro', { pro_id: '13' }], ['/dashboard/shop/invites', { emails: 'x@example.com' }],
+    ];
+    for (const [url, body] of writes) {
+      assert.equal((await h.request('POST', url, 5, { ...body, shop: '10' })).status, 403, `${url} with shop=10`);
+      const own = await h.request('POST', url, 5, { ...body, shop: '20' });
+      assert.ok(own.status === 302 && !/success=/.test(own.location || '') || /invite|jobs$/.test(url), `${url} via shop 20 must not succeed on shop 10 rows`);
+      for (const uid of [2, 3]) assert.ok([302, 403].includes((await h.request('POST', url, uid, { ...body, shop: '10' })).status), `${url} user ${uid}`);
+    }
+    assert.equal(snapshot(), before, 'shop 10’s team, openings, applications and messages are unchanged');
+  } finally { await h.db.close(); }
+});
+
 test('profile editing saves, validates and keeps what the owner typed', async () => {
   const h = harness();
   try {

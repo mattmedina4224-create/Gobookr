@@ -17,13 +17,14 @@ test('HTML and redirect responses carry baseline browser security headers', () =
     'X-Permitted-Cross-Domain-Policies',
   ]) assert.match(src, new RegExp(header));
   assert.match(src, /\.\.\.SECURITY_HEADERS, Location: location/);
-  assert.match(src, /\.\.\.SECURITY_HEADERS, 'Content-Type': 'text\/html; charset=utf-8'/);
+  assert.match(src, /\.\.\.SECURITY_HEADERS, \.\.\.cspHeaders\(\), 'Content-Type': 'text\/html; charset=utf-8'/);
 });
 
 
 test('authenticated POST requests are CSRF protected by default', () => {
   const src = read('server.js');
-  assert.match(src, /const CSRF_EXEMPT_POST_PATHS = new Set\(\['\/login', '\/signup', '\/forgot-password', '\/reset-password'\]\)/);
+  // /csp-report receives browser-sent violation reports (no cookies-based action; it only writes a log line).
+  assert.match(src, /const CSRF_EXEMPT_POST_PATHS = new Set\(\['\/login', '\/signup', '\/forgot-password', '\/reset-password', '\/csp-report'\]\)/);
   assert.match(src, /if \(ctx\.session && !CSRF_EXEMPT_POST_PATHS\.has\(pathname\)\)/);
   assert.match(src, /if \(!submitted \|\| submitted !== expected\)/);
   assert.match(src, /res\.writeHead\(403/);
