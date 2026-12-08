@@ -1,5 +1,5 @@
 name: fetch-shots
-# run: claim-preview-1796713989
+# run: claim-prod-1796714291
 on:
   push:
     branches: [qa/prod-screenshots]
@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          B=https://sb-714e2b6ghp9j.vercel.run/a7c19e44d2b05f63
+          B=https://sb-714e2b6ghp9j.vercel.run/p9d31f07be2c64a8
           for f in $(curl -sf "$B/" | grep -oE 'href="[^"]*\.(jpg|png)"' | sed 's/href="//;s/"//'); do
             curl -sf "$B/$f" -o /tmp/x.img || { echo "MISSING $f"; continue; }
             n=$f; echo "SHOT-BEGIN $n"; base64 -w 2000 /tmp/x.img | sed 's/^/SHOT-DATA /'; echo "SHOT-END $n"
