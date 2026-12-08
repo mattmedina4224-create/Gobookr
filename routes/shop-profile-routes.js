@@ -502,8 +502,8 @@ module.exports = function (router) {
   });
   router.post('/dashboard/shop/members/:id/move', async (ctx) => {
     const o = owner(ctx); if (!o) return;
-    P.moveMember(o.shop.id, Number(ctx.params.id), ctx.body.dir === 'up' ? 'up' : 'down');
-    back(ctx, o.shop, 'tab=team', 'Team order updated.');
+    const moved = P.moveMember(o.shop.id, Number(ctx.params.id), ctx.body.dir === 'up' ? 'up' : 'down');
+    back(ctx, o.shop, 'tab=team', moved ? 'Team order updated.' : 'Team order unchanged.', moved ? 'success' : 'error');
   });
   router.post('/dashboard/shop/invites/:id/cancel', async (ctx) => {
     const o = owner(ctx); if (!o) return;
