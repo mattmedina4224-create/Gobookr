@@ -1,8 +1,8 @@
 {
  "state": "DE",
  "census_places": 79,
- "places_covered": 9,
- "place_coverage_pct": 11.4,
+ "places_covered": 8,
+ "place_coverage_pct": 10.1,
  "census_counties": 3,
  "counties_covered": 2,
  "counties_uncovered": [
@@ -12,7 +12,7 @@
  "top_covered_places": [
   {
    "name": "Wilmington",
-   "shops": 6
+   "shops": 7
   },
   {
    "name": "Newark",
@@ -35,10 +35,6 @@
    "shops": 1
   },
   {
-   "name": "New Castle",
-   "shops": 1
-  },
-  {
    "name": "Selbyville",
    "shops": 1
   },
@@ -57,6 +53,11 @@
    "name": "Millsboro",
    "type": "INCORPORATED PLACE",
    "held_candidates": 6
+  },
+  {
+   "name": "New Castle",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
   },
   {
    "name": "Bear",

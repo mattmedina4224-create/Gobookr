@@ -18,7 +18,7 @@
   "latitude": 39.7430715,
   "longitude": -75.6927068,
   "operational_status": "verified",
-  "checked_at": "2026-12-02",
+  "checked_at": "2026-12-08",
   "raw_name": "Maureen's Hair Salon & Day Spa",
   "website_candidate": "https://www.maureenssalonandspa.com/",
   "website_source_url": ""
@@ -42,7 +42,7 @@
   "latitude": 39.8260717,
   "longitude": -75.5428482,
   "operational_status": "verified",
-  "checked_at": "2026-12-02",
+  "checked_at": "2026-12-08",
   "raw_name": "Ulta Beauty",
   "website_candidate": "https://www.ulta.com/stores/wilmington-de-86",
   "website_source_url": ""
@@ -66,9 +66,33 @@
   "latitude": 39.4482443,
   "longitude": -75.7329477,
   "operational_status": "verified",
-  "checked_at": "2026-12-02",
+  "checked_at": "2026-12-08",
   "raw_name": "Blue Palm Tanning & Airbrush Studio",
   "website_candidate": "https://www.bluepalmtanning.com/",
+  "website_source_url": ""
+ },
+ {
+  "name": "Bath & Body Works",
+  "city": "Wilmington",
+  "state": "DE",
+  "street_address": "4737 Concord Pike",
+  "zip_code": "19803",
+  "county": "",
+  "categories": [
+   "makeup_artist"
+  ],
+  "website_url": "https://www.bathandbodyworks.com/",
+  "phone": "(302) 478-5012",
+  "source_name": "OpenStreetMap contributors",
+  "source_url": "https://www.openstreetmap.org/node/8188956186",
+  "source_external_id": "osm:node/8188956186",
+  "license_number": null,
+  "latitude": 39.823055,
+  "longitude": -75.5442384,
+  "operational_status": "verified",
+  "checked_at": "2026-12-08",
+  "raw_name": "Bath & Body Works",
+  "website_candidate": "https://www.bathandbodyworks.com/",
   "website_source_url": ""
  },
  {
@@ -90,7 +114,7 @@
   "latitude": 39.6720023,
   "longitude": -75.6487615,
   "operational_status": "verified",
-  "checked_at": "2026-12-02",
+  "checked_at": "2026-12-08",
   "raw_name": "Ulta Beauty",
   "website_candidate": "https://www.ulta.com/stores/newark-de-1036",
   "website_source_url": ""
@@ -114,7 +138,7 @@
   "latitude": 39.6709269,
   "longitude": -75.6506652,
   "operational_status": "verified",
-  "checked_at": "2026-12-02",
+  "checked_at": "2026-12-08",
   "raw_name": "European Wax Center",
   "website_candidate": "https://locations.waxcenter.com/de/newark/newark-christiana-fashion-center-0804.html",
   "website_source_url": ""
@@ -138,7 +162,7 @@
   "latitude": 38.7526711,
   "longitude": -75.1664619,
   "operational_status": "verified",
-  "checked_at": "2026-12-02",
+  "checked_at": "2026-12-08",
   "raw_name": "Oanh's Nails",
   "website_candidate": "https://oanhsnails.com/",
   "website_source_url": ""
@@ -162,7 +186,7 @@
   "latitude": 39.833832,
   "longitude": -75.54211,
   "operational_status": "verified",
-  "checked_at": "2026-12-02",
+  "checked_at": "2026-12-08",
   "raw_name": "European Wax Center",
   "website_candidate": "https://locations.waxcenter.com/de/wilmington/wilmington-0355.html",
   "website_source_url": ""
@@ -186,7 +210,7 @@
   "latitude": 39.6686462,
   "longitude": -75.7773197,
   "operational_status": "verified",
-  "checked_at": "2026-12-02",
+  "checked_at": "2026-12-08",
   "raw_name": "Hand & Stone",
   "website_candidate": "https://handandstone.com/",
   "website_source_url": ""
@@ -210,7 +234,7 @@
   "latitude": 38.7347513,
   "longitude": -75.135671,
   "operational_status": "verified",
-  "checked_at": "2026-12-02",
+  "checked_at": "2026-12-08",
   "raw_name": "Barefoot on the Beach Spa & Wellness Studio",
   "website_candidate": "https://barefootonthebeachspa.com/",
   "website_source_url": ""
@@ -234,7 +258,7 @@
   "latitude": 38.719885,
   "longitude": -75.113763,
   "operational_status": "verified",
-  "checked_at": "2026-12-02",
+  "checked_at": "2026-12-08",
   "raw_name": "Ulta Beauty",
   "website_candidate": "https://www.ulta.com/stores/rehoboth-beach-de-1691",
   "website_source_url": ""
@@ -258,7 +282,7 @@
   "latitude": 39.4544987,
   "longitude": -75.6882497,
   "operational_status": "verified",
-  "checked_at": "2026-12-02",
+  "checked_at": "2026-12-08",
   "raw_name": "Sunsational Sun & Spa",
   "website_candidate": "https://www.suntaninc.com/",
   "website_source_url": ""
@@ -282,33 +306,9 @@
   "latitude": 39.8338913,
   "longitude": -75.5436814,
   "operational_status": "verified",
-  "checked_at": "2026-12-02",
+  "checked_at": "2026-12-08",
   "raw_name": "Buff City Soap",
   "website_candidate": "https://buffcitysoap.com/pages/stores/wilmington-de",
-  "website_source_url": ""
- },
- {
-  "name": "Fresh Faced Skin Care",
-  "city": "New Castle",
-  "state": "DE",
-  "street_address": "204 Delaware Street",
-  "zip_code": "19720",
-  "county": "",
-  "categories": [
-   "esthetician"
-  ],
-  "website_url": "https://freshfacedskincare.com/",
-  "phone": "",
-  "source_name": "OpenStreetMap contributors",
-  "source_url": "https://www.openstreetmap.org/way/1013232192",
-  "source_external_id": "osm:way/1013232192",
-  "license_number": null,
-  "latitude": 39.6593338,
-  "longitude": -75.5637442,
-  "operational_status": "verified",
-  "checked_at": "2026-12-02",
-  "raw_name": "Fresh Faced Skin Care",
-  "website_candidate": "https://freshfacedskincare.com/",
   "website_source_url": ""
  },
  {
@@ -330,7 +330,7 @@
   "latitude": 38.4711402,
   "longitude": -75.1129436,
   "operational_status": "verified",
-  "checked_at": "2026-12-02",
+  "checked_at": "2026-12-08",
   "raw_name": "Indpendent Tattoo Inc.",
   "website_candidate": "http://independenttattoo.com/",
   "website_source_url": ""
@@ -354,7 +354,7 @@
   "latitude": 39.7285531,
   "longitude": -75.6538084,
   "operational_status": "verified",
-  "checked_at": "2026-12-02",
+  "checked_at": "2026-12-08",
   "raw_name": "Hand & Stone",
   "website_candidate": "https://handandstone.com/locations/wilmington-kirkwood-highway/",
   "website_source_url": ""
@@ -378,7 +378,7 @@
   "latitude": 39.8047956,
   "longitude": -75.5500399,
   "operational_status": "verified",
-  "checked_at": "2026-12-02",
+  "checked_at": "2026-12-08",
   "raw_name": "Hand & Stone",
   "website_candidate": "https://handandstone.com/locations/north-wilmington-brandywine/",
   "website_source_url": ""
@@ -402,7 +402,7 @@
   "latitude": 39.6706866,
   "longitude": -75.6501329,
   "operational_status": "verified",
-  "checked_at": "2026-12-02",
+  "checked_at": "2026-12-08",
   "raw_name": "Massage Envy",
   "website_candidate": "https://locations.massageenvy.com/delaware/newark/3148-fashion-center-blvd..html",
   "website_source_url": ""
@@ -426,7 +426,7 @@
   "latitude": 39.8336425,
   "longitude": -75.5407984,
   "operational_status": "verified",
-  "checked_at": "2026-12-02",
+  "checked_at": "2026-12-08",
   "raw_name": "Massage Envy",
   "website_candidate": "https://locations.massageenvy.com/delaware/wilmington/5615-concord-pike.html",
   "website_source_url": ""
@@ -450,7 +450,7 @@
   "latitude": 39.7728031,
   "longitude": -75.7101163,
   "operational_status": "verified",
-  "checked_at": "2026-12-02",
+  "checked_at": "2026-12-08",
   "raw_name": "Healthy Foot Care",
   "website_candidate": "https://healthyfootcaredelaware.com/",
   "website_source_url": ""

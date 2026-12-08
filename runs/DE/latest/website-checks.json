@@ -2,156 +2,155 @@
  "http://ispanails.net/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 61
+  "ms": 33
  },
  "http://perfectnailsde.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 93
+  "ms": 67
  },
  "https://www.maureenssalonandspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 187
+  "ms": 197
  },
  "https://www.sephora.com/happening/stores/newark": {
   "status": "blocked",
   "http_status": 403,
-  "ms": 272
- },
- "https://bellebeautenailsincwilmington.com/": {
-  "status": "error",
-  "error": "ECONNREFUSED",
-  "ms": 288
- },
- "https://btantanningsalons.net/locations/b-tan-kirkwood-hwy/": {
-  "status": "error",
-  "error": "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR",
-  "ms": 471
- },
- "https://www.bathandbodyworks.com/": {
-  "status": "error",
-  "http_status": 307,
-  "ms": 423
+  "ms": 184
  },
  "https://www.bluepalmtanning.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://bluepalmtanning.com/",
-  "ms": 688
+  "ms": 342
+ },
+ "https://btantanningsalons.net/locations/b-tan-kirkwood-hwy/": {
+  "status": "error",
+  "error": "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR",
+  "ms": 442
  },
  "https://oanhsnails.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 533
+  "ms": 94
  },
- "https://www.ulta.com/stores/wilmington-de-86": {
+ "https://locations.waxcenter.com/de/newark/newark-christiana-fashion-center-0804.html": {
   "status": "live",
   "http_status": 200,
-  "ms": 844
+  "ms": 317
  },
  "https://handandstone.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 361
- },
- "https://www.ulta.com/stores/newark-de-1036": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 852
- },
- "https://1401bell.com/": {
-  "status": "error",
-  "error": "ERR_TLS_CERT_ALTNAME_INVALID",
-  "ms": 280
- },
- "https://www.suntaninc.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 208
+  "ms": 147
  },
  "https://www.mysalonsuite.com/wilmington": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.mysalonsuite.com/wilmington/",
-  "ms": 1100
+  "ms": 632
+ },
+ "https://www.ulta.com/stores/wilmington-de-86": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 670
+ },
+ "https://1401bell.com/": {
+  "status": "error",
+  "error": "ERR_TLS_CERT_ALTNAME_INVALID",
+  "ms": 199
+ },
+ "https://www.suntaninc.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 105
  },
  "https://www.ulta.com/stores/rehoboth-beach-de-1691": {
   "status": "live",
   "http_status": 200,
-  "ms": 318
+  "ms": 198
  },
  "https://barefootonthebeachspa.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.barefootonthebeachspa.com/",
-  "ms": 394
- },
- "https://locations.waxcenter.com/de/newark/newark-christiana-fashion-center-0804.html": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 954
+  "ms": 227
  },
  "https://www.lush.com/us/en_us/shops/lush-cosmetics-christiana-mall?id=US673": {
   "status": "blocked",
   "http_status": 403,
-  "ms": 213
+  "ms": 70
  },
- "https://stores.maccosmetics.com/us/de/newark/715-christiana-mall-drive": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 292
- },
- "https://locations.waxcenter.com/de/wilmington/wilmington-0355.html": {
+ "https://www.bathandbodyworks.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 840
- },
- "https://handandstone.com/locations/north-wilmington-brandywine/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 188
- },
- "http://independenttattoo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 269
- },
- "https://freshfacedskincare.com/": {
-  "status": "live",
-  "http_status": 202,
-  "ms": 345
+  "ms": 786
  },
  "https://handandstone.com/locations/wilmington-kirkwood-highway/": {
   "status": "live",
   "http_status": 200,
-  "ms": 243
+  "ms": 70
+ },
+ "https://www.ulta.com/stores/newark-de-1036": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 805
+ },
+ "https://freshfacedskincare.com/": {
+  "status": "error",
+  "error": "UND_ERR_SOCKET",
+  "ms": 142
+ },
+ "https://locations.waxcenter.com/de/wilmington/wilmington-0355.html": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 550
+ },
+ "https://handandstone.com/locations/north-wilmington-brandywine/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 112
  },
  "https://buffcitysoap.com/pages/stores/wilmington-de": {
   "status": "live",
   "http_status": 200,
-  "ms": 388
+  "ms": 246
+ },
+ "http://independenttattoo.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 267
+ },
+ "https://stores.maccosmetics.com/us/de/newark/715-christiana-mall-drive": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 434
+ },
+ "https://locations.massageenvy.com/delaware/wilmington/5615-concord-pike.html": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 252
+ },
+ "https://bellebeautenailsincwilmington.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1349
  },
  "https://locations.massageenvy.com/delaware/newark/3148-fashion-center-blvd..html": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://locations.massageenvy.com/delaware/newark/3148-fashion-center-blvd-.html",
-  "ms": 535
- },
- "https://locations.massageenvy.com/delaware/wilmington/5615-concord-pike.html": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 606
+  "ms": 410
  },
  "https://www.bethanymassage.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.bethanymassage.com/cgi-sys/suspendedpage.cgi",
-  "ms": 746
+  "status": "error",
+  "error": "CERT_HAS_EXPIRED",
+  "ms": 447
  },
  "https://healthyfootcaredelaware.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 3896
+  "ms": 1289
  }
 }

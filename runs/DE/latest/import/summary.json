@@ -1,17 +1,17 @@
 {
  "state": "DE",
- "checked_at": "2026-12-02",
- "candidates": 113,
+ "checked_at": "2026-12-08",
+ "candidates": 115,
  "existing_compared": 0,
  "publish": 19,
- "review": 94,
+ "review": 96,
  "skipped": 0,
  "enrich_existing": 0,
  "publish_with_website": 19,
  "publish_with_street": 19,
- "publish_with_phone": 16,
+ "publish_with_phone": 17,
  "review_reasons": {
-  "map_only_without_website": 69,
+  "map_only_without_website": 71,
   "map_website_not_confirmed_live": 7,
   "missing_city": 18
  },
@@ -19,37 +19,35 @@
  "publish_categories": {
   "stylist": 5,
   "spray_tan_specialist": 2,
+  "makeup_artist": 2,
   "waxing_specialist": 2,
   "nail_technician": 1,
   "massage_therapist": 6,
-  "makeup_artist": 1,
-  "esthetician": 1,
   "tattoo_artist": 1
  },
  "publish_sources": {
   "OpenStreetMap contributors": 19
  },
  "publish_cities": {
-  "Wilmington": 6,
+  "Wilmington": 7,
   "Newark": 4,
   "Middletown": 2,
   "Rehoboth Beach": 2,
   "Pike Creek Valley": 1,
   "Lewes": 1,
-  "New Castle": 1,
   "Selbyville": 1,
   "Hockessin": 1
  },
  "review_cities": {
   "(no city)": 18,
   "Newark": 13,
-  "Wilmington": 10,
   "Rehoboth Beach": 10,
+  "Wilmington": 9,
   "Dover": 6,
   "Millsboro": 6,
-  "New Castle": 4,
+  "Pike Creek Valley": 5,
+  "New Castle": 5,
   "Bear": 3,
-  "Pike Creek Valley": 3,
   "Hockessin": 3,
   "Lewes": 3,
   "Pike Creek": 2,
@@ -60,10 +58,10 @@
   "Bethany Beach": 1,
   "Brookside": 1,
   "Milton": 1,
+  "Newport": 1,
   "Seaford": 1,
   "Middletown": 1,
-  "Delmar": 1,
-  "Newport": 1
+  "Delmar": 1
  },
  "batches": 1
 }
