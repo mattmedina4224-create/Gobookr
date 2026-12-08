@@ -21,15 +21,15 @@
  "communities_outside_census_places": [
   {
    "city": "Cypress",
-   "shops": 314
+   "shops": 315
   },
   {
    "city": "New Caney",
-   "shops": 69
+   "shops": 70
   },
   {
    "city": "Kingwood",
-   "shops": 57
+   "shops": 62
   },
   {
    "city": "Porter",
@@ -1247,163 +1247,163 @@
  "top_covered_places": [
   {
    "name": "Houston",
-   "shops": 4054
+   "shops": 4102
   },
   {
    "name": "San Antonio",
-   "shops": 2475
+   "shops": 2499
   },
   {
    "name": "Dallas",
-   "shops": 1819
+   "shops": 1891
   },
   {
    "name": "Austin",
-   "shops": 1501
+   "shops": 1589
   },
   {
    "name": "Fort Worth",
-   "shops": 1165
+   "shops": 1183
   },
   {
    "name": "El Paso",
-   "shops": 858
+   "shops": 862
   },
   {
    "name": "Plano",
-   "shops": 698
+   "shops": 722
   },
   {
    "name": "Katy",
-   "shops": 633
+   "shops": 635
   },
   {
    "name": "Arlington",
-   "shops": 613
+   "shops": 620
   },
   {
    "name": "Frisco",
-   "shops": 589
+   "shops": 603
   },
   {
    "name": "Spring",
-   "shops": 512
+   "shops": 527
   },
   {
    "name": "Lubbock",
-   "shops": 439
+   "shops": 445
   },
   {
    "name": "Corpus Christi",
-   "shops": 394
+   "shops": 398
   },
   {
    "name": "McAllen",
-   "shops": 366
-  },
-  {
-   "name": "Irving",
-   "shops": 338
+   "shops": 369
   },
   {
    "name": "Sugar Land",
-   "shops": 335
+   "shops": 346
   },
   {
-   "name": "Garland",
-   "shops": 327
+   "name": "Irving",
+   "shops": 342
   },
   {
    "name": "Round Rock",
-   "shops": 317
+   "shops": 334
+  },
+  {
+   "name": "Garland",
+   "shops": 329
   },
   {
    "name": "Amarillo",
-   "shops": 310
+   "shops": 319
   },
   {
    "name": "Laredo",
-   "shops": 310
+   "shops": 311
   },
   {
    "name": "Richardson",
-   "shops": 285
+   "shops": 294
   },
   {
    "name": "McKinney",
-   "shops": 275
+   "shops": 281
   },
   {
    "name": "Southlake",
+   "shops": 264
+  },
+  {
+   "name": "Rockwall",
+   "shops": 258
+  },
+  {
+   "name": "Lewisville",
    "shops": 258
   },
   {
    "name": "Brownsville",
-   "shops": 254
-  },
-  {
-   "name": "Lewisville",
-   "shops": 253
+   "shops": 255
   },
   {
    "name": "Waco",
-   "shops": 247
-  },
-  {
-   "name": "Rockwall",
-   "shops": 244
+   "shops": 253
   },
   {
    "name": "Pearland",
-   "shops": 239
+   "shops": 241
   },
   {
    "name": "Tyler",
-   "shops": 235
+   "shops": 237
   },
   {
    "name": "Odessa",
-   "shops": 233
+   "shops": 237
   },
   {
    "name": "Conroe",
-   "shops": 231
+   "shops": 234
   },
   {
    "name": "Humble",
-   "shops": 229
+   "shops": 230
   },
   {
    "name": "Midland",
-   "shops": 225
+   "shops": 228
   },
   {
    "name": "Allen",
-   "shops": 215
+   "shops": 222
   },
   {
    "name": "Pasadena",
-   "shops": 215
+   "shops": 217
+  },
+  {
+   "name": "Georgetown",
+   "shops": 204
   },
   {
    "name": "Abilene",
-   "shops": 200
+   "shops": 201
   },
   {
    "name": "Mission",
    "shops": 199
   },
   {
+   "name": "Mesquite",
+   "shops": 199
+  },
+  {
    "name": "Keller",
    "shops": 196
-  },
-  {
-   "name": "Mesquite",
-   "shops": 196
-  },
-  {
-   "name": "New Braunfels",
-   "shops": 195
   }
  ],
  "uncovered_places_with_held_candidates": [
@@ -1453,6 +1453,11 @@
    "held_candidates": 2
   },
   {
+   "name": "University Park",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
    "name": "Allison",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
@@ -1468,7 +1473,22 @@
    "held_candidates": 1
   },
   {
+   "name": "Bolivar Peninsula",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Briarcliff",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Brushy Creek",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Carbon",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -1504,6 +1524,11 @@
   },
   {
    "name": "Fort Davis",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Fort Hood",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
@@ -1593,6 +1618,11 @@
    "held_candidates": 1
   },
   {
+   "name": "Pecan Plantation",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Plains",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
@@ -1633,12 +1663,22 @@
    "held_candidates": 1
   },
   {
+   "name": "Spring Valley Village",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "St. Jo",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
    "name": "Sundown",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Sunray",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -1653,11 +1693,6 @@
    "held_candidates": 1
   },
   {
-   "name": "University Park",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Volente",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
@@ -1666,8 +1701,13 @@
    "name": "Welch",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
+  },
+  {
+   "name": "West Odessa",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 858,
+ "uncovered_places_without_candidates": 850,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
