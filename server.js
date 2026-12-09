@@ -14,6 +14,7 @@ const { checkAuthRateLimit } = require('./lib/rate-limit');
 
 installBillingBanner(layoutModule);
 installSquareDashboardCard(layoutModule);
+require('./lib/ai-guide/install').installAiGuide(layoutModule);
 
 const router = new Router();
 require('./routes/public')(router);
@@ -36,6 +37,7 @@ require('./routes/embedded-billing')(router);
 require('./routes/billing')(router);
 require('./routes/square')(router);
 require('./routes/meta-connect')(router);
+require('./routes/ai-guide')(router);
 require('./routes/shops')(router);
 require('./routes/shop-profile-routes')(router);
 require('./routes/recruiting')(router);

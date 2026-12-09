@@ -185,6 +185,7 @@ module.exports = function (router) {
     }
     const features = ui.table([{ label: 'Feature' }, { label: 'Status' }, { label: 'What it does' }], [
       ['<strong>AI Profile Builder</strong>', ui.badge('Built · awaiting approval', 'accent'), 'Drafts bios, specialties and service descriptions from a professional’s own details. They approve every item.'],
+      ['<strong><a href="/admin/ai-guide">AI Guide</a></strong>', ui.badge('Built · off until you turn it on', 'accent'), 'Walkthroughs and setup checklists for new customers, professionals and business owners, plus a help assistant. AI answers only for questions the FAQ can’t answer.'],
       ['<strong>AI Portfolio Organizer</strong>', ui.badge('Planned', 'neutral'), 'Suggests tags and galleries for uploaded work photos. Professionals confirm tags before they’re searchable.'],
       ['<strong>AI Beauty Match</strong>', ui.badge('Planned', 'neutral'), 'Customers describe what they want in plain words; Tovara searches real listings and explains each match.'],
     ]);

@@ -109,8 +109,8 @@ function app(options = {}) {
     fetch: async () => ({ ok: true, json: async () => ({ aud: 'test-client', email_verified: true, exp: Math.floor(Date.now() / 1000) + 300, email: 'existing0@example.test', sub: 'google-owner' }) }),
   });
   const dependencies = { './routes/admin': adminRoute, './routes/google': googleRoute, './routes/auth': authRoute, './routes/claim': claimRoute, './lib/auth': auth, './lib/layout': common['../lib/layout'],
-    './lib/pro-billing-banner': { installBillingBanner() {} }, './lib/square-dashboard-card': { installSquareDashboardCard() {} }, './lib/rate-limit': { checkAuthRateLimit: () => ({ allowed: true }) } };
-  for (const file of ['pro-email-confirmation', 'meta-connect', 'public', 'become-pro', 'pro', 'onboarding', 'customer', 'following', 'legal', 'embedded-billing', 'billing', 'square', 'shops', 'shop-dashboard', 'shop-billing', 'business-account', 'business-team', 'admin-expansion', 'shop-profile-routes', 'admin-access', 'marketplace-admin', 'admin-console', 'recruiting']) dependencies[`./routes/${file}`] = () => {};
+    './lib/pro-billing-banner': { installBillingBanner() {} }, './lib/square-dashboard-card': { installSquareDashboardCard() {} }, './lib/ai-guide/install': { installAiGuide() {} }, './lib/rate-limit': { checkAuthRateLimit: () => ({ allowed: true }) } };
+  for (const file of ['pro-email-confirmation', 'meta-connect', 'ai-guide', 'public', 'become-pro', 'pro', 'onboarding', 'customer', 'following', 'legal', 'embedded-billing', 'billing', 'square', 'shops', 'shop-dashboard', 'shop-billing', 'business-account', 'business-team', 'admin-expansion', 'shop-profile-routes', 'admin-access', 'marketplace-admin', 'admin-console', 'recruiting']) dependencies[`./routes/${file}`] = () => {};
   dependencies['./lib/router'] = load('lib/router.js', { '../routes/home': () => {} });
   let handle;
   dependencies['node:http'] = { createServer(fn) { handle = fn; return { listen() {} }; } };

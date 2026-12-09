@@ -8,7 +8,7 @@ const path = require('path');
 
 const root = path.join(__dirname, '..');
 const read = (p) => fs.readFileSync(path.join(root, p), 'utf8');
-const ADMIN_FILES = ['routes/admin.js', 'routes/admin-console.js', 'routes/marketplace-admin.js', 'routes/admin-expansion.js'];
+const ADMIN_FILES = ['routes/admin.js', 'routes/admin-console.js', 'routes/marketplace-admin.js', 'routes/admin-expansion.js', 'routes/ai-guide.js'];
 
 // ---- stub database: records every statement; admin check passes only for the admin session token ----
 const statements = [];
@@ -35,7 +35,7 @@ function makeCtx(query = {}, admin = true) {
   return { res, query, params: {}, currentUser: { id: 1, name: 'Admin', email: 'owner@example.com', role: 'admin' }, session: { token: admin ? adminToken : 'someone-else', csrf_token: 'csrf' } };
 }
 const router = makeRouter();
-for (const f of ['routes/admin', 'routes/admin-console', 'routes/marketplace-admin', 'routes/admin-expansion']) require(path.join(root, f))(router);
+for (const f of ['routes/admin', 'routes/admin-console', 'routes/marketplace-admin', 'routes/admin-expansion', 'routes/ai-guide']) require(path.join(root, f))(router);
 const ui = require(path.join(root, 'lib/admin-ui'));
 
 test('every admin route checks admin access on its first line', () => {

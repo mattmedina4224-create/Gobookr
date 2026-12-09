@@ -55,10 +55,10 @@ function app() {
       if (!role) return null;
       return { user: { id: role === 'other' ? 2 : 1, role: role === 'other' ? 'customer' : role }, session: { csrf_token: 'valid' } };
     } },
-    './lib/pro-billing-banner': { installBillingBanner() {} }, './lib/square-dashboard-card': { installSquareDashboardCard() {} },
+    './lib/pro-billing-banner': { installBillingBanner() {} }, './lib/square-dashboard-card': { installSquareDashboardCard() {} }, './lib/ai-guide/install': { installAiGuide() {} },
     './lib/rate-limit': { checkAuthRateLimit: () => ({ allowed: true }) },
   };
-  for (const name of ['pro-email-confirmation','meta-connect','following','public','auth','become-pro','google','pro','onboarding','admin','legal','claim','embedded-billing','billing','square','shops','shop-dashboard','shop-billing','business-account','business-team','admin-expansion','shop-profile-routes', 'admin-access', 'marketplace-admin', 'admin-console', 'recruiting']) dependencies['./routes/' + name] = () => {};
+  for (const name of ['pro-email-confirmation','meta-connect','ai-guide','following','public','auth','become-pro','google','pro','onboarding','admin','legal','claim','embedded-billing','billing','square','shops','shop-dashboard','shop-billing','business-account','business-team','admin-expansion','shop-profile-routes', 'admin-access', 'marketplace-admin', 'admin-console', 'recruiting']) dependencies['./routes/' + name] = () => {};
   dependencies['./routes/customer'] = customerRoute;
   let handle;
   dependencies['node:http'] = { createServer(fn) { handle = fn; return { listen() {} }; } };
