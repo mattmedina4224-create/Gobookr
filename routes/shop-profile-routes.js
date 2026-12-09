@@ -52,6 +52,7 @@ const back = (ctx, shop, where, message, type = 'success') =>
 const where = (ctx, fallback) => (/^\/dashboard\/shop\?shop=\d+&(step=[1-6]|tab=[a-z]+)$/.test(String(ctx.body?.next || '')) ? String(ctx.body.next).split('&').slice(1).join('&') : fallback);
 const origin = (ctx) => process.env.APP_URL || (ctx.req?.headers?.host ? `https://${ctx.req.headers.host}` : 'https://gobookr.com');
 
+const guideOn = () => { try { return require('../lib/guide').settings().guide; } catch (_) { return false; } };
 function dashboardData(ctx, shop, extra = {}) {
   const profile = P.loadProfile(shop.id, { fresh: true });
   const team = P.teamForOwner(shop.id);
@@ -66,7 +67,7 @@ function dashboardData(ctx, shop, extra = {}) {
     user: { email: user.email, name: user.name, role: user.role }, pro,
     analytics: ShopAnalytics.summary(shop.id), activity: activityFor(shop, profile, team),
     // Hiring (Business Pro) and Merch Studio are not released yet; their sections say so instead of linking nowhere.
-    flags: { hiring: false, merch: false }, ...extra };
+    flags: { hiring: false, merch: false }, guide: guideOn(), ...extra };
 }
 
 // Real, dated events only: claim approval, publishing, edits, photos, services and team changes.
