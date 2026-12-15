@@ -167,3 +167,22 @@
 .sp-cover-fallback .sp-cover-initial { display: none; }
 .sp-logo-fallback { background: var(--gb-iris-wash); color: var(--gb-iris-ink); }
 @media (max-width: 700px) { .sp-cover.sp-cover-fallback { height: 140px; } }
+
+/* Launch polish (Dec 2026): name-first header when the business has no photos yet.
+   No letter tiles, no empty picture frames. */
+.sp-cover.sp-cover-fallback { height: 12px; min-height: 0; border: 0; border-radius: var(--gb-r-pill); background: linear-gradient(90deg, var(--gb-iris-wash), var(--gb-cloud)); }
+.sp-head.no-cover .sp-identity { padding-top: var(--gb-8); }
+.sp-head.no-logo .sp-identity { grid-template-columns: minmax(0, 1fr) auto; }
+.sp-head.no-cover.has-logo .sp-logo { margin-top: 0; }
+.sp-actions .btn:not(.secondary) { min-height: 48px; padding: 0 22px; font-size: 1rem; }
+.sp-member.no-photo .sp-member-main { gap: 0; }
+.sp-member-text strong { font-size: 1.0625rem; }
+.sp-member-actions .btn.small { min-height: 38px; padding: 0 18px; }
+.sp-section h2 { letter-spacing: -.02em; }
+.sp-claim { border: 1px solid var(--gb-line); background: var(--gb-cloud); }
+@media (max-width: 760px) {
+  .sp-cover.sp-cover-fallback { display: none; }
+  .sp-head.no-cover .sp-identity { padding-top: var(--gb-6); }
+  .sp-head.no-logo .sp-identity { grid-template-columns: minmax(0, 1fr); }
+  .sp { padding-bottom: 88px; }
+}

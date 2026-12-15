@@ -54,6 +54,9 @@ const PAGES = [
         status = resp ? resp.status() : 0;
       } catch (e) { errors.push('navigation: ' + e.message); }
       const ms = Date.now() - t0;
+      // Trigger lazy images, then return to the top so fixed bars sit where a visitor sees them.
+      await tab.evaluate(async () => { for (let y = 0; y < document.body.scrollHeight; y += 600) { window.scrollTo(0, y); await new Promise((r) => setTimeout(r, 60)); } window.scrollTo(0, 0); }).catch(() => {});
+      await tab.waitForTimeout(400);
       const overflow = await tab.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth).catch(() => null);
       const file = `${page.name}-${device}.png`;
       await tab.screenshot({ path: path.join(out, file), fullPage: true }).catch((e) => errors.push('screenshot: ' + e.message));

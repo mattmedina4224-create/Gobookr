@@ -1204,3 +1204,132 @@ td { border-bottom: 1px solid var(--gb-line); padding: 12px; vertical-align: top
 }
 @media (prefers-reduced-motion: reduce) { .gb-cat-rail { scroll-behavior: auto; } .gb-cat img { transition: none; } }
 .gb-cat-sub { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* ==========================================================================
+   10. Launch polish (Dec 2026)
+   One consistent card language for search, profiles and businesses. Calm
+   surfaces, one border weight, Peach only on primary actions. Every listing
+   looks finished without photos, reviews or a bio.
+   ========================================================================== */
+
+/* Shared bits */
+.tv-dot { color: var(--gb-line-strong); margin: 0 8px; }
+.tv-badge-quiet { background: var(--gb-cloud) !important; color: var(--gb-ink-2) !important; border: 1px solid var(--gb-line) !important; }
+.listing-report-line { max-width: var(--gb-max); margin: 0 auto; padding: 8px clamp(18px, 4vw, 32px) 48px !important; }
+.listing-report-line a { color: var(--gb-ink-3); font-size: .8125rem; }
+
+/* Distance is information, not an accent: never Peach text on white */
+.market-distance, .distance-away, .profile-distance { color: var(--gb-ink-2) !important; font-weight: 600 !important; }
+
+/* ---- Search results ---------------------------------------------------- */
+.pro-grid { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; gap: 16px !important; }
+@media (max-width: 1080px) { .pro-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; } }
+@media (max-width: 680px) { .pro-grid { grid-template-columns: minmax(0, 1fr) !important; gap: 12px !important; } }
+.pro-grid > .favorite-card, .pro-grid > .favorite-card:has(.no-photo) { border: 1px solid var(--gb-line) !important; border-top-width: 1px !important; border-radius: var(--gb-r-lg) !important; background: var(--gb-white); overflow: hidden; }
+.pro-grid > .favorite-card.tv-result-biz { background: var(--gb-cloud); }
+.pro-grid > .favorite-card.tv-result:hover { border-color: var(--gb-line-strong) !important; box-shadow: var(--gb-shadow-2); }
+.tv-result .pro-card { flex: 1 1 auto; text-decoration: none; color: inherit; background: transparent !important; border: 0 !important; box-shadow: none !important; transform: none !important; }
+.tv-result .pro-card .market-pro-info, .tv-result .pro-card.no-photo .market-pro-info { padding: 18px 64px 4px 20px !important; }
+.tv-result .business-card .market-pro-info { padding-right: 20px !important; }
+.tv-kind { display: inline-flex; align-items: center; gap: 6px; margin: 0 0 8px; color: var(--gb-ink-3); font-size: .75rem; font-weight: 600; }
+.tv-kind svg { width: 14px; height: 14px; flex: 0 0 14px; }
+.tv-kind-biz { color: var(--gb-iris-ink); }
+.tv-result .market-name-row { flex-wrap: wrap; }
+.tv-result .market-name-row h3 { font-size: 1.125rem !important; line-height: 1.25; white-space: normal !important; overflow: visible; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.tv-claimed { display: inline-flex; align-items: center; padding: 1px 8px; border-radius: var(--gb-r-pill); background: var(--gb-mint-wash); color: var(--gb-mint-ink); font-size: .6875rem; font-weight: 600; }
+.tv-result .market-specialties { margin-top: 4px; color: var(--gb-ink-2); font-weight: 550; font-size: .875rem; }
+.tv-result .market-workplace { margin-top: 2px; color: var(--gb-ink-3); font-size: .875rem; }
+.tv-result .market-meta { gap: 6px 14px; margin-top: 14px; color: var(--gb-ink-3); font-size: .8125rem; }
+.tv-result .market-place { display: inline-flex; align-items: center; gap: 4px; min-width: 0; }
+.tv-result .market-place svg { width: 14px; height: 14px; flex: 0 0 14px; color: var(--gb-ink-3); }
+.tv-card-actions { display: flex; gap: 8px; padding: 14px 20px 18px; }
+.tv-card-actions .btn { flex: 1 1 0; min-height: 42px; padding: 0 14px; border-radius: var(--gb-r-sm); font-size: .875rem; font-weight: 600; justify-content: center; white-space: nowrap; }
+.tv-card-actions .btn.secondary { background: var(--gb-white); }
+.pro-grid > .favorite-card.tv-result .market-claim-link { margin: 0 20px; padding: 10px 0 14px; border-top: 1px solid var(--gb-line); color: var(--gb-ink-3); font-size: .8125rem; font-weight: 500; }
+.pro-grid > .favorite-card.tv-result .market-claim-link:hover { color: var(--gb-iris-ink); }
+.tv-active-filters { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: -6px 0 18px; }
+.tv-active-filters > span { color: var(--gb-ink-3); font-size: .8125rem; font-weight: 550; margin-right: 2px; }
+.tv-filter-chip { display: inline-flex; align-items: center; gap: 8px; min-height: 34px; padding: 0 10px 0 14px; border: 1px solid var(--gb-line-strong); border-radius: var(--gb-r-pill); background: var(--gb-white); color: var(--gb-ink); font-size: .8125rem; font-weight: 550; text-decoration: none; }
+.tv-filter-chip:hover { border-color: var(--gb-ink-3); }
+.tv-chip-x { display: grid; place-items: center; width: 18px; height: 18px; border-radius: 50%; background: var(--gb-cloud); color: var(--gb-ink-2); font-size: .875rem; line-height: 1; }
+.tv-filter-clear { color: var(--gb-ink-2); font-size: .8125rem; font-weight: 550; text-decoration: underline; text-underline-offset: 3px; }
+.result-type-tabs a { white-space: nowrap; }
+.search-results-page .empty-state { padding: clamp(32px, 6vw, 56px) 24px; border: 1px dashed var(--gb-line-strong); border-radius: var(--gb-r-lg); background: var(--gb-white); text-align: center; }
+.search-results-page .empty-state h3 { font-size: 1.25rem; margin: 0 0 6px; }
+.search-results-page .empty-state p { max-width: 46ch; margin: 0 auto 18px; color: var(--gb-ink-2); }
+/* While results load (slow networks), dim the old grid instead of leaving it looking final */
+body.tv-loading .pro-grid { opacity: .5; transition: opacity .15s var(--gb-ease); }
+
+/* Homepage cards: the same calm card, no colored top strip */
+.gb-pro-card, .gb-pro-card.no-photo, .gb-pro-card.has-cover:not(.no-photo), .gb-biz-card { border-top: 1px solid var(--gb-line) !important; }
+.gb-biz-card .gb-biz-kind { color: var(--gb-ink-2); }
+.gb-biz-card::before { content: "Business"; display: block; margin-bottom: 8px; color: var(--gb-iris-ink); font-size: .75rem; font-weight: 600; }
+
+/* Homepage hero search: room for the full placeholders */
+.home-shell .gb-search-form { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr) auto; }
+@media (min-width: 900px) { .home-shell .gb-search, .home-shell .gb-search.home-search-card { max-width: 620px; } }
+.tv-why { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.tv-why-card { padding: clamp(22px, 3vw, 32px); border: 1px solid var(--gb-line); border-radius: var(--gb-r-lg); background: var(--gb-white); }
+.tv-why-card h3 { margin: 0 0 4px; font-size: 1.25rem; letter-spacing: -.015em; }
+.tv-why-card > p { margin: 0 0 18px; color: var(--gb-ink-2); }
+.tv-why-card ul { display: grid; gap: 12px; margin: 0 0 22px; padding: 0; list-style: none; }
+.tv-why-card li { display: grid; grid-template-columns: 20px minmax(0, 1fr); gap: 10px; color: var(--gb-ink-2); font-size: .9375rem; }
+.tv-why-card li svg { width: 18px; height: 18px; margin-top: 2px; color: var(--gb-mint-ink); }
+.tv-why-card li strong { display: block; color: var(--gb-ink); font-weight: 600; }
+.tv-why-card.is-pro { background: var(--gb-iris-wash); border-color: var(--gb-iris-line); }
+@media (max-width: 760px) { .tv-why { grid-template-columns: minmax(0, 1fr); } }
+
+/* ---- Professional profile --------------------------------------------- */
+.tv-profile.profile-page { max-width: 1120px; margin: 0 auto; padding-left: clamp(18px, 4vw, 32px) !important; padding-right: clamp(18px, 4vw, 32px) !important; }
+.tv-profile .profile-head.tv-profile-hero { display: grid !important; grid-template-columns: minmax(0, 1fr) minmax(260px, 320px) !important; gap: clamp(20px, 4vw, 48px); align-items: start; background: var(--gb-white) !important; box-shadow: none !important; }
+.tv-profile-id { display: flex; gap: 20px; align-items: flex-start; min-width: 0; }
+.tv-profile-sub { display: flex; flex-wrap: wrap; align-items: center; margin: 6px 0 0; color: var(--gb-ink-2); font-size: .9375rem; }
+.tv-profile-sub .profile-workplace { margin: 0 !important; color: var(--gb-ink) !important; font-weight: 550; }
+.tv-profile-sub .profile-location { font-size: .9375rem; color: var(--gb-ink-2) !important; }
+.tv-profile-sub .profile-distance { font-size: .9375rem; }
+.tv-book-card { padding: 18px; border: 1px solid var(--gb-line); border-radius: var(--gb-r-lg); background: var(--gb-cloud); }
+.tv-book-card .profile-book-btn { min-height: 52px !important; font-size: 1rem !important; }
+.tv-book-help { margin: 2px 0 4px; color: var(--gb-ink-3); font-size: .8125rem; line-height: 1.45; text-align: center; }
+.tv-note { padding: 12px 14px; border-radius: var(--gb-r-md); background: var(--gb-white); border: 1px solid var(--gb-line); font-size: .875rem; color: var(--gb-ink-2); }
+.tv-note strong { display: block; color: var(--gb-ink); margin-bottom: 2px; }
+.tv-note .profile-no-booking { margin: 0; }
+.tv-profile-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(260px, 320px); gap: clamp(20px, 4vw, 48px); align-items: start; margin-top: 24px; }
+.tv-profile-grid > main, .tv-profile-grid > aside { display: grid; gap: 16px; min-width: 0; }
+.tv-panel.panel { margin: 0 !important; padding: clamp(20px, 2.5vw, 26px) !important; border: 1px solid var(--gb-line) !important; border-radius: var(--gb-r-lg) !important; background: var(--gb-white) !important; box-shadow: none !important; }
+.tv-panel h2 { margin: 0 0 10px; font-size: 1.125rem !important; letter-spacing: -.01em; }
+.tv-panel p { margin: 0; color: var(--gb-ink-2); line-height: 1.6; }
+.tv-panel .gb-facts { margin: 0; }
+.tv-owner-prompt { border-style: dashed !important; background: var(--gb-cloud) !important; }
+.tv-booking-explainer .tv-source { margin-top: 12px; color: var(--gb-ink-3); font-size: .8125rem; }
+.tv-claim-card { background: var(--gb-cloud) !important; }
+.tv-claim-card .btn { margin-top: 14px; }
+.tv-link-row { display: flex; flex-wrap: wrap; gap: 8px; }
+.tv-service-list .service-row { display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-top: 1px solid var(--gb-line); }
+.tv-service-list .service-row:first-child { border-top: 0; padding-top: 2px; }
+.tv-service-list .name { font-weight: 600; color: var(--gb-ink); }
+.tv-service-list .duration { color: var(--gb-ink-3); font-size: .8125rem; margin-top: 2px; }
+.tv-service-list .price-tag { font-weight: 600; color: var(--gb-ink); white-space: nowrap; }
+.services-panel .btn.block { margin-top: 16px; }
+.tv-profile .profile-v3-tabs, .tv-profile .profile-v3-sticky-book { display: none !important; }
+/* Mobile booking bar: fixed, with room reserved so it never covers content */
+.tv-book-bar { display: none !important; }
+@media (max-width: 860px) {
+  .tv-profile .profile-head.tv-profile-hero { grid-template-columns: minmax(0, 1fr) !important; }
+  .tv-profile-grid { grid-template-columns: minmax(0, 1fr); }
+  .tv-profile.has-book-bar { padding-bottom: 92px !important; }
+  .tv-profile .tv-book-bar { display: flex !important; position: fixed; z-index: 950; left: 0; right: 0; bottom: 0; align-items: center; gap: 12px; padding: 12px clamp(16px, 4vw, 24px) calc(12px + env(safe-area-inset-bottom)); background: rgba(255, 255, 255, .97); border-top: 1px solid var(--gb-line); box-shadow: 0 -8px 24px -18px rgba(42, 33, 27, .35); backdrop-filter: saturate(1.4) blur(8px); }
+  .tv-book-bar-text { display: grid; min-width: 0; flex: 1; line-height: 1.25; }
+  .tv-book-bar-text strong { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--gb-ink); font-size: .9375rem; }
+  .tv-book-bar-text span { color: var(--gb-ink-3); font-size: .75rem; }
+  .tv-book-bar .btn { min-height: 46px; padding: 0 22px; border-radius: var(--gb-r-md); flex: 0 0 auto; }
+}
+@media (max-width: 600px) {
+  .tv-profile.profile-page { padding-left: 0 !important; padding-right: 0 !important; }
+  .tv-profile .profile-head.tv-profile-hero { padding: 20px 18px !important; }
+  .tv-profile-grid { padding: 0 16px; margin-top: 16px; }
+  .tv-profile-id { gap: 14px; }
+  .tv-book-card { padding: 14px; }
+}
+
+/* ---- Signed-in app header: same lowercase wordmark as the marketing header */
+.gb-apphead-brand .brand-word { font-family: var(--gb-font-display); font-weight: 800; font-size: 1.375rem; letter-spacing: -.055em; color: var(--gb-ink); }

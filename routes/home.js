@@ -161,6 +161,34 @@ module.exports = function (router) {
     </div>
   </section>
 
+  <section class="gb-section" aria-labelledby="home-why-title" style="padding-top:0">
+    <div class="container">
+      <div class="gb-section-head"><div><h2 id="home-why-title">Why Tovara</h2><p>One place to find local beauty and personal-care professionals, and to be found by new clients.</p></div></div>
+      <div class="tv-why">
+        <article class="tv-why-card">
+          <h3>For customers</h3>
+          <p>Find the right person, not just the closest chair.</p>
+          <ul>
+            <li>${ICON.check}<span><strong>Real local listings</strong>Built from public business and booking records, then kept current by the professionals who claim them.</span></li>
+            <li>${ICON.check}<span><strong>Compare before you book</strong>See specialties, where they work, services and photos when they’ve added them.</span></li>
+            <li>${ICON.check}<span><strong>Book where they already book</strong>Booking opens the professional’s own scheduling page. Tovara is free for customers.</span></li>
+          </ul>
+          <a class="btn secondary" href="/search?type=professionals">Find a professional</a>
+        </article>
+        <article class="tv-why-card is-pro">
+          <h3>For professionals and businesses</h3>
+          <p>Your profile may already be here. Claim it and make it yours.</p>
+          <ul>
+            <li>${ICON.check}<span><strong>Get found nearby</strong>Show up when clients search your service and city.</span></li>
+            <li>${ICON.check}<span><strong>Keep your booking site</strong>Clients go straight to the scheduling tool you already use.</span></li>
+            <li>${ICON.check}<span><strong>Simple pricing</strong>Business pages are free. Tovara Professional is free for 30 days, then $20/month.</span></li>
+          </ul>
+          <a class="btn" href="/join">Claim or create your profile</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
   <section class="gb-section is-tinted" aria-labelledby="home-pros-title">
     <div class="container">
       <div class="gb-section-head"><div><h2 id="home-pros-title">Professionals worth knowing</h2><p>Recently added to Tovara. Open a profile to see services, location, and where to book.</p></div><a class="gb-link" href="/search?type=professionals">Browse all professionals ${ICON.arrow}</a></div>
