@@ -16,7 +16,8 @@ test('marketplace search pages are not treated as a professional booking link', 
 
 test('profile, booking redirect and openings use the direct booking check', () => {
   const src = fs.readFileSync(path.join(__dirname, '..', 'routes', 'public.js'), 'utf8');
-  assert.equal((src.match(/directBookingUrl\(pro\.booking_url\)/g) || []).length, 3);
+  // Profile, booking redirect, openings and the search card's Book button all use the direct check.
+  assert.equal((src.match(/directBookingUrl\(pro\.booking_url\)/g) || []).length, 4);
   assert.doesNotMatch(src, /const bookingUrl = safeExternalUrl\(pro\.booking_url\)/);
   assert.match(src, /Online booking isn't listed for/);
 });

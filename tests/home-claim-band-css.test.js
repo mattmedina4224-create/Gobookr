@@ -45,5 +45,5 @@ test('phones keep the claim form and both buttons inside the card', () => {
 
 test('pages request the updated stylesheet version', () => {
   const layout = fs.readFileSync(path.join(__dirname, '../lib/layout.js'), 'utf8');
-  assert.match(layout, /gobookr-ui\.css\?v=2026-12a/);
+  assert.match(layout, /gobookr-ui\.css\?v=2026-12b/);
 });
