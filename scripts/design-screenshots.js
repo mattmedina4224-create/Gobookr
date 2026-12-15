@@ -58,6 +58,9 @@ const PAGES = [
       await tab.evaluate(async () => { for (let y = 0; y < document.body.scrollHeight; y += 600) { window.scrollTo(0, y); await new Promise((r) => setTimeout(r, 60)); } window.scrollTo(0, 0); }).catch(() => {});
       await tab.waitForTimeout(400);
       const overflow = await tab.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth).catch(() => null);
+      if (device !== 'desktop') await tab.screenshot({ path: path.join(out, `${page.name}-${device}-first-screen.png`) }).catch(() => {});
+      // Full-page captures would paint fixed bottom bars mid-page; pin them to the end of the page instead.
+      await tab.addStyleTag({ content: 'body{position:relative}.tv-book-bar,.sp-actionbar,.specialty-search-launch{position:absolute!important;bottom:0!important}' }).catch(() => {});
       const file = `${page.name}-${device}.png`;
       await tab.screenshot({ path: path.join(out, file), fullPage: true }).catch((e) => errors.push('screenshot: ' + e.message));
       report.push({ page: page.name, device, path: page.path, final_url: tab.url().replace(base, ''), status, ms, horizontal_overflow_px: overflow, errors: errors.filter((e) => !/openstreetmap|bigdatacloud|ERR_NAME_NOT_RESOLVED|net::ERR/.test(e)) });

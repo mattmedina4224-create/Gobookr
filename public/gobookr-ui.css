@@ -1333,3 +1333,4 @@ body.tv-loading .pro-grid { opacity: .5; transition: opacity .15s var(--gb-ease)
 
 /* ---- Signed-in app header: same lowercase wordmark as the marketing header */
 .gb-apphead-brand .brand-word { font-family: var(--gb-font-display); font-weight: 800; font-size: 1.375rem; letter-spacing: -.055em; color: var(--gb-ink); }
+.tv-profile-grid aside .gb-facts { grid-template-columns: minmax(0, 1fr) !important; }

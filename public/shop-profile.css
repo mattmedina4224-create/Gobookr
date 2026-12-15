@@ -170,7 +170,7 @@
 
 /* Launch polish (Dec 2026): name-first header when the business has no photos yet.
    No letter tiles, no empty picture frames. */
-.sp-cover.sp-cover-fallback { height: 12px; min-height: 0; border: 0; border-radius: var(--gb-r-pill); background: linear-gradient(90deg, var(--gb-iris-wash), var(--gb-cloud)); }
+.sp-cover.sp-cover-fallback { display: none; }
 .sp-head.no-cover .sp-identity { padding-top: var(--gb-8); }
 .sp-head.no-logo .sp-identity { grid-template-columns: minmax(0, 1fr) auto; }
 .sp-head.no-cover.has-logo .sp-logo { margin-top: 0; }

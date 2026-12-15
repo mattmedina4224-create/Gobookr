@@ -44,10 +44,10 @@ INSERT INTO shops (id, owner_user_id, name, description, city, state, street_add
 SELECT setval('shops_id_seq', 50);
 INSERT INTO shop_categories (shop_id, category, source) VALUES (1,'stylist','owner'),(1,'colorist','owner'),(2,'barber','registered_name'),(3,'nail_technician','map_tag_or_name'),(4,'massage_therapist','map_tag_or_name'),(5,'eyelash_technician','registered_name');
 INSERT INTO shop_services (shop_id, category, name, description, price_cents, price_type, duration_minutes, sort_order) VALUES
- (1, 'Cuts', 'Haircut and style', 'Consultation, wash, cut and finish.', 7500, 'from', 60, 1),
- (1, 'Color', 'Lived-in balayage', 'Hand-painted highlights with toner.', 22000, 'from', 180, 2),
- (1, 'Color', 'Root touch-up', '', 9500, 'fixed', 90, 3),
- (1, 'Treatments', 'Gloss and treatment', '', 6000, 'fixed', 45, 4);
+ (1, 'stylist', 'Haircut and style', 'Consultation, wash, cut and finish.', 7500, 'from', 60, 1),
+ (1, 'colorist', 'Lived-in balayage', 'Hand-painted highlights with toner.', 22000, 'from', 180, 2),
+ (1, 'colorist', 'Root touch-up', '', 9500, 'fixed', 90, 3),
+ (1, 'colorist', 'Gloss and treatment', '', 6000, 'fixed', 45, 4);
 INSERT INTO shop_subscriptions (shop_id, status) VALUES (1, 'inactive');
 INSERT INTO shop_team_members (shop_id, email, pro_id, status, accepted_at, sort_order, title) VALUES
  (1, 'pro.sample@example.test', 1, 'accepted', now() - interval '9 days', 1, 'Senior stylist'),
