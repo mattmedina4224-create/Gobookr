@@ -1,0 +1,372 @@
+[
+  {
+    "page": "home",
+    "device": "desktop",
+    "path": "/",
+    "final_url": "/",
+    "status": 200,
+    "ms": 863,
+    "horizontal_overflow_px": 0,
+    "errors": []
+  },
+  {
+    "page": "search-pros",
+    "device": "desktop",
+    "path": "/search?category=stylist&city=Denver",
+    "final_url": "/search?category=stylist&city=Denver",
+    "status": 200,
+    "ms": 652,
+    "horizontal_overflow_px": 0,
+    "errors": []
+  },
+  {
+    "page": "search-all",
+    "device": "desktop",
+    "path": "/search?city=Denver",
+    "final_url": "/search?city=Denver",
+    "status": 200,
+    "ms": 672,
+    "horizontal_overflow_px": 0,
+    "errors": []
+  },
+  {
+    "page": "search-businesses",
+    "device": "desktop",
+    "path": "/search?type=businesses&city=Denver",
+    "final_url": "/search?type=businesses&city=Denver",
+    "status": 200,
+    "ms": 623,
+    "horizontal_overflow_px": 0,
+    "errors": []
+  },
+  {
+    "page": "search-empty",
+    "device": "desktop",
+    "path": "/search?q=zzzz&city=Fairbanks",
+    "final_url": "/search?q=zzzz&city=Fairbanks",
+    "status": 200,
+    "ms": 621,
+    "horizontal_overflow_px": 0,
+    "errors": []
+  },
+  {
+    "page": "pro-unclaimed",
+    "device": "desktop",
+    "path": "/pro/2",
+    "final_url": "/pro/2",
+    "status": 200,
+    "ms": 610,
+    "horizontal_overflow_px": 0,
+    "errors": []
+  },
+  {
+    "page": "pro-claimed",
+    "device": "desktop",
+    "path": "/pro/1",
+    "final_url": "/pro/1",
+    "status": 200,
+    "ms": 613,
+    "horizontal_overflow_px": 0,
+    "errors": []
+  },
+  {
+    "page": "pro-claim",
+    "device": "desktop",
+    "path": "/pro/2/claim",
+    "final_url": "/pro/2/claim",
+    "status": 200,
+    "ms": 578,
+    "horizontal_overflow_px": 0,
+    "errors": []
+  },
+  {
+    "page": "shop-claimed",
+    "device": "desktop",
+    "path": "/shop/1",
+    "final_url": "/shop/1",
+    "status": 200,
+    "ms": 1258,
+    "horizontal_overflow_px": 0,
+    "errors": []
+  },
+  {
+    "page": "shop-unclaimed",
+    "device": "desktop",
+    "path": "/shop/2",
+    "final_url": "/shop/2",
+    "status": 200,
+    "ms": 1253,
+    "horizontal_overflow_px": 0,
+    "errors": []
+  },
+  {
+    "page": "shop-claim",
+    "device": "desktop",
+    "path": "/shop/2/claim",
+    "final_url": "/shop/2/claim",
+    "status": 200,
+    "ms": 606,
+    "horizontal_overflow_px": 0,
+    "errors": []
+  },
+  {
+    "page": "join",
+    "device": "desktop",
+    "path": "/join",
+    "final_url": "/join",
+    "status": 200,
+    "ms": 593,
+    "horizontal_overflow_px": 0,
+    "errors": []
+  },
+  {
+    "page": "dash-pro",
+    "device": "desktop",
+    "path": "/dashboard/pro",
+    "final_url": "/dashboard/pro",
+    "status": 200,
+    "ms": 615,
+    "horizontal_overflow_px": 0,
+    "errors": []
+  },
+  {
+    "page": "dash-pro-profile",
+    "device": "desktop",
+    "path": "/dashboard/pro/profile",
+    "final_url": "/dashboard/pro/profile",
+    "status": 200,
+    "ms": 613,
+    "horizontal_overflow_px": 0,
+    "errors": []
+  },
+  {
+    "page": "dash-shop",
+    "device": "desktop",
+    "path": "/dashboard/shop",
+    "final_url": "/dashboard/shop",
+    "status": 200,
+    "ms": 636,
+    "horizontal_overflow_px": 0,
+    "errors": []
+  },
+  {
+    "page": "dash-shop-team",
+    "device": "desktop",
+    "path": "/dashboard/shop/team",
+    "final_url": "/dashboard/shop/team",
+    "status": 200,
+    "ms": 613,
+    "horizontal_overflow_px": 0,
+    "errors": []
+  },
+  {
+    "page": "home",
+    "device": "iphone",
+    "path": "/",
+    "final_url": "/",
+    "status": 200,
+    "ms": 621,
+    "horizontal_overflow_px": 0,
+    "errors": []
+  },
+  {
+    "page": "search-pros",
+    "device": "iphone",
+    "path": "/search?category=stylist&city=Denver",
+    "final_url": "/search?category=stylist&city=Denver",
+    "status": 200,
+    "ms": 639,
+    "horizontal_overflow_px": 0,
+    "errors": []
+  },
+  {
+    "page": "search-all",
+    "device": "iphone",
+    "path": "/search?city=Denver",
+    "final_url": "/search?city=Denver",
+    "status": 200,
+    "ms": 641,
+    "horizontal_overflow_px": 0,
+    "errors": []
+  },
+  {
+    "page": "search-businesses",
+    "device": "iphone",
+    "path": "/search?type=businesses&city=Denver",
+    "final_url": "/search?type=businesses&city=Denver",
+    "status": 200,
+    "ms": 617,
+    "horizontal_overflow_px": 0,
+    "errors": []
+  },
+  {
+    "page": "search-empty",
+    "device": "iphone",
+    "path": "/search?q=zzzz&city=Fairbanks",
+    "final_url": "/search?q=zzzz&city=Fairbanks",
+    "status": 200,
+    "ms": 626,
+    "horizontal_overflow_px": 0,
+    "errors": []
+  },
+  {
+    "page": "pro-unclaimed",
+    "device": "iphone",
+    "path": "/pro/2",
+    "final_url": "/pro/2",
+    "status": 200,
+    "ms": 613,
+    "horizontal_overflow_px": 0,
+    "errors": []
+  },
+  {
+    "page": "pro-claimed",
+    "device": "iphone",
+    "path": "/pro/1",
+    "final_url": "/pro/1",
+    "status": 200,
+    "ms": 618,
+    "horizontal_overflow_px": 0,
+    "errors": []
+  },
+  {
+    "page": "pro-claim",
+    "device": "iphone",
+    "path": "/pro/2/claim",
+    "final_url": "/pro/2/claim",
+    "status": 200,
+    "ms": 595,
+    "horizontal_overflow_px": 0,
+    "errors": []
+  },
+  {
+    "page": "shop-claimed",
+    "device": "iphone",
+    "path": "/shop/1",
+    "final_url": "/shop/1",
+    "status": 200,
+    "ms": 752,
+    "horizontal_overflow_px": 0,
+    "errors": []
+  },
+  {
+    "page": "shop-unclaimed",
+    "device": "iphone",
+    "path": "/shop/2",
+    "final_url": "/shop/2",
+    "status": 200,
+    "ms": 750,
+    "horizontal_overflow_px": 0,
+    "errors": []
+  },
+  {
+    "page": "shop-claim",
+    "device": "iphone",
+    "path": "/shop/2/claim",
+    "final_url": "/shop/2/claim",
+    "status": 200,
+    "ms": 580,
+    "horizontal_overflow_px": 0,
+    "errors": []
+  },
+  {
+    "page": "join",
+    "device": "iphone",
+    "path": "/join",
+    "final_url": "/join",
+    "status": 200,
+    "ms": 597,
+    "horizontal_overflow_px": 0,
+    "errors": []
+  },
+  {
+    "page": "dash-pro",
+    "device": "iphone",
+    "path": "/dashboard/pro",
+    "final_url": "/dashboard/pro",
+    "status": 200,
+    "ms": 612,
+    "horizontal_overflow_px": 0,
+    "errors": []
+  },
+  {
+    "page": "dash-pro-profile",
+    "device": "iphone",
+    "path": "/dashboard/pro/profile",
+    "final_url": "/dashboard/pro/profile",
+    "status": 200,
+    "ms": 613,
+    "horizontal_overflow_px": 0,
+    "errors": []
+  },
+  {
+    "page": "dash-shop",
+    "device": "iphone",
+    "path": "/dashboard/shop",
+    "final_url": "/dashboard/shop",
+    "status": 200,
+    "ms": 631,
+    "horizontal_overflow_px": 0,
+    "errors": []
+  },
+  {
+    "page": "dash-shop-team",
+    "device": "iphone",
+    "path": "/dashboard/shop/team",
+    "final_url": "/dashboard/shop/team",
+    "status": 200,
+    "ms": 606,
+    "horizontal_overflow_px": 0,
+    "errors": []
+  },
+  {
+    "page": "home",
+    "device": "android",
+    "path": "/",
+    "final_url": "/",
+    "status": 200,
+    "ms": 647,
+    "horizontal_overflow_px": 0,
+    "errors": []
+  },
+  {
+    "page": "search-all",
+    "device": "android",
+    "path": "/search?city=Denver",
+    "final_url": "/search?city=Denver",
+    "status": 200,
+    "ms": 645,
+    "horizontal_overflow_px": 0,
+    "errors": []
+  },
+  {
+    "page": "pro-unclaimed",
+    "device": "android",
+    "path": "/pro/2",
+    "final_url": "/pro/2",
+    "status": 200,
+    "ms": 607,
+    "horizontal_overflow_px": 0,
+    "errors": []
+  },
+  {
+    "page": "shop-claimed",
+    "device": "android",
+    "path": "/shop/1",
+    "final_url": "/shop/1",
+    "status": 200,
+    "ms": 753,
+    "horizontal_overflow_px": 0,
+    "errors": []
+  },
+  {
+    "page": "dash-shop",
+    "device": "android",
+    "path": "/dashboard/shop",
+    "final_url": "/dashboard/shop",
+    "status": 200,
+    "ms": 619,
+    "horizontal_overflow_px": 0,
+    "errors": []
+  }
+]
