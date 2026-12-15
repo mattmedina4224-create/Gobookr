@@ -1266,7 +1266,7 @@ body.tv-loading .pro-grid { opacity: .5; transition: opacity .15s var(--gb-ease)
 .gb-biz-card::before { content: "Business"; display: block; margin-bottom: 8px; color: var(--gb-iris-ink); font-size: .75rem; font-weight: 600; }
 
 /* Homepage hero search: room for the full placeholders */
-.home-shell .gb-search-form { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr) auto; }
+@media (min-width: 761px) { .home-shell .gb-search-form { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr) auto; } }
 @media (min-width: 900px) { .home-shell .gb-search, .home-shell .gb-search.home-search-card { max-width: 620px; } }
 .tv-why { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 .tv-why-card { padding: clamp(22px, 3vw, 32px); border: 1px solid var(--gb-line); border-radius: var(--gb-r-lg); background: var(--gb-white); }
@@ -1334,3 +1334,34 @@ body.tv-loading .pro-grid { opacity: .5; transition: opacity .15s var(--gb-ease)
 /* ---- Signed-in app header: same lowercase wordmark as the marketing header */
 .gb-apphead-brand .brand-word { font-family: var(--gb-font-display); font-weight: 800; font-size: 1.375rem; letter-spacing: -.055em; color: var(--gb-ink); }
 .tv-profile-grid aside .gb-facts { grid-template-columns: minmax(0, 1fr) !important; }
+
+/* Claim pages: the request on the left, what happens next on the right */
+.tv-claim-page { max-width: 1040px !important; padding-top: clamp(28px, 5vw, 56px) !important; padding-bottom: clamp(40px, 6vw, 72px) !important; }
+.tv-claim-layout { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: clamp(16px, 3vw, 32px); align-items: start; }
+.tv-claim-main.card { margin: 0; padding: clamp(22px, 3.5vw, 36px); border: 1px solid var(--gb-line); border-radius: var(--gb-r-xl); box-shadow: var(--gb-shadow-1); }
+.tv-claim-main h1 { margin: 12px 0 8px; font-size: clamp(1.75rem, 1.3rem + 1.4vw, 2.375rem); letter-spacing: -.03em; }
+.tv-claim-main .lede { margin: 0 0 20px; color: var(--gb-ink-2); }
+.tv-claim-listing { display: grid; gap: 2px; margin: 0 0 22px; padding: 16px 18px; border: 1px solid var(--gb-line); border-radius: var(--gb-r-md); background: var(--gb-cloud); }
+.tv-claim-listing strong { color: var(--gb-ink); }
+.tv-claim-listing a { margin-top: 6px; font-size: .875rem; font-weight: 600; color: var(--gb-iris-ink); }
+.tv-claim-main > .btn { min-height: 48px; padding: 0 22px; margin: 0 8px 8px 0; }
+.tv-claim-steps { padding: clamp(20px, 3vw, 28px); border: 1px solid var(--gb-line); border-radius: var(--gb-r-xl); background: var(--gb-white); }
+.tv-claim-steps h2 { margin: 0 0 16px; font-size: 1.125rem; }
+.tv-claim-steps ol { display: grid; gap: 16px; margin: 0 0 18px; padding: 0; list-style: none; counter-reset: tvstep; }
+.tv-claim-steps li { display: grid; grid-template-columns: 30px minmax(0, 1fr); gap: 4px 12px; counter-increment: tvstep; }
+.tv-claim-steps li::before { content: counter(tvstep); grid-row: span 2; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--gb-iris); color: var(--gb-on-accent); font-size: .8125rem; font-weight: 700; }
+.tv-claim-steps li strong { color: var(--gb-ink); font-size: .9375rem; }
+.tv-claim-steps li span { color: var(--gb-ink-2); font-size: .875rem; line-height: 1.5; }
+.tv-claim-steps > p { margin: 0; padding-top: 14px; border-top: 1px solid var(--gb-line); color: var(--gb-ink-3); font-size: .8125rem; }
+@media (max-width: 820px) { .tv-claim-layout { grid-template-columns: minmax(0, 1fr); } .tv-claim-main > .btn { width: 100%; margin-right: 0; } }
+
+/* Professional dashboard: the same warm palette as the rest of Tovara (no cool blue-grays, no dark tiles) */
+.pro-dashboard { --pro-border: var(--gb-line); --pro-muted: var(--gb-ink-3); --pro-ink: var(--gb-ink); --pro-soft: var(--gb-cloud); }
+.pro-dashboard .pro-card { box-shadow: none !important; border-color: var(--gb-line) !important; }
+.pro-dashboard .pro-avatar { background: var(--gb-iris-wash) !important; color: var(--gb-iris-ink) !important; border: 1px solid var(--gb-iris-line); }
+.pro-dashboard .pro-next { background: var(--gb-iris-wash) !important; border-color: var(--gb-iris-line) !important; }
+.pro-dashboard .pro-next-icon { background: var(--gb-white) !important; color: var(--gb-iris-ink) !important; }
+.pro-dash-nav a.active { background: var(--gb-white) !important; color: var(--gb-ink) !important; box-shadow: inset 3px 0 0 var(--gb-iris), 0 0 0 1px var(--gb-line); }
+.pro-dash-nav a { color: var(--gb-ink-2) !important; }
+.pro-dash-nav a:hover { background: var(--gb-cloud) !important; color: var(--gb-ink) !important; }
+.pro-main .pro-text-link { color: var(--gb-iris-ink) !important; }
