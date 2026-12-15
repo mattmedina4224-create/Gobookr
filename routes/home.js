@@ -163,8 +163,8 @@ module.exports = function (router) {
 
   <section class="gb-section" aria-labelledby="home-why-title" style="padding-top:0">
     <div class="container">
-      <div class="gb-section-head"><div><h2 id="home-why-title">Why Tovara</h2><p>One place to find local beauty and personal-care professionals, and to be found by new clients.</p></div></div>
-      <div class="tv-why">
+      <div class="gb-section-head"><div><h2 id="home-why-title">Why Tovara</h2><p>One place to find and book local beauty and personal-care professionals.</p></div></div>
+      <div>
         <article class="tv-why-card">
           <h3>For customers</h3>
           <p>Find the right person, not just the closest chair.</p>
@@ -175,16 +175,7 @@ module.exports = function (router) {
           </ul>
           <a class="btn secondary" href="/search?type=professionals">Find a professional</a>
         </article>
-        <article class="tv-why-card is-pro">
-          <h3>For professionals and businesses</h3>
-          <p>Your profile may already be here. Claim it and make it yours.</p>
-          <ul>
-            <li>${ICON.check}<span><strong>Get found nearby</strong>Show up when clients search your service and city.</span></li>
-            <li>${ICON.check}<span><strong>Keep your booking site</strong>Clients go straight to the scheduling tool you already use.</span></li>
-            <li>${ICON.check}<span><strong>Simple pricing</strong>Business pages are free. Tovara Professional is free for 30 days, then $20/month.</span></li>
-          </ul>
-          <a class="btn" href="/join">Claim or create your profile</a>
-        </article>
+
       </div>
     </div>
   </section>
@@ -229,32 +220,13 @@ module.exports = function (router) {
 
   <section class="gb-section" aria-labelledby="home-pro-title" style="padding-top:0">
     <div class="container">
-      <div class="gb-pro-band home-pro-claim-entry">
-        <div>
-          <div class="gb-band-photos" aria-hidden="true"><img src="/images/category-barber-v1.webp" alt="" loading="lazy" decoding="async" /><img src="/images/category-nails-art-v1.webp" alt="" loading="lazy" decoding="async" /><img src="/images/category-tattoos-stock-v1.webp" alt="" loading="lazy" decoding="async" /></div>
-          <h2 id="home-pro-title">Get found by clients searching near you.</h2>
-          <p>Already listed? Find and claim your profile. Not on Tovara yet? Create a new profile from scratch.</p>
-          <ul>
-            <li>${ICON.check}Keep your profile accurate and up to date</li>
-            <li>${ICON.check}Send clients to the booking site you already use</li>
-            <li>${ICON.check}Post same-day openings when you have time to fill</li>
-          </ul>
-        </div>
-        <div class="gb-claim-card">
-          <strong>Are you a professional?</strong>
-          <p>Search your name or business to see if you’re already on Tovara.</p>
-          <form class="home-claim-form" method="GET" action="/search" data-no-radius>
-            <input type="hidden" name="type" value="professionals" />
-            <input class="home-claim-input" type="search" name="q" maxlength="100" placeholder="Search your name or business" aria-label="Search your professional profile" />
-            <button class="home-claim-button btn" type="submit">Find &amp; claim my profile</button>
-          </form>
-          <div class="gb-claim-divider">or</div>
-          <div class="home-pro-entry-actions">
-            <a class="home-create-profile btn secondary gb-lg" href="/join">Create a new profile — 30 days free</a>
-            <span class="muted gb-fine">$20/month after your free trial. Cancel anytime.</span>
-          </div>
-        </div>
-      </div>
+      <article class="tv-why-card is-pro">
+        <p class="gb-fine">Built for beauty professionals</p>
+        <h2 id="home-pro-title">Grow your business with Tovara.</h2>
+        <p>Get discovered by new clients, showcase your work and keep the booking system you already love.</p>
+        <a class="btn" href="/join">Get started for free</a>
+        <p style="margin:14px 0 0;"><a class="gb-link" href="/search?type=professionals">Already listed? Claim your profile</a></p>
+      </article>
     </div>
   </section>
 </div>
