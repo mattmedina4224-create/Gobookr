@@ -1,17 +1,17 @@
 {
  "state": "MT",
- "checked_at": "2026-12-08",
+ "checked_at": "2026-12-16",
  "candidates": 425,
  "existing_compared": 0,
- "publish": 25,
- "review": 400,
+ "publish": 26,
+ "review": 399,
  "skipped": 0,
  "enrich_existing": 0,
- "publish_with_website": 25,
- "publish_with_street": 21,
- "publish_with_phone": 23,
+ "publish_with_website": 26,
+ "publish_with_street": 22,
+ "publish_with_phone": 24,
  "review_reasons": {
-  "map_only_without_website": 381,
+  "map_only_without_website": 380,
   "missing_city": 6,
   "map_website_not_confirmed_live": 9,
   "school_or_training_facility": 4
@@ -21,15 +21,15 @@
   "barber": 4,
   "stylist": 12,
   "threading_specialist": 1,
-  "esthetician": 1,
+  "esthetician": 2,
   "massage_therapist": 4,
   "tattoo_artist": 3
  },
  "publish_sources": {
-  "OpenStreetMap contributors": 25
+  "OpenStreetMap contributors": 26
  },
  "publish_cities": {
-  "Billings": 5,
+  "Billings": 6,
   "Kalispell": 4,
   "Bozeman": 4,
   "Missoula": 3,
@@ -40,7 +40,7 @@
   "Whitefish": 1
  },
  "review_cities": {
-  "Billings": 108,
+  "Billings": 107,
   "Bozeman": 56,
   "Helena": 48,
   "Missoula": 43,
