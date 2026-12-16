@@ -1,0 +1,66 @@
+{
+ "state": "SD",
+ "checked_at": "2026-12-16",
+ "candidates": 202,
+ "existing_compared": 0,
+ "publish": 28,
+ "review": 174,
+ "skipped": 0,
+ "enrich_existing": 0,
+ "publish_with_website": 28,
+ "publish_with_street": 28,
+ "publish_with_phone": 23,
+ "review_reasons": {
+  "missing_city": 84,
+  "map_only_without_website": 79,
+  "school_or_training_facility": 1,
+  "map_website_not_confirmed_live": 8,
+  "website_shared_with_other_business": 2
+ },
+ "skipped_reasons": {},
+ "publish_categories": {
+  "stylist": 19,
+  "barber": 1,
+  "nail_technician": 3,
+  "esthetician": 1,
+  "tattoo_artist": 3,
+  "massage_therapist": 2
+ },
+ "publish_sources": {
+  "OpenStreetMap contributors": 28
+ },
+ "publish_cities": {
+  "Sioux Falls": 11,
+  "Rapid City": 7,
+  "Brookings": 3,
+  "Baltic": 1,
+  "Brandon": 1,
+  "Freeman": 1,
+  "Clear Lake": 1,
+  "Watertown": 1,
+  "Colome": 1,
+  "Deadwood": 1
+ },
+ "review_cities": {
+  "(no city)": 84,
+  "Sioux Falls": 27,
+  "Rapid City": 16,
+  "Vermillion": 8,
+  "Brookings": 7,
+  "Belle Fourche": 7,
+  "Yankton": 4,
+  "Spearfish": 3,
+  "Sturgis": 3,
+  "Aberdeen": 3,
+  "Chamberlain": 2,
+  "Garretson": 2,
+  "Madison": 2,
+  "Mitchell": 1,
+  "Deadwood": 1,
+  "Alcester": 1,
+  "Lake Norden": 1,
+  "Miller": 1,
+  "Warner": 1
+ },
+ "batches": 1
+}
