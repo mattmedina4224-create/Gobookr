@@ -1,16 +1,15 @@
 {
  "state": "ID",
  "census_places": 237,
- "places_covered": 10,
- "place_coverage_pct": 4.2,
+ "places_covered": 16,
+ "place_coverage_pct": 6.8,
  "census_counties": 44,
- "counties_covered": 10,
+ "counties_covered": 13,
  "counties_uncovered": [
   "Adams County",
   "Bear Lake County",
   "Benewah County",
   "Bingham County",
-  "Blaine County",
   "Boise County",
   "Boundary County",
   "Butte County",
@@ -27,7 +26,6 @@
   "Gooding County",
   "Idaho County",
   "Jefferson County",
-  "Latah County",
   "Lemhi County",
   "Lewis County",
   "Lincoln County",
@@ -36,7 +34,6 @@
   "Oneida County",
   "Owyhee County",
   "Payette County",
-  "Shoshone County",
   "Teton County",
   "Valley County",
   "Washington County"
@@ -44,7 +41,7 @@
  "communities_outside_census_places": [
   {
    "city": "Boise",
-   "shops": 8
+   "shops": 19
   },
   {
    "city": "Ppocatello",
@@ -53,23 +50,23 @@
  ],
  "top_covered_places": [
   {
-   "name": "Coeur d'Alene",
-   "shops": 8
+   "name": "Meridian",
+   "shops": 16
   },
   {
-   "name": "Meridian",
-   "shops": 7
+   "name": "Coeur d'Alene",
+   "shops": 12
   },
   {
    "name": "Nampa",
-   "shops": 4
-  },
-  {
-   "name": "Idaho Falls",
-   "shops": 2
+   "shops": 6
   },
   {
    "name": "Lewiston",
+   "shops": 3
+  },
+  {
+   "name": "Idaho Falls",
    "shops": 2
   },
   {
@@ -77,7 +74,31 @@
    "shops": 1
   },
   {
+   "name": "Star",
+   "shops": 1
+  },
+  {
    "name": "Jerome",
+   "shops": 1
+  },
+  {
+   "name": "Twin Falls",
+   "shops": 1
+  },
+  {
+   "name": "Ammon",
+   "shops": 1
+  },
+  {
+   "name": "Moscow",
+   "shops": 1
+  },
+  {
+   "name": "Sandpoint",
+   "shops": 1
+  },
+  {
+   "name": "Ketchum",
    "shops": 1
   },
   {
@@ -89,7 +110,7 @@
    "shops": 1
   },
   {
-   "name": "Twin Falls",
+   "name": "Kellogg",
    "shops": 1
   }
  ],
@@ -97,15 +118,35 @@
   {
    "name": "Post Falls",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 13
+   "held_candidates": 23
   },
   {
    "name": "Hayden",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 20
+  },
+  {
+   "name": "Eagle",
    "type": "INCORPORATED PLACE",
    "held_candidates": 12
   },
   {
    "name": "Caldwell",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 9
+  },
+  {
+   "name": "Middleton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 9
+  },
+  {
+   "name": "Rathdrum",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 8
+  },
+  {
+   "name": "Kuna",
    "type": "INCORPORATED PLACE",
    "held_candidates": 7
   },
@@ -115,19 +156,14 @@
    "held_candidates": 7
   },
   {
-   "name": "Eagle",
+   "name": "Blackfoot",
    "type": "INCORPORATED PLACE",
    "held_candidates": 6
   },
   {
-   "name": "Rathdrum",
+   "name": "Dalton Gardens",
    "type": "INCORPORATED PLACE",
    "held_candidates": 6
-  },
-  {
-   "name": "Middleton",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 5
   },
   {
    "name": "Montpelier",
@@ -135,34 +171,14 @@
    "held_candidates": 5
   },
   {
-   "name": "Kuna",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 4
-  },
-  {
    "name": "New Plymouth",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
   {
-   "name": "Ammon",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Blackfoot",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Dalton Gardens",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
    "name": "Fruitland",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 2
+   "held_candidates": 3
   },
   {
    "name": "Garden City",
@@ -175,12 +191,7 @@
    "held_candidates": 2
   },
   {
-   "name": "Ketchum",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Star",
+   "name": "Parker",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -191,6 +202,11 @@
   },
   {
    "name": "American Falls",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Ashton",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -220,17 +236,7 @@
    "held_candidates": 1
   },
   {
-   "name": "Moscow",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Osburn",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Parker",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -245,11 +251,6 @@
    "held_candidates": 1
   },
   {
-   "name": "Sandpoint",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Shelley",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
@@ -260,6 +261,6 @@
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 194,
+ "uncovered_places_without_candidates": 192,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
