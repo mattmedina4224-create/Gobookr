@@ -1,30 +1,25 @@
 {
  "state": "IA",
  "census_places": 1028,
- "places_covered": 19,
- "place_coverage_pct": 1.8,
+ "places_covered": 36,
+ "place_coverage_pct": 3.5,
  "census_counties": 99,
- "counties_covered": 16,
+ "counties_covered": 27,
  "counties_uncovered": [
   "Adair County",
   "Adams County",
   "Appanoose County",
   "Audubon County",
   "Benton County",
-  "Black Hawk County",
   "Boone County",
   "Bremer County",
-  "Buena Vista County",
   "Butler County",
   "Calhoun County",
-  "Carroll County",
-  "Cass County",
   "Cedar County",
   "Cerro Gordo County",
   "Cherokee County",
   "Chickasaw County",
   "Clarke County",
-  "Clay County",
   "Clinton County",
   "Davis County",
   "Decatur County",
@@ -55,7 +50,6 @@
   "Louisa County",
   "Lucas County",
   "Lyon County",
-  "Madison County",
   "Mahaska County",
   "Marion County",
   "Mills County",
@@ -68,13 +62,10 @@
   "Osceola County",
   "Page County",
   "Palo Alto County",
-  "Plymouth County",
   "Pocahontas County",
-  "Pottawattamie County",
   "Poweshiek County",
   "Ringgold County",
   "Sac County",
-  "Shelby County",
   "Sioux County",
   "Tama County",
   "Taylor County",
@@ -85,8 +76,6 @@
   "Wayne County",
   "Webster County",
   "Winnebago County",
-  "Winneshiek County",
-  "Woodbury County",
   "Worth County",
   "Wright County"
  ],
@@ -99,22 +88,102 @@
  "top_covered_places": [
   {
    "name": "Cedar Rapids",
-   "shops": 5
-  },
-  {
-   "name": "Marion",
-   "shops": 3
-  },
-  {
-   "name": "Mount Vernon",
-   "shops": 1
+   "shops": 15
   },
   {
    "name": "Des Moines",
-   "shops": 1
+   "shops": 9
+  },
+  {
+   "name": "Marion",
+   "shops": 7
+  },
+  {
+   "name": "West Des Moines",
+   "shops": 5
+  },
+  {
+   "name": "Ankeny",
+   "shops": 5
+  },
+  {
+   "name": "Dubuque",
+   "shops": 3
   },
   {
    "name": "Davenport",
+   "shops": 3
+  },
+  {
+   "name": "Coralville",
+   "shops": 3
+  },
+  {
+   "name": "Clive",
+   "shops": 2
+  },
+  {
+   "name": "Urbandale",
+   "shops": 2
+  },
+  {
+   "name": "Cedar Falls",
+   "shops": 2
+  },
+  {
+   "name": "Ames",
+   "shops": 2
+  },
+  {
+   "name": "Spencer",
+   "shops": 1
+  },
+  {
+   "name": "Council Bluffs",
+   "shops": 1
+  },
+  {
+   "name": "Johnston",
+   "shops": 1
+  },
+  {
+   "name": "Carroll",
+   "shops": 1
+  },
+  {
+   "name": "Storm Lake",
+   "shops": 1
+  },
+  {
+   "name": "Griswold",
+   "shops": 1
+  },
+  {
+   "name": "Harlan",
+   "shops": 1
+  },
+  {
+   "name": "Spirit Lake",
+   "shops": 1
+  },
+  {
+   "name": "Sioux City",
+   "shops": 1
+  },
+  {
+   "name": "Le Claire",
+   "shops": 1
+  },
+  {
+   "name": "Waterloo",
+   "shops": 1
+  },
+  {
+   "name": "Decorah",
+   "shops": 1
+  },
+  {
+   "name": "Mount Vernon",
    "shops": 1
   },
   {
@@ -142,10 +211,6 @@
    "shops": 1
   },
   {
-   "name": "Urbandale",
-   "shops": 1
-  },
-  {
    "name": "Milford",
    "shops": 1
   },
@@ -162,71 +227,83 @@
    "shops": 1
   },
   {
-   "name": "Ames",
-   "shops": 1
-  },
-  {
-   "name": "Dubuque",
-   "shops": 1
-  },
-  {
    "name": "Hampton",
    "shops": 1
   }
  ],
  "uncovered_places_with_held_candidates": [
   {
-   "name": "West Des Moines",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 6
-  },
-  {
-   "name": "Cedar Falls",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 5
-  },
-  {
    "name": "Iowa City",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "Waterloo",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "Coralville",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
+   "held_candidates": 14
   },
   {
    "name": "Grinnell",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 3
+   "held_candidates": 9
   },
   {
-   "name": "Sioux City",
+   "name": "Altoona",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 3
+   "held_candidates": 5
   },
   {
-   "name": "Ankeny",
+   "name": "Creston",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 2
+   "held_candidates": 5
+  },
+  {
+   "name": "Waverly",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
   },
   {
    "name": "Hiawatha",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 2
+   "held_candidates": 4
   },
   {
-   "name": "Johnston",
+   "name": "Keokuk",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Clarinda",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Grimes",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Ottumwa",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Sheldon",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Bellevue",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Keokuk",
+   "name": "Burlington",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "DeWitt",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Malvern",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -236,17 +313,17 @@
    "held_candidates": 2
   },
   {
-   "name": "Ottumwa",
+   "name": "Orange City",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Sheldon",
+   "name": "Osceola",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Waverly",
+   "name": "Perry",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -261,12 +338,7 @@
    "held_candidates": 1
   },
   {
-   "name": "Bellevue",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Burlington",
+   "name": "Arnolds Park",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -286,17 +358,7 @@
    "held_candidates": 1
   },
   {
-   "name": "Clive",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Creston",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "DeWitt",
+   "name": "Clear Lake",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -306,7 +368,17 @@
    "held_candidates": 1
   },
   {
-   "name": "Grimes",
+   "name": "Exira",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Greenfield",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Indianola",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -316,12 +388,17 @@
    "held_candidates": 1
   },
   {
-   "name": "Malvern",
+   "name": "Manchester",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Manchester",
+   "name": "Maquoketa",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Mason City",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -331,7 +408,12 @@
    "held_candidates": 1
   },
   {
-   "name": "Perry",
+   "name": "Nevada",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Peosta",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -346,11 +428,16 @@
    "held_candidates": 1
   },
   {
-   "name": "Spirit Lake",
+   "name": "Webster City",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Winterset",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 974,
+ "uncovered_places_without_candidates": 951,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
