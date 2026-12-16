@@ -1,8 +1,8 @@
 {
  "state": "NJ",
  "census_places": 697,
- "places_covered": 82,
- "place_coverage_pct": 11.8,
+ "places_covered": 56,
+ "place_coverage_pct": 8,
  "census_counties": 21,
  "counties_covered": 20,
  "counties_uncovered": [
@@ -11,67 +11,23 @@
  "communities_outside_census_places": [
   {
    "city": "Montclair",
-   "shops": 49
-  },
-  {
-   "city": "East Brunswick",
-   "shops": 8
-  },
-  {
-   "city": "Brick",
-   "shops": 6
+   "shops": 33
   },
   {
    "city": "Belleville",
-   "shops": 6
+   "shops": 5
+  },
+  {
+   "city": "East Brunswick",
+   "shops": 5
   },
   {
    "city": "Saddle Brook",
-   "shops": 4
-  },
-  {
-   "city": "Mount Laurel",
    "shops": 3
   },
   {
-   "city": "East Windsor",
+   "city": "Brick",
    "shops": 3
-  },
-  {
-   "city": "Delran",
-   "shops": 3
-  },
-  {
-   "city": "Deptford",
-   "shops": 3
-  },
-  {
-   "city": "Cherry Hill",
-   "shops": 3
-  },
-  {
-   "city": "Cinnaminson",
-   "shops": 3
-  },
-  {
-   "city": "Mount Holly",
-   "shops": 3
-  },
-  {
-   "city": "North Brunswick",
-   "shops": 2
-  },
-  {
-   "city": "Holmdel",
-   "shops": 2
-  },
-  {
-   "city": "Hamilton",
-   "shops": 2
-  },
-  {
-   "city": "Hamilton Township",
-   "shops": 2
   },
   {
    "city": "Wayne",
@@ -86,51 +42,35 @@
    "shops": 2
   },
   {
-   "city": "Bloomfield",
+   "city": "Delran",
    "shops": 2
   },
   {
-   "city": "Plainsboro",
-   "shops": 1
+   "city": "Deptford",
+   "shops": 2
   },
   {
-   "city": "Denville",
-   "shops": 1
+   "city": "Cinnaminson",
+   "shops": 2
   },
   {
-   "city": "Moorestown Township",
-   "shops": 1
+   "city": "Cherry Hill",
+   "shops": 2
   },
   {
-   "city": "Robbinsville Township",
-   "shops": 1
+   "city": "East Windsor",
+   "shops": 2
   },
   {
-   "city": "Glenwood",
-   "shops": 1
-  },
-  {
-   "city": "Mahwah",
-   "shops": 1
-  },
-  {
-   "city": "Moorestown",
-   "shops": 1
-  },
-  {
-   "city": "Lawrence Township",
-   "shops": 1
-  },
-  {
-   "city": "West Orange",
-   "shops": 1
-  },
-  {
-   "city": "Sparta",
+   "city": "Holmdel",
    "shops": 1
   },
   {
    "city": "Clark",
+   "shops": 1
+  },
+  {
+   "city": "North Brunswick",
    "shops": 1
   },
   {
@@ -150,7 +90,19 @@
    "shops": 1
   },
   {
+   "city": "Bloomfield",
+   "shops": 1
+  },
+  {
+   "city": "Hamilton",
+   "shops": 1
+  },
+  {
    "city": "Mount Laurel Township",
+   "shops": 1
+  },
+  {
+   "city": "Hamilton Township",
    "shops": 1
   },
   {
@@ -168,63 +120,47 @@
   {
    "city": "Livingston",
    "shops": 1
+  },
+  {
+   "city": "Mount Laurel",
+   "shops": 1
   }
  ],
  "top_covered_places": [
   {
    "name": "Chester",
-   "shops": 9
-  },
-  {
-   "name": "Ridgewood",
-   "shops": 8
-  },
-  {
-   "name": "Flanders",
-   "shops": 8
-  },
-  {
-   "name": "Metuchen",
    "shops": 7
   },
   {
-   "name": "Hoboken",
+   "name": "Ridgewood",
    "shops": 6
   },
   {
+   "name": "Metuchen",
+   "shops": 6
+  },
+  {
+   "name": "Flanders",
+   "shops": 5
+  },
+  {
+   "name": "Hoboken",
+   "shops": 4
+  },
+  {
    "name": "Toms River",
-   "shops": 5
-  },
-  {
-   "name": "Glassboro",
-   "shops": 5
-  },
-  {
-   "name": "Palmyra",
-   "shops": 4
-  },
-  {
-   "name": "Highland Park",
-   "shops": 4
-  },
-  {
-   "name": "Jersey City",
    "shops": 4
   },
   {
    "name": "Princeton",
-   "shops": 4
-  },
-  {
-   "name": "Hopewell",
    "shops": 3
   },
   {
-   "name": "Budd Lake",
+   "name": "Kearny",
    "shops": 3
   },
   {
-   "name": "Clinton",
+   "name": "Jersey City",
    "shops": 3
   },
   {
@@ -232,44 +168,8 @@
    "shops": 3
   },
   {
-   "name": "Garfield",
-   "shops": 2
-  },
-  {
-   "name": "Hillsborough",
-   "shops": 2
-  },
-  {
-   "name": "Woodbridge",
-   "shops": 2
-  },
-  {
-   "name": "Ramsey",
-   "shops": 2
-  },
-  {
-   "name": "Eatontown",
-   "shops": 2
-  },
-  {
-   "name": "Millville",
-   "shops": 2
-  },
-  {
-   "name": "Basking Ridge",
-   "shops": 2
-  },
-  {
-   "name": "Pennsville",
-   "shops": 2
-  },
-  {
-   "name": "Rahway",
-   "shops": 2
-  },
-  {
-   "name": "Rockaway",
-   "shops": 2
+   "name": "Glassboro",
+   "shops": 3
   },
   {
    "name": "Edgewater",
@@ -284,7 +184,7 @@
    "shops": 2
   },
   {
-   "name": "Kearny",
+   "name": "Palmyra",
    "shops": 2
   },
   {
@@ -292,96 +192,222 @@
    "shops": 2
   },
   {
+   "name": "Oceanport",
+   "shops": 2
+  },
+  {
    "name": "Flemington",
    "shops": 2
   },
   {
-   "name": "Skillman",
+   "name": "Sicklerville",
    "shops": 2
   },
   {
-   "name": "Bridgeton",
+   "name": "Clinton",
+   "shops": 2
+  },
+  {
+   "name": "Rockaway",
    "shops": 1
   },
   {
-   "name": "Sea Girt",
+   "name": "Totowa",
    "shops": 1
   },
   {
-   "name": "Union City",
+   "name": "Short Hills",
    "shops": 1
   },
   {
-   "name": "Monmouth Junction",
+   "name": "Chatham",
    "shops": 1
   },
   {
-   "name": "Ho-Ho-Kus",
+   "name": "Bernardsville",
    "shops": 1
   },
   {
-   "name": "Glen Rock",
+   "name": "Eatontown",
    "shops": 1
   },
   {
-   "name": "West Long Branch",
+   "name": "North Haledon",
    "shops": 1
   },
   {
-   "name": "Fair Lawn",
+   "name": "Hillsborough",
+   "shops": 1
+  },
+  {
+   "name": "Upper Saddle River",
+   "shops": 1
+  },
+  {
+   "name": "Ramsey",
+   "shops": 1
+  },
+  {
+   "name": "Burlington",
+   "shops": 1
+  },
+  {
+   "name": "East Rutherford",
+   "shops": 1
+  },
+  {
+   "name": "Garfield",
+   "shops": 1
+  },
+  {
+   "name": "Bound Brook",
+   "shops": 1
+  },
+  {
+   "name": "Stanhope",
+   "shops": 1
+  },
+  {
+   "name": "Garwood",
+   "shops": 1
+  },
+  {
+   "name": "Paterson",
+   "shops": 1
+  },
+  {
+   "name": "Woodland Park",
+   "shops": 1
+  },
+  {
+   "name": "Skillman",
+   "shops": 1
+  },
+  {
+   "name": "Basking Ridge",
    "shops": 1
   }
  ],
  "uncovered_places_with_held_candidates": [
   {
-   "name": "Trenton",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 96
-  },
-  {
    "name": "Newark",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 58
+   "held_candidates": 30
+  },
+  {
+   "name": "Trenton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 23
+  },
+  {
+   "name": "Morristown",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 14
   },
   {
    "name": "Camden",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 35
+   "held_candidates": 12
   },
   {
-   "name": "Pompton Lakes",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 22
+   "name": "Cranford",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 12
   },
   {
-   "name": "Atlantic City",
+   "name": "Fair Lawn",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 17
+   "held_candidates": 12
   },
   {
    "name": "Sayreville",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 15
+   "held_candidates": 12
   },
   {
-   "name": "Raritan",
+   "name": "Pompton Lakes",
    "type": "INCORPORATED PLACE",
    "held_candidates": 10
   },
   {
-   "name": "Riverdale",
+   "name": "Madison",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 7
+   "held_candidates": 9
   },
   {
    "name": "Hackettstown",
    "type": "INCORPORATED PLACE",
+   "held_candidates": 8
+  },
+  {
+   "name": "Atlantic City",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Budd Lake",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Cherry Hill Mall",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Hawthorne",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Palisades Park",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Paramus",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Highland Park",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 6
   },
   {
-   "name": "Washington",
+   "name": "Manville",
    "type": "INCORPORATED PLACE",
    "held_candidates": 6
+  },
+  {
+   "name": "Moorestown-Lenola",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Raritan",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Belle Mead",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Clifton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Echelon",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Ho-Ho-Kus",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
   },
   {
    "name": "Kenilworth",
@@ -389,48 +415,78 @@
    "held_candidates": 5
   },
   {
-   "name": "Leonia",
+   "name": "Keyport",
    "type": "INCORPORATED PLACE",
    "held_candidates": 5
-  },
-  {
-   "name": "Rutherford",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 5
-  },
-  {
-   "name": "Alpha",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "Netcong",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "Port Monmouth",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "South Amboy",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 4
   },
   {
    "name": "South Plainfield",
    "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Tinton Falls",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Voorhees",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Washington",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Boonton",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
   {
-   "name": "Villas",
+   "name": "Fort Lee",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Midland Park",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "New Providence",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Riverdale",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Singac",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 4
   },
   {
-   "name": "Clifton",
+   "name": "Browns Mills",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Carlls Corner",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Englewood",
    "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Golden Triangle",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 3
   },
   {
@@ -439,49 +495,34 @@
    "held_candidates": 3
   },
   {
-   "name": "Keyport",
+   "name": "South Toms River",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "Lakewood",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Lincoln Park",
+   "name": "Union City",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "New Milford",
+   "name": "West New York",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "Pemberton",
+   "name": "Westfield",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "Perth Amboy",
+   "name": "Alpha",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 3
+   "held_candidates": 2
   },
   {
-   "name": "Sewell",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Somerset",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Somerville",
+   "name": "Asbury Park",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 3
+   "held_candidates": 2
   },
   {
    "name": "Beachwood",
@@ -489,23 +530,53 @@
    "held_candidates": 2
   },
   {
-   "name": "Colonia",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Gibbsboro",
+   "name": "Brigantine",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Lake Hopatcong",
+   "name": "Cliffside Park",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Dover",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Dumont",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Ellisburg",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Ledgewood",
+   "name": "Glen Rock",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Hackensack",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Hamilton Square",
    "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Lakewood",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Leonia",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
@@ -514,7 +585,7 @@
    "held_candidates": 2
   },
   {
-   "name": "Madison",
+   "name": "Merchantville",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -524,12 +595,12 @@
    "held_candidates": 2
   },
   {
-   "name": "Morristown",
+   "name": "New Milford",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "New Brunswick",
+   "name": "Norwood",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -539,12 +610,67 @@
    "held_candidates": 2
   },
   {
-   "name": "Springfield",
+   "name": "Pemberton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Perth Amboy",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Pomona",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Westfield",
+   "name": "Rutherford",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Sewell",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Smithville",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Somerset",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Somerville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Ventnor City",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Villas",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "West Long Branch",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Westwood",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Wildwood",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -554,12 +680,27 @@
    "held_candidates": 2
   },
   {
+   "name": "Absecon",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Atco",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Barrington",
+   "name": "Avon-by-the-Sea",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Barclay",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Bayonne",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -569,22 +710,22 @@
    "held_candidates": 1
   },
   {
-   "name": "Blairstown",
+   "name": "Bradley Gardens",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Bloomingdale",
+   "name": "Bridgeton",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Bordentown",
-   "type": "INCORPORATED PLACE",
+   "name": "Brownville",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Caldwell",
+   "name": "Butler",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -604,32 +745,37 @@
    "held_candidates": 1
   },
   {
-   "name": "Clementon",
+   "name": "Cresskill",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Cliffside Park",
+   "name": "Gibbsboro",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "East Orange",
-   "type": "INCORPORATED PLACE",
+   "name": "Green Village",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Englewood",
-   "type": "INCORPORATED PLACE",
+   "name": "Greentree",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Freehold",
-   "type": "INCORPORATED PLACE",
+   "name": "Harlingen",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
    "name": "Harrison",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Hillsdale",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -639,12 +785,37 @@
    "held_candidates": 1
   },
   {
-   "name": "Lambertville",
-   "type": "INCORPORATED PLACE",
+   "name": "Lake Hiawatha",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Lake Hopatcong",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Leisure Knoll",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Leisure Village",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
    "name": "Manahawkin",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Manasquan",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Marmora",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
@@ -654,7 +825,17 @@
    "held_candidates": 1
   },
   {
-   "name": "North Arlington",
+   "name": "McKee City",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Netcong",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Newton",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -664,13 +845,48 @@
    "held_candidates": 1
   },
   {
+   "name": "Oak Valley",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Ocean City",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Paramus",
+   "name": "Park Ridge",
    "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Pennington",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Pine Brook",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Plainsboro Center",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Pompton Plains",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Port Colden",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Port Monmouth",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
@@ -679,7 +895,12 @@
    "held_candidates": 1
   },
   {
-   "name": "Ridgefield",
+   "name": "Roselle",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Roselle Park",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -689,13 +910,53 @@
    "held_candidates": 1
   },
   {
+   "name": "Sea Isle City",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Silver Lake",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "South Amboy",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "South River",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Springfield",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Strathmore",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Summit",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Tenafly",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Tinton Falls",
-   "type": "INCORPORATED PLACE",
+   "name": "The Hills",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Towaco",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
@@ -704,21 +965,36 @@
    "held_candidates": 1
   },
   {
-   "name": "Ventnor City",
+   "name": "Upper Montclair",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Vineland",
    "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Wanaque",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Wharton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "White Horse",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
    "name": "White House Station",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
-  },
-  {
-   "name": "Wildwood",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 538,
+ "uncovered_places_without_candidates": 500,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
