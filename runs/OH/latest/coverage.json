@@ -1,23 +1,15 @@
 {
  "state": "OH",
  "census_places": 1250,
- "places_covered": 32,
- "place_coverage_pct": 2.6,
+ "places_covered": 113,
+ "place_coverage_pct": 9,
  "census_counties": 88,
- "counties_covered": 24,
+ "counties_covered": 48,
  "counties_uncovered": [
-  "Adams County",
-  "Allen County",
   "Ashland County",
-  "Ashtabula County",
   "Athens County",
-  "Belmont County",
-  "Butler County",
   "Carroll County",
-  "Champaign County",
   "Clark County",
-  "Clermont County",
-  "Clinton County",
   "Columbiana County",
   "Coshocton County",
   "Crawford County",
@@ -26,283 +18,690 @@
   "Fayette County",
   "Fulton County",
   "Gallia County",
-  "Geauga County",
-  "Guernsey County",
-  "Hancock County",
   "Hardin County",
   "Harrison County",
   "Henry County",
   "Highland County",
-  "Hocking County",
   "Holmes County",
   "Huron County",
-  "Jackson County",
   "Jefferson County",
   "Knox County",
-  "Licking County",
   "Logan County",
-  "Lorain County",
-  "Madison County",
-  "Mahoning County",
-  "Marion County",
   "Medina County",
   "Meigs County",
   "Mercer County",
-  "Miami County",
   "Monroe County",
   "Morgan County",
   "Noble County",
   "Ottawa County",
   "Paulding County",
   "Perry County",
-  "Pickaway County",
   "Pike County",
   "Preble County",
   "Putnam County",
-  "Richland County",
   "Sandusky County",
   "Scioto County",
   "Shelby County",
-  "Tuscarawas County",
-  "Union County",
   "Van Wert County",
   "Vinton County",
-  "Wayne County",
   "Williams County",
   "Wyandot County"
  ],
  "communities_outside_census_places": [
   {
-   "city": "Boardman",
-   "shops": 1
-  },
-  {
    "city": "West Chester",
-   "shops": 1
+   "shops": 5
   },
   {
    "city": "West Chester Township",
+   "shops": 2
+  },
+  {
+   "city": "Columbia Township",
+   "shops": 2
+  },
+  {
+   "city": "Boardman",
+   "shops": 2
+  },
+  {
+   "city": "Brookfield Township",
+   "shops": 1
+  },
+  {
+   "city": "Fairfield Township",
+   "shops": 1
+  },
+  {
+   "city": "Lewis Center",
    "shops": 1
   }
  ],
  "top_covered_places": [
   {
    "name": "Cincinnati",
-   "shops": 7
+   "shops": 46
   },
   {
    "name": "Columbus",
-   "shops": 5
-  },
-  {
-   "name": "Willoughby",
-   "shops": 2
+   "shops": 46
   },
   {
    "name": "Zanesville",
-   "shops": 2
-  },
-  {
-   "name": "Toledo",
-   "shops": 2
+   "shops": 35
   },
   {
    "name": "Centerville",
-   "shops": 2
+   "shops": 16
   },
   {
-   "name": "New Bremen",
-   "shops": 1
-  },
-  {
-   "name": "Mount Gilead",
-   "shops": 1
-  },
-  {
-   "name": "Beavercreek",
-   "shops": 1
-  },
-  {
-   "name": "Marietta",
-   "shops": 1
-  },
-  {
-   "name": "Perrysburg",
-   "shops": 1
-  },
-  {
-   "name": "Ripley",
-   "shops": 1
-  },
-  {
-   "name": "Gahanna",
-   "shops": 1
-  },
-  {
-   "name": "Chillicothe",
-   "shops": 1
-  },
-  {
-   "name": "Kent",
-   "shops": 1
-  },
-  {
-   "name": "Beachwood",
-   "shops": 1
-  },
-  {
-   "name": "Mentor",
-   "shops": 1
-  },
-  {
-   "name": "Canton",
-   "shops": 1
-  },
-  {
-   "name": "Tiffin",
-   "shops": 1
-  },
-  {
-   "name": "Rocky River",
-   "shops": 1
-  },
-  {
-   "name": "Westerville",
-   "shops": 1
-  },
-  {
-   "name": "Sandusky",
-   "shops": 1
+   "name": "Willoughby",
+   "shops": 11
   },
   {
    "name": "Dayton",
-   "shops": 1
+   "shops": 8
   },
   {
-   "name": "Macedonia",
-   "shops": 1
+   "name": "Beavercreek",
+   "shops": 7
   },
   {
-   "name": "Ironton",
-   "shops": 1
+   "name": "Mentor",
+   "shops": 6
+  },
+  {
+   "name": "Ontario",
+   "shops": 6
+  },
+  {
+   "name": "Uniontown",
+   "shops": 6
   },
   {
    "name": "Mason",
-   "shops": 1
+   "shops": 6
   },
   {
-   "name": "Warren",
-   "shops": 1
+   "name": "Toledo",
+   "shops": 6
   },
   {
-   "name": "Lakewood",
-   "shops": 1
+   "name": "Dublin",
+   "shops": 5
   },
   {
-   "name": "Montgomery",
-   "shops": 1
+   "name": "Chesterland",
+   "shops": 5
   },
   {
-   "name": "Portage Lakes",
-   "shops": 1
+   "name": "Gahanna",
+   "shops": 5
+  },
+  {
+   "name": "Akron",
+   "shops": 5
+  },
+  {
+   "name": "Upper Arlington",
+   "shops": 4
+  },
+  {
+   "name": "Perrysburg",
+   "shops": 4
+  },
+  {
+   "name": "Strongsville",
+   "shops": 4
+  },
+  {
+   "name": "Chagrin Falls",
+   "shops": 4
+  },
+  {
+   "name": "Sylvania",
+   "shops": 4
+  },
+  {
+   "name": "Garrettsville",
+   "shops": 4
+  },
+  {
+   "name": "Lancaster",
+   "shops": 4
+  },
+  {
+   "name": "Beachwood",
+   "shops": 4
+  },
+  {
+   "name": "Willoughby Hills",
+   "shops": 4
+  },
+  {
+   "name": "Huber Heights",
+   "shops": 3
+  },
+  {
+   "name": "Milford",
+   "shops": 3
+  },
+  {
+   "name": "Cleveland",
+   "shops": 3
+  },
+  {
+   "name": "Westerville",
+   "shops": 3
+  },
+  {
+   "name": "Mansfield",
+   "shops": 3
+  },
+  {
+   "name": "Chillicothe",
+   "shops": 3
+  },
+  {
+   "name": "New Philadelphia",
+   "shops": 3
+  },
+  {
+   "name": "Marietta",
+   "shops": 3
+  },
+  {
+   "name": "Macedonia",
+   "shops": 3
+  },
+  {
+   "name": "Willowick",
+   "shops": 3
+  },
+  {
+   "name": "Loveland",
+   "shops": 2
+  },
+  {
+   "name": "Rocky River",
+   "shops": 2
+  },
+  {
+   "name": "Parma",
+   "shops": 2
   },
   {
    "name": "Tallmadge",
-   "shops": 1
+   "shops": 2
   },
   {
-   "name": "Glendale",
-   "shops": 1
+   "name": "St. Marys",
+   "shops": 2
   }
  ],
  "uncovered_places_with_held_candidates": [
   {
-   "name": "Lancaster",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 10
-  },
-  {
-   "name": "Akron",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 9
-  },
-  {
-   "name": "Cleveland",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 9
-  },
-  {
    "name": "Cleveland Heights",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 6
-  },
-  {
-   "name": "Findlay",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "Mansfield",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 4
+   "held_candidates": 43
   },
   {
    "name": "Bowling Green",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 3
+   "held_candidates": 37
   },
   {
-   "name": "Conneaut",
+   "name": "Euclid",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 3
+   "held_candidates": 30
   },
   {
-   "name": "Cuyahoga Falls",
+   "name": "Fairlawn",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 3
+   "held_candidates": 16
   },
   {
-   "name": "Greenfield",
+   "name": "Elyria",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 3
+   "held_candidates": 15
   },
   {
-   "name": "Loveland",
+   "name": "Maple Heights",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 3
+   "held_candidates": 14
+  },
+  {
+   "name": "Avon Lake",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 13
+  },
+  {
+   "name": "Brunswick",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 13
+  },
+  {
+   "name": "Eastlake",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 13
+  },
+  {
+   "name": "Amherst",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 12
   },
   {
    "name": "Niles",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 3
+   "held_candidates": 12
   },
   {
-   "name": "Oxford",
+   "name": "Northgate",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 12
+  },
+  {
+   "name": "Wellston",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 3
+   "held_candidates": 12
+  },
+  {
+   "name": "Hubbard",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 11
+  },
+  {
+   "name": "Hudson",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 11
+  },
+  {
+   "name": "Middleburg Heights",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 11
+  },
+  {
+   "name": "South Euclid",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 11
+  },
+  {
+   "name": "Newark",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 10
+  },
+  {
+   "name": "Norwalk",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 10
+  },
+  {
+   "name": "Massillon",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 8
+  },
+  {
+   "name": "Maumee",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 8
+  },
+  {
+   "name": "Wauseon",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 8
+  },
+  {
+   "name": "Celina",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Cortland",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Parma Heights",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Portsmouth",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Shaker Heights",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "University Heights",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Wellington",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Fostoria",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Geneva",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Groesbeck",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Medina",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Mentor-on-the-Lake",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Monroe",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Ottawa",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Athens",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Berea",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Chardon",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Conneaut",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Fairborn",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Mount Vernon",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "North Ridgeville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Oberlin",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Painesville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Richmond Heights",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Sheffield",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
   },
   {
    "name": "Vermilion",
    "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Waverly",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "White Oak",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Antwerp",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Bainbridge",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Columbiana",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Delaware",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Fairfield",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Greenfield",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Kenton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "LaGrange",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Middletown",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Montrose-Ghent",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Moraine",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Norton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Solon",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Steubenville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Twinsburg",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Whitehall",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Worthington",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Ashland",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "Ashtabula",
+   "name": "Bryan",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Cardington",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Carey",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Garfield Heights",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Germantown",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Green",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Hillsboro",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Kenwood",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Lebanon",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Mantua",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Marengo",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "New Carlisle",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "North Randall",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Oakwood",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Peebles",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Toronto",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Upper Sandusky",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Woodmere",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Beaverdam",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Avon",
+   "name": "Bedford",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Barberton",
+   "name": "Bellbrook",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Brunswick",
+   "name": "Brecksville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Brook Park",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Burlington",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Burton",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -312,74 +711,204 @@
    "held_candidates": 2
   },
   {
-   "name": "Celina",
+   "name": "Canal Winchester",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Chardon",
+   "name": "Canfield",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Fairlawn",
+   "name": "Chesapeake",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Germantown",
+   "name": "Coshocton",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Hubbard",
+   "name": "Dunkirk",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Mantua",
+   "name": "East Cleveland",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Milford",
+   "name": "Fayetteville",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Newark",
+   "name": "Georgetown",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Norwalk",
+   "name": "Grandview Heights",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Portsmouth",
+   "name": "Hamilton",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "St. Marys",
+   "name": "Holgate",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Westlake",
+   "name": "Howland Center",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Kirtland",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Youngstown",
+   "name": "Lincoln Village",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Lithopolis",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Amherst",
+   "name": "Loudonville",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 1
+   "held_candidates": 2
+  },
+  {
+   "name": "Lucasville",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Marblehead",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "McArthur",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Morgandale",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Navarre",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Nelsonville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "New Albany",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "New Franklin",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "North Royalton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Northbrook",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Poland",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Sharonville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Sidney",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Springboro",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Springfield",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Struthers",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Sugarcreek",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "The Plains",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Tipp City",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Troy",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Wheelersburg",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Williamsburg",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Wintersville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Xenia",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
   },
   {
    "name": "Andover",
@@ -392,13 +921,18 @@
    "held_candidates": 1
   },
   {
-   "name": "Ashland",
+   "name": "Arlington",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Avon Lake",
+   "name": "Ashville",
    "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Austintown",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
@@ -407,27 +941,97 @@
    "held_candidates": 1
   },
   {
-   "name": "Blue Ash",
+   "name": "Batavia",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Cardington",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Chesterland",
+   "name": "Beckett Ridge",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Columbiana",
+   "name": "Berlin",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Berlin Heights",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Cortland",
+   "name": "Bethel",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Blanchester",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Broadview Heights",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Brookville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Bucyrus",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Calcutta",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Cambridge",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Champion Heights",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Churchill",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Columbus Grove",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Concorde Hills",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Continental",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Covedale",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Crooksville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Defiance",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -437,12 +1041,27 @@
    "held_candidates": 1
   },
   {
-   "name": "Euclid",
+   "name": "East Liverpool",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Fairborn",
+   "name": "Edison",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Finneytown",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Forest Park",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Fort Loramie",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -452,7 +1071,32 @@
    "held_candidates": 1
   },
   {
-   "name": "Garrettsville",
+   "name": "Fredericktown",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Gambier",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Girard",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Glandorf",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Grand Rapids",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Granville",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -462,23 +1106,48 @@
    "held_candidates": 1
   },
   {
+   "name": "Greenwich",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Hamden",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Heath",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Hudson",
+   "name": "Hiram",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Kettering",
+   "name": "Huron",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Lebanon",
+   "name": "Jefferson",
    "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Lafayette",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Lakeside",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Landen",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
@@ -487,42 +1156,37 @@
    "held_candidates": 1
   },
   {
-   "name": "Lithopolis",
+   "name": "Madeira",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Lorain",
+   "name": "Marshallville",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Loudonville",
+   "name": "Mayfield",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Marblehead",
+   "name": "Middlefield",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Massillon",
+   "name": "Millersburg",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Maumee",
+   "name": "Millville",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "McArthur",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Miamisburg",
+   "name": "Minerva Park",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -532,12 +1196,17 @@
    "held_candidates": 1
   },
   {
-   "name": "Mount Vernon",
+   "name": "Morrow",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Nelsonville",
+   "name": "Mount Victory",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "New Boston",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -547,32 +1216,22 @@
    "held_candidates": 1
   },
   {
-   "name": "North Olmsted",
+   "name": "North Baltimore",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "North Ridgeville",
+   "name": "North Canton",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Northbrook",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Ontario",
+   "name": "Norwood",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Parma",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Parma Heights",
+   "name": "Oak Hill",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -580,83 +1239,8 @@
    "name": "Pioneer",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
-  },
-  {
-   "name": "Reynoldsburg",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Shaker Heights",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Sixteen Mile Stand",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Strongsville",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "The Plains",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "University Heights",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Upper Arlington",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Wauseon",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "West Union",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Willoughby Hills",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Willowick",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Wilmington",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Wintersville",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Worthington",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Xenia",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 1130,
+ "uncovered_places_without_candidates": 912,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
