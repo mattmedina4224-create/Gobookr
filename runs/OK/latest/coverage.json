@@ -1,10 +1,10 @@
 {
  "state": "OK",
  "census_places": 837,
- "places_covered": 26,
- "place_coverage_pct": 3.1,
+ "places_covered": 27,
+ "place_coverage_pct": 3.2,
  "census_counties": 77,
- "counties_covered": 19,
+ "counties_covered": 20,
  "counties_uncovered": [
   "Adair County",
   "Alfalfa County",
@@ -35,7 +35,6 @@
   "Hughes County",
   "Jackson County",
   "Jefferson County",
-  "Johnston County",
   "Kingfisher County",
   "Kiowa County",
   "Latimer County",
@@ -74,19 +73,19 @@
  "top_covered_places": [
   {
    "name": "Tulsa",
-   "shops": 27
+   "shops": 30
   },
   {
    "name": "Oklahoma City",
-   "shops": 20
+   "shops": 21
   },
   {
    "name": "Norman",
-   "shops": 6
+   "shops": 7
   },
   {
    "name": "Edmond",
-   "shops": 5
+   "shops": 6
   },
   {
    "name": "Owasso",
@@ -109,6 +108,10 @@
    "shops": 3
   },
   {
+   "name": "Stillwater",
+   "shops": 3
+  },
+  {
    "name": "Catoosa",
    "shops": 2
   },
@@ -121,7 +124,11 @@
    "shops": 2
   },
   {
-   "name": "Stillwater",
+   "name": "Ponca City",
+   "shops": 2
+  },
+  {
+   "name": "Lawton",
    "shops": 2
   },
   {
@@ -165,15 +172,11 @@
    "shops": 1
   },
   {
-   "name": "Ponca City",
-   "shops": 1
-  },
-  {
    "name": "Madill",
    "shops": 1
   },
   {
-   "name": "Lawton",
+   "name": "Tishomingo",
    "shops": 1
   }
  ],
@@ -181,17 +184,17 @@
   {
    "name": "Coweta",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 21
-  },
-  {
-   "name": "Durant",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 13
+   "held_candidates": 22
   },
   {
    "name": "Altus",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 12
+   "held_candidates": 18
+  },
+  {
+   "name": "Durant",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 15
   },
   {
    "name": "Henryetta",
@@ -214,9 +217,24 @@
    "held_candidates": 5
   },
   {
+   "name": "Broken Bow",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
    "name": "Choctaw",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 3
+   "held_candidates": 4
+  },
+  {
+   "name": "Roland",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Wagoner",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
   },
   {
    "name": "Guthrie",
@@ -229,12 +247,17 @@
    "held_candidates": 3
   },
   {
-   "name": "Roland",
+   "name": "McAlester",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "Wagoner",
+   "name": "Noble",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Tahlequah",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
@@ -244,7 +267,7 @@
    "held_candidates": 2
   },
   {
-   "name": "Broken Bow",
+   "name": "Calera",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -254,17 +277,7 @@
    "held_candidates": 2
   },
   {
-   "name": "McAlester",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
    "name": "Morris",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Noble",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -280,11 +293,6 @@
   },
   {
    "name": "Stigler",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Tahlequah",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -364,6 +372,11 @@
    "held_candidates": 1
   },
   {
+   "name": "Hartshorne",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Haskell",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
@@ -385,6 +398,11 @@
   },
   {
    "name": "Locust Grove",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Medicine Park",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -437,8 +455,13 @@
    "name": "The Village",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
+  },
+  {
+   "name": "West Siloam Springs",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 759,
+ "uncovered_places_without_candidates": 754,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
