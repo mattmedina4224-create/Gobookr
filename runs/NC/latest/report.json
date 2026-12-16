@@ -2,14 +2,14 @@
  "state": "NC",
  "state_name": "North Carolina",
  "wave": 3,
- "created_at": "2026-12-08T22:04:19.823Z",
+ "created_at": "2026-12-16T05:01:04.105Z",
  "staging_only": true,
  "sources": [
   {
    "name": "OpenStreetMap (Overpass)",
    "url": "https://overpass-api.de/api/interpreter",
    "status": "processed",
-   "records": 2634,
+   "records": 2635,
    "parts_ok": 4,
    "parts_total": 4
   },
@@ -17,7 +17,7 @@
    "name": "U.S. Census Geocoder (place containing map point)",
    "url": "https://geocoding.geo.census.gov/",
    "status": "processed",
-   "records": 1131
+   "records": 1133
   }
  ],
  "license_records_scanned": 0,
@@ -28,23 +28,23 @@
  "license_type_counts": [],
  "license_type_lookup": [],
  "census_city_lookup": {
-  "attempted": 1156,
-  "filled": 1131,
+  "attempted": 1158,
+  "filled": 1133,
   "failed": 0
  },
- "mapped_beauty_places": 2634,
+ "mapped_beauty_places": 2635,
  "overpass_endpoint": "https://overpass-api.de/api/interpreter",
- "total_candidates": 2447,
- "with_websites": 552,
+ "total_candidates": 2448,
+ "with_websites": 554,
  "category_counts": {
-  "hair": 1140,
+  "hair": 1138,
   "barber": 271,
   "waxing": 22,
-  "nails": 540,
+  "nails": 541,
   "salon_suites": 8,
   "makeup": 61,
-  "brows": 20,
-  "massage": 140,
+  "brows": 21,
+  "massage": 141,
   "spray_tanning": 54,
   "skincare": 38,
   "lashes": 12,

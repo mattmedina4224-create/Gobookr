@@ -1,10 +1,10 @@
 {
  "state": "NC",
  "census_places": 774,
- "places_covered": 72,
- "place_coverage_pct": 9.3,
+ "places_covered": 71,
+ "place_coverage_pct": 9.2,
  "census_counties": 100,
- "counties_covered": 48,
+ "counties_covered": 47,
  "counties_uncovered": [
   "Alexander County",
   "Alleghany County",
@@ -49,6 +49,7 @@
   "Rutherford County",
   "Sampson County",
   "Scotland County",
+  "Swain County",
   "Transylvania County",
   "Tyrrell County",
   "Vance County",
@@ -68,7 +69,7 @@
  "top_covered_places": [
   {
    "name": "Greensboro",
-   "shops": 100
+   "shops": 103
   },
   {
    "name": "Charlotte",
@@ -80,7 +81,7 @@
   },
   {
    "name": "Cary",
-   "shops": 26
+   "shops": 25
   },
   {
    "name": "Southern Pines",
@@ -88,7 +89,7 @@
   },
   {
    "name": "Durham",
-   "shops": 13
+   "shops": 14
   },
   {
    "name": "Boone",
@@ -119,15 +120,15 @@
    "shops": 7
   },
   {
-   "name": "Winston-Salem",
-   "shops": 7
-  },
-  {
    "name": "Fayetteville",
    "shops": 6
   },
   {
    "name": "Carthage",
+   "shops": 6
+  },
+  {
+   "name": "Winston-Salem",
    "shops": 6
   },
   {
@@ -144,10 +145,6 @@
   },
   {
    "name": "Garner",
-   "shops": 4
-  },
-  {
-   "name": "Concord",
    "shops": 4
   },
   {
@@ -168,6 +165,10 @@
   },
   {
    "name": "Jamestown",
+   "shops": 3
+  },
+  {
+   "name": "Concord",
    "shops": 3
   },
   {
@@ -580,6 +581,11 @@
   },
   {
    "name": "Brevard",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Bryson City",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -1220,11 +1226,6 @@
   },
   {
    "name": "West Jefferson",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Wilson",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   }
