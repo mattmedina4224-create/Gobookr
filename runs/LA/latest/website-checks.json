@@ -2,611 +2,606 @@
  "https://www.monacoiffeur.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 179
+  "ms": 134
  },
  "https://www.salonlindsay.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 257
+  "ms": 180
  },
  "https://flawless-hair-salon-permanent-makeup.lakecharlesdirect.us/": {
   "status": "blocked",
   "http_status": 403,
-  "ms": 345
+  "ms": 307
  },
  "https://www.colourssalonla.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 496
+  "ms": 357
  },
  "https://salonjeffreyscott.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 543
+  "ms": 385
  },
  "https://www.littleblackbrush.net/about": {
   "status": "dead",
   "http_status": 404,
-  "ms": 693
+  "ms": 501
+ },
+ "https://modernmenbarbershop.com/": {
+  "status": "dead",
+  "error": "EAI_AGAIN",
+  "ms": 714
  },
  "https://www.garrettnealstudio.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 638
+  "ms": 518
+ },
+ "https://parisparker.com/locations/perkins-rowe/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 507
+ },
+ "https://austin-3000.hub.biz/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 201
  },
  "https://aidangillformen.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.aidangillformen.com/",
-  "ms": 1126
- },
- "https://parisparker.com/locations/perkins-rowe/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 622
- },
- "https://www.salonchateauinc.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 528
- },
- "https://austin-3000.hub.biz/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 364
+  "ms": 1056
  },
  "https://www.journeymenbarbershop.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 598
+  "ms": 389
  },
  "http://just4himhaircutlounge.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.just4himhaircuts.com/",
-  "ms": 1625
+  "ms": 1144
+ },
+ "https://www.salonchateauinc.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 543
  },
  "https://l-renee-salon.ueniweb.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 487
- },
- "https://www.fantasticsams.com/about/regions/shreveport-la/fantastic-sams-bossier-city-la": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.fantasticsams.com/salons/fantastic-sams-bossier-city-la",
-  "ms": 882
- },
- "https://www.sportsmanswestmonroe.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://sportsmanswestmonroe.com/",
-  "ms": 2020
- },
- "https://hotlocksbr.com/": {
-  "status": "error",
-  "error": "ERR_TLS_CERT_ALTNAME_INVALID",
-  "ms": 727
- },
- "https://hair-by-becca.square.site/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 972
+  "ms": 243
  },
  "https://www.hairclub.com/locations/la/baton-rouge/hair-loss-clinic-262/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.hairclub.com/locations/",
-  "ms": 2176
+  "ms": 932
+ },
+ "https://www.fantasticsams.com/about/regions/shreveport-la/fantastic-sams-bossier-city-la": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.fantasticsams.com/salons/fantastic-sams-bossier-city-la",
+  "ms": 453
+ },
+ "https://hotlocksbr.com/": {
+  "status": "error",
+  "error": "ERR_TLS_CERT_ALTNAME_INVALID",
+  "ms": 218
  },
  "https://phorest.com/book/salons/serenityspaatmassageworks#/": {
   "status": "dead",
   "http_status": 404,
   "final_url": "https://phorest.com/book/salons/serenityspaatmassageworks",
-  "ms": 964
- },
- "https://www.draftpicksbarbershop.net/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 352
+  "ms": 447
  },
  "https://sportclips.com/us-la-covington-la603": {
   "status": "live",
   "http_status": 200,
-  "ms": 733
+  "ms": 434
+ },
+ "https://www.draftpicksbarbershop.net/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 379
+ },
+ "https://hair-by-becca.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 751
  },
  "https://www.mylabikini.com/location/baton-rouge": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://bareandsol.skin/",
-  "ms": 965
+  "ms": 622
+ },
+ "https://www.just4himhaircuts.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 25
+ },
+ "https://sportclips.com/us-la-metairie-la604": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 367
+ },
+ "https://teri-mcnabb-wheat.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 367
  },
  "https://www.saloncheveux.org/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.thevelvetchairsalon.com/",
-  "ms": 1539
- },
- "https://www.mysalonsuite.com/baton-rouge/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 679
- },
- "https://www.just4himhaircuts.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 32
- },
- "https://sportclips.com/us-la-metairie-la604": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 422
- },
- "https://teri-mcnabb-wheat.square.site/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 327
- },
- "https://www.juicedphc.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 407
- },
- "https://modernmenbarbershop.com/": {
-  "status": "dead",
-  "error": "EAI_AGAIN",
-  "ms": 3570
+  "ms": 1126
  },
  "https://www.southernrootslafayette.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 560
+  "ms": 441
+ },
+ "https://www.juicedphc.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 113
  },
  "https://www.brooksandcompany.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 616
- },
- "https://glusalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 156
- },
- "https://cedric-the-loc-therapist.square.site/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 890
- },
- "https://www.eludesalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 171
+  "ms": 366
  },
  "https://sportclips.com/us-la-sulphur-la401": {
   "status": "live",
   "http_status": 200,
-  "ms": 853
+  "ms": 268
  },
- "https://prvsnbarber.square.site/": {
+ "https://cedric-the-loc-therapist.square.site/": {
   "status": "live",
   "http_status": 200,
-  "ms": 304
+  "ms": 698
+ },
+ "https://glusalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 233
+ },
+ "https://www.sportsmanswestmonroe.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://sportsmanswestmonroe.com/",
+  "ms": 2352
+ },
+ "https://www.eludesalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 89
  },
  "https://www.bigmikedabarber.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 783
- },
- "https://devi-divine.square.site/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 492
+  "ms": 423
  },
  "https://www.salonraybon.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 228
+  "ms": 211
+ },
+ "https://devi-divine.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 544
+ },
+ "https://prvsnbarber.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 469
  },
  "https://xperience-hair-studio-kenner.kalendir.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 230
- },
- "https://www.fresha.com/a/amberleys-aveda-concept-salon-ruston-206-west-mississippi-avenue-dci1rkyc/booking?menu=true": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 227
- },
- "https://www.johnjaybeauty.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 421
+  "ms": 251
  },
  "https://hairsavagejess.square.site/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1118
+  "ms": 636
+ },
+ "https://www.fresha.com/a/amberleys-aveda-concept-salon-ruston-206-west-mississippi-avenue-dci1rkyc/booking?menu=true": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 154
+ },
+ "https://haircutnow.com/barber/imagez-grooming/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1207
+ },
+ "https://salon-hue.business.site/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 216
+ },
+ "https://three-corners-styling-barber-shop.business.site/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 187
  },
  "https://www.hsuhair.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://hsuhair.com/",
-  "ms": 788
+  "ms": 246
  },
- "https://riversidespano.com/": {
-  "status": "error",
-  "http_status": 502,
-  "ms": 186
- },
- "https://salon-hue.business.site/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 892
+ "https://www.johnjaybeauty.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 390
  },
  "http://oasisnailspala.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 71
+  "ms": 69
  },
  "http://heartmynailsla.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 31
- },
- "https://three-corners-styling-barber-shop.business.site/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 897
+  "ms": 38
  },
  "http://www.lux-salonblends.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 272
- },
- "https://haircutnow.com/barber/imagez-grooming/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 2166
- },
- "https://elevations-studio.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 977
- },
- "https://avalonnailspametairie.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 394
+  "ms": 205
  },
  "https://nuevestudiobarbershopla.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1576
+  "ms": 954
+ },
+ "https://riversidespano.com/": {
+  "status": "error",
+  "http_status": 502,
+  "ms": 380
+ },
+ "https://avalonnailspametairie.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 237
+ },
+ "https://www.twsalonnola.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 194
+ },
+ "https://www.ulta.com/stores/harahan-la-529": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 515
+ },
+ "https://www.awesomesalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 164
+ },
+ "https://www.tanthehotspot.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 41
  },
  "https://www.bluemercury.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://bluemercury.com/",
-  "ms": 408
- },
- "https://www.twsalonnola.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 334
- },
- "https://www.tanthehotspot.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 58
- },
- "https://www.awesomesalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 160
- },
- "https://venetiansalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 257
- },
- "https://www.ulta.com/stores/baton-rouge-la-1439": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 535
+  "ms": 583
  },
  "https://www.ulta.com/stores/alexandria-la-1015": {
   "status": "live",
   "http_status": 200,
-  "ms": 478
+  "ms": 242
  },
- "https://www.ulta.com/stores/harahan-la-529": {
+ "https://elevations-studio.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1001
+  "ms": 905
  },
- "https://www.bumblelane.com/": {
+ "https://www.ulta.com/stores/baton-rouge-la-1439": {
   "status": "live",
   "http_status": 200,
-  "ms": 290
+  "ms": 579
  },
- "https://www.zanellaswaxbar.com/": {
+ "https://locations.waxcenter.com/la/batonrouge/baton-rouge-perkins-rowe-0952.html": {
   "status": "live",
   "http_status": 200,
-  "ms": 204
- },
- "https://palmbeachtan.com/locations/LA/Prairieville-Ultima-Plaza-Boulevard": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://palmbeachtan.com/locations/la/prairieville-ultima-plaza-boulevard",
-  "ms": 975
- },
- "https://dermila.com/": {
-  "status": "error",
-  "error": "ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE",
-  "ms": 100
+  "ms": 421
  },
  "http://neubody.com/": {
   "status": "blocked",
   "http_status": 403,
   "final_url": "https://www.hugedomains.com/domain_profile.cfm?d=neubody.com",
-  "ms": 318
+  "ms": 308
+ },
+ "https://palmbeachtan.com/locations/LA/Prairieville-Ultima-Plaza-Boulevard": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://palmbeachtan.com/locations/la/prairieville-ultima-plaza-boulevard",
+  "ms": 876
+ },
+ "https://www.bumblelane.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 412
+ },
+ "https://venetiansalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 436
+ },
+ "https://dermila.com/": {
+  "status": "error",
+  "error": "ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE",
+  "ms": 103
+ },
+ "https://www.zanellaswaxbar.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 152
  },
  "https://www.baileysbeautybar.co/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 44
- },
- "https://locations.waxcenter.com/la/batonrouge/baton-rouge-perkins-rowe-0952.html": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 735
+  "ms": 82
  },
  "https://www.beautynailhairsalons.com/US/Monroe/215193512166449/Signature-Nails-and-Beauty": {
   "status": "blocked",
   "http_status": 403,
-  "ms": 183
+  "ms": 123
  },
- "https://www.nails2000.com/": {
-  "status": "error",
-  "error": "ERR_TLS_CERT_ALTNAME_INVALID",
-  "ms": 319
+ "https://www.glamarieous.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 397
  },
  "https://www.instabeautynola.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 177
+  "ms": 342
  },
  "https://creativeconceptsllc.net/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 115
+  "ms": 57
+ },
+ "https://www.nails2000.com/": {
+  "status": "error",
+  "error": "ERR_TLS_CERT_ALTNAME_INVALID",
+  "ms": 534
  },
  "https://www.sugarandbronze.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.sugbr.com/",
-  "ms": 724
- },
- "https://www.glamarieous.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 438
- },
- "https://icatchersbr.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 2470
+  "ms": 814
  },
  "https://sassy-nail.edan.io/": {
   "status": "blocked",
   "http_status": 403,
-  "ms": 53
+  "ms": 86
+ },
+ "https://luxornailandspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 159
  },
  "https://frederickhairstudio.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.frederickhairstudio.com/",
-  "ms": 694
- },
- "https://www.ulta.com/stores/denham-springs-la-463": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 221
- },
- "https://luxornailandspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 360
+  "ms": 647
  },
  "http://www.classynails.net/": {
   "status": "live",
   "http_status": 200,
-  "ms": 311
- },
- "https://www.ulta.com/stores/new-orleans-la-699": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 523
- },
- "https://vtvnailsandspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 210
- },
- "https://color-me-perfect.square.site/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 320
- },
- "https://app.acuityscheduling.com/schedule/3dc73164": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 298
- },
- "https://palmbeachtan.com/locations/la/towne-center-la": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 369
- },
- "https://www.katiemalonemakeup.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 104
- },
- "https://adorenails.us/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 332
- },
- "https://www.dndbeautybar.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 532
+  "ms": 140
  },
  "https://diva-hair-beauty-supply.business.site/": {
   "status": "dead",
   "http_status": 404,
-  "ms": 952
+  "ms": 240
  },
- "https://www.nudewaxandhairbar.com/": {
+ "https://www.ulta.com/stores/new-orleans-la-699": {
   "status": "live",
   "http_status": 200,
-  "ms": 269
+  "ms": 391
  },
- "https://www.asttanning.com/": {
+ "https://vtvnailsandspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 398
+  "ms": 125
  },
- "https://orangenailspala.com/": {
+ "https://www.ulta.com/stores/denham-springs-la-463": {
   "status": "live",
   "http_status": 200,
-  "ms": 2371
+  "ms": 273
  },
- "https://nemonailsmetairie.com/": {
+ "https://adorenails.us/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1543
+  "ms": 89
  },
- "http://www.zazabatonrouge.com/": {
+ "https://palmbeachtan.com/locations/la/towne-center-la": {
   "status": "live",
   "http_status": 200,
-  "ms": 226
+  "ms": 379
  },
- "https://www.bellesbeauxspa.com/": {
+ "https://icatchersbr.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 250
+  "ms": 2447
  },
- "https://www.blushbeautynola.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 397
- },
- "https://bflawless-esthetic.square.site/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 610
- },
- "https://www.ulta.com/stores/ruston-la-1518": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 411
- },
- "https://www.voodouxtattoux.com/": {
+ "https://www.katiemalonemakeup.com/": {
   "status": "live",
   "http_status": 200,
   "ms": 108
  },
+ "https://www.asttanning.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 221
+ },
+ "https://www.nudewaxandhairbar.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 230
+ },
+ "https://app.acuityscheduling.com/schedule/3dc73164": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 521
+ },
+ "https://color-me-perfect.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 719
+ },
+ "https://www.dndbeautybar.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 626
+ },
  "https://www.pureglowwaxing.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1151
+  "ms": 476
  },
- "https://definelashco.com/": {
+ "https://www.blushbeautynola.com/": {
   "status": "live",
   "http_status": 200,
-  "final_url": "https://www.definelashco.com/",
-  "ms": 703
+  "ms": 202
  },
- "http://www.voodoux.com/": {
+ "https://nemonailsmetairie.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 129
+  "ms": 1559
  },
- "https://sittingprettylashden.as.me/": {
+ "http://www.zazabatonrouge.com/": {
   "status": "live",
   "http_status": 200,
-  "final_url": "https://sittingprettylashden.as.me/schedule/850bd4f8",
-  "ms": 984
+  "ms": 195
+ },
+ "https://www.bellesbeauxspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 248
+ },
+ "https://bronier.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 165
+ },
+ "https://www.voodouxtattoux.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 87
+ },
+ "https://bflawless-esthetic.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 632
+ },
+ "https://www.ulta.com/stores/ruston-la-1518": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 498
  },
  "https://massage4lifenow.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 674
- },
- "http://www.catahoulatattoo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 352
- },
- "https://crestcoast.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 266
+  "ms": 602
  },
  "https://locations.woodhousespas.com/dir/la/new-orleans/4030-canal-st": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://locations.woodhousespas.com/louisiana/new-orleans/4030-canal-st/",
-  "ms": 734
+  "ms": 333
  },
- "https://www.colddeserttattoo.com/": {
+ "http://www.voodoux.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 195
+  "ms": 319
  },
- "https://www.lapalmeraspa.com/": {
+ "https://definelashco.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 713
+  "final_url": "https://www.definelashco.com/",
+  "ms": 838
  },
- "https://www.malcolmstattoosandpiercings.com/": {
+ "http://www.catahoulatattoo.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 408
+  "ms": 171
  },
- "https://movebetterbodyworks.com/": {
+ "https://crestcoast.com/": {
   "status": "live",
   "http_status": 200,
-  "final_url": "https://www.movebetterbodyworks.com/",
-  "ms": 680
+  "ms": 244
  },
  "http://www.copperheadtattoo.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://copperheadtattoo.com/home.html",
-  "ms": 1197
+  "ms": 804
  },
- "https://tattoos-by-spriggs.square.site/": {
+ "https://www.colddeserttattoo.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 558
+  "ms": 119
+ },
+ "https://www.malcolmstattoosandpiercings.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 202
+ },
+ "https://www.lapalmeraspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 536
+ },
+ "https://sittingprettylashden.as.me/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://sittingprettylashden.as.me/schedule/850bd4f8",
+  "ms": 1580
+ },
+ "https://movebetterbodyworks.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.movebetterbodyworks.com/",
+  "ms": 612
+ },
+ "https://bigeasyhealthspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1369
  },
  "https://www.skinworkstattooshop.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://skinworkstattooshop.com/",
-  "ms": 352
+  "ms": 368
  },
- "https://bigeasyhealthspa.com/": {
+ "https://tattoos-by-spriggs.square.site/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1606
+  "ms": 770
  },
- "https://bronier.com/": {
-  "status": "error",
-  "error": "TimeoutError",
-  "ms": 15002
+ "https://www.mysalonsuite.com/baton-rouge/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 8603
  }
 }
