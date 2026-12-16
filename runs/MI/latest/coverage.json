@@ -1,10 +1,10 @@
 {
  "state": "MI",
  "census_places": 743,
- "places_covered": 97,
- "place_coverage_pct": 13.1,
+ "places_covered": 108,
+ "place_coverage_pct": 14.5,
  "census_counties": 83,
- "counties_covered": 46,
+ "counties_covered": 45,
  "counties_uncovered": [
   "Alcona County",
   "Alger County",
@@ -25,6 +25,7 @@
   "Hillsdale County",
   "Huron County",
   "Ionia County",
+  "Iosco County",
   "Iron County",
   "Kalkaska County",
   "Lake County",
@@ -46,11 +47,11 @@
  ],
  "communities_outside_census_places": [
   {
-   "city": "Shelby Township",
-   "shops": 4
+   "city": "Clinton Township",
+   "shops": 7
   },
   {
-   "city": "Clinton Township",
+   "city": "Shelby Township",
    "shops": 4
   },
   {
@@ -78,53 +79,77 @@
    "shops": 1
   },
   {
+   "city": "Milford Charter Twp",
+   "shops": 1
+  },
+  {
    "city": "Canton",
    "shops": 1
   },
   {
    "city": "White Lake",
    "shops": 1
-  },
-  {
-   "city": "Northville Township",
-   "shops": 1
   }
  ],
  "top_covered_places": [
   {
    "name": "Ann Arbor",
-   "shops": 27
-  },
-  {
-   "name": "Grand Rapids",
-   "shops": 18
+   "shops": 30
   },
   {
    "name": "Sterling Heights",
-   "shops": 16
+   "shops": 20
+  },
+  {
+   "name": "Grand Rapids",
+   "shops": 19
   },
   {
    "name": "Detroit",
-   "shops": 9
+   "shops": 12
+  },
+  {
+   "name": "Okemos",
+   "shops": 12
+  },
+  {
+   "name": "Traverse City",
+   "shops": 11
   },
   {
    "name": "Alpena",
+   "shops": 10
+  },
+  {
+   "name": "Lansing",
    "shops": 9
   },
   {
    "name": "Holland",
-   "shops": 8
-  },
-  {
-   "name": "Cheboygan",
-   "shops": 7
+   "shops": 9
   },
   {
    "name": "Gaylord",
+   "shops": 9
+  },
+  {
+   "name": "Novi",
    "shops": 7
   },
   {
-   "name": "Traverse City",
+   "name": "Wyandotte",
+   "shops": 7
+  },
+  {
+   "name": "Dundee",
+   "shops": 7
+  },
+  {
+   "name": "Fraser",
+   "shops": 7
+  },
+  {
+   "name": "Ferndale",
    "shops": 6
   },
   {
@@ -132,55 +157,43 @@
    "shops": 6
   },
   {
-   "name": "Fraser",
+   "name": "Monroe",
    "shops": 6
   },
   {
-   "name": "Lansing",
-   "shops": 5
-  },
-  {
-   "name": "Okemos",
-   "shops": 5
+   "name": "Cheboygan",
+   "shops": 6
   },
   {
    "name": "Northville",
-   "shops": 5
-  },
-  {
-   "name": "Novi",
-   "shops": 4
+   "shops": 6
   },
   {
    "name": "Farmington Hills",
-   "shops": 4
-  },
-  {
-   "name": "Ferndale",
-   "shops": 4
+   "shops": 5
   },
   {
    "name": "Birmingham",
-   "shops": 4
+   "shops": 5
   },
   {
-   "name": "Wyandotte",
-   "shops": 4
+   "name": "Grandville",
+   "shops": 5
   },
   {
-   "name": "Dundee",
-   "shops": 4
+   "name": "Warren",
+   "shops": 5
   },
   {
    "name": "Petoskey",
    "shops": 4
   },
   {
-   "name": "Grandville",
+   "name": "Livonia",
    "shops": 4
   },
   {
-   "name": "Warren",
+   "name": "Westland",
    "shops": 4
   },
   {
@@ -188,11 +201,27 @@
    "shops": 4
   },
   {
+   "name": "Troy",
+   "shops": 4
+  },
+  {
+   "name": "Saginaw",
+   "shops": 3
+  },
+  {
+   "name": "Dearborn",
+   "shops": 3
+  },
+  {
+   "name": "Taylor",
+   "shops": 3
+  },
+  {
    "name": "St. Clair Shores",
    "shops": 3
   },
   {
-   "name": "Monroe",
+   "name": "Eastpointe",
    "shops": 3
   },
   {
@@ -200,7 +229,15 @@
    "shops": 3
   },
   {
+   "name": "Rogers City",
+   "shops": 3
+  },
+  {
    "name": "Muskegon",
+   "shops": 3
+  },
+  {
+   "name": "Clawson",
    "shops": 3
   },
   {
@@ -212,43 +249,7 @@
    "shops": 2
   },
   {
-   "name": "Hudsonville",
-   "shops": 2
-  },
-  {
-   "name": "Fenton",
-   "shops": 2
-  },
-  {
-   "name": "Southgate",
-   "shops": 2
-  },
-  {
-   "name": "Saginaw",
-   "shops": 2
-  },
-  {
-   "name": "St. Ignace",
-   "shops": 2
-  },
-  {
-   "name": "Dearborn",
-   "shops": 2
-  },
-  {
-   "name": "Taylor",
-   "shops": 2
-  },
-  {
-   "name": "Plymouth",
-   "shops": 2
-  },
-  {
-   "name": "Eastpointe",
-   "shops": 2
-  },
-  {
-   "name": "Utica",
+   "name": "Waverly",
    "shops": 2
   }
  ],
@@ -256,7 +257,12 @@
   {
    "name": "Kalamazoo",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 17
+   "held_candidates": 18
+  },
+  {
+   "name": "Riverview",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 15
   },
   {
    "name": "Hastings",
@@ -264,9 +270,9 @@
    "held_candidates": 12
   },
   {
-   "name": "Walker",
+   "name": "East Lansing",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 10
+   "held_candidates": 9
   },
   {
    "name": "Albion",
@@ -274,12 +280,7 @@
    "held_candidates": 8
   },
   {
-   "name": "Riverview",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 8
-  },
-  {
-   "name": "East Lansing",
+   "name": "Sault Ste. Marie",
    "type": "INCORPORATED PLACE",
    "held_candidates": 7
   },
@@ -289,22 +290,32 @@
    "held_candidates": 7
   },
   {
+   "name": "Auburn Hills",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Garden City",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Inkster",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
+  },
+  {
    "name": "Montague",
    "type": "INCORPORATED PLACE",
    "held_candidates": 6
   },
   {
-   "name": "Sault Ste. Marie",
+   "name": "Southfield",
    "type": "INCORPORATED PLACE",
    "held_candidates": 6
   },
   {
-   "name": "Auburn Hills",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 5
-  },
-  {
-   "name": "Garden City",
+   "name": "Holly",
    "type": "INCORPORATED PLACE",
    "held_candidates": 5
   },
@@ -314,27 +325,22 @@
    "held_candidates": 5
   },
   {
-   "name": "Rockford",
+   "name": "Oak Park",
    "type": "INCORPORATED PLACE",
    "held_candidates": 5
   },
   {
-   "name": "Southfield",
+   "name": "Romulus",
    "type": "INCORPORATED PLACE",
    "held_candidates": 5
   },
   {
-   "name": "Grand Blanc",
+   "name": "Wayne",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 4
+   "held_candidates": 5
   },
   {
-   "name": "Holly",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "Kentwood",
+   "name": "Douglas",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
@@ -344,12 +350,12 @@
    "held_candidates": 4
   },
   {
-   "name": "Wayne",
+   "name": "Bad Axe",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 4
+   "held_candidates": 3
   },
   {
-   "name": "Bad Axe",
+   "name": "Birch Run",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
@@ -364,8 +370,18 @@
    "held_candidates": 3
   },
   {
+   "name": "Comstock Park",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 3
+  },
+  {
    "name": "Cutlerville",
    "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Davison",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
   {
@@ -374,7 +390,12 @@
    "held_candidates": 3
   },
   {
-   "name": "Douglas",
+   "name": "Edgemont Park",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Grand Ledge",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
@@ -399,6 +420,11 @@
    "held_candidates": 3
   },
   {
+   "name": "Morenci",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
    "name": "Orchard Lake Village",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
@@ -419,6 +445,11 @@
    "held_candidates": 3
   },
   {
+   "name": "Rochester",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
    "name": "Atlanta",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 2
@@ -434,17 +465,7 @@
    "held_candidates": 2
   },
   {
-   "name": "Belleville",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
    "name": "Breckenridge",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Brighton",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -464,13 +485,8 @@
    "held_candidates": 2
   },
   {
-   "name": "Comstock Park",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Edgemont Park",
-   "type": "CENSUS DESIGNATED PLACE",
+   "name": "Ecorse",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
@@ -479,13 +495,18 @@
    "held_candidates": 2
   },
   {
-   "name": "Grand Ledge",
+   "name": "Franklin",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
    "name": "Grayling",
    "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Gwinn",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 2
   },
   {
@@ -499,17 +520,12 @@
    "held_candidates": 2
   },
   {
-   "name": "Holt",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 2
-  },
-  {
    "name": "Howell",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Inkster",
+   "name": "Ishpeming",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -524,12 +540,12 @@
    "held_candidates": 2
   },
   {
-   "name": "Oak Park",
+   "name": "New Buffalo",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Pontiac",
+   "name": "Norton Shores",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -539,17 +555,22 @@
    "held_candidates": 2
   },
   {
-   "name": "Romulus",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
    "name": "Roosevelt Park",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
    "name": "Roseville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Sand Lake",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Sebewaing",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -595,6 +616,11 @@
   },
   {
    "name": "Beverly Hills",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Big Rapids",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -654,16 +680,6 @@
    "held_candidates": 1
   },
   {
-   "name": "Conway",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Davison",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Deerfield",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
@@ -675,11 +691,6 @@
   },
   {
    "name": "Durand",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Ecorse",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -699,11 +710,6 @@
    "held_candidates": 1
   },
   {
-   "name": "Franklin",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Fremont",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
@@ -719,13 +725,13 @@
    "held_candidates": 1
   },
   {
-   "name": "Gwinn",
-   "type": "CENSUS DESIGNATED PLACE",
+   "name": "Hamtramck",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Hamtramck",
-   "type": "INCORPORATED PLACE",
+   "name": "Harvey",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
@@ -744,7 +750,17 @@
    "held_candidates": 1
   },
   {
+   "name": "Ironwood",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Kalkaska",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Kinde",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -755,6 +771,11 @@
   },
   {
    "name": "Linden",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Manistee",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -789,17 +810,12 @@
    "held_candidates": 1
   },
   {
-   "name": "New Buffalo",
+   "name": "Mount Clemens",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
    "name": "Newaygo",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Norton Shores",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -849,17 +865,7 @@
    "held_candidates": 1
   },
   {
-   "name": "Rochester",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Scottville",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Sebewaing",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -894,6 +900,6 @@
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 518,
+ "uncovered_places_without_candidates": 506,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
