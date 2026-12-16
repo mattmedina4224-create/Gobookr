@@ -1,8 +1,8 @@
 {
  "state": "MS",
  "census_places": 427,
- "places_covered": 17,
- "place_coverage_pct": 4,
+ "places_covered": 16,
+ "place_coverage_pct": 3.7,
  "census_counties": 82,
  "counties_covered": 13,
  "counties_uncovered": [
@@ -84,7 +84,11 @@
   },
   {
    "name": "Starkville",
-   "shops": 3
+   "shops": 4
+  },
+  {
+   "name": "Oxford",
+   "shops": 2
   },
   {
    "name": "West Point",
@@ -115,19 +119,11 @@
    "shops": 1
   },
   {
-   "name": "Oxford",
-   "shops": 1
-  },
-  {
    "name": "Meridian",
    "shops": 1
   },
   {
    "name": "Columbus",
-   "shops": 1
-  },
-  {
-   "name": "Gulfport",
    "shops": 1
   },
   {
@@ -149,14 +145,14 @@
  ],
  "uncovered_places_with_held_candidates": [
   {
+   "name": "Flowood",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 20
+  },
+  {
    "name": "Pontotoc",
    "type": "INCORPORATED PLACE",
    "held_candidates": 17
-  },
-  {
-   "name": "Flowood",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 15
   },
   {
    "name": "New Albany",
@@ -169,14 +165,14 @@
    "held_candidates": 10
   },
   {
-   "name": "Houston",
+   "name": "Cleveland",
    "type": "INCORPORATED PLACE",
    "held_candidates": 9
   },
   {
-   "name": "Cleveland",
+   "name": "Houston",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 7
+   "held_candidates": 9
   },
   {
    "name": "Calhoun City",
@@ -199,6 +195,16 @@
    "held_candidates": 5
   },
   {
+   "name": "Gulfport",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Monticello",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
    "name": "Pascagoula",
    "type": "INCORPORATED PLACE",
    "held_candidates": 5
@@ -214,12 +220,12 @@
    "held_candidates": 5
   },
   {
-   "name": "Greenwood",
+   "name": "Batesville",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
   {
-   "name": "Monticello",
+   "name": "Greenwood",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
@@ -259,6 +265,11 @@
    "held_candidates": 3
   },
   {
+   "name": "Vicksburg",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
    "name": "Amory",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
@@ -294,19 +305,9 @@
    "held_candidates": 2
   },
   {
-   "name": "Vicksburg",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
    "name": "Wesson",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
-  },
-  {
-   "name": "Batesville",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
   },
   {
    "name": "Belmont",

@@ -2,14 +2,14 @@
  "state": "MS",
  "state_name": "Mississippi",
  "wave": 9,
- "created_at": "2026-12-02T12:26:22.858Z",
+ "created_at": "2026-12-16T05:53:54.943Z",
  "staging_only": true,
  "sources": [
   {
    "name": "OpenStreetMap (Overpass)",
    "url": "https://overpass-api.de/api/interpreter",
    "status": "processed",
-   "records": 422,
+   "records": 434,
    "parts_ok": 4,
    "parts_total": 4
   },
@@ -17,7 +17,7 @@
    "name": "U.S. Census Geocoder (place containing map point)",
    "url": "https://geocoding.geo.census.gov/",
    "status": "processed",
-   "records": 265
+   "records": 273
   }
  ],
  "license_records_scanned": 0,
@@ -28,23 +28,23 @@
  "license_type_counts": [],
  "license_type_lookup": [],
  "census_city_lookup": {
-  "attempted": 286,
-  "filled": 265,
+  "attempted": 294,
+  "filled": 273,
   "failed": 0
  },
- "mapped_beauty_places": 422,
+ "mapped_beauty_places": 434,
  "overpass_endpoint": "https://overpass-api.de/api/interpreter",
- "total_candidates": 409,
+ "total_candidates": 420,
  "with_websites": 34,
  "category_counts": {
-  "hair": 262,
-  "barber": 28,
-  "nails": 73,
-  "makeup": 12,
-  "skincare": 9,
+  "hair": 265,
+  "barber": 29,
+  "nails": 77,
+  "makeup": 14,
+  "skincare": 11,
   "spray_tanning": 3,
   "lashes": 1,
-  "massage": 9,
+  "massage": 8,
   "waxing": 2,
   "tattoo": 10
  },
