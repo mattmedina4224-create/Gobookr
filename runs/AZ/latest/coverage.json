@@ -1,12 +1,11 @@
 {
  "state": "AZ",
  "census_places": 464,
- "places_covered": 32,
- "place_coverage_pct": 6.9,
+ "places_covered": 35,
+ "place_coverage_pct": 7.5,
  "census_counties": 15,
- "counties_covered": 10,
+ "counties_covered": 11,
  "counties_uncovered": [
-  "Apache County",
   "Gila County",
   "Greenlee County",
   "La Paz County",
@@ -21,78 +20,90 @@
  "top_covered_places": [
   {
    "name": "Phoenix",
-   "shops": 43
+   "shops": 51
   },
   {
    "name": "Tucson",
-   "shops": 28
+   "shops": 41
   },
   {
    "name": "Scottsdale",
-   "shops": 19
+   "shops": 22
   },
   {
    "name": "Mesa",
-   "shops": 13
+   "shops": 17
   },
   {
    "name": "Surprise",
-   "shops": 12
+   "shops": 13
+  },
+  {
+   "name": "Tempe",
+   "shops": 9
+  },
+  {
+   "name": "Chandler",
+   "shops": 9
   },
   {
    "name": "Gilbert",
    "shops": 7
   },
   {
-   "name": "Oro Valley",
-   "shops": 7
-  },
-  {
-   "name": "Tempe",
-   "shops": 6
-  },
-  {
-   "name": "Chandler",
-   "shops": 6
-  },
-  {
    "name": "Glendale",
-   "shops": 5
+   "shops": 6
+  },
+  {
+   "name": "Oro Valley",
+   "shops": 6
   },
   {
    "name": "Prescott",
-   "shops": 5
+   "shops": 6
   },
   {
    "name": "Peoria",
-   "shops": 5
+   "shops": 6
   },
   {
    "name": "Queen Creek",
-   "shops": 4
-  },
-  {
-   "name": "Avondale",
-   "shops": 4
-  },
-  {
-   "name": "Flagstaff",
-   "shops": 4
+   "shops": 5
   },
   {
    "name": "Apache Junction",
-   "shops": 3
+   "shops": 5
+  },
+  {
+   "name": "Avondale",
+   "shops": 5
+  },
+  {
+   "name": "Flagstaff",
+   "shops": 5
   },
   {
    "name": "Yuma",
-   "shops": 3
+   "shops": 4
   },
   {
    "name": "Anthem",
    "shops": 3
   },
   {
+   "name": "Sedona",
+   "shops": 3
+  },
+  {
+   "name": "Cave Creek",
+   "shops": 2
+  },
+  {
    "name": "Goodyear",
+   "shops": 2
+  },
+  {
+   "name": "Safford",
    "shops": 2
   },
   {
@@ -100,16 +111,8 @@
    "shops": 2
   },
   {
-   "name": "Sedona",
-   "shops": 2
-  },
-  {
    "name": "Casa Grande",
    "shops": 2
-  },
-  {
-   "name": "Cave Creek",
-   "shops": 1
   },
   {
    "name": "Prescott Valley",
@@ -121,10 +124,6 @@
   },
   {
    "name": "Buckeye",
-   "shops": 1
-  },
-  {
-   "name": "Safford",
    "shops": 1
   },
   {
@@ -146,23 +145,35 @@
   {
    "name": "Litchfield Park",
    "shops": 1
+  },
+  {
+   "name": "San Tan Valley",
+   "shops": 1
+  },
+  {
+   "name": "Sahuarita",
+   "shops": 1
+  },
+  {
+   "name": "Cottonwood",
+   "shops": 1
   }
  ],
  "uncovered_places_with_held_candidates": [
   {
-   "name": "San Tan Valley",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 12
-  },
-  {
    "name": "Carefree",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 9
+   "held_candidates": 14
   },
   {
    "name": "Marana",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 9
+   "held_candidates": 10
+  },
+  {
+   "name": "Casas Adobes",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 8
   },
   {
    "name": "Fountain Hills",
@@ -170,9 +181,9 @@
    "held_candidates": 8
   },
   {
-   "name": "Casas Adobes",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 7
+   "name": "Lake Havasu City",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
   },
   {
    "name": "Page",
@@ -190,17 +201,12 @@
    "held_candidates": 4
   },
   {
-   "name": "Cottonwood",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 4
-  },
-  {
    "name": "Globe",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
   {
-   "name": "Lake Havasu City",
+   "name": "Kingman",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
@@ -220,12 +226,12 @@
    "held_candidates": 4
   },
   {
-   "name": "Kingman",
-   "type": "INCORPORATED PLACE",
+   "name": "Sun City West",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "Sun City West",
+   "name": "Sun Lakes",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 3
   },
@@ -245,11 +251,6 @@
    "held_candidates": 2
   },
   {
-   "name": "Sun Lakes",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 2
-  },
-  {
    "name": "Tuba City",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 2
@@ -258,11 +259,6 @@
    "name": "Village of Oak Creek (Big Park)",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 2
-  },
-  {
-   "name": "Benson",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
   },
   {
    "name": "Chino Valley",
@@ -292,6 +288,11 @@
   {
    "name": "Heber-Overgaard",
    "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Jerome",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
@@ -325,11 +326,6 @@
    "held_candidates": 1
   },
   {
-   "name": "Sahuarita",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "San Manuel",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
@@ -343,8 +339,13 @@
    "name": "Tombstone",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
+  },
+  {
+   "name": "Youngtown",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 393,
+ "uncovered_places_without_candidates": 392,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
