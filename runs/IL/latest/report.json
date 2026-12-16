@@ -2,14 +2,14 @@
  "state": "IL",
  "state_name": "Illinois",
  "wave": 3,
- "created_at": "2026-12-08T21:59:20.471Z",
+ "created_at": "2026-12-16T04:53:57.322Z",
  "staging_only": true,
  "sources": [
   {
    "name": "OpenStreetMap (Overpass)",
-   "url": "https://overpass-api.de/api/interpreter",
+   "url": "https://overpass.kumi.systems/api/interpreter",
    "status": "processed",
-   "records": 2726,
+   "records": 2615,
    "parts_ok": 4,
    "parts_total": 4
   },
@@ -17,7 +17,7 @@
    "name": "U.S. Census Geocoder (place containing map point)",
    "url": "https://geocoding.geo.census.gov/",
    "status": "processed",
-   "records": 858
+   "records": 836
   }
  ],
  "license_records_scanned": 0,
@@ -28,27 +28,27 @@
  "license_type_counts": [],
  "license_type_lookup": [],
  "census_city_lookup": {
-  "attempted": 862,
-  "filled": 858,
+  "attempted": 840,
+  "filled": 836,
   "failed": 0
  },
- "mapped_beauty_places": 2726,
- "overpass_endpoint": "https://overpass-api.de/api/interpreter",
- "total_candidates": 2526,
- "with_websites": 757,
+ "mapped_beauty_places": 2615,
+ "overpass_endpoint": "https://overpass.kumi.systems/api/interpreter",
+ "total_candidates": 2419,
+ "with_websites": 705,
  "category_counts": {
-  "hair": 1177,
-  "nails": 511,
-  "barber": 235,
-  "salon_suites": 17,
+  "hair": 1096,
+  "nails": 514,
+  "barber": 210,
+  "salon_suites": 15,
   "brows": 15,
   "spray_tanning": 50,
   "makeup": 117,
-  "skincare": 63,
+  "skincare": 59,
   "waxing": 32,
   "lashes": 35,
-  "massage": 158,
-  "tattoo": 116
+  "massage": 159,
+  "tattoo": 117
  },
  "errors": [],
  "note": "A license record or map listing alone does not prove a business is open. The importer publishes only rows that meet its rules; the rest are held.",
