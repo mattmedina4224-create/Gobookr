@@ -1,25 +1,24 @@
 {
  "state": "NH",
  "census_places": 100,
- "places_covered": 28,
- "place_coverage_pct": 28,
+ "places_covered": 31,
+ "place_coverage_pct": 31,
  "census_counties": 10,
- "counties_covered": 8,
+ "counties_covered": 9,
  "counties_uncovered": [
-  "Coos County",
-  "Sullivan County"
+  "Coos County"
  ],
  "communities_outside_census_places": [
   {
    "city": "West Lebanon",
-   "shops": 5
-  },
-  {
-   "city": "Salem",
-   "shops": 4
+   "shops": 6
   },
   {
    "city": "Merrimack",
+   "shops": 6
+  },
+  {
+   "city": "Salem",
    "shops": 4
   },
   {
@@ -27,11 +26,19 @@
    "shops": 3
   },
   {
+   "city": "Seabrook",
+   "shops": 3
+  },
+  {
    "city": "Pelham",
    "shops": 3
   },
   {
-   "city": "Seabrook",
+   "city": "Plaistow",
+   "shops": 2
+  },
+  {
+   "city": "Stratham",
    "shops": 2
   },
   {
@@ -39,15 +46,11 @@
    "shops": 2
   },
   {
-   "city": "Plaistow",
-   "shops": 1
+   "city": "Lyme",
+   "shops": 2
   },
   {
    "city": "Pembroke",
-   "shops": 1
-  },
-  {
-   "city": "Stratham",
    "shops": 1
   },
   {
@@ -63,57 +66,77 @@
    "shops": 1
   },
   {
+   "city": "Barrington",
+   "shops": 1
+  },
+  {
+   "city": "North Hampton",
+   "shops": 1
+  },
+  {
    "city": "Newington",
+   "shops": 1
+  },
+  {
+   "city": "Lee",
+   "shops": 1
+  },
+  {
+   "city": "Ossipee",
    "shops": 1
   }
  ],
  "top_covered_places": [
   {
    "name": "Nashua",
-   "shops": 25
+   "shops": 36
   },
   {
    "name": "Manchester",
-   "shops": 11
+   "shops": 19
+  },
+  {
+   "name": "Exeter",
+   "shops": 13
   },
   {
    "name": "Hudson",
    "shops": 8
   },
   {
-   "name": "Exeter",
-   "shops": 7
-  },
-  {
-   "name": "Dover",
-   "shops": 6
+   "name": "Hanover",
+   "shops": 8
   },
   {
    "name": "Derry",
+   "shops": 8
+  },
+  {
+   "name": "Dover",
+   "shops": 7
+  },
+  {
+   "name": "Portsmouth",
+   "shops": 7
+  },
+  {
+   "name": "Londonderry",
    "shops": 6
   },
   {
    "name": "Amherst",
+   "shops": 6
+  },
+  {
+   "name": "Hooksett",
    "shops": 5
   },
   {
-   "name": "Hanover",
+   "name": "Lebanon",
    "shops": 4
   },
   {
-   "name": "Portsmouth",
-   "shops": 4
-  },
-  {
-   "name": "Goffstown",
-   "shops": 3
-  },
-  {
-   "name": "Epping",
-   "shops": 3
-  },
-  {
-   "name": "Londonderry",
+   "name": "Hampton",
    "shops": 3
   },
   {
@@ -121,7 +144,23 @@
    "shops": 2
   },
   {
-   "name": "Hampton",
+   "name": "Newmarket",
+   "shops": 2
+  },
+  {
+   "name": "Goffstown",
+   "shops": 2
+  },
+  {
+   "name": "Epping",
+   "shops": 2
+  },
+  {
+   "name": "Raymond",
+   "shops": 2
+  },
+  {
+   "name": "Peterborough",
    "shops": 2
   },
   {
@@ -129,15 +168,7 @@
    "shops": 1
   },
   {
-   "name": "Newmarket",
-   "shops": 1
-  },
-  {
    "name": "Rochester",
-   "shops": 1
-  },
-  {
-   "name": "Raymond",
    "shops": 1
   },
   {
@@ -146,10 +177,6 @@
   },
   {
    "name": "Milford",
-   "shops": 1
-  },
-  {
-   "name": "Peterborough",
    "shops": 1
   },
   {
@@ -165,7 +192,7 @@
    "shops": 1
   },
   {
-   "name": "Hooksett",
+   "name": "Plymouth",
    "shops": 1
   },
   {
@@ -173,11 +200,15 @@
    "shops": 1
   },
   {
-   "name": "Lebanon",
+   "name": "Littleton",
    "shops": 1
   },
   {
-   "name": "Littleton",
+   "name": "Lisbon",
+   "shops": 1
+  },
+  {
+   "name": "Claremont",
    "shops": 1
   }
  ],
@@ -185,6 +216,16 @@
   {
    "name": "Laconia",
    "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Meredith",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "North Conway",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 4
   },
   {
@@ -193,17 +234,27 @@
    "held_candidates": 4
   },
   {
-   "name": "Meredith",
+   "name": "Suncook",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "Claremont",
+   "name": "Berlin",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
+   "name": "Jaffrey",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
    "name": "New London",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Pinardville",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 2
   },
@@ -213,13 +264,8 @@
    "held_candidates": 2
   },
   {
-   "name": "Suncook",
+   "name": "Antrim",
    "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Berlin",
-   "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
@@ -229,6 +275,11 @@
   },
   {
    "name": "Bristol",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Charlestown",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
@@ -243,12 +294,17 @@
    "held_candidates": 1
   },
   {
+   "name": "Hampton Beach",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Henniker",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Jaffrey",
+   "name": "Hillsborough",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
@@ -263,26 +319,11 @@
    "held_candidates": 1
   },
   {
-   "name": "North Conway",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Pinardville",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Pittsfield",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Plymouth",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 52,
+ "uncovered_places_without_candidates": 47,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
