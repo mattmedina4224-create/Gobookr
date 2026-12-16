@@ -1,13 +1,14 @@
 {
  "state": "NV",
  "census_places": 133,
- "places_covered": 12,
- "place_coverage_pct": 9,
+ "places_covered": 10,
+ "place_coverage_pct": 7.5,
  "census_counties": 17,
- "counties_covered": 5,
+ "counties_covered": 4,
  "counties_uncovered": [
   "Carson City",
   "Churchill County",
+  "Douglas County",
   "Esmeralda County",
   "Eureka County",
   "Humboldt County",
@@ -22,48 +23,32 @@
  "communities_outside_census_places": [
   {
    "city": "Carson City",
-   "shops": 1
+   "shops": 2
   }
  ],
  "top_covered_places": [
   {
    "name": "Las Vegas",
-   "shops": 53
+   "shops": 34
   },
   {
    "name": "Henderson",
-   "shops": 19
+   "shops": 21
   },
   {
    "name": "Reno",
-   "shops": 9
-  },
-  {
-   "name": "Paradise",
-   "shops": 5
+   "shops": 12
   },
   {
    "name": "Sparks",
-   "shops": 4
+   "shops": 5
   },
   {
-   "name": "Spring Valley",
-   "shops": 3
-  },
-  {
-   "name": "Elko",
-   "shops": 2
-  },
-  {
-   "name": "North Las Vegas",
-   "shops": 2
-  },
-  {
-   "name": "Mesquite",
+   "name": "Boulder City",
    "shops": 1
   },
   {
-   "name": "Enterprise",
+   "name": "North Las Vegas",
    "shops": 1
   },
   {
@@ -71,25 +56,23 @@
    "shops": 1
   },
   {
-   "name": "Stateline",
+   "name": "Enterprise",
+   "shops": 1
+  },
+  {
+   "name": "Paradise",
+   "shops": 1
+  },
+  {
+   "name": "Elko",
    "shops": 1
   }
  ],
  "uncovered_places_with_held_candidates": [
   {
-   "name": "Boulder City",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 7
-  },
-  {
-   "name": "Sunrise Manor",
+   "name": "Spring Valley",
    "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 7
-  },
-  {
-   "name": "Winnemucca",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 7
+   "held_candidates": 9
   },
   {
    "name": "Gardnerville",
@@ -97,32 +80,27 @@
    "held_candidates": 5
   },
   {
-   "name": "Ely",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "Winchester",
+   "name": "Sunrise Manor",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 4
   },
   {
-   "name": "Fernley",
+   "name": "Mesquite",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Winnemucca",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
   {
    "name": "Indian Hills",
    "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Caliente",
-   "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Hawthorne",
+   "name": "Laughlin",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 2
   },
@@ -132,22 +110,17 @@
    "held_candidates": 1
   },
   {
+   "name": "Caliente",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Fallon",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Incline Village",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Laughlin",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Panaca",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Pioche",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
@@ -162,16 +135,21 @@
    "held_candidates": 1
   },
   {
+   "name": "Stateline",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Sun Valley",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Tonopah",
+   "name": "Winchester",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 102,
+ "uncovered_places_without_candidates": 107,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
