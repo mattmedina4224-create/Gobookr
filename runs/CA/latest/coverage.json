@@ -1,8 +1,8 @@
 {
  "state": "CA",
  "census_places": 1586,
- "places_covered": 264,
- "place_coverage_pct": 16.6,
+ "places_covered": 253,
+ "place_coverage_pct": 16,
  "census_counties": 58,
  "counties_covered": 44,
  "counties_uncovered": [
@@ -24,18 +24,10 @@
  "communities_outside_census_places": [
   {
    "city": "Carmel",
-   "shops": 11
+   "shops": 7
   },
   {
    "city": "La Jolla",
-   "shops": 5
-  },
-  {
-   "city": "Woodland Hills",
-   "shops": 5
-  },
-  {
-   "city": "Ventura",
    "shops": 4
   },
   {
@@ -43,19 +35,19 @@
    "shops": 3
   },
   {
-   "city": "Studio City",
-   "shops": 3
-  },
-  {
    "city": "Porter Ranch",
    "shops": 2
   },
   {
-   "city": "Toluca Lake",
+   "city": "Woodland Hills",
    "shops": 2
   },
   {
-   "city": "Sherman Oaks",
+   "city": "Studio City",
+   "shops": 2
+  },
+  {
+   "city": "Ventura",
    "shops": 2
   },
   {
@@ -83,11 +75,11 @@
    "shops": 1
   },
   {
-   "city": "Paso Robles",
+   "city": "San Pedro",
    "shops": 1
   },
   {
-   "city": "Van Nuys",
+   "city": "Toluca Lake",
    "shops": 1
   },
   {
@@ -95,89 +87,49 @@
    "shops": 1
   },
   {
-   "city": "La Crescenta",
-   "shops": 1
-  },
-  {
    "city": "Hollywood",
-   "shops": 1
-  },
-  {
-   "city": "Northridge",
-   "shops": 1
-  },
-  {
-   "city": "Chatsworth",
-   "shops": 1
-  },
-  {
-   "city": "San Pedro",
    "shops": 1
   }
  ],
  "top_covered_places": [
   {
    "name": "San Jose",
-   "shops": 148
+   "shops": 103
   },
   {
    "name": "San Diego",
-   "shops": 111
+   "shops": 95
   },
   {
    "name": "San Francisco",
-   "shops": 102
+   "shops": 89
   },
   {
    "name": "Fresno",
-   "shops": 81
+   "shops": 59
   },
   {
    "name": "Los Angeles",
-   "shops": 55
+   "shops": 45
   },
   {
    "name": "Pasadena",
-   "shops": 49
-  },
-  {
-   "name": "Santa Barbara",
-   "shops": 44
+   "shops": 42
   },
   {
    "name": "Berkeley",
-   "shops": 39
+   "shops": 32
+  },
+  {
+   "name": "Santa Barbara",
+   "shops": 31
   },
   {
    "name": "Sunnyvale",
-   "shops": 34
-  },
-  {
-   "name": "Campbell",
-   "shops": 27
-  },
-  {
-   "name": "West Hollywood",
-   "shops": 24
-  },
-  {
-   "name": "Santa Clara",
    "shops": 22
   },
   {
-   "name": "Mountain View",
-   "shops": 21
-  },
-  {
-   "name": "Simi Valley",
-   "shops": 21
-  },
-  {
-   "name": "Burbank",
-   "shops": 20
-  },
-  {
-   "name": "Alameda",
+   "name": "Campbell",
    "shops": 20
   },
   {
@@ -185,197 +137,186 @@
    "shops": 20
   },
   {
-   "name": "Sonoma",
+   "name": "Alameda",
+   "shops": 19
+  },
+  {
+   "name": "Burbank",
    "shops": 18
   },
   {
-   "name": "Morgan Hill",
-   "shops": 18
-  },
-  {
-   "name": "Los Gatos",
+   "name": "Santa Clara",
    "shops": 17
   },
   {
-   "name": "Cupertino",
-   "shops": 16
-  },
-  {
-   "name": "Goleta",
-   "shops": 16
-  },
-  {
-   "name": "Palo Alto",
+   "name": "West Hollywood",
    "shops": 16
   },
   {
    "name": "Oakland",
-   "shops": 16
-  },
-  {
-   "name": "Sacramento",
    "shops": 15
   },
   {
-   "name": "Long Beach",
+   "name": "Mountain View",
+   "shops": 15
+  },
+  {
+   "name": "Morgan Hill",
+   "shops": 15
+  },
+  {
+   "name": "Sacramento",
    "shops": 14
   },
   {
-   "name": "Milpitas",
+   "name": "Simi Valley",
    "shops": 14
   },
   {
-   "name": "Orange",
-   "shops": 14
-  },
-  {
-   "name": "San Gabriel",
+   "name": "Cupertino",
    "shops": 13
+  },
+  {
+   "name": "Los Gatos",
+   "shops": 13
+  },
+  {
+   "name": "Goleta",
+   "shops": 12
+  },
+  {
+   "name": "Long Beach",
+   "shops": 12
   },
   {
    "name": "Riverside",
-   "shops": 13
+   "shops": 10
+  },
+  {
+   "name": "Palo Alto",
+   "shops": 9
+  },
+  {
+   "name": "San Gabriel",
+   "shops": 9
   },
   {
    "name": "Turlock",
-   "shops": 11
-  },
-  {
-   "name": "San Mateo",
-   "shops": 10
-  },
-  {
-   "name": "Pacifica",
-   "shops": 10
-  },
-  {
-   "name": "Newport Beach",
-   "shops": 10
-  },
-  {
-   "name": "San Luis Obispo",
-   "shops": 10
-  },
-  {
-   "name": "Clovis",
-   "shops": 10
-  },
-  {
-   "name": "Elk Grove",
-   "shops": 10
+   "shops": 9
   },
   {
    "name": "South Pasadena",
    "shops": 9
   },
   {
-   "name": "Pleasant Hill",
+   "name": "Milpitas",
+   "shops": 9
+  },
+  {
+   "name": "Orange",
    "shops": 9
   },
   {
    "name": "Lemon Grove",
-   "shops": 9
+   "shops": 8
+  },
+  {
+   "name": "Redwood City",
+   "shops": 7
+  },
+  {
+   "name": "Santa Cruz",
+   "shops": 7
+  },
+  {
+   "name": "Pleasant Hill",
+   "shops": 7
+  },
+  {
+   "name": "Elk Grove",
+   "shops": 7
+  },
+  {
+   "name": "Gilroy",
+   "shops": 6
+  },
+  {
+   "name": "Antelope",
+   "shops": 6
+  },
+  {
+   "name": "San Mateo",
+   "shops": 6
+  },
+  {
+   "name": "Sonoma",
+   "shops": 6
   }
  ],
  "uncovered_places_with_held_candidates": [
   {
+   "name": "Escondido",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 37
+  },
+  {
    "name": "Montclair",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 30
-  },
-  {
-   "name": "San Fernando",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 25
-  },
-  {
-   "name": "Millbrae",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 15
-  },
-  {
-   "name": "Diamond Bar",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 14
-  },
-  {
-   "name": "Lomita",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 13
-  },
-  {
-   "name": "Arcata",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 12
-  },
-  {
-   "name": "Hawthorne",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 12
-  },
-  {
-   "name": "Laguna Niguel",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 12
-  },
-  {
-   "name": "Pacific Grove",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 12
-  },
-  {
-   "name": "Chino Hills",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 11
-  },
-  {
-   "name": "Claremont",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 11
-  },
-  {
-   "name": "Pleasure Point",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 11
-  },
-  {
-   "name": "Shafter",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 11
-  },
-  {
-   "name": "Arroyo Grande",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 10
-  },
-  {
-   "name": "Artesia",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 10
-  },
-  {
-   "name": "Atascadero",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 10
-  },
-  {
-   "name": "Brea",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 10
-  },
-  {
-   "name": "Carson",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 10
+   "held_candidates": 23
   },
   {
    "name": "Castro Valley",
    "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 16
+  },
+  {
+   "name": "Pacific Grove",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 16
+  },
+  {
+   "name": "Watsonville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 16
+  },
+  {
+   "name": "Lawndale",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 15
+  },
+  {
+   "name": "Arcata",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 13
+  },
+  {
+   "name": "Lomita",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 12
+  },
+  {
+   "name": "San Fernando",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 11
+  },
+  {
+   "name": "Alamo",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 10
   },
   {
-   "name": "El Paso de Robles (Paso Robles)",
+   "name": "Claremont",
    "type": "INCORPORATED PLACE",
+   "held_candidates": 10
+  },
+  {
+   "name": "Diamond Bar",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 10
+  },
+  {
+   "name": "Pleasure Point",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 10
   },
   {
@@ -384,8 +325,23 @@
    "held_candidates": 10
   },
   {
-   "name": "Lakeside",
-   "type": "CENSUS DESIGNATED PLACE",
+   "name": "Tustin",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 10
+  },
+  {
+   "name": "Carson",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 9
+  },
+  {
+   "name": "Chino Hills",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 9
+  },
+  {
+   "name": "Laguna Niguel",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 9
   },
   {
@@ -394,12 +350,27 @@
    "held_candidates": 9
   },
   {
-   "name": "Bellflower",
+   "name": "Shafter",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 9
+  },
+  {
+   "name": "Vista",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 9
+  },
+  {
+   "name": "Cotati",
    "type": "INCORPORATED PLACE",
    "held_candidates": 8
   },
   {
-   "name": "Cotati",
+   "name": "Hemet",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 8
+  },
+  {
+   "name": "Hesperia",
    "type": "INCORPORATED PLACE",
    "held_candidates": 8
   },
@@ -414,12 +385,17 @@
    "held_candidates": 8
   },
   {
-   "name": "Yorba Linda",
+   "name": "Covina",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 8
+   "held_candidates": 7
   },
   {
-   "name": "Avalon",
+   "name": "Felton",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Hawthorne",
    "type": "INCORPORATED PLACE",
    "held_candidates": 7
   },
@@ -429,13 +405,8 @@
    "held_candidates": 7
   },
   {
-   "name": "Livingston",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 7
-  },
-  {
-   "name": "Mill Valley",
-   "type": "INCORPORATED PLACE",
+   "name": "Lakeside",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 7
   },
   {
@@ -444,79 +415,79 @@
    "held_candidates": 7
   },
   {
+   "name": "Yorba Linda",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Atascadero",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Bellflower",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Fountain Valley",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Livingston",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Mill Valley",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Artesia",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
    "name": "Auburn",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 6
+   "held_candidates": 5
   },
   {
-   "name": "Coachella",
+   "name": "Brea",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 6
+   "held_candidates": 5
   },
   {
-   "name": "Cypress",
+   "name": "El Paso de Robles (Paso Robles)",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 6
+   "held_candidates": 5
+  },
+  {
+   "name": "Exeter",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
   },
   {
    "name": "Fallbrook",
    "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 6
-  },
-  {
-   "name": "Felton",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 6
-  },
-  {
-   "name": "La Habra",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 6
-  },
-  {
-   "name": "Lathrop",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 6
-  },
-  {
-   "name": "Lynwood",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 6
+   "held_candidates": 5
   },
   {
    "name": "North Fair Oaks",
    "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 6
+   "held_candidates": 5
   },
   {
-   "name": "Vista",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 6
-  },
-  {
-   "name": "Davis",
+   "name": "South San Francisco",
    "type": "INCORPORATED PLACE",
    "held_candidates": 5
   },
   {
-   "name": "Grover Beach",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 5
-  },
-  {
-   "name": "La Crescenta-Montrose",
+   "name": "Arden-Arcade",
    "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 5
-  },
-  {
-   "name": "La Verne",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 5
-  },
-  {
-   "name": "Susanville",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 5
+   "held_candidates": 4
   },
   {
    "name": "Arvin",
@@ -524,52 +495,27 @@
    "held_candidates": 4
   },
   {
-   "name": "Atwater",
+   "name": "Big Bear Lake",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
   {
-   "name": "Azusa",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "Barstow",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "Blackhawk",
+   "name": "Boulder Creek",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 4
   },
   {
-   "name": "Capitola",
+   "name": "Coachella",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
   {
-   "name": "Delano",
+   "name": "Cypress",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
   {
-   "name": "Duarte",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "Eastvale",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "El Dorado Hills",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "Exeter",
+   "name": "Davis",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
@@ -579,7 +525,27 @@
    "held_candidates": 4
   },
   {
-   "name": "Hemet",
+   "name": "Gardena",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Grover Beach",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "La Habra",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "La Verne",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Lathrop",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
@@ -589,7 +555,17 @@
    "held_candidates": 4
   },
   {
-   "name": "Palm Desert",
+   "name": "Lynwood",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Morro Bay",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Paramount",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
@@ -599,37 +575,17 @@
    "held_candidates": 4
   },
   {
-   "name": "South San Francisco",
+   "name": "Susanville",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
   {
-   "name": "Arden-Arcade",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Big Bear Lake",
+   "name": "Agoura Hills",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Bishop",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Boulder Creek",
-   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 3
   },
   {
    "name": "Calwa",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Cambria",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 3
   },
@@ -639,13 +595,13 @@
    "held_candidates": 3
   },
   {
-   "name": "Gardena",
+   "name": "Delano",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "Gold River",
-   "type": "CENSUS DESIGNATED PLACE",
+   "name": "Eastvale",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
   {
@@ -659,27 +615,22 @@
    "held_candidates": 3
   },
   {
+   "name": "Los Banos",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
    "name": "Los Osos",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "Malibu",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Morro Bay",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Nipomo",
+   "name": "North Auburn",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "Pico Rivera",
+   "name": "Palm Desert",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
@@ -689,12 +640,22 @@
    "held_candidates": 3
   },
   {
-   "name": "San Juan Bautista",
+   "name": "Quincy",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Rancho Palos Verdes",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "Seaside",
+   "name": "San Bruno",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "San Juan Bautista",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
@@ -704,27 +665,32 @@
    "held_candidates": 3
   },
   {
+   "name": "Whittier",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
    "name": "Winton",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "Yreka",
+   "name": "Azusa",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Agoura Hills",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Avila Beach",
-   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 2
   },
   {
    "name": "Baldwin Park",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Banning",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Barstow",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -739,12 +705,22 @@
    "held_candidates": 2
   },
   {
-   "name": "Calexico",
+   "name": "Bishop",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Calistoga",
+   "name": "Blackhawk",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Cambria",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Capitola",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -759,8 +735,13 @@
    "held_candidates": 2
   },
   {
-   "name": "Chowchilla",
+   "name": "Duarte",
    "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "East Quincy",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 2
   },
   {
@@ -779,27 +760,22 @@
    "held_candidates": 2
   },
   {
+   "name": "Frazier Park",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
    "name": "Greenfield",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Gustine",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Huntington Park",
-   "type": "INCORPORATED PLACE",
+   "name": "Guerneville",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 2
   },
   {
    "name": "Imperial Beach",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Indian Wells",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -814,12 +790,32 @@
    "held_candidates": 2
   },
   {
+   "name": "Joshua Tree",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Kings Beach",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
    "name": "La Cañada Flintridge",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
+   "name": "La Crescenta-Montrose",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
    "name": "La Presa",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Lockeford",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 2
   },
@@ -829,13 +825,18 @@
    "held_candidates": 2
   },
   {
-   "name": "Marina del Rey",
+   "name": "Malibu",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Martell",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Menifee",
-   "type": "INCORPORATED PLACE",
+   "name": "Nipomo",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 2
   },
   {
@@ -854,17 +855,17 @@
    "held_candidates": 2
   },
   {
+   "name": "Pico Rivera",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
    "name": "Placentia",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Quincy",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Rohnert Park",
+   "name": "Port Hueneme",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -874,22 +875,7 @@
    "held_candidates": 2
   },
   {
-   "name": "Rowland Heights",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "San Bruno",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
    "name": "San Jacinto",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "San Juan Capistrano",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -924,6 +910,11 @@
    "held_candidates": 2
   },
   {
+   "name": "Yreka",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
    "name": "Altadena",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
@@ -944,13 +935,23 @@
    "held_candidates": 1
   },
   {
-   "name": "Banning",
+   "name": "Aromas",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Atwater",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Benicia",
+   "name": "Avalon",
    "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Avila Beach",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
@@ -959,8 +960,8 @@
    "held_candidates": 1
   },
   {
-   "name": "Bridgeport",
-   "type": "CENSUS DESIGNATED PLACE",
+   "name": "Calexico",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
@@ -979,13 +980,13 @@
    "held_candidates": 1
   },
   {
-   "name": "Cayucos",
+   "name": "Cherryland",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Cherryland",
-   "type": "CENSUS DESIGNATED PLACE",
+   "name": "Chowchilla",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
@@ -994,7 +995,7 @@
    "held_candidates": 1
   },
   {
-   "name": "Colfax",
+   "name": "Colton",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -1039,17 +1040,22 @@
    "held_candidates": 1
   },
   {
+   "name": "East Pasadena",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "East Porterville",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "East Quincy",
+   "name": "East Sonora",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "East Sonora",
+   "name": "El Dorado Hills",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
@@ -1079,22 +1085,7 @@
    "held_candidates": 1
   },
   {
-   "name": "Ferndale",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Fillmore",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Foothill Farms",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Fort Bragg",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -1104,17 +1095,22 @@
    "held_candidates": 1
   },
   {
+   "name": "Fort Jones",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Foster City",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Frazier Park",
+   "name": "Georgetown",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Georgetown",
+   "name": "Gold River",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
@@ -1124,7 +1120,7 @@
    "held_candidates": 1
   },
   {
-   "name": "Guerneville",
+   "name": "Granite Bay",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
@@ -1134,17 +1130,27 @@
    "held_candidates": 1
   },
   {
+   "name": "Healdsburg",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Huntington Park",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Idyllwild-Pine Cove",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Joshua Tree",
-   "type": "CENSUS DESIGNATED PLACE",
+   "name": "Indian Wells",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Kings Beach",
+   "name": "Kensington",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
@@ -1189,16 +1195,6 @@
    "held_candidates": 1
   },
   {
-   "name": "Lockeford",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Loma Linda",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Lower Lake",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
@@ -1209,7 +1205,7 @@
    "held_candidates": 1
   },
   {
-   "name": "Martell",
+   "name": "Marina del Rey",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
@@ -1219,7 +1215,7 @@
    "held_candidates": 1
   },
   {
-   "name": "Moorpark",
+   "name": "Menifee",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -1239,13 +1235,13 @@
    "held_candidates": 1
   },
   {
-   "name": "Needles",
-   "type": "INCORPORATED PLACE",
+   "name": "Myrtletown",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "North Auburn",
-   "type": "CENSUS DESIGNATED PLACE",
+   "name": "Needles",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
@@ -1257,28 +1253,8 @@
    "name": "Oroville",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
-  },
-  {
-   "name": "Pacheco",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Palo Cedro",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Palos Verdes Estates",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Parkway",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 1097,
+ "uncovered_places_without_candidates": 1107,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
