@@ -1,8 +1,8 @@
 {
  "state": "HI",
  "census_places": 161,
- "places_covered": 20,
- "place_coverage_pct": 12.4,
+ "places_covered": 16,
+ "place_coverage_pct": 9.9,
  "census_counties": 5,
  "counties_covered": 4,
  "counties_uncovered": [
@@ -11,40 +11,24 @@
  "communities_outside_census_places": [
   {
    "city": "Honolulu",
-   "shops": 16
+   "shops": 6
   },
   {
    "city": "Mililani",
-   "shops": 3
-  },
-  {
-   "city": "Kailua-Kona",
-   "shops": 1
-  },
-  {
-   "city": "Kamuela",
-   "shops": 1
+   "shops": 2
   }
  ],
  "top_covered_places": [
   {
-   "name": "Aiea",
-   "shops": 10
-  },
-  {
-   "name": "Hilo",
-   "shops": 9
-  },
-  {
    "name": "Pearl City",
-   "shops": 5
-  },
-  {
-   "name": "Lahaina",
    "shops": 4
   },
   {
-   "name": "Laie",
+   "name": "Aiea",
+   "shops": 4
+  },
+  {
+   "name": "Hilo",
    "shops": 2
   },
   {
@@ -52,12 +36,16 @@
    "shops": 2
   },
   {
-   "name": "Makawao",
+   "name": "Kapolei",
    "shops": 2
   },
   {
-   "name": "Kapolei",
-   "shops": 2
+   "name": "Laie",
+   "shops": 1
+  },
+  {
+   "name": "Makawao",
+   "shops": 1
   },
   {
    "name": "Lihue",
@@ -68,23 +56,11 @@
    "shops": 1
   },
   {
-   "name": "Waianae",
-   "shops": 1
-  },
-  {
    "name": "Ewa Beach",
    "shops": 1
   },
   {
-   "name": "Pukalani",
-   "shops": 1
-  },
-  {
-   "name": "Kailua",
-   "shops": 1
-  },
-  {
-   "name": "Wahiawa",
+   "name": "Urban Honolulu",
    "shops": 1
   },
   {
@@ -96,48 +72,38 @@
    "shops": 1
   },
   {
-   "name": "Urban Honolulu",
-   "shops": 1
-  },
-  {
    "name": "Hawi",
    "shops": 1
   },
   {
-   "name": "Waialua",
+   "name": "Lahaina",
+   "shops": 1
+  },
+  {
+   "name": "Wahiawa",
    "shops": 1
   }
  ],
  "uncovered_places_with_held_candidates": [
   {
-   "name": "East Honolulu",
+   "name": "Waianae",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Kailua",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 6
+  },
+  {
+   "name": "East Honolulu",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 5
   },
   {
    "name": "Kaneohe",
    "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 6
-  },
-  {
-   "name": "Haleiwa",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 5
-  },
-  {
-   "name": "Paia",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 5
-  },
-  {
-   "name": "Waimea",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 5
-  },
-  {
-   "name": "Koloa",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 3
+   "held_candidates": 4
   },
   {
    "name": "Halawa",
@@ -145,12 +111,17 @@
    "held_candidates": 2
   },
   {
-   "name": "Kapalua",
+   "name": "Haleiwa",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 2
   },
   {
    "name": "Waikoloa Beach Resort",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Waimea",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 2
   },
@@ -175,17 +146,12 @@
    "held_candidates": 1
   },
   {
-   "name": "Kalaheo",
+   "name": "Kapalua",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
    "name": "Kealakekua",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Ko Olina",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
@@ -210,7 +176,7 @@
    "held_candidates": 1
   },
   {
-   "name": "Poipu",
+   "name": "Paia",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
@@ -220,11 +186,11 @@
    "held_candidates": 1
   },
   {
-   "name": "Waimalu",
+   "name": "Waialua",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 118,
+ "uncovered_places_without_candidates": 124,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
