@@ -1,0 +1,542 @@
+{
+ "state": "KY",
+ "census_places": 553,
+ "places_covered": 14,
+ "place_coverage_pct": 2.5,
+ "census_counties": 120,
+ "counties_covered": 11,
+ "counties_uncovered": [
+  "Adair County",
+  "Allen County",
+  "Anderson County",
+  "Ballard County",
+  "Bath County",
+  "Bell County",
+  "Bourbon County",
+  "Boyd County",
+  "Boyle County",
+  "Bracken County",
+  "Breathitt County",
+  "Breckinridge County",
+  "Bullitt County",
+  "Butler County",
+  "Caldwell County",
+  "Calloway County",
+  "Campbell County",
+  "Carlisle County",
+  "Carroll County",
+  "Carter County",
+  "Casey County",
+  "Christian County",
+  "Clark County",
+  "Clay County",
+  "Clinton County",
+  "Crittenden County",
+  "Cumberland County",
+  "Edmonson County",
+  "Elliott County",
+  "Estill County",
+  "Fleming County",
+  "Floyd County",
+  "Franklin County",
+  "Fulton County",
+  "Gallatin County",
+  "Garrard County",
+  "Graves County",
+  "Grayson County",
+  "Green County",
+  "Greenup County",
+  "Hancock County",
+  "Harlan County",
+  "Harrison County",
+  "Hart County",
+  "Henderson County",
+  "Henry County",
+  "Hickman County",
+  "Jackson County",
+  "Jessamine County",
+  "Johnson County",
+  "Kenton County",
+  "Knott County",
+  "Knox County",
+  "Larue County",
+  "Laurel County",
+  "Lawrence County",
+  "Lee County",
+  "Leslie County",
+  "Letcher County",
+  "Lewis County",
+  "Lincoln County",
+  "Livingston County",
+  "Logan County",
+  "Lyon County",
+  "Magoffin County",
+  "Marion County",
+  "Marshall County",
+  "Martin County",
+  "McCracken County",
+  "McCreary County",
+  "McLean County",
+  "Meade County",
+  "Menifee County",
+  "Mercer County",
+  "Metcalfe County",
+  "Monroe County",
+  "Montgomery County",
+  "Morgan County",
+  "Muhlenberg County",
+  "Nelson County",
+  "Nicholas County",
+  "Ohio County",
+  "Oldham County",
+  "Owen County",
+  "Owsley County",
+  "Pendleton County",
+  "Perry County",
+  "Pike County",
+  "Powell County",
+  "Robertson County",
+  "Rockcastle County",
+  "Rowan County",
+  "Russell County",
+  "Scott County",
+  "Shelby County",
+  "Simpson County",
+  "Spencer County",
+  "Taylor County",
+  "Todd County",
+  "Trigg County",
+  "Trimble County",
+  "Union County",
+  "Warren County",
+  "Washington County",
+  "Wayne County",
+  "Webster County",
+  "Whitley County",
+  "Wolfe County",
+  "Woodford County"
+ ],
+ "communities_outside_census_places": [
+  {
+   "city": "Lexington",
+   "shops": 2
+  }
+ ],
+ "top_covered_places": [
+  {
+   "name": "Louisville",
+   "shops": 7
+  },
+  {
+   "name": "Elizabethtown",
+   "shops": 6
+  },
+  {
+   "name": "Radcliff",
+   "shops": 2
+  },
+  {
+   "name": "St. Matthews",
+   "shops": 2
+  },
+  {
+   "name": "Somerset",
+   "shops": 2
+  },
+  {
+   "name": "Middletown",
+   "shops": 1
+  },
+  {
+   "name": "Glasgow",
+   "shops": 1
+  },
+  {
+   "name": "Dry Ridge",
+   "shops": 1
+  },
+  {
+   "name": "Maysville",
+   "shops": 1
+  },
+  {
+   "name": "Richmond",
+   "shops": 1
+  },
+  {
+   "name": "Lexington-Fayette",
+   "shops": 1
+  },
+  {
+   "name": "Madisonville",
+   "shops": 1
+  },
+  {
+   "name": "Florence",
+   "shops": 1
+  },
+  {
+   "name": "Owensboro",
+   "shops": 1
+  }
+ ],
+ "uncovered_places_with_held_candidates": [
+  {
+   "name": "Louisville/Jefferson County metro government (balance)",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 11
+  },
+  {
+   "name": "Princeton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Fort Thomas",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Franklin",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Covington",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Fort Mitchell",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Jeffersontown",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Beaver Dam",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Columbia",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Dayton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Corbin",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Danville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Erlanger",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Fulton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Georgetown",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Henderson",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Independence",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Murray",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Paducah",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Stanton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Williamsburg",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Wilmore",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Winchester",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Alexandria",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Bardstown",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Beattyville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Bellevue",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Berea",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Blue Ridge Manor",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Bowling Green",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Brandenburg",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Burgin",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Butler",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Campbellsville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Carlisle",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Centertown",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Crestview Hills",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Crestwood",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Elk Creek",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Elkhorn City",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Elsmere",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Eminence",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Falmouth",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Frankfort",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Fredonia",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Graymoor-Devondale",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Greensburg",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Hartford",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Hopkinsville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Hustonville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "La Grange",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Lancaster",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Lebanon",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "London",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Meadow Vale",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Middlesborough",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Monticello",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Morehead",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Newport",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Northfield",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Paris",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Pikeville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Providence",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Rolling Hills",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Russell Springs",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Shelbyville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Shepherdsville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Stanford",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Water Valley",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Whitesburg",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Windy Hills",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  }
+ ],
+ "uncovered_places_without_candidates": 468,
+ "source": "U.S. Census Bureau 2020 place-by-county and county code files"
+}
