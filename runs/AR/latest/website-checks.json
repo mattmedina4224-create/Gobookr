@@ -2,559 +2,557 @@
  "http://www.barbertician.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 49
+  "ms": 15
  },
  "https://www.foxandsparrowsalon.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 287
+  "ms": 126
  },
  "https://haircutmenshilohfayettevillear.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 331
- },
- "https://www.mastercuts.com/locations/ar/fayetteville/mastercuts-northwest-arkansas-mall-haircuts-316.html": {
-  "status": "error",
-  "error": "ERR_TLS_CERT_ALTNAME_INVALID",
-  "ms": 405
+  "ms": 146
  },
  "https://www.thebeautyloftbooking.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 128
+  "ms": 13
  },
- "https://www.deadswankysalon.com/": {
+ "https://solangesalon.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 473
- },
- "https://salons.greatclips.com/us/ar/fayetteville/1261-n-steamboat-dr": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 498
- },
- "https://salons.greatclips.com/us/ar/little-rock/10300-n-rodney-parham-rd": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 218
+  "ms": 173
  },
  "https://aboveacut.com/": {
   "status": "error",
   "error": "ECONNRESET",
-  "ms": 99
+  "ms": 26
+ },
+ "https://salons.greatclips.com/us/ar/little-rock/10300-n-rodney-parham-rd": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 67
  },
  "http://eclipsesalonarkansas.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 93
+  "ms": 23
+ },
+ "https://www.customdesignhair.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 204
+ },
+ "https://www.deadswankysalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 204
+ },
+ "https://salons.greatclips.com/us/ar/north-little-rock/2605-mccain-blvd": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 47
+ },
+ "https://thebearandbarber.wixsite.com/bearbarber": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 46
+ },
+ "https://salons.greatclips.com/us/ar/fayetteville/1261-n-steamboat-dr": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 290
+ },
+ "https://linktr.ee/BeardedBuffalo": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 34
+ },
+ "https://thegentsplace.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 131
+ },
+ "https://ballfadedit.booksy.com/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 153
+ },
+ "https://www.mastercuts.com/locations/ar/fayetteville/mastercuts-northwest-arkansas-mall-haircuts-316.html": {
+  "status": "error",
+  "error": "ERR_TLS_CERT_ALTNAME_INVALID",
+  "ms": 333
+ },
+ "https://www.hudsonhawk.com/locations/bentonville/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 155
+ },
+ "https://salons.greatclips.com/us/ar/conway/467-elsinger-blvd": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 65
+ },
+ "https://salons.greatclips.com/us/ar/paragould/1731-w-kingshighway": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 174
+ },
+ "https://www.mattsuppercuts.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 125
+ },
+ "https://www.supercuts.com/locations/ar/fayetteville/spring-creek-centre-haircuts-80320.html": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.supercuts.com/locations/nearme/haircut/ar/fayetteville/spring/80320",
+  "ms": 71
  },
  "http://www.freshairsalon.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.freshairsalon.com/",
-  "ms": 701
- },
- "https://thebearandbarber.wixsite.com/bearbarber": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 118
- },
- "https://thegentsplace.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 238
+  "ms": 593
  },
  "https://salons.greatclips.com/us/ar/jacksonville/2070-john-harden-dr": {
   "status": "live",
   "http_status": 200,
-  "ms": 323
- },
- "https://www.hudsonhawk.com/locations/bentonville/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 174
- },
- "https://salons.greatclips.com/us/ar/north-little-rock/2605-mccain-blvd": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 358
- },
- "https://www.customdesignhair.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 869
- },
- "https://salons.greatclips.com/us/ar/paragould/1731-w-kingshighway": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 236
- },
- "https://salons.greatclips.com/us/ar/conway/467-elsinger-blvd": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 208
- },
- "https://linktr.ee/BeardedBuffalo": {
-  "status": "error",
-  "http_status": 406,
-  "ms": 313
- },
- "https://conwayhairsalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 338
- },
- "https://www.mattsuppercuts.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 433
- },
- "https://solangesalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1342
- },
- "https://ballfadedit.booksy.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://lhkw.app.link/dInNO79mFYb?_p=c40a35c69a1c62f1fc1c89ff",
-  "ms": 876
- },
- "https://www.supercuts.com/locations/ar/fayetteville/spring-creek-centre-haircuts-80320.html": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 287
- },
- "http://www.robertjamessalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 247
- },
- "https://dreamhousenwa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 252
- },
- "https://mysite.vagaro.com/salonlavishandlashbar": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 534
- },
- "https://sportclips.com/us-ar-conway-ar102": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 731
- },
- "https://haircutmenparkavenuelittlerockar.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 184
- },
- "https://refugehaircompany.square.site/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 739
- },
- "http://www.leenailsco.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 77
- },
- "https://the-cottage-beauty-salon.business.site/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 480
- },
- "http://www.vanity-calls.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 577
+  "ms": 387
  },
  "https://the-bungalow-salon.business.site/": {
   "status": "dead",
   "http_status": 404,
-  "ms": 902
+  "ms": 152
+ },
+ "https://conwayhairsalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 402
+ },
+ "https://dreamhousenwa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 144
+ },
+ "https://sportclips.com/us-ar-conway-ar102": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 357
+ },
+ "https://haircutmenparkavenuelittlerockar.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 62
+ },
+ "http://www.robertjamessalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 292
+ },
+ "http://www.leenailsco.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 27
+ },
+ "https://the-cottage-beauty-salon.business.site/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 149
  },
  "http://nunailsfayetteville.com/": {
   "status": "blocked",
   "http_status": 403,
   "final_url": "https://www.hugedomains.com/domain_profile.cfm?d=nunailsfayetteville.com",
-  "ms": 401
+  "ms": 38
+ },
+ "https://mysite.vagaro.com/salonlavishandlashbar": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 596
+ },
+ "http://www.vanity-calls.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 199
  },
  "https://www.clips-hairstudio.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 72
+  "ms": 28
+ },
+ "https://refugehaircompany.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 826
  },
  "http://janewhitecosmetics.org/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 39
- },
- "https://www.milksugarbath.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 418
- },
- "https://mividaskin.square.site/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 659
+  "ms": 5
  },
  "https://www.glitz-hair-collection.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 934
+  "ms": 437
  },
  "https://www.spa810.com/fayetteville-college-marketplace/": {
   "status": "error",
   "error": "ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE",
-  "ms": 147
+  "ms": 65
+ },
+ "https://www.milksugarbath.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 394
  },
  "https://www.pamperedprincessar.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 82
+  "ms": 15
  },
- "http://missionsbarbercollege.com/": {
+ "https://mividaskin.square.site/": {
   "status": "live",
   "http_status": 200,
-  "ms": 2061
- },
- "https://www.ulta.com/stores/fayetteville-ar-417": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 688
+  "ms": 557
  },
  "https://naturalnailsfayetteville.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 431
+  "ms": 162
  },
- "https://www.ulta.com/stores/rogers-ar-419": {
+ "https://locations.waxcenter.com/ar/rogers/rogers-0789.html": {
   "status": "live",
   "http_status": 200,
-  "ms": 254
+  "ms": 28
  },
- "http://scarletbeautyar.com/": {
+ "https://website--192271696693690475128-nailsalon.business.site/": {
   "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 112
+  "http_status": 404,
+  "ms": 150
  },
  "https://www.haircoutureboutique.com/": {
   "status": "error",
   "http_status": 402,
-  "ms": 153
+  "ms": 97
  },
- "https://palmbeachtan.com/locations/AR/Fayetteville-Citizens-Drive/": {
+ "http://scarletbeautyar.com/": {
   "status": "dead",
-  "http_status": 404,
-  "final_url": "https://palmbeachtan.com/locations/ar/fayetteville-citizens-drive",
-  "ms": 557
+  "error": "ENOTFOUND",
+  "ms": 11
  },
  "https://palmbeachtan.com/locations/AR/Fayetteville-Martin-Luther-King-Boulevard/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://palmbeachtan.com/locations/ar/fayetteville-martin-luther-king-boulevard",
-  "ms": 1075
+  "ms": 757
  },
- "https://www.therapods.com/": {
+ "https://www.ulta.com/stores/rogers-ar-419": {
   "status": "live",
   "http_status": 200,
-  "ms": 212
+  "ms": 345
  },
  "https://bonitabrowbar.com/blogs/locations/northwest-mall-ar": {
   "status": "live",
   "http_status": 200,
-  "ms": 118
+  "ms": 49
  },
- "https://locations.waxcenter.com/ar/rogers/rogers-0789.html": {
+ "https://palmbeachtan.com/locations/AR/Fayetteville-Citizens-Drive/": {
+  "status": "dead",
+  "http_status": 404,
+  "final_url": "https://palmbeachtan.com/locations/ar/fayetteville-citizens-drive",
+  "ms": 489
+ },
+ "https://www.ulta.com/stores/fayetteville-ar-417": {
   "status": "live",
   "http_status": 200,
-  "ms": 668
+  "ms": 650
  },
  "http://jessthreadingbeautysalon.net/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 222
- },
- "https://www.bathandbodyworks.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 316
- },
- "https://rejuvenatedmedspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 242
+  "ms": 10
  },
  "https://www.merlenormanstudio.com/ar/fayetteville/mn-3202/": {
   "status": "live",
   "http_status": 200,
-  "ms": 503
+  "ms": 72
  },
- "https://website--192271696693690475128-nailsalon.business.site/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 868
+ "https://rejuvenatedmedspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 51
+ },
+ "https://www.therapods.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 171
+ },
+ "https://www.bathandbodyworks.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 166
  },
  "https://www.mzpipspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 519
+  "ms": 455
  },
  "https://oasishairandtan.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.oasishairandtan.com/",
-  "ms": 724
+  "ms": 505
  },
  "https://www.iconicbeautynwa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 687
- },
- "https://arkansaslaserandskincare.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.arkansaslaserandskincare.com/",
-  "ms": 815
+  "ms": 546
  },
  "https://www.conwaymedspa.com/": {
-  "status": "error",
-  "error": "ECONNRESET",
-  "ms": 299
- },
- "https://emberhouseonemma.com/": {
   "status": "live",
   "http_status": 200,
-  "final_url": "https://emberhouseonemma.com/site/",
-  "ms": 3183
+  "ms": 38
+ },
+ "https://annaeyebrowthreading.com/": {
+  "status": "error",
+  "error": "ETIMEDOUT",
+  "ms": 554
  },
  "https://thespaah.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 192
- },
- "https://www.spa1905.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 223
+  "ms": 73
  },
  "https://palmbeachtan.com/locations/AR/Conway-Dave-Ward-Drive": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://palmbeachtan.com/locations/ar/conway-dave-ward-drive",
-  "ms": 537
+  "ms": 575
  },
- "https://antonynailsbar.com/": {
+ "https://www.spa1905.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 140
+  "ms": 90
  },
  "https://suchnessspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 330
+  "ms": 167
  },
- "https://www.merlenormanstudio.com/ar/conway/mn-9832/": {
+ "https://antonynailsbar.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 26
- },
- "https://luxnailbarar.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 254
- },
- "https://annaeyebrowthreading.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1666
- },
- "https://bybrwnsgr.square.site/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 795
+  "ms": 94
  },
  "https://www.pinnaclehillspromenade.com/en/directory/pinnacle-nail-spa-26612.html": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.pinnaclehillspromenade.com/en/",
-  "ms": 2038
- },
- "https://milanlaser.com/locations/ar/conway/975-s-amity-rd": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 538
- },
- "https://thebasicbeespa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 846
+  "ms": 1418
  },
  "https://www.fortsmithtan.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1230
+  "ms": 1228
  },
- "https://locations.waxcenter.com/ar/conway/conway-dave-ward-drive-1069.html": {
+ "https://www.merlenormanstudio.com/ar/conway/mn-9832/": {
   "status": "live",
   "http_status": 200,
-  "ms": 27
+  "ms": 20
+ },
+ "https://thebasicbeespa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 586
+ },
+ "https://bybrwnsgr.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 944
+ },
+ "https://luxnailbarar.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 195
  },
  "https://www.fancynailspaconway.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 228
+  "ms": 63
  },
  "https://www.nwaelectrolysis.com/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 236
+  "status": "live",
+  "http_status": 202,
+  "ms": 126
  },
- "http://www.beautyworld1.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 261
- },
- "https://estheticsbytori.square.site/": {
+ "https://milanlaser.com/locations/ar/conway/975-s-amity-rd": {
   "status": "live",
   "http_status": 200,
-  "ms": 513
- },
- "https://www.solacedayspa.net/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 440
+  "ms": 416
  },
  "https://tlnailsloungeconway.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 512
+  "ms": 188
  },
  "https://www.buffyswellness.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 544
+  "ms": 85
  },
- "https://www.ulta.com/stores/conway-ar-665": {
+ "https://starnail.com/": {
+  "status": "error",
+  "error": "EHOSTUNREACH",
+  "ms": 3191
+ },
+ "http://www.beautyworld1.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 25
+ },
+ "https://www.solacedayspa.net/": {
   "status": "live",
   "http_status": 200,
-  "ms": 228
+  "ms": 88
  },
- "https://www.ulta.com/stores/fort-smith-ar-236": {
+ "https://estheticsbytori.square.site/": {
   "status": "live",
   "http_status": 200,
   "ms": 554
  },
+ "https://locations.waxcenter.com/ar/conway/conway-dave-ward-drive-1069.html": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 388
+ },
+ "https://www.ulta.com/stores/fort-smith-ar-236": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 195
+ },
  "https://www.ulta.com/stores/north-little-rock-ar-780": {
   "status": "live",
   "http_status": 200,
-  "ms": 295
+  "ms": 190
  },
- "https://pinkythreadingandwaxingsalon.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 53
- },
- "https://chicnailslr.com/": {
+ "https://www.ulta.com/stores/conway-ar-665": {
   "status": "live",
   "http_status": 200,
-  "ms": 270
- },
- "http://www.icehousetattoo.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 51
- },
- "https://kingnailsandspanorthlittlerock.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 389
- },
- "https://www.highnoontattoo.net/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 57
- },
- "https://www.ulta.com/stores/little-rock-ar-610": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 208
+  "ms": 377
  },
  "https://www.ulta.com/stores/searcy-ar-1262": {
   "status": "live",
   "http_status": 200,
-  "ms": 594
+  "ms": 391
+ },
+ "https://pinkythreadingandwaxingsalon.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 7
+ },
+ "https://kingnailsandspanorthlittlerock.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 203
  },
  "https://palmbeachtan.com/locations/AR/Russellville-North-Arkansas-Avenue": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://palmbeachtan.com/locations/ar/russellville-north-arkansas-avenue",
-  "ms": 766
+  "ms": 555
+ },
+ "http://www.icehousetattoo.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 10
+ },
+ "https://www.highnoontattoo.net/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 11
+ },
+ "https://www.fayettevillemassage.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 42
  },
  "https://floatspaus.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 216
+  "ms": 34
  },
- "https://www.fayettevillemassage.com/": {
-  "status": "error",
-  "error": "ECONNRESET",
-  "ms": 333
- },
- "https://bodywellnessar.com/": {
-  "status": "error",
-  "error": "ECONNRESET",
-  "ms": 287
- },
- "https://www.aperfectimage.org/": {
+ "https://chicnailslr.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 497
+  "ms": 305
+ },
+ "https://bodywellnessar.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.bodywellnessar.com/",
+  "ms": 101
+ },
+ "https://www.ulta.com/stores/little-rock-ar-610": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 285
  },
  "https://www.stigmainktattoo.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 239
+  "ms": 127
  },
- "http://brainstormtattoo.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 106
+ "https://www.massagebook.com/therapists/the-body-balance/services/inhouse": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 24
  },
  "https://locations.massageenvy.com/arkansas/conway/1040-south-amity-rd.html": {
   "status": "live",
   "http_status": 200,
-  "ms": 301
+  "ms": 98
+ },
+ "http://brainstormtattoo.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 23
  },
  "https://www.zachturnerwellness.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 405
- },
- "https://www.massagebook.com/therapists/the-body-balance/services/inhouse": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 673
+  "ms": 103
  },
  "http://23xbr3wm1vcuc10x.vistaprintdigital.com/": {
   "status": "dead",
   "http_status": 404,
   "final_url": "https://renderrush.digital.vistaprint.io/s/23xbr3wm1vcuc10x",
-  "ms": 674
+  "ms": 140
  },
- "https://beautynwa.com/campus-locations/fayetteville": {
+ "https://www.aperfectimage.org/": {
   "status": "live",
   "http_status": 200,
-  "final_url": "https://beautynwa.com/fayetteville-campus/",
-  "ms": 8018
+  "ms": 469
  },
- "https://starnail.com/": {
+ "http://missionsbarbercollege.com/": {
   "status": "error",
   "error": "UND_ERR_CONNECT_TIMEOUT",
-  "ms": 10236
+  "ms": 10146
+ },
+ "https://emberhouseonemma.com/": {
+  "status": "error",
+  "error": "UND_ERR_CONNECT_TIMEOUT",
+  "ms": 10255
+ },
+ "https://beautynwa.com/campus-locations/fayetteville": {
+  "status": "error",
+  "error": "UND_ERR_CONNECT_TIMEOUT",
+  "ms": 10270
+ },
+ "https://arkansaslaserandskincare.com/": {
+  "status": "error",
+  "error": "UND_ERR_CONNECT_TIMEOUT",
+  "ms": 10016
  }
 }

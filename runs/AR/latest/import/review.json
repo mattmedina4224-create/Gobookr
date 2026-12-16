@@ -18,7 +18,7 @@
   "latitude": 36.0888294,
   "longitude": -94.1551013,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Looks Unlimited",
   "website_candidate": "",
   "website_source_url": "",
@@ -26,11 +26,11 @@
  },
  {
   "name": "Snip N' Clip",
-  "city": "Fayetteville",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Washington",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -43,11 +43,11 @@
   "latitude": 36.0882576,
   "longitude": -94.1209894,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Snip N' Clip",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "GLITZ Beauty Bar",
@@ -68,7 +68,7 @@
   "latitude": 36.0945143,
   "longitude": -94.1577557,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "GLITZ Beauty Bar",
   "website_candidate": "",
   "website_source_url": "",
@@ -93,7 +93,7 @@
   "latitude": 36.0791018,
   "longitude": -94.1745698,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Oak Plaza Barber Shop",
   "website_candidate": "",
   "website_source_url": "",
@@ -119,7 +119,7 @@
   "latitude": 36.3327278,
   "longitude": -92.3650944,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Barbertician Hair Salon | Barber Shop",
   "website_candidate": "http://www.barbertician.com/",
   "website_source_url": "",
@@ -144,7 +144,7 @@
   "latitude": 36.4817346,
   "longitude": -94.4586512,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Lovin' You Salon, Space, & Boutique",
   "website_candidate": "",
   "website_source_url": "",
@@ -169,7 +169,7 @@
   "latitude": 36.3327354,
   "longitude": -94.1163494,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Townzen's Barber Shop",
   "website_candidate": "",
   "website_source_url": "",
@@ -194,7 +194,7 @@
   "latitude": 36.335639,
   "longitude": -94.1783918,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Supercuts",
   "website_candidate": "",
   "website_source_url": "",
@@ -219,7 +219,7 @@
   "latitude": 36.333506,
   "longitude": -94.1504464,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Sport Clips",
   "website_candidate": "",
   "website_source_url": "",
@@ -244,7 +244,7 @@
   "latitude": 36.3339551,
   "longitude": -94.1581023,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Salon Illustions",
   "website_candidate": "",
   "website_source_url": "",
@@ -252,11 +252,11 @@
  },
  {
   "name": "Town Center Barber Shop",
-  "city": "Bella Vista",
+  "city": "",
   "state": "AR",
   "street_address": "420 Towncenter",
   "zip_code": "72714",
-  "county": "Benton",
+  "county": "",
   "categories": [
    "barber"
   ],
@@ -269,19 +269,44 @@
   "latitude": 36.4764245,
   "longitude": -94.2470388,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Town Center Barber Shop",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
-  "name": "Supercuts",
-  "city": "North Little Rock",
+  "name": "Great Clips",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Pulaski",
+  "county": "",
+  "categories": [
+   "stylist"
+  ],
+  "website_url": "https://salons.greatclips.com/us/ar/fayetteville/1261-n-steamboat-dr",
+  "phone": "(479) 444-8500",
+  "source_name": "OpenStreetMap contributors",
+  "source_url": "https://www.openstreetmap.org/node/2925574418",
+  "source_external_id": "osm:node/2925574418",
+  "license_number": null,
+  "latitude": 36.0802849,
+  "longitude": -94.2052899,
+  "operational_status": "verified",
+  "checked_at": "2026-12-16",
+  "raw_name": "Great Clips",
+  "website_candidate": "https://salons.greatclips.com/us/ar/fayetteville/1261-n-steamboat-dr",
+  "website_source_url": "",
+  "reason": "missing_city"
+ },
+ {
+  "name": "Supercuts",
+  "city": "",
+  "state": "AR",
+  "street_address": "",
+  "zip_code": "",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -294,19 +319,19 @@
   "latitude": 34.8324758,
   "longitude": -92.3922959,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Supercuts",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Sanitary Barber Shop",
-  "city": "Pocahontas",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Randolph",
+  "county": "",
   "categories": [
    "barber"
   ],
@@ -319,11 +344,11 @@
   "latitude": 36.2615558,
   "longitude": -90.9706545,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Sanitary Barber Shop",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Dr. Follicles' Hair Garage",
@@ -344,7 +369,7 @@
   "latitude": 36.0810281,
   "longitude": -94.1543484,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Dr. Follicles' Hair Garage",
   "website_candidate": "",
   "website_source_url": "",
@@ -352,11 +377,11 @@
  },
  {
   "name": "Main Attractions",
-  "city": "Cabot",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Lonoke",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -369,19 +394,19 @@
   "latitude": 34.9765888,
   "longitude": -92.0254341,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Main Attractions",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Uptown Hair Salon",
-  "city": "Cabot",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Lonoke",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -394,19 +419,19 @@
   "latitude": 34.9767285,
   "longitude": -92.02636,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Uptown Hair Salon",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Lew's Barbershop",
-  "city": "Rogers",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Benton",
+  "county": "",
   "categories": [
    "barber"
   ],
@@ -419,11 +444,11 @@
   "latitude": 36.3196228,
   "longitude": -94.1871129,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Lew's Barbershop",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Sport Clips",
@@ -444,7 +469,7 @@
   "latitude": 36.3108951,
   "longitude": -94.1785631,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Sport Clips",
   "website_candidate": "",
   "website_source_url": "",
@@ -452,11 +477,11 @@
  },
  {
   "name": "Pigtails & Crewcuts",
-  "city": "Rogers",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Benton",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -469,19 +494,19 @@
   "latitude": 36.309836,
   "longitude": -94.1774875,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Pigtails & Crewcuts",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Crown barbershop",
-  "city": "Fayetteville",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Washington",
+  "county": "",
   "categories": [
    "barber"
   ],
@@ -494,11 +519,11 @@
   "latitude": 36.063335,
   "longitude": -94.161945,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Crown barbershop",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Sky Salon",
@@ -519,7 +544,7 @@
   "latitude": 36.066622,
   "longitude": -94.1679592,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Sky Salon",
   "website_candidate": "",
   "website_source_url": "",
@@ -527,11 +552,11 @@
  },
  {
   "name": "Vs barbershop",
-  "city": "Little Rock",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Pulaski",
+  "county": "",
   "categories": [
    "barber"
   ],
@@ -544,11 +569,11 @@
   "latitude": 34.7772469,
   "longitude": -92.3663597,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Vs barbershop",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Wild Hair Express",
@@ -569,19 +594,44 @@
   "latitude": 35.1097803,
   "longitude": -92.4291138,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Wild Hair Express",
   "website_candidate": "",
   "website_source_url": "",
   "reason": "map_only_without_website"
  },
  {
-  "name": "Fox & Sparrow Salon",
-  "city": "Fayetteville",
+  "name": "Dead Swanky",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Washington",
+  "county": "",
+  "categories": [
+   "stylist"
+  ],
+  "website_url": "https://www.deadswankysalon.com/",
+  "phone": "(479) 251-1050",
+  "source_name": "OpenStreetMap contributors",
+  "source_url": "https://www.openstreetmap.org/node/6324514233",
+  "source_external_id": "osm:node/6324514233",
+  "license_number": null,
+  "latitude": 36.0728199,
+  "longitude": -94.1592706,
+  "operational_status": "verified",
+  "checked_at": "2026-12-16",
+  "raw_name": "Dead Swanky",
+  "website_candidate": "https://www.deadswankysalon.com/",
+  "website_source_url": "",
+  "reason": "missing_city"
+ },
+ {
+  "name": "Fox & Sparrow Salon",
+  "city": "",
+  "state": "AR",
+  "street_address": "",
+  "zip_code": "",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -594,19 +644,19 @@
   "latitude": 36.122788,
   "longitude": -94.1468209,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Fox & Sparrow Salon",
   "website_candidate": "https://www.foxandsparrowsalon.com/",
   "website_source_url": "",
-  "reason": "map_website_not_confirmed_live"
+  "reason": "missing_city"
  },
  {
   "name": "Sport Clips",
-  "city": "Fayetteville",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Washington",
+  "county": "",
   "categories": [
    "barber"
   ],
@@ -619,19 +669,44 @@
   "latitude": 36.1227804,
   "longitude": -94.1466041,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Sport Clips",
   "website_candidate": "https://haircutmenshilohfayettevillear.com/",
   "website_source_url": "",
-  "reason": "map_website_not_confirmed_live"
+  "reason": "missing_city"
  },
  {
-  "name": "Mastercuts",
-  "city": "Fayetteville",
+  "name": "Solange",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Washington",
+  "county": "",
+  "categories": [
+   "stylist"
+  ],
+  "website_url": "https://solangesalon.com/",
+  "phone": "(479) 571-2877",
+  "source_name": "OpenStreetMap contributors",
+  "source_url": "https://www.openstreetmap.org/node/6338924394",
+  "source_external_id": "osm:node/6338924394",
+  "license_number": null,
+  "latitude": 36.1287973,
+  "longitude": -94.119177,
+  "operational_status": "verified",
+  "checked_at": "2026-12-16",
+  "raw_name": "Solange",
+  "website_candidate": "https://solangesalon.com/",
+  "website_source_url": "",
+  "reason": "missing_city"
+ },
+ {
+  "name": "Mastercuts",
+  "city": "",
+  "state": "AR",
+  "street_address": "",
+  "zip_code": "",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -644,19 +719,19 @@
   "latitude": 36.1291856,
   "longitude": -94.1481278,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Mastercuts",
   "website_candidate": "https://www.mastercuts.com/locations/ar/fayetteville/mastercuts-northwest-arkansas-mall-haircuts-316.html",
   "website_source_url": "",
-  "reason": "map_website_not_confirmed_live"
+  "reason": "missing_city"
  },
  {
   "name": "Warren's Salon",
-  "city": "Fayetteville",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Washington",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -669,11 +744,11 @@
   "latitude": 36.127739,
   "longitude": -94.1475733,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Warren's Salon",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Great Clips",
@@ -694,7 +769,7 @@
   "latitude": 34.7682346,
   "longitude": -92.3872652,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Great Clips",
   "website_candidate": "https://salons.greatclips.com/us/ar/little-rock/10300-n-rodney-parham-rd",
   "website_source_url": "",
@@ -702,11 +777,11 @@
  },
  {
   "name": "Sports Custs",
-  "city": "Osceola",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Mississippi",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -719,11 +794,11 @@
   "latitude": 35.6984458,
   "longitude": -89.9833891,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Sports Custs",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Rudy's Barber Lounge",
@@ -744,7 +819,7 @@
   "latitude": 35.2815036,
   "longitude": -93.1331768,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Rudy's Barber Lounge",
   "website_candidate": "",
   "website_source_url": "",
@@ -752,11 +827,11 @@
  },
  {
   "name": "Salon 325",
-  "city": "Blytheville",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Mississippi",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -769,19 +844,19 @@
   "latitude": 35.9270305,
   "longitude": -89.890008,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Salon 325",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Sherry's",
-  "city": "Blytheville",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Mississippi",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -794,19 +869,19 @@
   "latitude": 35.9362119,
   "longitude": -89.9047273,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Sherry's",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Just Cuttin Up",
-  "city": "Blytheville",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Mississippi",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -819,11 +894,11 @@
   "latitude": 35.9346075,
   "longitude": -89.915037,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Just Cuttin Up",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Paisley Parlor",
@@ -844,7 +919,7 @@
   "latitude": 34.4543915,
   "longitude": -93.0749134,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Paisley Parlor",
   "website_candidate": "",
   "website_source_url": "",
@@ -869,7 +944,7 @@
   "latitude": 35.2746303,
   "longitude": -93.1242822,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "A New Image Salon",
   "website_candidate": "",
   "website_source_url": "",
@@ -894,7 +969,7 @@
   "latitude": 35.2477439,
   "longitude": -91.7670458,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "The Beauty Loft",
   "website_candidate": "https://www.thebeautyloftbooking.com/",
   "website_source_url": "",
@@ -902,11 +977,11 @@
  },
  {
   "name": "Curl Up N Dye Salon",
-  "city": "Hot Springs",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Garland",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -919,19 +994,19 @@
   "latitude": 34.4628159,
   "longitude": -93.0634862,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Curl Up N Dye Salon",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "SmartStyle",
-  "city": "Russellville",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Pope",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -944,11 +1019,11 @@
   "latitude": 35.2804597,
   "longitude": -93.105705,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "SmartStyle",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Maumelle Salons",
@@ -956,7 +1031,7 @@
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Pulaski",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -969,7 +1044,7 @@
   "latitude": 34.886412,
   "longitude": -92.408812,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Maumelle Salons",
   "website_candidate": "",
   "website_source_url": "",
@@ -977,11 +1052,11 @@
  },
  {
   "name": "Benton Beauty Academy",
-  "city": "Benton",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Saline",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -994,11 +1069,11 @@
   "latitude": 34.5577086,
   "longitude": -92.57652,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Benton Beauty Academy",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "school_or_training_facility"
+  "reason": "missing_city"
  },
  {
   "name": "Lion's Mane Barber Shop",
@@ -1019,7 +1094,7 @@
   "latitude": 36.0792578,
   "longitude": -94.2166237,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Lion's Mane Barber Shop",
   "website_candidate": "",
   "website_source_url": "",
@@ -1044,7 +1119,7 @@
   "latitude": 36.3035647,
   "longitude": -94.174063,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "A Cut Above",
   "website_candidate": "https://aboveacut.com/",
   "website_source_url": "",
@@ -1052,11 +1127,11 @@
  },
  {
   "name": "Classic Hair Creations",
-  "city": "Jacksonville",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Pulaski",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -1069,11 +1144,11 @@
   "latitude": 34.8671099,
   "longitude": -92.1308189,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Classic Hair Creations",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Salon Essentials",
@@ -1094,7 +1169,7 @@
   "latitude": 35.3670964,
   "longitude": -94.3789719,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Salon Essentials",
   "website_candidate": "",
   "website_source_url": "",
@@ -1102,11 +1177,11 @@
  },
  {
   "name": "Trimmers Salon",
-  "city": "Fort Smith",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Sebastian",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -1119,11 +1194,11 @@
   "latitude": 35.3629405,
   "longitude": -94.3779652,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Trimmers Salon",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Eclipse Salon & Spa",
@@ -1144,7 +1219,7 @@
   "latitude": 35.2555899,
   "longitude": -92.937803,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Eclipse Salon & Spa",
   "website_candidate": "http://eclipsesalonarkansas.com/",
   "website_source_url": "",
@@ -1152,11 +1227,11 @@
  },
  {
   "name": "Greenwood Barber Shop",
-  "city": "Fort Smith",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Sebastian",
+  "county": "",
   "categories": [
    "barber"
   ],
@@ -1169,19 +1244,19 @@
   "latitude": 35.3403067,
   "longitude": -94.423445,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Greenwood Barber Shop",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Knockouts Haircuts for Men",
-  "city": "Fort Smith",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Sebastian",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -1194,19 +1269,19 @@
   "latitude": 35.3427104,
   "longitude": -94.3737373,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Knockouts Haircuts for Men",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "SportClips",
-  "city": "Siloam Springs",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Benton",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -1219,11 +1294,11 @@
   "latitude": 36.1814206,
   "longitude": -94.5116128,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "SportClips",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Next Level Barbershop",
@@ -1244,7 +1319,7 @@
   "latitude": 35.2633042,
   "longitude": -93.1355577,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Next Level Barbershop",
   "website_candidate": "",
   "website_source_url": "",
@@ -1269,7 +1344,7 @@
   "latitude": 34.7535813,
   "longitude": -92.4008624,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "New Image Salon & Barbershop",
   "website_candidate": "",
   "website_source_url": "",
@@ -1294,7 +1369,7 @@
   "latitude": 35.2689806,
   "longitude": -93.1339162,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "A Shear Perfection",
   "website_candidate": "",
   "website_source_url": "",
@@ -1302,11 +1377,11 @@
  },
  {
   "name": "Clip Clip Horray",
-  "city": "Bentonville",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Benton",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -1319,11 +1394,36 @@
   "latitude": 36.3571361,
   "longitude": -94.239111,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Clip Clip Horray",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
+ },
+ {
+  "name": "Elevated Grooming Studio",
+  "city": "Fayetteville",
+  "state": "AR",
+  "street_address": "75 West Colt Square Drive",
+  "zip_code": "72703",
+  "county": "",
+  "categories": [
+   "stylist"
+  ],
+  "website_url": "",
+  "phone": "(501) 215-6154",
+  "source_name": "OpenStreetMap contributors",
+  "source_url": "https://www.openstreetmap.org/node/12303887896",
+  "source_external_id": "osm:node/12303887896",
+  "license_number": null,
+  "latitude": 36.0932615,
+  "longitude": -94.1586512,
+  "operational_status": "verified",
+  "checked_at": "2026-12-16",
+  "raw_name": "Elevated Grooming Studio",
+  "website_candidate": "https://ballfadedit.booksy.com/",
+  "website_source_url": "",
+  "reason": "map_website_not_confirmed_live"
  },
  {
   "name": "Shine Beauty Bar",
@@ -1344,7 +1444,7 @@
   "latitude": 34.4990142,
   "longitude": -91.5523985,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Shine Beauty Bar",
   "website_candidate": "",
   "website_source_url": "",
@@ -1352,11 +1452,11 @@
  },
  {
   "name": "Native Hair",
-  "city": "Conway",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Faulkner",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -1369,19 +1469,19 @@
   "latitude": 35.0942203,
   "longitude": -92.442811,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Native Hair Co.",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Bridget Reflections Hair Salon",
-  "city": "Conway",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Faulkner",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -1394,19 +1494,19 @@
   "latitude": 35.0934645,
   "longitude": -92.4419578,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Bridget Reflections Hair Salon",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Infinity Hair Salon",
-  "city": "Conway",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Faulkner",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -1419,11 +1519,11 @@
   "latitude": 35.0924627,
   "longitude": -92.4418626,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Infinity Hair Salon",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Throatcutters Barbershop",
@@ -1444,19 +1544,44 @@
   "latitude": 34.8861054,
   "longitude": -92.1057544,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Throatcutters Barbershop",
   "website_candidate": "",
   "website_source_url": "",
   "reason": "map_only_without_website"
  },
  {
-  "name": "Desert Bloom Salon",
-  "city": "Fort Smith",
+  "name": "The Gents Place",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Sebastian",
+  "county": "",
+  "categories": [
+   "barber"
+  ],
+  "website_url": "https://thegentsplace.com/",
+  "phone": "",
+  "source_name": "OpenStreetMap contributors",
+  "source_url": "https://www.openstreetmap.org/node/12688785499",
+  "source_external_id": "osm:node/12688785499",
+  "license_number": null,
+  "latitude": 36.3637676,
+  "longitude": -94.1946752,
+  "operational_status": "verified",
+  "checked_at": "2026-12-16",
+  "raw_name": "The Gents Place",
+  "website_candidate": "https://thegentsplace.com/",
+  "website_source_url": "",
+  "reason": "missing_city"
+ },
+ {
+  "name": "Desert Bloom Salon",
+  "city": "",
+  "state": "AR",
+  "street_address": "",
+  "zip_code": "",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -1469,19 +1594,19 @@
   "latitude": 35.3677472,
   "longitude": -94.3847729,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Desert Bloom Salon",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Anna's Haircare",
-  "city": "Cave City",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Sharp",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -1494,11 +1619,11 @@
   "latitude": 35.9442214,
   "longitude": -91.549199,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Anna's Haircare",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Hudson / Hawk Barbershop",
@@ -1519,7 +1644,7 @@
   "latitude": 36.3690305,
   "longitude": -94.2104522,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Hudson / Hawk Barbershop",
   "website_candidate": "https://www.hudsonhawk.com/locations/bentonville/",
   "website_source_url": "",
@@ -1544,7 +1669,7 @@
   "latitude": 34.8838668,
   "longitude": -92.1067966,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Lola's Styling Studio",
   "website_candidate": "",
   "website_source_url": "",
@@ -1552,11 +1677,11 @@
  },
  {
   "name": "Affinity Salon",
-  "city": "Sherwood",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Pulaski",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -1569,19 +1694,19 @@
   "latitude": 34.8666934,
   "longitude": -92.1975788,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Affinity Salon",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Classic Fades Barbershop",
-  "city": "Sherwood",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Pulaski",
+  "county": "",
   "categories": [
    "barber"
   ],
@@ -1594,19 +1719,19 @@
   "latitude": 34.8660293,
   "longitude": -92.1977683,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Classic Fades Barbershop",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Allure Hair Studio",
-  "city": "Sherwood",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Pulaski",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -1619,19 +1744,19 @@
   "latitude": 34.8659252,
   "longitude": -92.1977899,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Allure Hair Studio",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Drybar",
-  "city": "Bentonville",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Benton",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -1644,19 +1769,19 @@
   "latitude": 36.3619937,
   "longitude": -94.1962684,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Drybar",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Fashion Hair Design",
-  "city": "Fort Smith",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Sebastian",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -1669,19 +1794,19 @@
   "latitude": 35.3774642,
   "longitude": -94.4077626,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Fashion Hair Design",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Transitional Fades",
-  "city": "Fort Smith",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Sebastian",
+  "county": "",
   "categories": [
    "barber"
   ],
@@ -1694,19 +1819,19 @@
   "latitude": 35.3777612,
   "longitude": -94.4084848,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Transitional Fades",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Talk of The Town",
-  "city": "Blytheville",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Mississippi",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -1719,11 +1844,11 @@
   "latitude": 35.9359918,
   "longitude": -89.9115622,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Talk of The Town",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Siegfried’s Barbershop",
@@ -1744,7 +1869,7 @@
   "latitude": 36.3163377,
   "longitude": -94.1276396,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Siegfried’s Barbershop",
   "website_candidate": "",
   "website_source_url": "",
@@ -1769,7 +1894,7 @@
   "latitude": 36.1755897,
   "longitude": -94.1608659,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "479 Barber Supply",
   "website_candidate": "",
   "website_source_url": "",
@@ -1777,11 +1902,11 @@
  },
  {
   "name": "Afordable Cuts",
-  "city": "Blytheville",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Mississippi",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -1794,19 +1919,19 @@
   "latitude": 35.9276701,
   "longitude": -89.926505,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Afordable Cuts",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Salon Suites",
-  "city": "Fort Smith",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Sebastian",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -1819,11 +1944,11 @@
   "latitude": 35.3685855,
   "longitude": -94.3854308,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Salon Suites",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Meraki Salon",
@@ -1844,7 +1969,7 @@
   "latitude": 36.0582522,
   "longitude": -90.5156195,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Meraki Salon",
   "website_candidate": "",
   "website_source_url": "",
@@ -1852,11 +1977,11 @@
  },
  {
   "name": "The House of Bladez",
-  "city": "Marked Tree",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Poinsett",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -1869,19 +1994,19 @@
   "latitude": 35.5325685,
   "longitude": -90.4221631,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "The House of Bladez",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Fabulous Touch",
-  "city": "Marked Tree",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Poinsett",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -1894,19 +2019,19 @@
   "latitude": 35.5328205,
   "longitude": -90.4225575,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Fabulous Touch",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Morgan Michales Salon",
-  "city": "Marked Tree",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Poinsett",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -1919,19 +2044,19 @@
   "latitude": 35.5343807,
   "longitude": -90.4226073,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Morgan Michales Salon",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "A Cut Above",
-  "city": "Marked Tree",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Poinsett",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -1944,11 +2069,11 @@
   "latitude": 35.5342077,
   "longitude": -90.4221936,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "A Cut Above",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "HALO by Cabin Red A Salon",
@@ -1969,36 +2094,11 @@
   "latitude": 36.3059495,
   "longitude": -94.1877915,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "HALO by Cabin Red A Salon",
   "website_candidate": "",
   "website_source_url": "",
   "reason": "map_only_without_website"
- },
- {
-  "name": "The Bearded Buffalo Barbershop",
-  "city": "Rogers",
-  "state": "AR",
-  "street_address": "104 North 12th Street",
-  "zip_code": "72756",
-  "county": "",
-  "categories": [
-   "barber"
-  ],
-  "website_url": "",
-  "phone": "(479) 925-6044",
-  "source_name": "OpenStreetMap contributors",
-  "source_url": "https://www.openstreetmap.org/node/13706427023",
-  "source_external_id": "osm:node/13706427023",
-  "license_number": null,
-  "latitude": 36.3340249,
-  "longitude": -94.1328913,
-  "operational_status": "verified",
-  "checked_at": "2026-12-08",
-  "raw_name": "The Bearded Buffalo Barbershop",
-  "website_candidate": "https://linktr.ee/BeardedBuffalo",
-  "website_source_url": "",
-  "reason": "map_website_not_confirmed_live"
  },
  {
   "name": "Boogaerts Salon",
@@ -2019,7 +2119,7 @@
   "latitude": 35.0925686,
   "longitude": -92.4682306,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Boogaerts Salon",
   "website_candidate": "",
   "website_source_url": "",
@@ -2035,7 +2135,7 @@
   "categories": [
    "barber"
   ],
-  "website_url": "http://missionsbarbercollege.com/",
+  "website_url": "",
   "phone": "(501) 513-9546",
   "source_name": "OpenStreetMap contributors",
   "source_url": "https://www.openstreetmap.org/node/13765006469",
@@ -2044,7 +2144,7 @@
   "latitude": 35.0932296,
   "longitude": -92.4699428,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Missions Barber College",
   "website_candidate": "http://missionsbarbercollege.com/",
   "website_source_url": "",
@@ -2069,7 +2169,7 @@
   "latitude": 35.0936209,
   "longitude": -92.4678054,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "50 Shades of Grey Beauty Bar and Salon",
   "website_candidate": "",
   "website_source_url": "",
@@ -2094,7 +2194,7 @@
   "latitude": 35.0936852,
   "longitude": -92.4678016,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Sophisticated Grooming Lounge",
   "website_candidate": "",
   "website_source_url": "",
@@ -2102,11 +2202,11 @@
  },
  {
   "name": "The Barber Room",
-  "city": "Fort Smith",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Sebastian",
+  "county": "",
   "categories": [
    "barber"
   ],
@@ -2119,19 +2219,19 @@
   "latitude": 35.3804516,
   "longitude": -94.4145811,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "The Barber Room",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "The Hair Lounge",
-  "city": "Hot Springs",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Garland",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -2144,11 +2244,11 @@
   "latitude": 34.4428988,
   "longitude": -93.0898347,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "The Hair Lounge",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Salon Lavish and Lash Bar",
@@ -2169,7 +2269,7 @@
   "latitude": 35.0787404,
   "longitude": -92.463349,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Salon Lavish and Lash Bar",
   "website_candidate": "https://mysite.vagaro.com/salonlavishandlashbar",
   "website_source_url": "",
@@ -2194,7 +2294,7 @@
   "latitude": 35.0885397,
   "longitude": -92.4729774,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "501 Coiffure Salon",
   "website_candidate": "",
   "website_source_url": "",
@@ -2219,7 +2319,7 @@
   "latitude": 35.0872593,
   "longitude": -92.4724588,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "The Hair Co",
   "website_candidate": "",
   "website_source_url": "",
@@ -2245,7 +2345,7 @@
   "latitude": 35.2955442,
   "longitude": -94.3854423,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Chelsea Horton at Strands Hair & Lash Lounge",
   "website_candidate": "",
   "website_source_url": "",
@@ -2270,7 +2370,7 @@
   "latitude": 35.3226174,
   "longitude": -94.3867121,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Chelsea Horton at K + Co. Hair Studio",
   "website_candidate": "",
   "website_source_url": "",
@@ -2278,11 +2378,11 @@
  },
  {
   "name": "The Red Ball",
-  "city": "Blytheville",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Mississippi",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -2295,11 +2395,11 @@
   "latitude": 35.9276348,
   "longitude": -89.9064059,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "The Red Ball",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Marvelous Occasion",
@@ -2320,7 +2420,7 @@
   "latitude": 34.5552197,
   "longitude": -90.9139562,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Marvelous Occasion",
   "website_candidate": "",
   "website_source_url": "",
@@ -2345,7 +2445,7 @@
   "latitude": 36.0559638,
   "longitude": -90.5100105,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Foils & Fades",
   "website_candidate": "",
   "website_source_url": "",
@@ -2353,11 +2453,11 @@
  },
  {
   "name": "Local Honey",
-  "city": "Manila",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Mississippi",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -2370,19 +2470,19 @@
   "latitude": 35.8791328,
   "longitude": -90.1659425,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Local Honey",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Mid-Town Barber Shop",
-  "city": "Manila",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Mississippi",
+  "county": "",
   "categories": [
    "barber"
   ],
@@ -2395,19 +2495,19 @@
   "latitude": 35.8799874,
   "longitude": -90.1664424,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Mid-Town Barber Shop",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Ramble On Barber Shop",
-  "city": "Russellville",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Pope",
+  "county": "",
   "categories": [
    "barber"
   ],
@@ -2420,11 +2520,11 @@
   "latitude": 35.2744716,
   "longitude": -93.1228385,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Ramble On Barber Shop",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Phillip's Cuts",
@@ -2445,7 +2545,7 @@
   "latitude": 35.2787417,
   "longitude": -93.1250396,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Phillip's Cuts",
   "website_candidate": "",
   "website_source_url": "",
@@ -2470,7 +2570,7 @@
   "latitude": 35.2786799,
   "longitude": -93.1235842,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Fat Tony's Barber Shop",
   "website_candidate": "",
   "website_source_url": "",
@@ -2495,7 +2595,7 @@
   "latitude": 35.2809261,
   "longitude": -93.1302494,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Meraki Hair Salon",
   "website_candidate": "",
   "website_source_url": "",
@@ -2520,7 +2620,7 @@
   "latitude": 35.2778897,
   "longitude": -93.111727,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Capelli Salon",
   "website_candidate": "",
   "website_source_url": "",
@@ -2545,7 +2645,7 @@
   "latitude": 35.2828316,
   "longitude": -93.1035529,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Sport Clips",
   "website_candidate": "",
   "website_source_url": "",
@@ -2553,11 +2653,11 @@
  },
  {
   "name": "DeSigner Barber Academy",
-  "city": "Fort Smith",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Sebastian",
+  "county": "",
   "categories": [
    "barber"
   ],
@@ -2570,11 +2670,11 @@
   "latitude": 35.3676543,
   "longitude": -94.378833,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "DeSigner Barber Academy",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "school_or_training_facility"
+  "reason": "missing_city"
  },
  {
   "name": "Great Clips",
@@ -2595,7 +2695,7 @@
   "latitude": 35.2788866,
   "longitude": -93.106674,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Great Clips",
   "website_candidate": "",
   "website_source_url": "",
@@ -2603,11 +2703,11 @@
  },
  {
   "name": "Fantastic Sams",
-  "city": "Van Buren",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Crawford",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -2620,19 +2720,19 @@
   "latitude": 35.468388,
   "longitude": -94.3570533,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Fantastic Sams",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "S&J Beauty",
-  "city": "Van Buren",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Crawford",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -2645,19 +2745,19 @@
   "latitude": 35.4712193,
   "longitude": -94.355486,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "S&J Beauty",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "5 Star Cutz",
-  "city": "Pine Bluff",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Jefferson",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -2670,19 +2770,19 @@
   "latitude": 34.2241474,
   "longitude": -92.0113151,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "5 Star Cutz",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Murray's Barber Shop",
-  "city": "Paris",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Logan",
+  "county": "",
   "categories": [
    "barber"
   ],
@@ -2695,19 +2795,19 @@
   "latitude": 35.2919247,
   "longitude": -93.7302293,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Murray's Barber Shop",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Vaughn's Barber Shop",
-  "city": "Cabot",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Lonoke",
+  "county": "",
   "categories": [
    "barber"
   ],
@@ -2720,11 +2820,11 @@
   "latitude": 34.9701349,
   "longitude": -92.0205812,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Vaughn's Barber Shop",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Chop Salon",
@@ -2745,7 +2845,7 @@
   "latitude": 34.7568834,
   "longitude": -92.2674957,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Chop Salon",
   "website_candidate": "",
   "website_source_url": "",
@@ -2770,7 +2870,7 @@
   "latitude": 36.064757,
   "longitude": -94.1569862,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Be Salon",
   "website_candidate": "",
   "website_source_url": "",
@@ -2795,7 +2895,7 @@
   "latitude": 36.0642863,
   "longitude": -94.1632096,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "The Bungalow Salon",
   "website_candidate": "https://the-bungalow-salon.business.site/",
   "website_source_url": "",
@@ -2820,7 +2920,7 @@
   "latitude": 36.0685394,
   "longitude": -94.1656316,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "The Magnolia Company",
   "website_candidate": "",
   "website_source_url": "",
@@ -2845,7 +2945,7 @@
   "latitude": 36.0623929,
   "longitude": -94.1645797,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Gary's Hairbenders",
   "website_candidate": "",
   "website_source_url": "",
@@ -2870,7 +2970,7 @@
   "latitude": 36.0938096,
   "longitude": -94.1587561,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Mane",
   "website_candidate": "",
   "website_source_url": "",
@@ -2886,7 +2986,7 @@
   "categories": [
    "stylist"
   ],
-  "website_url": "https://beautynwa.com/fayetteville-campus/",
+  "website_url": "",
   "phone": "(479) 935-4550",
   "source_name": "OpenStreetMap contributors",
   "source_url": "https://www.openstreetmap.org/way/496476577",
@@ -2895,7 +2995,7 @@
   "latitude": 36.047604,
   "longitude": -94.2228975,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Career Academy of Hair Design",
   "website_candidate": "https://beautynwa.com/campus-locations/fayetteville",
   "website_source_url": "",
@@ -2920,7 +3020,7 @@
   "latitude": 36.0430068,
   "longitude": -94.2388437,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "The Cottage",
   "website_candidate": "https://the-cottage-beauty-salon.business.site/",
   "website_source_url": "",
@@ -2945,7 +3045,7 @@
   "latitude": 36.1863624,
   "longitude": -90.3835724,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Image Hair Salon",
   "website_candidate": "",
   "website_source_url": "",
@@ -2970,11 +3070,36 @@
   "latitude": 35.2756655,
   "longitude": -93.1292615,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Dream Designz Salon",
   "website_candidate": "",
   "website_source_url": "",
   "reason": "map_only_without_website"
+ },
+ {
+  "name": "Ember House",
+  "city": "Springdale",
+  "state": "AR",
+  "street_address": "134 West Emma Avenue",
+  "zip_code": "72764",
+  "county": "",
+  "categories": [
+   "stylist"
+  ],
+  "website_url": "",
+  "phone": "(479) 334-5094",
+  "source_name": "OpenStreetMap contributors",
+  "source_url": "https://www.openstreetmap.org/way/787971951",
+  "source_external_id": "osm:way/787971951",
+  "license_number": null,
+  "latitude": 36.1853225,
+  "longitude": -94.1321315,
+  "operational_status": "verified",
+  "checked_at": "2026-12-16",
+  "raw_name": "Ember House",
+  "website_candidate": "https://emberhouseonemma.com/",
+  "website_source_url": "",
+  "reason": "map_website_not_confirmed_live"
  },
  {
   "name": "Upper Room Barber Shop",
@@ -2995,7 +3120,7 @@
   "latitude": 35.2803738,
   "longitude": -93.095813,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Upper Room Barber Shop",
   "website_candidate": "",
   "website_source_url": "",
@@ -3020,7 +3145,7 @@
   "latitude": 33.477615,
   "longitude": -94.0090809,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Snazzy Gals Salon",
   "website_candidate": "",
   "website_source_url": "",
@@ -3028,11 +3153,11 @@
  },
  {
   "name": "Connie's Short Cuts",
-  "city": "Belleville",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Yell",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -3045,19 +3170,19 @@
   "latitude": 35.0965009,
   "longitude": -93.4617023,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Connie's Short Cuts",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Serenity Day Spa",
-  "city": "Magnolia",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Columbia",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -3070,11 +3195,11 @@
   "latitude": 33.2764821,
   "longitude": -93.2366477,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Serenity Day Spa",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Sport Clips",
@@ -3095,7 +3220,7 @@
   "latitude": 34.7493307,
   "longitude": -92.342408,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Sport Clips",
   "website_candidate": "https://haircutmenparkavenuelittlerockar.com/",
   "website_source_url": "",
@@ -3103,11 +3228,11 @@
  },
  {
   "name": "Distinguished Cuts by Terry",
-  "city": "Mountain View",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Stone",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -3120,19 +3245,19 @@
   "latitude": 35.8683108,
   "longitude": -92.1157843,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Distinguished Cuts by Terry",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Little off the Top",
-  "city": "London",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Pope",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -3145,11 +3270,11 @@
   "latitude": 35.3317567,
   "longitude": -93.2535822,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Little off the Top",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Millionz Enterprises",
@@ -3170,7 +3295,7 @@
   "latitude": 34.7404926,
   "longitude": -92.3239533,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Millionz Enterprises",
   "website_candidate": "",
   "website_source_url": "",
@@ -3178,11 +3303,11 @@
  },
  {
   "name": "Charlotte's Hair Studio",
-  "city": "Arkadelphia",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Clark",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -3195,11 +3320,11 @@
   "latitude": 34.1229009,
   "longitude": -93.0720103,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Charlotte's Hair Studio",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Tina's Cutting Edge",
@@ -3220,7 +3345,7 @@
   "latitude": 35.2428768,
   "longitude": -92.9368917,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Tina's Cutting Edge",
   "website_candidate": "",
   "website_source_url": "",
@@ -3245,7 +3370,7 @@
   "latitude": 35.394052,
   "longitude": -93.1135053,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "A Cut Above",
   "website_candidate": "",
   "website_source_url": "",
@@ -3270,7 +3395,7 @@
   "latitude": 34.7974226,
   "longitude": -92.4164351,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Sport Clips",
   "website_candidate": "",
   "website_source_url": "",
@@ -3295,7 +3420,7 @@
   "latitude": 34.7971202,
   "longitude": -92.4158507,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Swank Hair Studio",
   "website_candidate": "",
   "website_source_url": "",
@@ -3320,7 +3445,7 @@
   "latitude": 34.8983345,
   "longitude": -94.0909598,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Tamed Hair Salon",
   "website_candidate": "",
   "website_source_url": "",
@@ -3345,7 +3470,7 @@
   "latitude": 34.6762053,
   "longitude": -92.4122155,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Esme's Hair Salon",
   "website_candidate": "",
   "website_source_url": "",
@@ -3370,7 +3495,7 @@
   "latitude": 36.2051676,
   "longitude": -91.1955674,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Kut N Up",
   "website_candidate": "",
   "website_source_url": "",
@@ -3395,7 +3520,7 @@
   "latitude": 35.2748354,
   "longitude": -93.1331302,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Bonilla's Barber Shop",
   "website_candidate": "",
   "website_source_url": "",
@@ -3403,11 +3528,11 @@
  },
  {
   "name": "Grass Roots",
-  "city": "Blytheville",
+  "city": "",
   "state": "AR",
   "street_address": "112 West Main Street",
   "zip_code": "",
-  "county": "Mississippi",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -3420,11 +3545,11 @@
   "latitude": 35.9278156,
   "longitude": -89.903322,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Grass Roots",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Empire Cuts",
@@ -3445,7 +3570,7 @@
   "latitude": 34.7413776,
   "longitude": -92.3718582,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Empire Cuts",
   "website_candidate": "",
   "website_source_url": "",
@@ -3470,7 +3595,7 @@
   "latitude": 34.7414354,
   "longitude": -92.3718529,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Amazing Braids",
   "website_candidate": "",
   "website_source_url": "",
@@ -3495,7 +3620,7 @@
   "latitude": 35.9272687,
   "longitude": -89.9065755,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Main Street Massage and Salon",
   "website_candidate": "",
   "website_source_url": "",
@@ -3520,7 +3645,7 @@
   "latitude": 35.9272966,
   "longitude": -89.9035392,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Real Family Haircare",
   "website_candidate": "",
   "website_source_url": "",
@@ -3528,11 +3653,11 @@
  },
  {
   "name": "Hair Place",
-  "city": "Marked Tree",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Poinsett",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -3545,11 +3670,11 @@
   "latitude": 35.5323685,
   "longitude": -90.4224671,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Hair Place",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "In My Skin",
@@ -3570,7 +3695,7 @@
   "latitude": 35.7026823,
   "longitude": -89.9706437,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "In My Skin",
   "website_candidate": "",
   "website_source_url": "",
@@ -3578,11 +3703,11 @@
  },
  {
   "name": "The Hair Loft",
-  "city": "Paragould",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Greene",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -3595,11 +3720,11 @@
   "latitude": 36.0550714,
   "longitude": -90.4859589,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "The Hair Loft",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Pop's Barber and Beauty Shop",
@@ -3620,7 +3745,7 @@
   "latitude": 34.2270398,
   "longitude": -92.0031,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Pop's Barber and Beauty Shop",
   "website_candidate": "",
   "website_source_url": "",
@@ -3628,11 +3753,11 @@
  },
  {
   "name": "Tangles",
-  "city": "Stuttgart",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Arkansas",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -3645,19 +3770,19 @@
   "latitude": 34.5009654,
   "longitude": -91.5527989,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Tangles",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Simply Southern",
-  "city": "Stuttgart",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Arkansas",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -3670,11 +3795,11 @@
   "latitude": 34.5006707,
   "longitude": -91.5522011,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Simply Southern",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Shirley's Beauty Salon",
@@ -3695,7 +3820,7 @@
   "latitude": 34.2257926,
   "longitude": -92.0021531,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Shirley's Beauty Salon",
   "website_candidate": "",
   "website_source_url": "",
@@ -3720,7 +3845,7 @@
   "latitude": 34.2204478,
   "longitude": -92.0036331,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Impressive Styles",
   "website_candidate": "",
   "website_source_url": "",
@@ -3745,7 +3870,7 @@
   "latitude": 34.2203904,
   "longitude": -92.0035751,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Elite Cutz",
   "website_candidate": "",
   "website_source_url": "",
@@ -3753,11 +3878,11 @@
  },
  {
   "name": "LA Styles",
-  "city": "Leachville",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Mississippi",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -3770,11 +3895,11 @@
   "latitude": 35.9348415,
   "longitude": -90.2582638,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "LA Styles",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Allure Hair Studio",
@@ -3795,7 +3920,7 @@
   "latitude": 35.6138916,
   "longitude": -90.3346566,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Allure Hair Studio",
   "website_candidate": "",
   "website_source_url": "",
@@ -3820,7 +3945,7 @@
   "latitude": 35.2786796,
   "longitude": -93.1189148,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Kevin's Barber Shop",
   "website_candidate": "",
   "website_source_url": "",
@@ -3845,7 +3970,7 @@
   "latitude": 36.1077129,
   "longitude": -94.1490902,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Lee Nails",
   "website_candidate": "http://www.leenailsco.com/",
   "website_source_url": "",
@@ -3870,7 +3995,7 @@
   "latitude": 36.1210537,
   "longitude": -94.1516551,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Nu Nails",
   "website_candidate": "http://nunailsfayetteville.com/",
   "website_source_url": "",
@@ -3895,7 +4020,7 @@
   "latitude": 36.3340626,
   "longitude": -94.1787571,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Fancy Nails",
   "website_candidate": "",
   "website_source_url": "",
@@ -3920,7 +4045,7 @@
   "latitude": 36.3354409,
   "longitude": -94.1670906,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Bella Mia",
   "website_candidate": "",
   "website_source_url": "",
@@ -3945,7 +4070,7 @@
   "latitude": 36.3338951,
   "longitude": -94.1563085,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Nail Designs",
   "website_candidate": "",
   "website_source_url": "",
@@ -3970,7 +4095,7 @@
   "latitude": 36.1731758,
   "longitude": -94.5440723,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Luxury Nails",
   "website_candidate": "",
   "website_source_url": "",
@@ -3978,11 +4103,11 @@
  },
  {
   "name": "Sephora",
-  "city": "Rogers",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Benton",
+  "county": "",
   "categories": [
    "makeup_artist"
   ],
@@ -3995,19 +4120,19 @@
   "latitude": 36.3052821,
   "longitude": -94.176666,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Sephora",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "The Body Shop",
-  "city": "Rogers",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Benton",
+  "county": "",
   "categories": [
    "makeup_artist"
   ],
@@ -4020,11 +4145,11 @@
   "latitude": 36.3049666,
   "longitude": -94.1756656,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "The Body Shop",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "CLIPS Hair Studio (Inside Sola Salons)",
@@ -4045,7 +4170,7 @@
   "latitude": 34.7518557,
   "longitude": -92.4117806,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "CLIPS Hair Studio (Inside Sola Salons)",
   "website_candidate": "https://www.clips-hairstudio.com/",
   "website_source_url": "",
@@ -4053,11 +4178,11 @@
  },
  {
   "name": "Bella Vista Beauty Salon",
-  "city": "Bella Vista",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Benton",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -4070,19 +4195,19 @@
   "latitude": 36.4652635,
   "longitude": -94.3008429,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Bella Vista Beauty Salon",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "The Cut Off",
-  "city": "North Little Rock",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Pulaski",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -4095,19 +4220,19 @@
   "latitude": 34.8246101,
   "longitude": -92.3810955,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "The Cut Off",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Studio B Salon and Dayspa",
-  "city": "Pocahontas",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Randolph",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -4120,19 +4245,19 @@
   "latitude": 36.261883,
   "longitude": -90.9700705,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Studio B Salon and Dayspa",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Focus Nails",
-  "city": "Fayetteville",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Washington",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -4145,19 +4270,19 @@
   "latitude": 36.0539515,
   "longitude": -94.1972716,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Focus Nails",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Kelly Nails",
-  "city": "Fayetteville",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Washington",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -4170,11 +4295,11 @@
   "latitude": 36.0523093,
   "longitude": -94.2053156,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Kelly Nails",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Jane White Cosmetics",
@@ -4195,7 +4320,7 @@
   "latitude": 34.76571,
   "longitude": -92.3988163,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Jane White Cosmetics",
   "website_candidate": "http://janewhitecosmetics.org/",
   "website_source_url": "",
@@ -4203,11 +4328,11 @@
  },
  {
   "name": "spa810",
-  "city": "Fayetteville",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Washington",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -4220,19 +4345,19 @@
   "latitude": 36.1127497,
   "longitude": -94.1458318,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "spa810",
   "website_candidate": "https://www.spa810.com/fayetteville-college-marketplace/",
   "website_source_url": "",
-  "reason": "map_website_not_confirmed_live"
+  "reason": "missing_city"
  },
  {
   "name": "Gloss Nail Lounge",
-  "city": "Fayetteville",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Washington",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -4245,19 +4370,19 @@
   "latitude": 36.112749,
   "longitude": -94.1457411,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Gloss Nail Lounge",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "The Pampered Princess",
-  "city": "Fayetteville",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Washington",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -4270,19 +4395,19 @@
   "latitude": 36.0894548,
   "longitude": -94.1235118,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "The Pampered Princess",
   "website_candidate": "https://www.pamperedprincessar.com/",
   "website_source_url": "",
-  "reason": "map_website_not_confirmed_live"
+  "reason": "missing_city"
  },
  {
   "name": "Nails First",
-  "city": "Fayetteville",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Washington",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -4295,19 +4420,19 @@
   "latitude": 36.0889636,
   "longitude": -94.1242023,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Nails First",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Palm Beach Tan",
-  "city": "Fayetteville",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Washington",
+  "county": "",
   "categories": [
    "spray_tan_specialist"
   ],
@@ -4320,19 +4445,19 @@
   "latitude": 36.0885364,
   "longitude": -94.1242112,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Palm Beach Tan",
   "website_candidate": "https://palmbeachtan.com/locations/AR/Fayetteville-Citizens-Drive/",
   "website_source_url": "",
-  "reason": "map_website_not_confirmed_live"
+  "reason": "missing_city"
  },
  {
   "name": "Fancy Nails on Crossover",
-  "city": "Fayetteville",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Washington",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -4345,11 +4470,11 @@
   "latitude": 36.0861893,
   "longitude": -94.1192264,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Fancy Nails on Crossover",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Novelty Nail & Spa",
@@ -4370,7 +4495,7 @@
   "latitude": 36.0561995,
   "longitude": -94.1856873,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Novelty Nail & Spa",
   "website_candidate": "",
   "website_source_url": "",
@@ -4395,7 +4520,7 @@
   "latitude": 34.7593056,
   "longitude": -92.3768903,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Fancy Nails",
   "website_candidate": "",
   "website_source_url": "",
@@ -4403,11 +4528,11 @@
  },
  {
   "name": "City Nails",
-  "city": "Cabot",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Lonoke",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -4420,19 +4545,19 @@
   "latitude": 34.9763842,
   "longitude": -92.0230299,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "City Nails",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Ultratan of Cabot/Jeans Etc.",
-  "city": "Cabot",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Lonoke",
+  "county": "",
   "categories": [
    "spray_tan_specialist"
   ],
@@ -4445,19 +4570,19 @@
   "latitude": 34.9749166,
   "longitude": -92.0243602,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Ultratan of Cabot/Jeans Etc.",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Club Tan",
-  "city": "Rogers",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Benton",
+  "county": "",
   "categories": [
    "spray_tan_specialist"
   ],
@@ -4470,19 +4595,19 @@
   "latitude": 36.3116056,
   "longitude": -94.180018,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Club Tan",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Nails & Spa",
-  "city": "Rogers",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Benton",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -4495,11 +4620,11 @@
   "latitude": 36.3118021,
   "longitude": -94.1784589,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Nails & Spa",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "T. Michaels Salon and Spa",
@@ -4520,7 +4645,7 @@
   "latitude": 36.3348276,
   "longitude": -94.1605009,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "T. Michaels Salon and Spa",
   "website_candidate": "",
   "website_source_url": "",
@@ -4528,11 +4653,11 @@
  },
  {
   "name": "Rouge Salon and Nail Spa",
-  "city": "Rogers",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Benton",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -4545,19 +4670,19 @@
   "latitude": 36.3102015,
   "longitude": -94.1799843,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Rouge Salon and Nail Spa",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Spa 810",
-  "city": "Rogers",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Benton",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -4570,19 +4695,44 @@
   "latitude": 36.2979138,
   "longitude": -94.1861725,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Spa 810",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
-  "name": "Adella Nail Bar",
-  "city": "Rogers",
+  "name": "European Wax Center",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Benton",
+  "county": "",
+  "categories": [
+   "waxing_specialist"
+  ],
+  "website_url": "https://locations.waxcenter.com/ar/rogers/rogers-0789.html",
+  "phone": "",
+  "source_name": "OpenStreetMap contributors",
+  "source_url": "https://www.openstreetmap.org/node/5294603673",
+  "source_external_id": "osm:node/5294603673",
+  "license_number": null,
+  "latitude": 36.2957113,
+  "longitude": -94.1842786,
+  "operational_status": "verified",
+  "checked_at": "2026-12-16",
+  "raw_name": "European Wax Center",
+  "website_candidate": "https://locations.waxcenter.com/ar/rogers/rogers-0789.html",
+  "website_source_url": "",
+  "reason": "missing_city"
+ },
+ {
+  "name": "Adella Nail Bar",
+  "city": "",
+  "state": "AR",
+  "street_address": "",
+  "zip_code": "",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -4595,19 +4745,19 @@
   "latitude": 36.2956913,
   "longitude": -94.1841778,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Adella Nail Bar",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Lovely Nails",
-  "city": "Fayetteville",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Washington",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -4620,19 +4770,19 @@
   "latitude": 36.0497183,
   "longitude": -94.2037246,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Lovely Nails",
   "website_candidate": "https://website--192271696693690475128-nailsalon.business.site/",
   "website_source_url": "",
-  "reason": "map_website_not_confirmed_live"
+  "reason": "missing_city"
  },
  {
   "name": "Hair Couture",
-  "city": "Fayetteville",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Washington",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -4645,19 +4795,19 @@
   "latitude": 36.0839296,
   "longitude": -94.154992,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Hair Couture",
   "website_candidate": "https://www.haircoutureboutique.com/",
   "website_source_url": "",
-  "reason": "map_website_not_confirmed_live"
+  "reason": "missing_city"
  },
  {
   "name": "Glass Nails & Spa",
-  "city": "Fayetteville",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Washington",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -4670,11 +4820,11 @@
   "latitude": 36.0839317,
   "longitude": -94.1550948,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Glass Nails & Spa",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Scarlet Beauty",
@@ -4695,7 +4845,7 @@
   "latitude": 34.7937019,
   "longitude": -92.4000292,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Scarlet Beauty",
   "website_candidate": "http://scarletbeautyar.com/",
   "website_source_url": "",
@@ -4703,11 +4853,11 @@
  },
  {
   "name": "Fashion nails",
-  "city": "Little Rock",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Pulaski",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -4720,11 +4870,36 @@
   "latitude": 34.7771948,
   "longitude": -92.366008,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Fashion nails",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
+ },
+ {
+  "name": "Therapods",
+  "city": "",
+  "state": "AR",
+  "street_address": "",
+  "zip_code": "",
+  "county": "",
+  "categories": [
+   "stylist"
+  ],
+  "website_url": "https://www.therapods.com/",
+  "phone": "(479) 790-2448",
+  "source_name": "OpenStreetMap contributors",
+  "source_url": "https://www.openstreetmap.org/node/6200071535",
+  "source_external_id": "osm:node/6200071535",
+  "license_number": null,
+  "latitude": 36.1198404,
+  "longitude": -94.1510833,
+  "operational_status": "verified",
+  "checked_at": "2026-12-16",
+  "raw_name": "Therapods",
+  "website_candidate": "https://www.therapods.com/",
+  "website_source_url": "",
+  "reason": "missing_city"
  },
  {
   "name": "Star Nails",
@@ -4745,7 +4920,7 @@
   "latitude": 35.1104954,
   "longitude": -92.430695,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Star Nails",
   "website_candidate": "https://starnail.com/",
   "website_source_url": "",
@@ -4770,7 +4945,7 @@
   "latitude": 35.1106488,
   "longitude": -92.4282599,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Bath & Body Works",
   "website_candidate": "",
   "website_source_url": "",
@@ -4778,11 +4953,11 @@
  },
  {
   "name": "Best Nails",
-  "city": "Fayetteville",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Washington",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -4795,19 +4970,94 @@
   "latitude": 36.1280072,
   "longitude": -94.1471881,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Best Nails",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
-  "name": "Nail Designers",
-  "city": "Conway",
+  "name": "Bonita Brow Bar & Spa",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Faulkner",
+  "county": "",
+  "categories": [
+   "eyebrow_technician"
+  ],
+  "website_url": "https://bonitabrowbar.com/blogs/locations/northwest-mall-ar",
+  "phone": "(479) 443-2334",
+  "source_name": "OpenStreetMap contributors",
+  "source_url": "https://www.openstreetmap.org/node/6395157670",
+  "source_external_id": "osm:node/6395157670",
+  "license_number": null,
+  "latitude": 36.1278482,
+  "longitude": -94.1499459,
+  "operational_status": "verified",
+  "checked_at": "2026-12-16",
+  "raw_name": "Bonita Brow Bar & Spa",
+  "website_candidate": "https://bonitabrowbar.com/blogs/locations/northwest-mall-ar",
+  "website_source_url": "",
+  "reason": "missing_city"
+ },
+ {
+  "name": "Merle Norman",
+  "city": "",
+  "state": "AR",
+  "street_address": "",
+  "zip_code": "",
+  "county": "",
+  "categories": [
+   "makeup_artist"
+  ],
+  "website_url": "https://www.merlenormanstudio.com/ar/fayetteville/mn-3202/",
+  "phone": "(479) 443-3221",
+  "source_name": "OpenStreetMap contributors",
+  "source_url": "https://www.openstreetmap.org/node/6415450947",
+  "source_external_id": "osm:node/6415450947",
+  "license_number": null,
+  "latitude": 36.129227,
+  "longitude": -94.1481329,
+  "operational_status": "verified",
+  "checked_at": "2026-12-16",
+  "raw_name": "Merle Norman",
+  "website_candidate": "https://www.merlenormanstudio.com/ar/fayetteville/mn-3202/",
+  "website_source_url": "",
+  "reason": "missing_city"
+ },
+ {
+  "name": "Bath & Body Works",
+  "city": "",
+  "state": "AR",
+  "street_address": "",
+  "zip_code": "",
+  "county": "",
+  "categories": [
+   "makeup_artist"
+  ],
+  "website_url": "https://www.bathandbodyworks.com/",
+  "phone": "(479) 575-9317",
+  "source_name": "OpenStreetMap contributors",
+  "source_url": "https://www.openstreetmap.org/node/6429686332",
+  "source_external_id": "osm:node/6429686332",
+  "license_number": null,
+  "latitude": 36.1279124,
+  "longitude": -94.1493511,
+  "operational_status": "verified",
+  "checked_at": "2026-12-16",
+  "raw_name": "Bath & Body Works",
+  "website_candidate": "https://www.bathandbodyworks.com/",
+  "website_source_url": "",
+  "reason": "missing_city"
+ },
+ {
+  "name": "Nail Designers",
+  "city": "",
+  "state": "AR",
+  "street_address": "",
+  "zip_code": "",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -4820,19 +5070,19 @@
   "latitude": 35.1124235,
   "longitude": -92.4487529,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Nail Designers",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Primer Impresion",
-  "city": "Fort Smith",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Sebastian",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -4845,11 +5095,11 @@
   "latitude": 35.3931468,
   "longitude": -94.3879641,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Primer Impresion",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Jess' Threading & Beauty Salon",
@@ -4870,7 +5120,7 @@
   "latitude": 34.7681206,
   "longitude": -92.3872096,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Jess' Threading & Beauty Salon",
   "website_candidate": "http://jessthreadingbeautysalon.net/",
   "website_source_url": "",
@@ -4878,11 +5128,11 @@
  },
  {
   "name": "Rejuvenate Salon",
-  "city": "Bryant",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Saline",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -4895,19 +5145,44 @@
   "latitude": 34.6008067,
   "longitude": -92.4902186,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Rejuvenate Salon",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
-  "name": "Wigs & Beauy",
-  "city": "Osceola",
+  "name": "Rejuvenated Medical Spa",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Mississippi",
+  "county": "",
+  "categories": [
+   "esthetician"
+  ],
+  "website_url": "https://rejuvenatedmedspa.com/",
+  "phone": "(479) 335-5777",
+  "source_name": "OpenStreetMap contributors",
+  "source_url": "https://www.openstreetmap.org/node/7986400171",
+  "source_external_id": "osm:node/7986400171",
+  "license_number": null,
+  "latitude": 36.1233038,
+  "longitude": -94.1570476,
+  "operational_status": "verified",
+  "checked_at": "2026-12-16",
+  "raw_name": "Rejuvenated Medical Spa",
+  "website_candidate": "https://rejuvenatedmedspa.com/",
+  "website_source_url": "",
+  "reason": "missing_city"
+ },
+ {
+  "name": "Wigs & Beauy",
+  "city": "",
+  "state": "AR",
+  "street_address": "",
+  "zip_code": "",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -4920,11 +5195,11 @@
   "latitude": 35.6984523,
   "longitude": -89.9838377,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Wigs & Beauy",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Natural Nails",
@@ -4945,7 +5220,7 @@
   "latitude": 35.2815342,
   "longitude": -93.132955,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Natural Nails",
   "website_candidate": "",
   "website_source_url": "",
@@ -4953,11 +5228,11 @@
  },
  {
   "name": "Pro-Nails",
-  "city": "Blytheville",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Mississippi",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -4970,11 +5245,11 @@
   "latitude": 35.9268784,
   "longitude": -89.8900066,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Pro-Nails",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "CosmoProf",
@@ -4995,7 +5270,7 @@
   "latitude": 34.4541998,
   "longitude": -93.0739112,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "CosmoProf",
   "website_candidate": "",
   "website_source_url": "",
@@ -5020,7 +5295,7 @@
   "latitude": 34.3914708,
   "longitude": -92.8295705,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Bright Nails",
   "website_candidate": "",
   "website_source_url": "",
@@ -5045,7 +5320,7 @@
   "latitude": 35.2481333,
   "longitude": -92.937807,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Tanning Place & Gifts",
   "website_candidate": "",
   "website_source_url": "",
@@ -5053,11 +5328,11 @@
  },
  {
   "name": "CK Nails & Spa",
-  "city": "Bryant",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Saline",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -5070,19 +5345,19 @@
   "latitude": 34.6037376,
   "longitude": -92.5336,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "CK Nails & Spa",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "DaVi Nails",
-  "city": "Russellville",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Pope",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -5095,11 +5370,11 @@
   "latitude": 35.2805772,
   "longitude": -93.1057332,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "DaVi Nails",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Beyond Deep Therapeutic Massage",
@@ -5120,7 +5395,7 @@
   "latitude": 35.5989013,
   "longitude": -92.461854,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Beyond Deep Therapeutic Massage",
   "website_candidate": "",
   "website_source_url": "",
@@ -5145,19 +5420,69 @@
   "latitude": 35.2514259,
   "longitude": -93.0495498,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "The Nail Room",
   "website_candidate": "",
   "website_source_url": "",
   "reason": "map_only_without_website"
  },
  {
-  "name": "Heavenly Beauty Salon",
-  "city": "Lead Hill",
+  "name": "Arkansas Laser & Skin Care",
+  "city": "North Little Rock",
+  "state": "AR",
+  "street_address": "308 Smokey Ln",
+  "zip_code": "72117",
+  "county": "",
+  "categories": [
+   "esthetician"
+  ],
+  "website_url": "",
+  "phone": "(501) 771-0445",
+  "source_name": "OpenStreetMap contributors",
+  "source_url": "https://www.openstreetmap.org/node/9695627665",
+  "source_external_id": "osm:node/9695627665",
+  "license_number": null,
+  "latitude": 34.793311,
+  "longitude": -92.2158189,
+  "operational_status": "verified",
+  "checked_at": "2026-12-16",
+  "raw_name": "Arkansas Laser & Skin Care",
+  "website_candidate": "https://arkansaslaserandskincare.com/",
+  "website_source_url": "",
+  "reason": "map_website_not_confirmed_live"
+ },
+ {
+  "name": "Iconic Beauty",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Boone",
+  "county": "",
+  "categories": [
+   "stylist"
+  ],
+  "website_url": "https://www.iconicbeautynwa.com/",
+  "phone": "(479) 435-9197",
+  "source_name": "OpenStreetMap contributors",
+  "source_url": "https://www.openstreetmap.org/node/10007678424",
+  "source_external_id": "osm:node/10007678424",
+  "license_number": null,
+  "latitude": 36.1252949,
+  "longitude": -94.1532625,
+  "operational_status": "verified",
+  "checked_at": "2026-12-16",
+  "raw_name": "Iconic Beauty",
+  "website_candidate": "https://www.iconicbeautynwa.com/",
+  "website_source_url": "",
+  "reason": "missing_city"
+ },
+ {
+  "name": "Heavenly Beauty Salon",
+  "city": "",
+  "state": "AR",
+  "street_address": "",
+  "zip_code": "",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -5170,19 +5495,19 @@
   "latitude": 36.4188288,
   "longitude": -92.9130273,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Heavenly Beauty Salon",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Salon 620",
-  "city": "Arkadelphia",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Clark",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -5195,19 +5520,19 @@
   "latitude": 34.1228301,
   "longitude": -93.0788009,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Salon 620",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Radiani Sun Solutions",
-  "city": "Arkadelphia",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Clark",
+  "county": "",
   "categories": [
    "spray_tan_specialist"
   ],
@@ -5220,19 +5545,19 @@
   "latitude": 34.1229883,
   "longitude": -93.0629542,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Radiani Sun Solutions",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Lucy & Co. Boutique And Salon",
-  "city": "Arkadelphia",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Clark",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -5245,19 +5570,19 @@
   "latitude": 34.1197292,
   "longitude": -93.0544236,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Lucy & Co. Boutique And Salon",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Star Nails & Spa",
-  "city": "Searcy",
+  "city": "",
   "state": "AR",
   "street_address": "411 South Main Street",
   "zip_code": "",
-  "county": "White",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -5270,19 +5595,19 @@
   "latitude": 35.2449721,
   "longitude": -91.7372588,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Star Nails & Spa",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Star Nails",
-  "city": "Fort Smith",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Sebastian",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -5295,11 +5620,11 @@
   "latitude": 35.329802,
   "longitude": -94.4093629,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Star Nails",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Facetyme Facial Bar",
@@ -5320,7 +5645,7 @@
   "latitude": 34.498341,
   "longitude": -93.0570639,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Facetyme Facial Bar",
   "website_candidate": "",
   "website_source_url": "",
@@ -5345,7 +5670,7 @@
   "latitude": 35.3677519,
   "longitude": -94.3848946,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "P Nails",
   "website_candidate": "",
   "website_source_url": "",
@@ -5370,7 +5695,7 @@
   "latitude": 35.2556706,
   "longitude": -92.9378061,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Blank Canvas Nails",
   "website_candidate": "",
   "website_source_url": "",
@@ -5378,11 +5703,11 @@
  },
  {
   "name": "Young Nails",
-  "city": "Fort Smith",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Sebastian",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -5395,11 +5720,11 @@
   "latitude": 35.3403078,
   "longitude": -94.4233241,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Young Nails",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Linh's Nails",
@@ -5420,7 +5745,7 @@
   "latitude": 35.3689636,
   "longitude": -94.3864087,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Linh's Nails",
   "website_candidate": "",
   "website_source_url": "",
@@ -5428,11 +5753,11 @@
  },
  {
   "name": "Nails by Anderson",
-  "city": "Fort Smith",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Sebastian",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -5445,19 +5770,19 @@
   "latitude": 35.3457372,
   "longitude": -94.3327489,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Nails by Anderson",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Roots Salon",
-  "city": "Fort Smith",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Sebastian",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -5470,19 +5795,19 @@
   "latitude": 35.3676334,
   "longitude": -94.3820702,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Roots Salon",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Primetime Barbershop",
-  "city": "Fort Smith",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Sebastian",
+  "county": "",
   "categories": [
    "barber"
   ],
@@ -5495,19 +5820,19 @@
   "latitude": 35.3674963,
   "longitude": -94.3808364,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Primetime Barbershop",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Tiffany's Nails",
-  "city": "Fort Smith",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Sebastian",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -5520,11 +5845,38 @@
   "latitude": 35.3656736,
   "longitude": -94.3780918,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Tiffany's Nails",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
+ },
+ {
+  "name": "Anna Eyebrow Threading & Nails Spa",
+  "city": "Conway",
+  "state": "AR",
+  "street_address": "2915 Dave Ward Drive",
+  "zip_code": "72034",
+  "county": "",
+  "categories": [
+   "nail_technician",
+   "eyebrow_technician",
+   "threading_specialist"
+  ],
+  "website_url": "",
+  "phone": "(501) 329-7786",
+  "source_name": "OpenStreetMap contributors",
+  "source_url": "https://www.openstreetmap.org/node/11943107874",
+  "source_external_id": "osm:node/11943107874",
+  "license_number": null,
+  "latitude": 35.0701934,
+  "longitude": -92.4730239,
+  "operational_status": "verified",
+  "checked_at": "2026-12-16",
+  "raw_name": "Anna Eyebrow Threading & Nails Spa",
+  "website_candidate": "https://annaeyebrowthreading.com/",
+  "website_source_url": "",
+  "reason": "map_website_not_confirmed_live"
  },
  {
   "name": "Merle Norman",
@@ -5545,7 +5897,7 @@
   "latitude": 35.8311862,
   "longitude": -90.6790006,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Merle Norman",
   "website_candidate": "",
   "website_source_url": "",
@@ -5553,11 +5905,11 @@
  },
  {
   "name": "Asian Nails",
-  "city": "Siloam Springs",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Benton",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -5570,19 +5922,19 @@
   "latitude": 36.1747129,
   "longitude": -94.5518636,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Asian Nails",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Onyx Nail Bar",
-  "city": "Siloam Springs",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Benton",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -5595,19 +5947,19 @@
   "latitude": 36.180241,
   "longitude": -94.5119771,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Onyx Nail Bar",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Nail Tech",
-  "city": "Siloam Springs",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Benton",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -5620,36 +5972,11 @@
   "latitude": 36.1814174,
   "longitude": -94.5115282,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Nail Tech",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
- },
- {
-  "name": "Conway Women's Med Spa",
-  "city": "Conway",
-  "state": "AR",
-  "street_address": "2425 Dave Ward Drive",
-  "zip_code": "72034",
-  "county": "",
-  "categories": [
-   "esthetician"
-  ],
-  "website_url": "",
-  "phone": "(501) 932-0936",
-  "source_name": "OpenStreetMap contributors",
-  "source_url": "https://www.openstreetmap.org/node/12058439216",
-  "source_external_id": "osm:node/12058439216",
-  "license_number": null,
-  "latitude": 35.0699458,
-  "longitude": -92.4618189,
-  "operational_status": "verified",
-  "checked_at": "2026-12-08",
-  "raw_name": "Conway Women's Med Spa",
-  "website_candidate": "https://www.conwaymedspa.com/",
-  "website_source_url": "",
-  "reason": "map_website_not_confirmed_live"
+  "reason": "missing_city"
  },
  {
   "name": "Nail Teks",
@@ -5670,7 +5997,7 @@
   "latitude": 35.0697945,
   "longitude": -92.4640274,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Nail Teks",
   "website_candidate": "",
   "website_source_url": "",
@@ -5695,7 +6022,7 @@
   "latitude": 35.0697964,
   "longitude": -92.464164,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Studio B",
   "website_candidate": "",
   "website_source_url": "",
@@ -5703,11 +6030,11 @@
  },
  {
   "name": "Candy's Nails & Spa",
-  "city": "Fort Smith",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Sebastian",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -5720,11 +6047,36 @@
   "latitude": 35.3639185,
   "longitude": -94.3735318,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Candy's Nails & Spa",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
+ },
+ {
+  "name": "Fort Smith Tan",
+  "city": "",
+  "state": "AR",
+  "street_address": "Rogers Avenue",
+  "zip_code": "",
+  "county": "",
+  "categories": [
+   "spray_tan_specialist"
+  ],
+  "website_url": "https://www.fortsmithtan.com/",
+  "phone": "(479) 452-4466",
+  "source_name": "OpenStreetMap contributors",
+  "source_url": "https://www.openstreetmap.org/node/12125047873",
+  "source_external_id": "osm:node/12125047873",
+  "license_number": null,
+  "latitude": 35.3638206,
+  "longitude": -94.37355,
+  "operational_status": "verified",
+  "checked_at": "2026-12-16",
+  "raw_name": "Fort Smith Tan Company",
+  "website_candidate": "https://www.fortsmithtan.com/",
+  "website_source_url": "",
+  "reason": "missing_city"
  },
  {
   "name": "Lanea Beauty",
@@ -5745,7 +6097,7 @@
   "latitude": 35.2842663,
   "longitude": -93.1337807,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Lanea Beauty",
   "website_candidate": "",
   "website_source_url": "",
@@ -5770,7 +6122,7 @@
   "latitude": 34.7938514,
   "longitude": -92.4025264,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "The Soap Factory",
   "website_candidate": "",
   "website_source_url": "",
@@ -5795,7 +6147,7 @@
   "latitude": 34.7937919,
   "longitude": -92.4025586,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Ideal Image Little Rock",
   "website_candidate": "",
   "website_source_url": "",
@@ -5820,7 +6172,7 @@
   "latitude": 35.2689439,
   "longitude": -93.1332948,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "En Focus Salon",
   "website_candidate": "",
   "website_source_url": "",
@@ -5845,7 +6197,7 @@
   "latitude": 35.2633116,
   "longitude": -93.1357223,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Golden Salon",
   "website_candidate": "",
   "website_source_url": "",
@@ -5853,11 +6205,11 @@
  },
  {
   "name": "Glam'd Nail Spa",
-  "city": "Bentonville",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Benton",
+  "county": "",
   "categories": [
    "nail_technician",
    "makeup_artist"
@@ -5871,19 +6223,19 @@
   "latitude": 36.3571296,
   "longitude": -94.2389995,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Glam'd Nail Spa",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Salon 1014",
-  "city": "Conway",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Faulkner",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -5896,19 +6248,19 @@
   "latitude": 35.0922093,
   "longitude": -92.4397143,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Salon 1014",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Colourful Nails",
-  "city": "Alma",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Crawford",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -5921,11 +6273,11 @@
   "latitude": 35.485237,
   "longitude": -94.2249153,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Colourful Nails",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Head To Toes Salon",
@@ -5946,7 +6298,7 @@
   "latitude": 35.0938789,
   "longitude": -92.4426645,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Head To Toes Salon",
   "website_candidate": "",
   "website_source_url": "",
@@ -5971,7 +6323,7 @@
   "latitude": 35.0917571,
   "longitude": -92.4412457,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "B. Lashed",
   "website_candidate": "",
   "website_source_url": "",
@@ -5979,11 +6331,11 @@
  },
  {
   "name": "Nails By Mandy",
-  "city": "Fort Smith",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Sebastian",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -5996,19 +6348,19 @@
   "latitude": 35.3411984,
   "longitude": -94.3902631,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Nails By Mandy",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Milan Laser Hair Removal",
-  "city": "Fort Smith",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Sebastian",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -6021,19 +6373,19 @@
   "latitude": 35.3411588,
   "longitude": -94.3902952,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Milan Laser Hair Removal",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Jess Lashes Lash Studio",
-  "city": "Searcy",
+  "city": "",
   "state": "AR",
   "street_address": "105 East Center Avenue",
   "zip_code": "",
-  "county": "White",
+  "county": "",
   "categories": [
    "eyelash_technician"
   ],
@@ -6046,11 +6398,11 @@
   "latitude": 35.2485768,
   "longitude": -91.7372525,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Jess Lashes Lash Studio",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "City Nails",
@@ -6071,7 +6423,7 @@
   "latitude": 34.886001,
   "longitude": -92.10549,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "City Nails",
   "website_candidate": "",
   "website_source_url": "",
@@ -6079,11 +6431,11 @@
  },
  {
   "name": "Bombshell Beauty Lounge",
-  "city": "Fort Smith",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Sebastian",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -6096,19 +6448,19 @@
   "latitude": 35.3754821,
   "longitude": -94.4032009,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Bombshell Beauty Lounge",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Lashes & Nails Lounge",
-  "city": "Fort Smith",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Sebastian",
+  "county": "",
   "categories": [
    "nail_technician",
    "eyelash_technician"
@@ -6122,19 +6474,19 @@
   "latitude": 35.3794838,
   "longitude": -94.4119393,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Lashes & Nails Lounge",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Natural Nails",
-  "city": "North Little Rock",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Pulaski",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -6147,19 +6499,19 @@
   "latitude": 34.8011085,
   "longitude": -92.2553275,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Natural Nails",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Lucy's Nails",
-  "city": "Fort Smith",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Sebastian",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -6172,19 +6524,19 @@
   "latitude": 35.348328,
   "longitude": -94.358377,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Lucy's Nails",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "VIP Nails Spa",
-  "city": "Fort Smith",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Sebastian",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -6197,11 +6549,11 @@
   "latitude": 35.3540291,
   "longitude": -94.3568368,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "VIP Nails Spa",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Forever Nails",
@@ -6222,7 +6574,7 @@
   "latitude": 34.9569578,
   "longitude": -92.0096238,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Forever Nails",
   "website_candidate": "",
   "website_source_url": "",
@@ -6230,11 +6582,11 @@
  },
  {
   "name": "Diva’s Beauty",
-  "city": "Jacksonville",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "72076",
-  "county": "Pulaski",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -6247,11 +6599,11 @@
   "latitude": 34.8791955,
   "longitude": -92.1112724,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Diva’s Beauty",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Le Nails & Spa",
@@ -6272,7 +6624,7 @@
   "latitude": 34.9779662,
   "longitude": -92.0389684,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Le Nails & Spa",
   "website_candidate": "",
   "website_source_url": "",
@@ -6280,11 +6632,11 @@
  },
  {
   "name": "Cabot Nails & Spa",
-  "city": "Cabot",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Lonoke",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -6297,19 +6649,19 @@
   "latitude": 34.9796535,
   "longitude": -92.0384869,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Cabot Nails & Spa",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Art Nails",
-  "city": "Cabot",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Lonoke",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -6322,19 +6674,19 @@
   "latitude": 34.9816354,
   "longitude": -92.0406707,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Art Nails",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Deluxe Nails & Spa",
-  "city": "Sherwood",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Pulaski",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -6347,19 +6699,19 @@
   "latitude": 34.8667851,
   "longitude": -92.1975664,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Deluxe Nails & Spa",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Cellini Nail Lounge",
-  "city": "Bentonville",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Benton",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -6372,19 +6724,19 @@
   "latitude": 36.3617294,
   "longitude": -94.1962804,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Cellini Nail Lounge",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Le Nails & Spa",
-  "city": "Fort Smith",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Sebastian",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -6397,19 +6749,19 @@
   "latitude": 35.3635628,
   "longitude": -94.373618,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Le Nails & Spa",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Nails Vibe",
-  "city": "Fort Smith",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Sebastian",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -6422,19 +6774,19 @@
   "latitude": 35.3525151,
   "longitude": -94.3538685,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Nails Vibe",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Isabelle's Beauty Shop",
-  "city": "Fort Smith",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Sebastian",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -6447,19 +6799,19 @@
   "latitude": 35.3798627,
   "longitude": -94.4101293,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Isabelle's Beauty Shop",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Aura Wax Center",
-  "city": "Jacksonville",
+  "city": "",
   "state": "AR",
   "street_address": "2050 John Harden Drive",
   "zip_code": "",
-  "county": "Pulaski",
+  "county": "",
   "categories": [
    "waxing_specialist"
   ],
@@ -6472,19 +6824,19 @@
   "latitude": 34.885752,
   "longitude": -92.1105347,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Aura Wax Center",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Nails Perfect",
-  "city": "Jacksonville",
+  "city": "",
   "state": "AR",
   "street_address": "2070 John Harden Drive",
   "zip_code": "",
-  "county": "Pulaski",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -6497,19 +6849,19 @@
   "latitude": 34.8859511,
   "longitude": -92.1100857,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Nails Perfect",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Happy Nails",
-  "city": "Fort Smith",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Sebastian",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -6522,19 +6874,19 @@
   "latitude": 35.3774664,
   "longitude": -94.4078255,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Happy Nails",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Nails By Mary",
-  "city": "Fort Smith",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Sebastian",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -6547,19 +6899,19 @@
   "latitude": 35.3485812,
   "longitude": -94.3925837,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Nails By Mary",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Carrie Nell's Salon",
-  "city": "Warren",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Bradley",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -6572,19 +6924,19 @@
   "latitude": 33.6096321,
   "longitude": -92.0651741,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Carrie Nell's Salon",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "The Mane Event Salon and Gift Shop",
-  "city": "Warren",
+  "city": "",
   "state": "AR",
   "street_address": "610 North Martin Street",
   "zip_code": "",
-  "county": "Bradley",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -6597,11 +6949,11 @@
   "latitude": 33.6220148,
   "longitude": -92.071537,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "The Mane Event Salon and Gift Shop",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Blush Nail And Salon Studios",
@@ -6622,7 +6974,7 @@
   "latitude": 34.6525941,
   "longitude": -92.4281146,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Blush Nail And Salon Studios",
   "website_candidate": "",
   "website_source_url": "",
@@ -6647,7 +6999,7 @@
   "latitude": 33.628907,
   "longitude": -91.7907663,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Ling Ling Nails Salon",
   "website_candidate": "",
   "website_source_url": "",
@@ -6672,7 +7024,7 @@
   "latitude": 33.6286363,
   "longitude": -91.7907987,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Posh Salon",
   "website_candidate": "",
   "website_source_url": "",
@@ -6680,11 +7032,11 @@
  },
  {
   "name": "Small Town Tanning",
-  "city": "Monette",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Craighead",
+  "county": "",
   "categories": [
    "spray_tan_specialist"
   ],
@@ -6697,19 +7049,19 @@
   "latitude": 35.8905996,
   "longitude": -90.34315,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Small Town Tanning",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "House Of Nails",
-  "city": "Fort Smith",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Sebastian",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -6722,19 +7074,19 @@
   "latitude": 35.3564267,
   "longitude": -94.3942739,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "House Of Nails",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Nails By MK",
-  "city": "Fort Smith",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Sebastian",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -6747,11 +7099,11 @@
   "latitude": 35.3672984,
   "longitude": -94.3794167,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Nails By MK",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Princess Nails",
@@ -6772,7 +7124,7 @@
   "latitude": 35.0928453,
   "longitude": -92.468223,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Princess Nails",
   "website_candidate": "",
   "website_source_url": "",
@@ -6797,7 +7149,7 @@
   "latitude": 35.0926674,
   "longitude": -92.4705623,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "A Nails & Spa",
   "website_candidate": "",
   "website_source_url": "",
@@ -6822,7 +7174,7 @@
   "latitude": 36.176246,
   "longitude": -94.2173753,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Injections By Hannah",
   "website_candidate": "",
   "website_source_url": "",
@@ -6847,7 +7199,7 @@
   "latitude": 36.1505204,
   "longitude": -94.1459932,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Injections By Hannah",
   "website_candidate": "",
   "website_source_url": "",
@@ -6855,11 +7207,11 @@
  },
  {
   "name": "H&L Nail Spa",
-  "city": "Jonesboro",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Craighead",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -6872,11 +7224,11 @@
   "latitude": 35.8308865,
   "longitude": -90.6789106,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "H&L Nail Spa",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Forever Nails",
@@ -6897,7 +7249,7 @@
   "latitude": 35.086972,
   "longitude": -92.414207,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Forever Nails",
   "website_candidate": "",
   "website_source_url": "",
@@ -6922,7 +7274,7 @@
   "latitude": 35.0651122,
   "longitude": -92.4119555,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Fancy Nailspa",
   "website_candidate": "https://www.fancynailspaconway.com/",
   "website_source_url": "",
@@ -6930,11 +7282,11 @@
  },
  {
   "name": "Neo Nails & Spa",
-  "city": "Hot Springs",
+  "city": "",
   "state": "AR",
   "street_address": "4832 Central Avenue",
   "zip_code": "",
-  "county": "Garland",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -6947,11 +7299,11 @@
   "latitude": 34.443214,
   "longitude": -93.0899614,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Neo Nails & Spa",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Private Nails and Spa",
@@ -6972,7 +7324,7 @@
   "latitude": 35.0786578,
   "longitude": -92.4633523,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Private Nails and Spa",
   "website_candidate": "",
   "website_source_url": "",
@@ -6997,36 +7349,11 @@
   "latitude": 35.0872563,
   "longitude": -92.4723252,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "AA Nails and Spa",
   "website_candidate": "",
   "website_source_url": "",
   "reason": "map_only_without_website"
- },
- {
-  "name": "Northwest Arkansas Electrolysis",
-  "city": "Fayetteville",
-  "state": "AR",
-  "street_address": "34 East Center Street",
-  "zip_code": "72701",
-  "county": "",
-  "categories": [
-   "stylist"
-  ],
-  "website_url": "",
-  "phone": "(479) 301-0156",
-  "source_name": "OpenStreetMap contributors",
-  "source_url": "https://www.openstreetmap.org/node/13913125059",
-  "source_external_id": "osm:node/13913125059",
-  "license_number": null,
-  "latitude": 36.0627056,
-  "longitude": -94.158486,
-  "operational_status": "verified",
-  "checked_at": "2026-12-08",
-  "raw_name": "Northwest Arkansas Electrolysis",
-  "website_candidate": "https://www.nwaelectrolysis.com/",
-  "website_source_url": "",
-  "reason": "map_website_not_confirmed_live"
  },
  {
   "name": "Aysias Nails",
@@ -7047,7 +7374,7 @@
   "latitude": 35.9276791,
   "longitude": -89.9010946,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Aysias Nails",
   "website_candidate": "",
   "website_source_url": "",
@@ -7055,11 +7382,11 @@
  },
  {
   "name": "K-Nails",
-  "city": "Van Buren",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Crawford",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -7072,11 +7399,11 @@
   "latitude": 35.4577582,
   "longitude": -94.356174,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "K-Nails",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Cosmetique",
@@ -7097,7 +7424,7 @@
   "latitude": 35.2753335,
   "longitude": -93.1318485,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Cosmetique",
   "website_candidate": "",
   "website_source_url": "",
@@ -7122,7 +7449,7 @@
   "latitude": 35.2745043,
   "longitude": -93.1242972,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Nails By Evelyn",
   "website_candidate": "",
   "website_source_url": "",
@@ -7147,7 +7474,7 @@
   "latitude": 35.2787433,
   "longitude": -93.1253077,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Dazzle Salon",
   "website_candidate": "",
   "website_source_url": "",
@@ -7172,7 +7499,7 @@
   "latitude": 35.2786995,
   "longitude": -93.124072,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Nail Expo",
   "website_candidate": "",
   "website_source_url": "",
@@ -7197,7 +7524,7 @@
   "latitude": 35.2785605,
   "longitude": -93.1214277,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Ice Nails Studio",
   "website_candidate": "",
   "website_source_url": "",
@@ -7222,7 +7549,7 @@
   "latitude": 35.2822,
   "longitude": -93.1051907,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Crystal Nails",
   "website_candidate": "",
   "website_source_url": "",
@@ -7247,7 +7574,7 @@
   "latitude": 35.282837,
   "longitude": -93.1037101,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Nails By Hannah",
   "website_candidate": "",
   "website_source_url": "",
@@ -7272,7 +7599,7 @@
   "latitude": 35.2829166,
   "longitude": -93.1088221,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Vibe",
   "website_candidate": "",
   "website_source_url": "",
@@ -7297,7 +7624,7 @@
   "latitude": 35.2829235,
   "longitude": -93.1089182,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Faces",
   "website_candidate": "",
   "website_source_url": "",
@@ -7322,7 +7649,7 @@
   "latitude": 35.282921,
   "longitude": -93.1091557,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "City Nails",
   "website_candidate": "",
   "website_source_url": "",
@@ -7347,7 +7674,7 @@
   "latitude": 35.2788831,
   "longitude": -93.1065303,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Solar Nails",
   "website_candidate": "",
   "website_source_url": "",
@@ -7372,7 +7699,7 @@
   "latitude": 35.2837227,
   "longitude": -93.1022484,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Allusions Salon",
   "website_candidate": "",
   "website_source_url": "",
@@ -7397,7 +7724,7 @@
   "latitude": 35.2790355,
   "longitude": -93.0956634,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Ulta Beauty",
   "website_candidate": "",
   "website_source_url": "",
@@ -7405,11 +7732,11 @@
  },
  {
   "name": "Dazzling Nail Bar",
-  "city": "Fayetteville",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Washington",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -7422,19 +7749,19 @@
   "latitude": 36.0790107,
   "longitude": -94.2101091,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Dazzling Nail Bar",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Nikki's Beauty Lounge",
-  "city": "Van Buren",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Crawford",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -7447,19 +7774,19 @@
   "latitude": 35.4650559,
   "longitude": -94.3556606,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Nikki's Beauty Lounge",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Nails by Andy",
-  "city": "Van Buren",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Crawford",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -7472,19 +7799,19 @@
   "latitude": 35.4650567,
   "longitude": -94.3557434,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Nails by Andy",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Beauty Lounge",
-  "city": "Van Buren",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Crawford",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -7497,19 +7824,19 @@
   "latitude": 35.4650613,
   "longitude": -94.355562,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Beauty Lounge",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Magic Nailz",
-  "city": "Van Buren",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Crawford",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -7522,19 +7849,19 @@
   "latitude": 35.4712223,
   "longitude": -94.3556363,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Magic Nailz",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Nails Unique",
-  "city": "Van Buren",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Crawford",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -7547,19 +7874,19 @@
   "latitude": 35.4683337,
   "longitude": -94.357049,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Nails Unique",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Tips & Toes Nails",
-  "city": "Van Buren",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Crawford",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -7572,11 +7899,11 @@
   "latitude": 35.4696661,
   "longitude": -94.3568396,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Tips & Toes Nails",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Savvy",
@@ -7597,7 +7924,7 @@
   "latitude": 36.1862364,
   "longitude": -94.5418169,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Savvy",
   "website_candidate": "",
   "website_source_url": "",
@@ -7622,7 +7949,7 @@
   "latitude": 36.0980856,
   "longitude": -94.1507077,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Beauty World",
   "website_candidate": "http://www.beautyworld1.com/",
   "website_source_url": "",
@@ -7647,7 +7974,7 @@
   "latitude": 34.7600475,
   "longitude": -92.3750117,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Vogue Visage",
   "website_candidate": "",
   "website_source_url": "",
@@ -7655,11 +7982,11 @@
  },
  {
   "name": "Stella's Nails",
-  "city": "Fort Smith",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Sebastian",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -7672,19 +7999,19 @@
   "latitude": 35.3556296,
   "longitude": -94.356921,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Stella's Nails",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Beauty Cuts",
-  "city": "Little Rock",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Pulaski",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -7697,19 +8024,19 @@
   "latitude": 34.7344311,
   "longitude": -92.2724965,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Beauty Cuts",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Sun's Casuals",
-  "city": "Conway",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Faulkner",
+  "county": "",
   "categories": [
    "makeup_artist"
   ],
@@ -7722,11 +8049,11 @@
   "latitude": 35.1100857,
   "longitude": -92.4375908,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Sun's Casuals",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Beauty Zone",
@@ -7747,7 +8074,7 @@
   "latitude": 35.2820721,
   "longitude": -93.1332982,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Beauty Zone",
   "website_candidate": "",
   "website_source_url": "",
@@ -7772,7 +8099,7 @@
   "latitude": 35.2759871,
   "longitude": -93.1340937,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Chicks on Fleek Beauty and Boutique",
   "website_candidate": "",
   "website_source_url": "",
@@ -7797,7 +8124,7 @@
   "latitude": 35.2747643,
   "longitude": -93.1325869,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Serenity Skin Care & Salon",
   "website_candidate": "",
   "website_source_url": "",
@@ -7822,7 +8149,7 @@
   "latitude": 35.283126,
   "longitude": -93.1107995,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "The Mirage Day Spa & Salon",
   "website_candidate": "",
   "website_source_url": "",
@@ -7847,7 +8174,7 @@
   "latitude": 35.2697335,
   "longitude": -93.1338485,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Blossom Nail & Beauty Bar",
   "website_candidate": "",
   "website_source_url": "",
@@ -7855,11 +8182,11 @@
  },
  {
   "name": "Solutions Day Spa",
-  "city": "Conway",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Faulkner",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -7872,11 +8199,11 @@
   "latitude": 35.0933364,
   "longitude": -92.4114654,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Solutions Day Spa",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Bath & Body Works",
@@ -7897,7 +8224,7 @@
   "latitude": 35.2805522,
   "longitude": -93.0959927,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Bath & Body Works",
   "website_candidate": "",
   "website_source_url": "",
@@ -7922,7 +8249,7 @@
   "latitude": 35.2803675,
   "longitude": -93.0959328,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Mini Sky Nails",
   "website_candidate": "",
   "website_source_url": "",
@@ -7930,11 +8257,11 @@
  },
  {
   "name": "Classic Nail Designs",
-  "city": "North Little Rock",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Pulaski",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -7947,19 +8274,19 @@
   "latitude": 34.7973109,
   "longitude": -92.2332416,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Classic Nail Designs",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Great Nails",
-  "city": "North Little Rock",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Pulaski",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -7972,19 +8299,19 @@
   "latitude": 34.7884991,
   "longitude": -92.2143671,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Great Nails",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Vina Nails",
-  "city": "North Little Rock",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Pulaski",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -7997,11 +8324,11 @@
   "latitude": 34.7872219,
   "longitude": -92.2221494,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Vina Nails",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Sola Salons",
@@ -8022,7 +8349,7 @@
   "latitude": 34.7887621,
   "longitude": -92.2292379,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Sola Salons",
   "website_candidate": "",
   "website_source_url": "",
@@ -8030,11 +8357,11 @@
  },
  {
   "name": "Anna Threading & Beauty Salon",
-  "city": "North Little Rock",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Pulaski",
+  "county": "",
   "categories": [
    "threading_specialist"
   ],
@@ -8047,11 +8374,11 @@
   "latitude": 34.7989593,
   "longitude": -92.2372649,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Anna Threading & Beauty Salon",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Buy and Save Hair & Beauty Supply",
@@ -8072,7 +8399,7 @@
   "latitude": 33.4322658,
   "longitude": -94.0427351,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Buy and Save Hair & Beauty Supply",
   "website_candidate": "",
   "website_source_url": "",
@@ -8080,11 +8407,11 @@
  },
  {
   "name": "Adore Nails",
-  "city": "Fort Smith",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Sebastian",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -8097,19 +8424,19 @@
   "latitude": 35.3440753,
   "longitude": -94.3290244,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Adore Nails",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "LPT Nails & Spa",
-  "city": "Magnolia",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Columbia",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -8122,11 +8449,11 @@
   "latitude": 33.2688723,
   "longitude": -93.2410933,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "LPT Nails & Spa",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Heights Spa and Nail Salon",
@@ -8147,7 +8474,7 @@
   "latitude": 34.7701836,
   "longitude": -92.3295258,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Heights Spa and Nail Salon",
   "website_candidate": "",
   "website_source_url": "",
@@ -8155,11 +8482,11 @@
  },
  {
   "name": "A New Look",
-  "city": "Charleston",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Franklin",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -8172,19 +8499,19 @@
   "latitude": 35.2966859,
   "longitude": -94.0335195,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "A New Look",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Precision Nails",
-  "city": "Charleston",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Franklin",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -8197,11 +8524,11 @@
   "latitude": 35.2973943,
   "longitude": -94.0413257,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Precision Nails",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Pinky Threading and Waxing Salon",
@@ -8223,7 +8550,7 @@
   "latitude": 34.7518709,
   "longitude": -92.4065418,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Pinky Threading and Waxing Salon",
   "website_candidate": "https://pinkythreadingandwaxingsalon.com/",
   "website_source_url": "",
@@ -8248,7 +8575,7 @@
   "latitude": 34.616184,
   "longitude": -92.5166084,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "TRANQUILITY Spa & Beauty",
   "website_candidate": "",
   "website_source_url": "",
@@ -8273,7 +8600,7 @@
   "latitude": 34.7404202,
   "longitude": -92.3233466,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Beauty Nails",
   "website_candidate": "",
   "website_source_url": "",
@@ -8281,11 +8608,11 @@
  },
  {
   "name": "Silhouette Shop",
-  "city": "Arkadelphia",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Clark",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -8298,19 +8625,19 @@
   "latitude": 34.1226539,
   "longitude": -93.0795079,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Silhouette Shop",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Tony's Nails",
-  "city": "Arkadelphia",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Clark",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -8323,19 +8650,19 @@
   "latitude": 34.121746,
   "longitude": -93.0801872,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Tony's Nails",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Gossip Shop",
-  "city": "Arkadelphia",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Clark",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -8348,11 +8675,11 @@
   "latitude": 34.1197611,
   "longitude": -93.0519898,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Gossip Shop",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "L V Nails N Spa",
@@ -8373,7 +8700,7 @@
   "latitude": 34.2905345,
   "longitude": -92.3983721,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "L V Nails N Spa",
   "website_candidate": "",
   "website_source_url": "",
@@ -8400,7 +8727,7 @@
   "latitude": 35.2779791,
   "longitude": -93.1356671,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Shades Salon Permanent Makeup & Esthetics",
   "website_candidate": "",
   "website_source_url": "",
@@ -8425,7 +8752,7 @@
   "latitude": 35.3784609,
   "longitude": -94.4209143,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Desert Bloom Salon",
   "website_candidate": "",
   "website_source_url": "",
@@ -8450,7 +8777,7 @@
   "latitude": 35.055517,
   "longitude": -93.3934661,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Rustic Edge Salon",
   "website_candidate": "",
   "website_source_url": "",
@@ -8475,7 +8802,7 @@
   "latitude": 34.7974681,
   "longitude": -92.4164842,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Lee Nails",
   "website_candidate": "",
   "website_source_url": "",
@@ -8500,7 +8827,7 @@
   "latitude": 35.2807745,
   "longitude": -93.125208,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Bronzed & Boujee Tanning Salon & Suites",
   "website_candidate": "",
   "website_source_url": "",
@@ -8525,7 +8852,7 @@
   "latitude": 35.2814497,
   "longitude": -93.1316042,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Salon 121",
   "website_candidate": "",
   "website_source_url": "",
@@ -8533,11 +8860,11 @@
  },
  {
   "name": "Diann's Beauty Shop and Tanning",
-  "city": "Imboden",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Lawrence",
+  "county": "",
   "categories": [
    "spray_tan_specialist"
   ],
@@ -8550,11 +8877,11 @@
   "latitude": 36.2044666,
   "longitude": -91.1911259,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Diann's Beauty Shop and Tanning",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Elite Nails & Spa",
@@ -8575,7 +8902,7 @@
   "latitude": 34.8835708,
   "longitude": -92.1086169,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Elite Nails & Spa",
   "website_candidate": "",
   "website_source_url": "",
@@ -8600,7 +8927,7 @@
   "latitude": 35.8793437,
   "longitude": -90.1665583,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Envy",
   "website_candidate": "",
   "website_source_url": "",
@@ -8608,11 +8935,11 @@
  },
  {
   "name": "L.A. Nails",
-  "city": "Stuttgart",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Arkansas",
+  "county": "",
   "categories": [
    "nail_technician"
   ],
@@ -8625,19 +8952,19 @@
   "latitude": 34.5005989,
   "longitude": -91.5522032,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "L.A. Nails",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Spears Hair Store",
-  "city": "Wabbaseka",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Jefferson",
+  "county": "",
   "categories": [
    "stylist"
   ],
@@ -8650,11 +8977,11 @@
   "latitude": 34.362179,
   "longitude": -91.795908,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Spears Hair Store",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Ocean Massage",
@@ -8675,7 +9002,7 @@
   "latitude": 36.1759576,
   "longitude": -94.5534991,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Ocean Massage",
   "website_candidate": "",
   "website_source_url": "",
@@ -8683,11 +9010,11 @@
  },
  {
   "name": "Cabot Massage Therapy & Pain Management",
-  "city": "Cabot",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Lonoke",
+  "county": "",
   "categories": [
    "massage_therapist"
   ],
@@ -8700,19 +9027,19 @@
   "latitude": 34.9767227,
   "longitude": -92.0262697,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Cabot Massage Therapy & Pain Management",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Electric Panther Tattoo Gallery",
-  "city": "Cabot",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Lonoke",
+  "county": "",
   "categories": [
    "tattoo_artist"
   ],
@@ -8725,19 +9052,19 @@
   "latitude": 34.9754626,
   "longitude": -92.0201995,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Electric Panther Tattoo Gallery",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Massage Envy",
-  "city": "Rogers",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Benton",
+  "county": "",
   "categories": [
    "massage_therapist"
   ],
@@ -8750,19 +9077,19 @@
   "latitude": 36.334168,
   "longitude": -94.1800386,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Massage Envy",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Massage Garage",
-  "city": "Rogers",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Benton",
+  "county": "",
   "categories": [
    "massage_therapist"
   ],
@@ -8775,19 +9102,19 @@
   "latitude": 36.3167526,
   "longitude": -94.1935501,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Massage Garage",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Ice House Tattoo",
-  "city": "Fayetteville",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Washington",
+  "county": "",
   "categories": [
    "tattoo_artist"
   ],
@@ -8800,19 +9127,19 @@
   "latitude": 36.0681151,
   "longitude": -94.16552,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Ice House Tattoo",
   "website_candidate": "http://www.icehousetattoo.com/",
   "website_source_url": "",
-  "reason": "map_website_not_confirmed_live"
+  "reason": "missing_city"
  },
  {
   "name": "Massage Tang",
-  "city": "Fayetteville",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Washington",
+  "county": "",
   "categories": [
    "massage_therapist"
   ],
@@ -8825,11 +9152,11 @@
   "latitude": 36.1280312,
   "longitude": -94.1482797,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Massage Tang",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "High Noon Tattoo",
@@ -8850,7 +9177,7 @@
   "latitude": 35.2461147,
   "longitude": -94.3388954,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "High Noon Tattoo",
   "website_candidate": "https://www.highnoontattoo.net/",
   "website_source_url": "",
@@ -8858,15 +9185,15 @@
  },
  {
   "name": "BodyWorks Massage & Wellness Center",
-  "city": "Fayetteville",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Washington",
+  "county": "",
   "categories": [
    "massage_therapist"
   ],
-  "website_url": "",
+  "website_url": "https://www.fayettevillemassage.com/",
   "phone": "(479) 313-2285",
   "source_name": "OpenStreetMap contributors",
   "source_url": "https://www.openstreetmap.org/node/8307295667",
@@ -8875,11 +9202,11 @@
   "latitude": 36.0922872,
   "longitude": -94.1560735,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "BodyWorks Massage & Wellness Center",
   "website_candidate": "https://www.fayettevillemassage.com/",
   "website_source_url": "",
-  "reason": "map_website_not_confirmed_live"
+  "reason": "missing_city"
  },
  {
   "name": "Chrysalis Day Spa & Skin Care",
@@ -8900,7 +9227,7 @@
   "latitude": 34.453392,
   "longitude": -93.0751053,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Chrysalis Day Spa & Skin Care",
   "website_candidate": "",
   "website_source_url": "",
@@ -8908,11 +9235,11 @@
  },
  {
   "name": "River Valley Tattoos",
-  "city": "Fort Smith",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Sebastian",
+  "county": "",
   "categories": [
    "tattoo_artist"
   ],
@@ -8925,19 +9252,19 @@
   "latitude": 35.3300531,
   "longitude": -94.4093365,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "River Valley Tattoos",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Hanging City Body Modifications",
-  "city": "Fort Smith",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Sebastian",
+  "county": "",
   "categories": [
    "tattoo_artist"
   ],
@@ -8950,11 +9277,11 @@
   "latitude": 35.3865953,
   "longitude": -94.4239373,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Hanging City Body Modifications",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "The Studio Custom Tattoo/Tattoos By SJ",
@@ -8975,7 +9302,7 @@
   "latitude": 35.2557438,
   "longitude": -92.9378076,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "The Studio Custom Tattoo/Tattoos By SJ",
   "website_candidate": "",
   "website_source_url": "",
@@ -8983,11 +9310,11 @@
  },
  {
   "name": "Inner Peace",
-  "city": "Fort Smith",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Sebastian",
+  "county": "",
   "categories": [
    "massage_therapist"
   ],
@@ -9000,19 +9327,19 @@
   "latitude": 35.3444179,
   "longitude": -94.3327418,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Inner Peace",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Massage Oasis",
-  "city": "Fort Smith",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Sebastian",
+  "county": "",
   "categories": [
    "massage_therapist"
   ],
@@ -9025,19 +9352,19 @@
   "latitude": 35.3677125,
   "longitude": -94.3822761,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Massage Oasis",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Halo Massage",
-  "city": "Siloam Springs",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Benton",
+  "county": "",
   "categories": [
    "massage_therapist"
   ],
@@ -9050,11 +9377,11 @@
   "latitude": 36.1803633,
   "longitude": -94.5053588,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Halo Massage",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Body Wellness Massage Academy",
@@ -9066,7 +9393,7 @@
   "categories": [
    "massage_therapist"
   ],
-  "website_url": "",
+  "website_url": "https://www.bodywellnessar.com/",
   "phone": "(501) 328-5557",
   "source_name": "OpenStreetMap contributors",
   "source_url": "https://www.openstreetmap.org/node/12058677269",
@@ -9075,7 +9402,7 @@
   "latitude": 35.0697927,
   "longitude": -92.4638928,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Body Wellness Massage Academy",
   "website_candidate": "https://bodywellnessar.com/",
   "website_source_url": "",
@@ -9083,11 +9410,11 @@
  },
  {
   "name": "Electric Avenue Tattoo",
-  "city": "Fort Smith",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Sebastian",
+  "county": "",
   "categories": [
    "tattoo_artist"
   ],
@@ -9100,19 +9427,19 @@
   "latitude": 35.3879558,
   "longitude": -94.4259756,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Electric Avenue Tattoo",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Divine Lines",
-  "city": "Fort Smith",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Sebastian",
+  "county": "",
   "categories": [
    "tattoo_artist"
   ],
@@ -9125,11 +9452,11 @@
   "latitude": 35.3576528,
   "longitude": -94.3620847,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Divine Lines",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Abyss Tattoo",
@@ -9150,7 +9477,7 @@
   "latitude": 36.4015621,
   "longitude": -93.7375224,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Abyss Tattoo",
   "website_candidate": "",
   "website_source_url": "",
@@ -9158,11 +9485,11 @@
  },
  {
   "name": "rejuvenate massage clinic & sports therapy",
-  "city": "Fort Smith",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Sebastian",
+  "county": "",
   "categories": [
    "massage_therapist"
   ],
@@ -9175,19 +9502,19 @@
   "latitude": 35.3793329,
   "longitude": -94.4106994,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "rejuvenate massage clinic & sports therapy",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Bob's Ink Spot",
-  "city": "Fort Smith",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Sebastian",
+  "county": "",
   "categories": [
    "tattoo_artist"
   ],
@@ -9200,11 +9527,11 @@
   "latitude": 35.3848573,
   "longitude": -94.4221023,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Bob's Ink Spot",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Expressions Tattoos & Piercings",
@@ -9225,7 +9552,7 @@
   "latitude": 36.3158333,
   "longitude": -91.4807051,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Expressions Tattoos & Piercings",
   "website_candidate": "",
   "website_source_url": "",
@@ -9250,7 +9577,7 @@
   "latitude": 35.100261,
   "longitude": -92.4806302,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Oasis Massage Therapy",
   "website_candidate": "",
   "website_source_url": "",
@@ -9258,11 +9585,11 @@
  },
  {
   "name": "Good Will Massage",
-  "city": "Fayetteville",
+  "city": "",
   "state": "AR",
   "street_address": "34 ,ste 22 East Center Street",
   "zip_code": "",
-  "county": "Washington",
+  "county": "",
   "categories": [
    "massage_therapist"
   ],
@@ -9275,11 +9602,11 @@
   "latitude": 36.0629333,
   "longitude": -94.1584486,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Good Will Massage",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Tried and True Tattoo",
@@ -9300,7 +9627,7 @@
   "latitude": 35.2787392,
   "longitude": -93.1245848,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Tried and True Tattoo",
   "website_candidate": "",
   "website_source_url": "",
@@ -9325,7 +9652,7 @@
   "latitude": 35.2822063,
   "longitude": -93.1050489,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Peace Massage",
   "website_candidate": "",
   "website_source_url": "",
@@ -9333,11 +9660,11 @@
  },
  {
   "name": "Twin Realms",
-  "city": "Fort Smith",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Sebastian",
+  "county": "",
   "categories": [
    "tattoo_artist"
   ],
@@ -9350,19 +9677,19 @@
   "latitude": 35.3865624,
   "longitude": -94.4238928,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Twin Realms",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Bewitched",
-  "city": "Jonesboro",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Craighead",
+  "county": "",
   "categories": [
    "tattoo_artist"
   ],
@@ -9375,11 +9702,36 @@
   "latitude": 35.8038486,
   "longitude": -90.6777397,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Bewitched",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
+ },
+ {
+  "name": "The Body Balance",
+  "city": "North Little Rock",
+  "state": "AR",
+  "street_address": "3801 John F Kennedy Boulevard",
+  "zip_code": "72116",
+  "county": "",
+  "categories": [
+   "massage_therapist"
+  ],
+  "website_url": "",
+  "phone": "(501) 813-4988",
+  "source_name": "OpenStreetMap contributors",
+  "source_url": "https://www.openstreetmap.org/node/14322034242",
+  "source_external_id": "osm:node/14322034242",
+  "license_number": null,
+  "latitude": 34.7907473,
+  "longitude": -92.2607654,
+  "operational_status": "verified",
+  "checked_at": "2026-12-16",
+  "raw_name": "The Body Balance",
+  "website_candidate": "https://www.massagebook.com/therapists/the-body-balance/services/inhouse",
+  "website_source_url": "",
+  "reason": "map_website_not_confirmed_live"
  },
  {
   "name": "Big Country Tattoos",
@@ -9400,7 +9752,7 @@
   "latitude": 35.2783964,
   "longitude": -93.135638,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Big Country Tattoos",
   "website_candidate": "",
   "website_source_url": "",
@@ -9425,7 +9777,7 @@
   "latitude": 36.0758407,
   "longitude": -94.1568319,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Brainstorm Tattoo",
   "website_candidate": "http://brainstormtattoo.com/",
   "website_source_url": "",
@@ -9450,7 +9802,7 @@
   "latitude": 36.0399727,
   "longitude": -94.1666349,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Brainstorm Tattoos",
   "website_candidate": "",
   "website_source_url": "",
@@ -9458,11 +9810,11 @@
  },
  {
   "name": "Eureka Massage Center",
-  "city": "Eureka Springs",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Carroll",
+  "county": "",
   "categories": [
    "massage_therapist"
   ],
@@ -9475,11 +9827,11 @@
   "latitude": 36.3945259,
   "longitude": -93.7389899,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Eureka Massage Center",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Spinal Decompression",
@@ -9500,7 +9852,7 @@
   "latitude": 34.7505837,
   "longitude": -92.3038713,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Spinal Decompression",
   "website_candidate": "",
   "website_source_url": "",
@@ -9525,7 +9877,7 @@
   "latitude": 36.1296483,
   "longitude": -94.1410681,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "LiVida Massage",
   "website_candidate": "",
   "website_source_url": "",
@@ -9550,7 +9902,7 @@
   "latitude": 35.373287,
   "longitude": -94.3943267,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Elite Therapeutic Massage Center LLC",
   "website_candidate": "",
   "website_source_url": "",
@@ -9558,11 +9910,11 @@
  },
  {
   "name": "Vitality Massage Therapy",
-  "city": "Charleston",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Franklin",
+  "county": "",
   "categories": [
    "massage_therapist"
   ],
@@ -9575,11 +9927,11 @@
   "latitude": 35.2965236,
   "longitude": -94.0378175,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Vitality Massage Therapy",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "My Massage Therapy",
@@ -9600,7 +9952,7 @@
   "latitude": 34.7543947,
   "longitude": -92.3893027,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "My Massage Therapy",
   "website_candidate": "http://23xbr3wm1vcuc10x.vistaprintdigital.com/",
   "website_source_url": "",
@@ -9625,7 +9977,7 @@
   "latitude": 34.7527187,
   "longitude": -92.3389758,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Massage Envy",
   "website_candidate": "",
   "website_source_url": "",
@@ -9633,11 +9985,11 @@
  },
  {
   "name": "Healing Benefits",
-  "city": "Eureka Springs",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Carroll",
+  "county": "",
   "categories": [
    "massage_therapist"
   ],
@@ -9650,19 +10002,19 @@
   "latitude": 36.3979868,
   "longitude": -93.7463556,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Healing Benefits",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "The Old Rose Tattoo",
-  "city": "Arkadelphia",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Clark",
+  "county": "",
   "categories": [
    "tattoo_artist"
   ],
@@ -9675,11 +10027,11 @@
   "latitude": 34.1198095,
   "longitude": -93.0568332,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "The Old Rose Tattoo",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "A Quiet Zone",
@@ -9700,7 +10052,7 @@
   "latitude": 34.6309172,
   "longitude": -93.0580126,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "A Quiet Zone",
   "website_candidate": "",
   "website_source_url": "",
@@ -9725,7 +10077,7 @@
   "latitude": 35.2746804,
   "longitude": -93.1254863,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Black Cross Tattoo",
   "website_candidate": "",
   "website_source_url": "",
@@ -9733,11 +10085,11 @@
  },
  {
   "name": "Lin Lin Massage & Day Spa",
-  "city": "Conway",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Faulkner",
+  "county": "",
   "categories": [
    "massage_therapist"
   ],
@@ -9750,19 +10102,19 @@
   "latitude": 35.0884097,
   "longitude": -92.4369648,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Lin Lin Massage & Day Spa",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Ember Massage and Wellness",
-  "city": "Paragould",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Greene",
+  "county": "",
   "categories": [
    "massage_therapist"
   ],
@@ -9775,11 +10127,11 @@
   "latitude": 36.0549232,
   "longitude": -90.4859859,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Ember Massage and Wellness",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  },
  {
   "name": "Russellville Massage",
@@ -9800,7 +10152,7 @@
   "latitude": 35.2813818,
   "longitude": -93.1265738,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Russellville Massage",
   "website_candidate": "",
   "website_source_url": "",
@@ -9825,7 +10177,7 @@
   "latitude": 35.2752652,
   "longitude": -93.1313693,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "Nirvana Massage",
   "website_candidate": "",
   "website_source_url": "",
@@ -9833,11 +10185,11 @@
  },
  {
   "name": "River Market Day Spa",
-  "city": "Little Rock",
+  "city": "",
   "state": "AR",
   "street_address": "",
   "zip_code": "",
-  "county": "Pulaski",
+  "county": "",
   "categories": [
    "massage_therapist"
   ],
@@ -9850,10 +10202,10 @@
   "latitude": 34.7427379,
   "longitude": -92.2641998,
   "operational_status": "verified",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-16",
   "raw_name": "River Market Day Spa",
   "website_candidate": "",
   "website_source_url": "",
-  "reason": "map_only_without_website"
+  "reason": "missing_city"
  }
 ]

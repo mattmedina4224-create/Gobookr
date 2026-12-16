@@ -2,7 +2,7 @@
  "state": "AR",
  "state_name": "Arkansas",
  "wave": 9,
- "created_at": "2026-12-08T23:03:06.668Z",
+ "created_at": "2026-12-16T05:56:37.792Z",
  "staging_only": true,
  "sources": [
   {
@@ -16,8 +16,8 @@
   {
    "name": "U.S. Census Geocoder (place containing map point)",
    "url": "https://geocoding.geo.census.gov/",
-   "status": "processed",
-   "records": 209
+   "status": "failed",
+   "records": 0
   }
  ],
  "license_records_scanned": 0,
@@ -29,8 +29,8 @@
  "license_type_lookup": [],
  "census_city_lookup": {
   "attempted": 210,
-  "filled": 209,
-  "failed": 0
+  "filled": 0,
+  "failed": 210
  },
  "mapped_beauty_places": 496,
  "overpass_endpoint": "https://overpass-api.de/api/interpreter",
