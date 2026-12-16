@@ -1,10 +1,10 @@
 {
  "state": "KS",
  "census_places": 740,
- "places_covered": 26,
- "place_coverage_pct": 3.5,
+ "places_covered": 27,
+ "place_coverage_pct": 3.6,
  "census_counties": 105,
- "counties_covered": 20,
+ "counties_covered": 21,
  "counties_uncovered": [
   "Allen County",
   "Anderson County",
@@ -24,7 +24,6 @@
   "Cowley County",
   "Crawford County",
   "Decatur County",
-  "Dickinson County",
   "Doniphan County",
   "Edwards County",
   "Elk County",
@@ -96,7 +95,7 @@
  "top_covered_places": [
   {
    "name": "Lawrence",
-   "shops": 26
+   "shops": 33
   },
   {
    "name": "Overland Park",
@@ -104,35 +103,39 @@
   },
   {
    "name": "Topeka",
-   "shops": 10
+   "shops": 11
   },
   {
    "name": "Wichita",
-   "shops": 9
+   "shops": 10
   },
   {
    "name": "Olathe",
-   "shops": 8
+   "shops": 10
   },
   {
    "name": "Lenexa",
-   "shops": 8
+   "shops": 6
+  },
+  {
+   "name": "Manhattan",
+   "shops": 5
+  },
+  {
+   "name": "Shawnee",
+   "shops": 4
   },
   {
    "name": "Hutchinson",
    "shops": 4
   },
   {
-   "name": "Manhattan",
-   "shops": 3
-  },
-  {
    "name": "Hays",
    "shops": 3
   },
   {
-   "name": "Shawnee",
-   "shops": 3
+   "name": "Emporia",
+   "shops": 2
   },
   {
    "name": "Kansas City",
@@ -152,10 +155,6 @@
   },
   {
    "name": "McPherson",
-   "shops": 1
-  },
-  {
-   "name": "Emporia",
    "shops": 1
   },
   {
@@ -197,13 +196,22 @@
   {
    "name": "Atchison",
    "shops": 1
+  },
+  {
+   "name": "Abilene",
+   "shops": 1
   }
  ],
  "uncovered_places_with_held_candidates": [
   {
    "name": "Arkansas City",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 5
+   "held_candidates": 6
+  },
+  {
+   "name": "Mission",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
   },
   {
    "name": "Paola",
@@ -216,12 +224,17 @@
    "held_candidates": 5
   },
   {
+   "name": "Hiawatha",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
    "name": "Hillsboro",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
   {
-   "name": "Mission",
+   "name": "Merriam",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
@@ -236,11 +249,6 @@
    "held_candidates": 3
   },
   {
-   "name": "Hiawatha",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
    "name": "Junction City",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
@@ -251,12 +259,7 @@
    "held_candidates": 3
   },
   {
-   "name": "Merriam",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Abilene",
+   "name": "Augusta",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -301,17 +304,17 @@
    "held_candidates": 2
   },
   {
-   "name": "Augusta",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Axtell",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
    "name": "Basehor",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Bonner Springs",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -367,6 +370,11 @@
   },
   {
    "name": "Frontenac",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Garnett",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -486,6 +494,6 @@
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 657,
+ "uncovered_places_without_candidates": 655,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
