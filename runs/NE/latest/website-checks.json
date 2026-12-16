@@ -2,320 +2,381 @@
  "https://www.avalonsuitesomaha.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 62
+  "ms": 126
  },
- "https://sisulincoln.com/": {
+ "https://www.darkhorseomaha.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 206
+  "ms": 428
  },
  "https://www.sbi-omaha.com/sw/swchannel/homepage/internet/schomepage.asp?traffictype=Direct": {
   "status": "dead",
   "http_status": 404,
-  "ms": 330
+  "ms": 644
+ },
+ "http://www.hairworxfs.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 682
+ },
+ "https://sisulincoln.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 696
  },
  "https://www.dennisondahlman.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 178
+  "ms": 366
  },
  "https://www.sportclips.com/us-ne-lincoln-ne201": {
   "status": "live",
   "http_status": 200,
-  "ms": 389
+  "ms": 947
+ },
+ "https://www.supercuts.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 295
  },
  "https://www.scissorsscotch.com/book-omaha": {
   "status": "dead",
   "http_status": 404,
   "final_url": "https://scissorsscotch.com/book-omaha",
-  "ms": 392
- },
- "http://www.hairworxfs.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 451
+  "ms": 1031
  },
  "https://www.queenbbeautybarllc.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 82
- },
- "https://www.supercuts.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 98
- },
- "https://goodlifegroomingformen.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://expireddomains.com/domain/goodlifegroomingformen.com?utm_source=redi",
-  "ms": 131
- },
- "https://sportclips.com/us-ne-lincoln-ne202": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 117
- },
- "https://www.supercuts.com/locations/nearme/haircut/ne/columbus/the/80333": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 152
- },
- "https://crosscutsomaha.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://expireddomains.com/domain/crosscutsomaha.com?utm_source=redi",
-  "ms": 717
- },
- "https://www.sportclips.com/us-ne-lincoln-ne203": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 272
- },
- "https://kokosbraidingsalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 190
- },
- "https://culture-cutz.com/contact-us": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 148
- },
- "https://dundeebarber.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.dundeebarber.com/",
-  "ms": 465
- },
- "https://app.greatclips.com/salon/7764/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 324
- },
- "https://www.darkhorseomaha.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 879
- },
- "https://book.squareup.com/appointments/4cb6aba7-8f16-419d-853b-9e2c56ee2ac7/location/BMY5TBHC3GG62": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 200
- },
- "https://salons.greatclips.com/us/ne/lincoln/2601-jamie-ln": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 269
+  "ms": 264
  },
  "http://www.hairmasterssalon.com/salondetail/default.asp?salonid=60930": {
   "status": "live",
   "http_status": 200,
   "final_url": "http://www.hairmasterssalon.com/",
-  "ms": 1023
+  "ms": 1063
+ },
+ "https://crosscutsomaha.com/": {
+  "status": "blocked",
+  "http_status": 403,
+  "final_url": "https://expireddomains.com/domain/crosscutsomaha.com?utm_source=redi",
+  "ms": 1123
+ },
+ "https://www.supercuts.com/locations/nearme/haircut/ne/columbus/the/80333": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 288
+ },
+ "https://www.sportclips.com/us-ne-lincoln-ne203": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 485
+ },
+ "https://dundeebarber.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.dundeebarber.com/",
+  "ms": 876
+ },
+ "https://goodlifegroomingformen.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://expireddomains.com/domain/goodlifegroomingformen.com?utm_source=redi",
+  "ms": 905
+ },
+ "https://kokosbraidingsalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 546
+ },
+ "https://book.squareup.com/appointments/4cb6aba7-8f16-419d-853b-9e2c56ee2ac7/location/BMY5TBHC3GG62": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 303
+ },
+ "https://app.greatclips.com/salon/7764/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 595
+ },
+ "https://culture-cutz.com/contact-us": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 487
  },
  "https://leblancsalons.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 272
+  "ms": 243
  },
  "https://www.costcutters.com/locations/nearme/haircut/ne/lincoln/233-n-48th-st-ste-s/17646": {
   "status": "live",
   "http_status": 200,
-  "ms": 300
- },
- "https://salons.greatclips.com/us/ne/lincoln/8320-northwoods-dr": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 416
+  "ms": 276
  },
  "https://app.greatclips.com/salon/9142/": {
   "status": "live",
   "http_status": 200,
-  "ms": 356
+  "ms": 324
  },
  "https://www.fadytimesbarbershop.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 217
- },
- "https://app.greatclips.com/salon/3605/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 66
- },
- "http://rainsalonomaha.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 278
- },
- "https://west-coast-cutz.square.site/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 468
+  "ms": 182
  },
  "https://issalon.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 394
+  "ms": 349
+ },
+ "http://rainsalonomaha.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 298
+ },
+ "https://salons.greatclips.com/us/ne/lincoln/8320-northwoods-dr": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 759
+ },
+ "https://salons.greatclips.com/us/ne/lincoln/2601-jamie-ln": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 900
+ },
+ "https://app.greatclips.com/salon/3605/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 97
  },
  "https://www.fouronetwohair.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 301
+  "ms": 300
  },
- "https://locations.massageenvy.com/nebraska/lincoln/6005-o-street.html": {
+ "https://west-coast-cutz.square.site/": {
   "status": "live",
   "http_status": 200,
-  "ms": 236
- },
- "https://www.mojostattooing.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 323
- },
- "https://www.eyecandyomaha.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 183
- },
- "https://osmt.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 256
- },
- "https://www.akneadedtouchmassage.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 38
- },
- "https://inklinkomaha.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 132
- },
- "https://www.tattoopricequotes.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 343
- },
- "https://www.scarletraventattoo.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 83
+  "ms": 913
  },
  "https://jg3-barber.square.site/": {
   "status": "live",
   "http_status": 200,
-  "ms": 920
+  "ms": 976
  },
- "https://blacksquirreltattoo.com/": {
+ "https://www.bathandbodyworks.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 203
+  "ms": 329
  },
- "https://www.thehairloungelincoln.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 880
- },
- "https://edisontattoo.net/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 429
- },
- "https://www.ulta.com/stores/omaha-ne-264": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 268
- },
- "http://worldnailslincoln.com/": {
+ "http://hairloomomaha.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 43
- },
- "https://www.maxtan.net/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 427
- },
- "https://newera-barbershop.square.site/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1089
+  "ms": 176
  },
  "https://kbhousenails.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 573
+  "ms": 287
  },
- "https://www.ulta.com/stores/lincoln-ne-535": {
+ "https://newera-barbershop.square.site/": {
   "status": "live",
   "http_status": 200,
-  "ms": 169
+  "ms": 627
  },
- "https://tipsntoesnailspalincoln.com/": {
+ "https://www.thehairloungelincoln.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 167
+  "ms": 1057
  },
- "https://suntancity.com/find-a-salon/nebraska/lincoln/27th-street": {
+ "https://www.ulta.com/stores/omaha-ne-264": {
   "status": "live",
   "http_status": 200,
-  "final_url": "https://www.suntancity.com/find-a-salon/nebraska/lincoln/27th-street",
-  "ms": 572
+  "ms": 447
  },
- "https://www.ulta.com/stores/papillion-ne-292": {
+ "https://www.bluedoorsalonandspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 195
- },
- "https://lincolnnailspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 249
+  "ms": 207
  },
  "https://palmbeachtan.com/locations/NE/Cornhusker-27th-Cornhusker-Highway": {
   "status": "dead",
   "http_status": 404,
   "final_url": "https://palmbeachtan.com/locations/ne/cornhusker-27th-cornhusker-highway",
-  "ms": 542
+  "ms": 428
+ },
+ "https://www.maxtan.net/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 716
  },
  "https://palmbeachtan.com/locations/NE/15th-Cornhusker-South-15th-Street": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://palmbeachtan.com/locations/ne/15th-cornhusker-south-15th-street",
-  "ms": 942
+  "ms": 954
+ },
+ "https://www.oliverandtate.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 233
+ },
+ "http://worldnailslincoln.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 223
+ },
+ "https://studio25salonandspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 334
+ },
+ "https://loisbeautylounge.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 362
+ },
+ "https://www.trueskinspa.org/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 250
+ },
+ "https://tipsntoesnailspalincoln.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 396
+ },
+ "https://suntancity.com/find-a-salon/nebraska/lincoln/27th-street": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.suntancity.com/find-a-salon/nebraska/lincoln/27th-street",
+  "ms": 1132
+ },
+ "https://www.ulta.com/stores/lincoln-ne-535": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 670
+ },
+ "https://www.merlenorman.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.merlenorman.com/homepage",
+  "ms": 584
  },
  "https://www.suntancity.com/find-a-salon/nebraska/lincoln/o-street?salonId=145": {
   "status": "live",
   "http_status": 200,
-  "ms": 383
+  "ms": 500
+ },
+ "https://www.merlenormanstudio.com/ne/lincoln/mn-7125/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 282
+ },
+ "http://www.theantidotesalon.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 184
+ },
+ "https://www.phenomenaldayspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 264
+ },
+ "https://lincolnnailspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 439
  },
  "https://www.ulta.com/stores/gretna-ne-1270": {
   "status": "live",
   "http_status": 200,
-  "ms": 176
+  "ms": 438
+ },
+ "https://www.ulta.com/stores/papillion-ne-292": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 509
+ },
+ "http://hotnails.unaux.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 493
+ },
+ "https://www.kanwanailsandspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 2192
+ },
+ "https://toxic-beauty-by-chandra-morris.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 880
  },
  "https://palmbeachtan.com/locations/NE/42nd-Dodge-Dodge-Street": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://palmbeachtan.com/locations/ne/42nd-dodge-dodge-street",
-  "ms": 708
+  "ms": 779
  },
- "http://hotnails.unaux.com/": {
+ "https://locations.massageenvy.com/nebraska/lincoln/6005-o-street.html": {
   "status": "live",
   "http_status": 200,
-  "ms": 982
+  "ms": 333
  },
- "https://www.kanwanailsandspa.com/": {
+ "https://www.mojostattooing.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 2338
+  "ms": 378
+ },
+ "https://www.eyecandyomaha.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 87
+ },
+ "https://osmt.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 241
+ },
+ "https://www.akneadedtouchmassage.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 195
+ },
+ "https://www.tattoopricequotes.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 444
+ },
+ "https://www.scarletraventattoo.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 252
+ },
+ "https://inklinkomaha.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 365
+ },
+ "https://blacksquirreltattoo.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 335
+ },
+ "https://edisontattoo.net/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 432
  },
  "https://maicasnailsandspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 3122
+  "ms": 1943
+ },
+ "https://sportclips.com/us-ne-lincoln-ne202": {
+  "status": "error",
+  "error": "UND_ERR_CONNECT_TIMEOUT",
+  "ms": 10036
  }
 }
