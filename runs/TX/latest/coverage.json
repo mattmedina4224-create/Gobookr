@@ -21,7 +21,7 @@
  "communities_outside_census_places": [
   {
    "city": "Cypress",
-   "shops": 315
+   "shops": 316
   },
   {
    "city": "New Caney",
@@ -29,7 +29,7 @@
   },
   {
    "city": "Kingwood",
-   "shops": 62
+   "shops": 61
   },
   {
    "city": "Porter",
@@ -1247,39 +1247,39 @@
  "top_covered_places": [
   {
    "name": "Houston",
-   "shops": 4102
+   "shops": 4083
   },
   {
    "name": "San Antonio",
-   "shops": 2499
+   "shops": 2491
   },
   {
    "name": "Dallas",
-   "shops": 1891
+   "shops": 1874
   },
   {
    "name": "Austin",
-   "shops": 1589
+   "shops": 1561
   },
   {
    "name": "Fort Worth",
-   "shops": 1183
+   "shops": 1180
   },
   {
    "name": "El Paso",
-   "shops": 862
+   "shops": 861
   },
   {
    "name": "Plano",
-   "shops": 722
+   "shops": 714
   },
   {
    "name": "Katy",
-   "shops": 635
+   "shops": 633
   },
   {
    "name": "Arlington",
-   "shops": 620
+   "shops": 619
   },
   {
    "name": "Frisco",
@@ -1287,31 +1287,31 @@
   },
   {
    "name": "Spring",
-   "shops": 527
+   "shops": 526
   },
   {
    "name": "Lubbock",
-   "shops": 445
+   "shops": 442
   },
   {
    "name": "Corpus Christi",
-   "shops": 398
+   "shops": 396
   },
   {
    "name": "McAllen",
-   "shops": 369
+   "shops": 368
   },
   {
    "name": "Sugar Land",
-   "shops": 346
+   "shops": 343
   },
   {
    "name": "Irving",
-   "shops": 342
+   "shops": 341
   },
   {
    "name": "Round Rock",
-   "shops": 334
+   "shops": 329
   },
   {
    "name": "Garland",
@@ -1319,7 +1319,7 @@
   },
   {
    "name": "Amarillo",
-   "shops": 319
+   "shops": 316
   },
   {
    "name": "Laredo",
@@ -1327,23 +1327,23 @@
   },
   {
    "name": "Richardson",
-   "shops": 294
+   "shops": 293
   },
   {
    "name": "McKinney",
-   "shops": 281
+   "shops": 280
   },
   {
    "name": "Southlake",
    "shops": 264
   },
   {
-   "name": "Rockwall",
-   "shops": 258
+   "name": "Lewisville",
+   "shops": 257
   },
   {
-   "name": "Lewisville",
-   "shops": 258
+   "name": "Rockwall",
+   "shops": 256
   },
   {
    "name": "Brownsville",
@@ -1351,7 +1351,7 @@
   },
   {
    "name": "Waco",
-   "shops": 253
+   "shops": 250
   },
   {
    "name": "Pearland",
@@ -1363,35 +1363,31 @@
   },
   {
    "name": "Odessa",
-   "shops": 237
+   "shops": 235
   },
   {
    "name": "Conroe",
-   "shops": 234
+   "shops": 233
   },
   {
    "name": "Humble",
-   "shops": 230
+   "shops": 231
   },
   {
    "name": "Midland",
-   "shops": 228
+   "shops": 226
   },
   {
    "name": "Allen",
-   "shops": 222
+   "shops": 221
   },
   {
    "name": "Pasadena",
-   "shops": 217
-  },
-  {
-   "name": "Georgetown",
-   "shops": 204
+   "shops": 216
   },
   {
    "name": "Abilene",
-   "shops": 201
+   "shops": 200
   },
   {
    "name": "Mission",
@@ -1399,7 +1395,11 @@
   },
   {
    "name": "Mesquite",
-   "shops": 199
+   "shops": 198
+  },
+  {
+   "name": "Georgetown",
+   "shops": 197
   },
   {
    "name": "Keller",
@@ -1483,11 +1483,6 @@
    "held_candidates": 1
   },
   {
-   "name": "Brushy Creek",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Carbon",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
@@ -1524,11 +1519,6 @@
   },
   {
    "name": "Fort Davis",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Fort Hood",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
@@ -1583,11 +1573,6 @@
    "held_candidates": 1
   },
   {
-   "name": "Lackland AFB",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Malone",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
@@ -1614,11 +1599,6 @@
   },
   {
    "name": "Palmer",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Pecan Plantation",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
@@ -1678,11 +1658,6 @@
    "held_candidates": 1
   },
   {
-   "name": "Sunray",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Texline",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
@@ -1701,13 +1676,8 @@
    "name": "Welch",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
-  },
-  {
-   "name": "West Odessa",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 850,
+ "uncovered_places_without_candidates": 856,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }

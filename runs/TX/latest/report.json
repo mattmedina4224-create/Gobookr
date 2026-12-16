@@ -2,7 +2,7 @@
  "state": "TX",
  "state_name": "Texas",
  "wave": 2,
- "created_at": "2026-12-08T21:50:39.998Z",
+ "created_at": "2026-12-16T04:47:27.143Z",
  "staging_only": true,
  "sources": [
   {
@@ -14,16 +14,17 @@
   {
    "name": "OpenStreetMap (Overpass)",
    "url": "https://overpass-api.de/api/interpreter",
-   "status": "processed",
-   "records": 6036,
-   "parts_ok": 4,
-   "parts_total": 4
+   "status": "partial",
+   "records": 3657,
+   "parts_ok": 3,
+   "parts_total": 4,
+   "error": "https://overpass-api.de/api/interpreter [nwr[\"shop\"=\"hairdresser\"](area.a);nwr[\"c]: HTTP 502 https://overpass-api.de/api/interpreter | https://overpass.private.coffee/api/interpreter [nwr[\"shop\"=\"hairdresser\"](area.a);nwr[\"c]: Unexpected token '<', \"<?xml vers\"... is not valid JSON | https://overpass.kumi.systems/api/interpreter [nwr[\"shop\"=\"hairdresser\"](area.a);nwr[\"c]: Unexpected token '<', \"<?xml vers\"... is not valid JSON | https://overpass-api.de/api/interpreter [nwr[\"shop\"=\"hairdresser\"](area.a);nwr[\"c]: HTTP 502 https://overpass-api.de/api/interpreter | https://overpass.private.coffee/api/interpreter [nwr[\"shop\"=\"hairdresser\"](area.a);nwr[\"c]: HTTP 504 https://overpass.private.coffee/api/interpreter | https://overpass.kumi.systems/api/interpreter [nwr[\"shop\"=\"hairdresser\"](area.a);nwr[\"c]: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   },
   {
    "name": "U.S. Census Geocoder (place containing map point)",
    "url": "https://geocoding.geo.census.gov/",
    "status": "processed",
-   "records": 2277
+   "records": 1519
   }
  ],
  "license_records_scanned": 58111,
@@ -73,31 +74,38 @@
  ],
  "license_type_lookup": [],
  "census_city_lookup": {
-  "attempted": 2391,
-  "filled": 2277,
+  "attempted": 1586,
+  "filled": 1519,
   "failed": 0
  },
- "mapped_beauty_places": 6036,
+ "mapped_beauty_places": 3657,
  "overpass_endpoint": "https://overpass-api.de/api/interpreter",
- "total_candidates": 61856,
- "with_websites": 1391,
+ "total_candidates": 60266,
+ "with_websites": 831,
  "category_counts": {
   "shop_category_review": 18858,
-  "hair": 25511,
-  "nails": 4091,
-  "skincare": 1417,
-  "salon_suites": 600,
-  "brows": 452,
-  "lashes": 1561,
-  "waxing": 747,
-  "barber": 7275,
-  "massage": 566,
+  "hair": 24343,
+  "nails": 4099,
+  "skincare": 1414,
+  "salon_suites": 583,
+  "brows": 449,
+  "lashes": 1558,
+  "waxing": 742,
+  "barber": 6874,
+  "massage": 570,
   "permanent_makeup": 24,
-  "makeup": 412,
+  "makeup": 411,
   "tattoo": 243,
-  "spray_tanning": 99
+  "spray_tanning": 98
  },
- "errors": [],
+ "errors": [
+  "osm: https://overpass-api.de/api/interpreter [nwr[\"shop\"=\"hairdresser\"](area.a);nwr[\"c]: HTTP 502 https://overpass-api.de/api/interpreter",
+  "osm: https://overpass.private.coffee/api/interpreter [nwr[\"shop\"=\"hairdresser\"](area.a);nwr[\"c]: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+  "osm: https://overpass.kumi.systems/api/interpreter [nwr[\"shop\"=\"hairdresser\"](area.a);nwr[\"c]: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+  "osm: https://overpass-api.de/api/interpreter [nwr[\"shop\"=\"hairdresser\"](area.a);nwr[\"c]: HTTP 502 https://overpass-api.de/api/interpreter",
+  "osm: https://overpass.private.coffee/api/interpreter [nwr[\"shop\"=\"hairdresser\"](area.a);nwr[\"c]: HTTP 504 https://overpass.private.coffee/api/interpreter",
+  "osm: https://overpass.kumi.systems/api/interpreter [nwr[\"shop\"=\"hairdresser\"](area.a);nwr[\"c]: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+ ],
  "note": "A license record or map listing alone does not prove a business is open. The importer publishes only rows that meet its rules; the rest are held.",
  "attribution": "OpenStreetMap data © OpenStreetMap contributors (ODbL, https://www.openstreetmap.org/copyright). Licensing data from the listed state open-data portals."
 }
