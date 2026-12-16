@@ -1,8 +1,8 @@
 {
  "state": "ND",
  "census_places": 406,
- "places_covered": 7,
- "place_coverage_pct": 1.7,
+ "places_covered": 6,
+ "place_coverage_pct": 1.5,
  "census_counties": 53,
  "counties_covered": 6,
  "counties_uncovered": [
@@ -57,19 +57,19 @@
  "communities_outside_census_places": [],
  "top_covered_places": [
   {
-   "name": "Fargo",
-   "shops": 6
-  },
-  {
    "name": "Bismarck",
-   "shops": 4
+   "shops": 3
   },
   {
-   "name": "Dickinson",
-   "shops": 2
+   "name": "Fargo",
+   "shops": 3
   },
   {
    "name": "Williston",
+   "shops": 1
+  },
+  {
+   "name": "Dickinson",
    "shops": 1
   },
   {
@@ -79,17 +79,18 @@
   {
    "name": "Langdon",
    "shops": 1
-  },
-  {
-   "name": "West Fargo",
-   "shops": 1
   }
  ],
  "uncovered_places_with_held_candidates": [
   {
    "name": "Minot",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 8
+   "held_candidates": 7
+  },
+  {
+   "name": "West Fargo",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
   },
   {
    "name": "Lidgerwood",
@@ -107,11 +108,6 @@
    "held_candidates": 3
   },
   {
-   "name": "Devils Lake",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
    "name": "Minot AFB",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 2
@@ -127,6 +123,11 @@
    "held_candidates": 1
   },
   {
+   "name": "Devils Lake",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Finley",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
@@ -138,11 +139,6 @@
   },
   {
    "name": "Glen Ullin",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Jamestown",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -177,6 +173,6 @@
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 381,
+ "uncovered_places_without_candidates": 382,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }

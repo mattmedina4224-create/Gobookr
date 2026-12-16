@@ -2,109 +2,78 @@
  "https://haircutmenbismarcknd.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 322
- },
- "https://www.menshairco.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 352
+  "ms": 202
  },
  "https://www.jasonsbarbershopnd.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 426
+  "ms": 296
  },
  "https://gratitudespaandsalon.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 450
+  "ms": 286
  },
  "https://www.poshfargo.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 599
+  "ms": 379
+ },
+ "https://www.nailtiquend.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 222
+ },
+ "https://suntanasalons.com/": {
+  "status": "error",
+  "error": "UND_ERR_SOCKET",
+  "ms": 378
+ },
+ "https://luxspafargo.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 331
  },
  "https://costcutters.com/locations/nd/bismarck/civic-plaza-haircuts-16818.html": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.costcutters.com/locations/nd/bismarck/civic-plaza-haircuts-16818.html",
-  "ms": 702
- },
- "https://www.nailtiquend.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 508
- },
- "https://suntanasalons.com/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 585
- },
- "https://getcut.me/": {
-  "status": "dead",
-  "error": "EAI_AGAIN",
-  "ms": 958
- },
- "https://luxspafargo.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 643
+  "ms": 769
  },
  "https://www.waxingthecity.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 647
+  "ms": 391
  },
  "https://naileditlangdon.wixsite.com/website": {
   "status": "live",
   "http_status": 200,
-  "ms": 598
+  "ms": 229
+ },
+ "https://getcut.me/": {
+  "status": "dead",
+  "error": "EAI_AGAIN",
+  "ms": 973
  },
  "https://www.ulta.com/stores/bismarck-nd-1005": {
   "status": "live",
   "http_status": 200,
-  "ms": 959
- },
- "http://michaeljaystattoo.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 421
- },
- "https://www.dakotadreamtattoos.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 442
+  "ms": 892
  },
  "https://www.ulta.com/stores/fargo-nd-465": {
   "status": "live",
   "http_status": 200,
-  "ms": 749
- },
- "https://www.inthefleshnd.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 407
- },
- "https://www.fargomassage.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 450
+  "ms": 615
  },
  "https://beautybar.mysalononline.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://beautybar.mysalononline.com/Error/CookiesDisabled",
-  "ms": 1751
+  "ms": 1786
  },
- "https://everlastingmassage.biz/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1109
- },
- "https://www.nocoasttattoo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://nocoasttattoo.com/",
-  "ms": 2818
+ "https://www.menshairco.com/": {
+  "status": "error",
+  "error": "TimeoutError",
+  "ms": 15001
  }
 }
