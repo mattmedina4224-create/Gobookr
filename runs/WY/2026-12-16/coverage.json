@@ -1,0 +1,125 @@
+{
+ "state": "WY",
+ "census_places": 204,
+ "places_covered": 8,
+ "place_coverage_pct": 3.9,
+ "census_counties": 23,
+ "counties_covered": 7,
+ "counties_uncovered": [
+  "Albany County",
+  "Big Horn County",
+  "Carbon County",
+  "Converse County",
+  "Crook County",
+  "Fremont County",
+  "Goshen County",
+  "Hot Springs County",
+  "Johnson County",
+  "Niobrara County",
+  "Platte County",
+  "Sheridan County",
+  "Sweetwater County",
+  "Uinta County",
+  "Washakie County",
+  "Weston County"
+ ],
+ "communities_outside_census_places": [],
+ "top_covered_places": [
+  {
+   "name": "Gillette",
+   "shops": 8
+  },
+  {
+   "name": "Cheyenne",
+   "shops": 5
+  },
+  {
+   "name": "Afton",
+   "shops": 2
+  },
+  {
+   "name": "Jackson",
+   "shops": 2
+  },
+  {
+   "name": "Casper",
+   "shops": 2
+  },
+  {
+   "name": "Cody",
+   "shops": 1
+  },
+  {
+   "name": "Wilson",
+   "shops": 1
+  },
+  {
+   "name": "Pinedale",
+   "shops": 1
+  }
+ ],
+ "uncovered_places_with_held_candidates": [
+  {
+   "name": "Laramie",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 15
+  },
+  {
+   "name": "Thayne",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Rock Springs",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Kemmerer",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Lander",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Lusk",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Torrington",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Alpine",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Dayton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Moose Wilson Road",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Saratoga",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Sheridan",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  }
+ ],
+ "uncovered_places_without_candidates": 184,
+ "source": "U.S. Census Bureau 2020 place-by-county and county code files"
+}

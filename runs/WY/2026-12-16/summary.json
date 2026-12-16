@@ -1,0 +1,63 @@
+{
+ "state": "WY",
+ "checked_at": "2026-12-16",
+ "candidates": 122,
+ "existing_compared": 0,
+ "publish": 22,
+ "review": 100,
+ "skipped": 0,
+ "enrich_existing": 0,
+ "publish_with_website": 22,
+ "publish_with_street": 20,
+ "publish_with_phone": 15,
+ "review_reasons": {
+  "map_only_without_website": 92,
+  "map_website_not_confirmed_live": 8
+ },
+ "skipped_reasons": {},
+ "publish_categories": {
+  "stylist": 8,
+  "barber": 1,
+  "spray_tan_specialist": 1,
+  "makeup_artist": 1,
+  "nail_technician": 3,
+  "tattoo_artist": 3,
+  "esthetician": 2,
+  "waxing_specialist": 1,
+  "massage_therapist": 2
+ },
+ "publish_sources": {
+  "OpenStreetMap contributors": 22
+ },
+ "publish_cities": {
+  "Gillette": 8,
+  "Cheyenne": 5,
+  "Afton": 2,
+  "Jackson": 2,
+  "Casper": 2,
+  "Cody": 1,
+  "Wilson": 1,
+  "Pinedale": 1
+ },
+ "review_cities": {
+  "Gillette": 31,
+  "Laramie": 15,
+  "Cheyenne": 13,
+  "Pinedale": 11,
+  "Afton": 5,
+  "Jackson": 4,
+  "Thayne": 4,
+  "Rock Springs": 3,
+  "Lusk": 2,
+  "Torrington": 2,
+  "Kemmerer": 2,
+  "Lander": 2,
+  "Alpine": 1,
+  "Saratoga": 1,
+  "Moose Wilson Road": 1,
+  "Dayton": 1,
+  "Sheridan": 1,
+  "Cody": 1
+ },
+ "batches": 1
+}
