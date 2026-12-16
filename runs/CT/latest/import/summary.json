@@ -1,25 +1,25 @@
 {
  "state": "CT",
- "checked_at": "2026-12-08",
- "candidates": 1110,
+ "checked_at": "2026-12-16",
+ "candidates": 1112,
  "existing_compared": 0,
- "publish": 151,
- "review": 959,
+ "publish": 150,
+ "review": 962,
  "skipped": 0,
  "enrich_existing": 0,
- "publish_with_website": 151,
- "publish_with_street": 138,
- "publish_with_phone": 137,
+ "publish_with_website": 150,
+ "publish_with_street": 137,
+ "publish_with_phone": 136,
  "review_reasons": {
-  "map_only_without_website": 749,
+  "map_only_without_website": 751,
   "missing_city": 151,
-  "map_website_not_confirmed_live": 54,
+  "map_website_not_confirmed_live": 55,
   "school_or_training_facility": 3,
   "website_shared_with_other_business": 2
  },
  "skipped_reasons": {},
  "publish_categories": {
-  "stylist": 85,
+  "stylist": 84,
   "barber": 16,
   "nail_technician": 10,
   "waxing_specialist": 5,
@@ -32,7 +32,7 @@
   "tattoo_artist": 11
  },
  "publish_sources": {
-  "OpenStreetMap contributors": 151
+  "OpenStreetMap contributors": 150
  },
  "publish_cities": {
   "West Hartford": 13,
@@ -71,7 +71,6 @@
   "Danbury": 1,
   "Coventry": 1,
   "Wallingford": 1,
-  "Uncasville": 1,
   "Wilton Center": 1,
   "North Haven": 1,
   "Preston": 1,
@@ -109,10 +108,10 @@
   "Fairfield": 37,
   "Meriden": 37,
   "Middletown": 36,
-  "Milford City (Balance)": 30,
+  "Milford City (Balance)": 31,
   "Orange": 30,
+  "Milford": 27,
   "Norwich": 26,
-  "Milford": 26,
   "Glastonbury": 25,
   "Newington": 23,
   "Manchester": 21,
@@ -192,6 +191,7 @@
   "Rockville": 1,
   "Woodbury Center": 1,
   "Stafford Springs": 1,
+  "Uncasville": 1,
   "Tariffville": 1,
   "Seymour": 1,
   "New Britain": 1,
