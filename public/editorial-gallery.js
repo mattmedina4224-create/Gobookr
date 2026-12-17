@@ -1,50 +1,35 @@
-'use strict';
-(() => {
-  const gallery = document.querySelector('[data-editorial-gallery]');
-  if (!gallery) return;
-  const toggle = gallery.querySelector('.tv-gallery-toggle');
-  const figures = Array.from(gallery.querySelectorAll('figure'));
-  if (!toggle || !figures.length) return;
-  const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
-  const photos = ['tile-colorist','tile-lashes','tile-tattoo','tile-esthetician','tile-makeup','tile-brows','tile-stylist','tile-barber','tile-nails','tile-wedding'].map(name => '/images/editorial/' + name + '-720.webp');
-  let paused = motion.matches, visible = true, timer, index = 0, slot = 0, busy = false;
-  const layers = figures.map(figure => {
-    const img = document.createElement('img');
-    img.className = 'tv-gallery-next'; img.alt = ''; img.decoding = 'async';
-    figure.appendChild(img); return img;
-  });
-  function sync() {
-    clearInterval(timer);
-    toggle.textContent = paused ? 'Play photos' : 'Pause photos';
-    if (!paused && visible && !document.hidden) timer = setInterval(advance, 3200);
+// Hero photo wall controls. The motion itself is a CSS animation (see
+// .tv-wall in gobookr-ui.css), so it runs on the compositor and needs no
+// timers, image decoding or visibility bookkeeping to start. This script only
+// wires the Pause/Play button and respects prefers-reduced-motion: with that
+// setting on, the wall starts still and Play lets the visitor opt in.
+(function () {
+  var wall = document.querySelector('[data-editorial-gallery]');
+  if (!wall) return;
+  var button = wall.querySelector('.tv-gallery-toggle');
+  if (!button) return;
+  var reduce = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
+
+  function moving() {
+    if (wall.classList.contains('is-paused')) return false;
+    if (reduce && reduce.matches) return wall.classList.contains('is-playing');
+    return true;
   }
-  async function advance() {
-    if (busy || paused || !visible || document.hidden) return;
-    busy = true;
-    const target = layers[slot++ % layers.length];
-    const url = photos[index++ % photos.length];
-    const next = new Image(); next.src = url;
-    try {
-      await next.decode();
-      if (paused || !visible || document.hidden) return;
-      const replacement = next;
-      replacement.alt = ''; replacement.className = 'tv-gallery-next';
-      target.parentNode.appendChild(replacement);
-      requestAnimationFrame(() => requestAnimationFrame(() => replacement.classList.add('is-visible')));
-      await new Promise(resolve => setTimeout(resolve, 1200));
-      target.replaceWith(replacement);
-      layers[(slot-1) % layers.length] = replacement;
-    } catch (_) { /* Keep the previous image if an asset fails. */ }
-    finally { busy = false; }
+  function render() {
+    var on = moving();
+    button.textContent = on ? 'Pause photos' : 'Play photos';
+    button.setAttribute('aria-pressed', on ? 'false' : 'true');
+    button.setAttribute('aria-label', on ? 'Pause moving photos' : 'Play moving photos');
   }
-  gallery.classList.add('tv-gallery-ready');
-  toggle.hidden = false;
-  toggle.addEventListener('click', () => { paused = !paused; sync(); });
-  motion.addEventListener('change', e => { paused = e.matches; sync(); });
-  document.addEventListener('visibilitychange', sync);
-  if ('IntersectionObserver' in window) {
-    visible = false;
-    new IntersectionObserver(entries => { visible = entries[0].isIntersecting; sync(); }, { threshold: 0.15 }).observe(gallery);
+  function play() { wall.classList.remove('is-paused'); wall.classList.add('is-playing'); render(); }
+  function pause() { wall.classList.remove('is-playing'); wall.classList.add('is-paused'); render(); }
+
+  button.addEventListener('click', function () { if (moving()) pause(); else play(); });
+  if (reduce) {
+    var onChange = function () { wall.classList.remove('is-playing', 'is-paused'); render(); };
+    if (reduce.addEventListener) reduce.addEventListener('change', onChange);
+    else if (reduce.addListener) reduce.addListener(onChange);
   }
-  sync();
+  button.hidden = false;
+  render();
 })();

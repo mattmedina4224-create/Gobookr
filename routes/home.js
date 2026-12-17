@@ -56,6 +56,29 @@ function serviceTile(c) {
 
 const POPULAR_SPECIALTIES = ['Skin fade', 'Balayage', 'Russian manicure', 'Lash extensions', 'Brow lamination', 'Silk press', 'Deep tissue massage', 'Fine-line tattoo', 'Bridal makeup', 'Beard trim'];
 
+// Hero photo wall: three columns of approved editorial photographs that drift
+// continuously (ClassPass-style). Each column's photos are rendered twice so a
+// translateY(-50%) loop is seamless. Motion is pure CSS; editorial-gallery.js
+// only wires the pause button and the reduced-motion default.
+const WALL_COLUMNS = [
+  [['hero-main', 'Barber finishing a client\'s cut'], ['tile-nails', ''], ['tile-barber', ''], ['tile-lashes', '']],
+  [['tile-stylist', ''], ['hero-top', ''], ['tile-esthetician', ''], ['tile-tattoo', ''], ['tile-brows', '']],
+  [['hero-bottom', ''], ['tile-colorist', ''], ['tile-wedding', ''], ['tile-makeup', '']],
+];
+const WALL_SHAPES = ['4 / 5', '1 / 1', '3 / 4', '4 / 5', '1 / 1'];
+function wallPhoto(name, i, col, copy) {
+  const eager = copy === 0 && i < 2;
+  const src = `/images/editorial/${name}-480`;
+  return `<figure class="tv-wall-photo" style="aspect-ratio:${WALL_SHAPES[(i + col) % WALL_SHAPES.length]}"${copy ? ' aria-hidden="true"' : ''}><picture><source type="image/avif" srcset="${src}.avif" /><img src="${src}.webp" alt="" width="480" height="480" ${eager ? 'fetchpriority="low"' : 'loading="lazy"'} decoding="async" /></picture></figure>`;
+}
+function editorialWall() {
+  const cols = WALL_COLUMNS.map((photos, col) => {
+    const set = (copy) => photos.map(([name], i) => wallPhoto(name, i, col, copy)).join('');
+    return `<div class="tv-wall-col"><div class="tv-wall-track">${set(0)}${set(1)}</div></div>`;
+  }).join('');
+  return `<div class="gb-collage tv-wall" data-editorial-gallery role="group" aria-label="Photos of local beauty and grooming professionals at work">${cols}<button class="tv-gallery-toggle" type="button" aria-pressed="false" hidden>Pause photos</button></div>`;
+}
+
 function initials(name) {
   return String(name || '').trim().split(/\s+/).filter(Boolean).slice(0, 2).map((part) => part[0].toUpperCase()).join('') || 'G';
 }
@@ -145,15 +168,10 @@ module.exports = function (router) {
         </ul>
       </div>
 
-      <div class="gb-collage" data-editorial-gallery>
-        <figure class="gb-collage-main"><picture><source type="image/avif" srcset="/images/editorial/hero-main-480.avif 480w, /images/editorial/hero-main-900.avif 900w" sizes="(max-width: 900px) 56vw, 340px" /><img src="/images/editorial/hero-main-480.webp" srcset="/images/editorial/hero-main-480.webp 480w, /images/editorial/hero-main-900.webp 900w" sizes="(max-width: 900px) 56vw, 340px" alt="" width="900" height="1324" fetchpriority="high" decoding="async" /></picture></figure>
-        <figure class="gb-collage-top"><picture><source type="image/avif" srcset="/images/editorial/hero-top-480.avif 480w, /images/editorial/hero-top-800.avif 800w" sizes="(max-width: 900px) 40vw, 250px" /><img src="/images/editorial/hero-top-480.webp" srcset="/images/editorial/hero-top-480.webp 480w, /images/editorial/hero-top-800.webp 800w" sizes="(max-width: 900px) 40vw, 250px" alt="" width="800" height="800" decoding="async" /></picture></figure>
-        <figure class="gb-collage-bottom"><picture><source type="image/avif" srcset="/images/editorial/hero-bottom-480.avif 480w, /images/editorial/hero-bottom-800.avif 800w" sizes="(max-width: 900px) 40vw, 250px" /><img src="/images/editorial/hero-bottom-480.webp" srcset="/images/editorial/hero-bottom-480.webp 480w, /images/editorial/hero-bottom-800.webp 800w" sizes="(max-width: 900px) 40vw, 250px" alt="" width="800" height="800" decoding="async" /></picture></figure>
-        <button class="tv-gallery-toggle" type="button" hidden>Pause photos</button>
-      </div>
+      ${editorialWall()}
     </div>
   </section>
-  <script src="/editorial-gallery.js?v=1" defer></script>
+  <script src="/editorial-gallery.js?v=2" defer></script>
 
   <link rel="stylesheet" href="/specialty-search.css"><a class="specialty-search-launch" href="/search?type=professionals" data-specialty-open aria-label="Open specialty search" aria-controls="specialty-search" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.5 14L3 21l4.3-1.3A9 9 0 1 0 12 3Z" fill="currentColor"/><circle cx="8" cy="12" r="1" fill="white"/><circle cx="12" cy="12" r="1" fill="white"/><circle cx="16" cy="12" r="1" fill="white"/></svg></a><dialog id="specialty-search" aria-labelledby="specialty-search-title"><header class="specialty-chat-header"><span class="specialty-chat-avatar" aria-hidden="true">T</span><span>Tovara<span class="specialty-chat-subtitle">Your specialty finder</span></span><button class="specialty-search-close" type="button" aria-label="Close specialty search">×</button></header><div class="specialty-chat-body"><h2 id="specialty-search-title">What specialty are you looking for?</h2><p>Tell us what you have in mind—razor fades, balayage, black and gray realism, or something else.</p><form method="GET" action="/search"><input type="hidden" name="type" value="professionals"><label class="specialty-input-label" for="specialty-query">Your specialty</label><input id="specialty-query" role="combobox" aria-autocomplete="list" aria-controls="specialty-suggestions" aria-expanded="false" autocomplete="off" name="q" type="search" maxlength="100" required placeholder="Type your specialty…"><div id="specialty-suggestions" class="specialty-suggestions" role="listbox" aria-label="Specialty suggestions" hidden></div><span id="specialty-suggestions-status" class="specialty-suggestions-status" role="status" aria-live="polite"></span><label class="specialty-input-label" for="specialty-city">City or ZIP</label><input id="specialty-city" name="city" maxlength="100" placeholder="Where are you looking?"><button class="btn" type="submit">Show matching pros <span aria-hidden="true">→</span></button></form><p class="specialty-chat-note">Find someone who specializes in your style.</p></div></dialog><script src="/specialty-search.js" defer></script><script src="/specialty-suggestions.js" defer></script><script src="/specialty-autocomplete.js" defer></script>
 

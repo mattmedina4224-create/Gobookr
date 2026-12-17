@@ -67,6 +67,48 @@ const PAGES = [
       await context.close();
     }
   }
+  // Homepage photo wall: confirm the photos really change position over time (not just that the
+  // page builds), that Pause stops them, and that reduced motion starts still. Records a short video.
+  const motion = [];
+  const where = () => [...document.querySelectorAll('.tv-wall-col')].map((c) => {
+    const f = c.querySelector('.tv-wall-photo');
+    return f ? Math.round((f.getBoundingClientRect().top - c.getBoundingClientRect().top) * 10) / 10 : null;
+  });
+  const delta = (a, b) => a.map((v, i) => (v == null || b[i] == null ? null : Math.round((b[i] - v) * 10) / 10));
+  for (const device of ['desktop', 'iphone']) {
+    for (const reduced of [false, true]) {
+      const opts = { ...DEVICES[device], reducedMotion: reduced ? 'reduce' : 'no-preference' };
+      if (!reduced) opts.recordVideo = { dir: path.join(out, 'video-tmp'), size: device === 'desktop' ? { width: 1280, height: 800 } : DEVICES.iphone.viewport };
+      const context = await browser.newContext(opts);
+      const tab = await context.newPage();
+      const row = { device, reduced_motion: reduced };
+      try {
+        await tab.goto(base + '/', { waitUntil: 'networkidle', timeout: 30000 });
+        await tab.evaluate(() => document.querySelector('.tv-wall').scrollIntoView({ block: 'center' }));
+        await tab.waitForTimeout(800);
+        const a = await tab.evaluate(where); await tab.waitForTimeout(3000); const b = await tab.evaluate(where);
+        row.moved_px_in_3s = delta(a, b);
+        const button = tab.locator('.tv-gallery-toggle');
+        row.button_label = await button.innerText();
+        await tab.waitForTimeout(reduced ? 0 : 2500);
+        await button.click();
+        const c = await tab.evaluate(where); await tab.waitForTimeout(1500); const d = await tab.evaluate(where);
+        row.after_click_label = await button.innerText();
+        row.moved_px_after_click = delta(c, d);
+        if (!reduced) { await tab.waitForTimeout(1000); await button.click(); await tab.waitForTimeout(2500); }
+        const moving = (xs) => xs.every((v) => v != null && Math.abs(v) >= 5);
+        const still = (xs) => xs.every((v) => v != null && Math.abs(v) < 1);
+        row.ok = reduced ? still(row.moved_px_in_3s) && moving(row.moved_px_after_click) : moving(row.moved_px_in_3s) && still(row.moved_px_after_click);
+      } catch (e) { row.error = e.message; row.ok = false; }
+      const video = tab.video();
+      await context.close();
+      if (video) fs.renameSync(await video.path(), path.join(out, `home-photo-wall-${device}.webm`));
+      motion.push(row);
+    }
+  }
+  fs.rmSync(path.join(out, 'video-tmp'), { recursive: true, force: true });
+  fs.writeFileSync(path.join(out, 'motion.json'), JSON.stringify(motion, null, 2));
+  console.log('photo wall motion:', JSON.stringify(motion));
   await browser.close();
   fs.writeFileSync(path.join(out, 'report.json'), JSON.stringify(report, null, 2));
   console.log(JSON.stringify(report.map((r) => [r.page, r.device, r.status, r.ms, r.horizontal_overflow_px, r.errors.length]), null, 0));
