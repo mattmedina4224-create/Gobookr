@@ -1368,17 +1368,14 @@ body.tv-loading .pro-grid { opacity: .5; transition: opacity .15s var(--gb-ease)
 .pro-dash-nav a:hover { background: var(--gb-cloud) !important; color: var(--gb-ink) !important; }
 .pro-main .pro-text-link { color: var(--gb-iris-ink) !important; }
 
-/* Editorial hero motion: fixed photo crops, staggered movement, static reduced-motion fallback. */
-@keyframes tv-editorial-drift {
-  0%, 100% { transform: scale(1.025) translate3d(0, 0, 0); }
-  50% { transform: scale(1.095) translate3d(1%, -1%, 0); }
-}
-@media (prefers-reduced-motion: no-preference) {
-  .gb-collage img { animation: tv-editorial-drift 5s ease-in-out 1 alternate; }
-  .gb-collage-top img { animation-direction: alternate-reverse; }
-  .gb-collage-bottom img { animation-delay: -2s; }
-  .gb-collage:hover img, .gb-hero:focus-within .gb-collage img { animation-play-state: paused; }
-}
+
+/* Editorial hero gallery: visible rotating photos, with a persistent pause control. */
+.gb-collage figure { position: relative; min-height: 0; min-width: 0; }
+.gb-collage .tv-gallery-next { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; }
+.gb-collage.tv-gallery-ready .tv-gallery-next { transition: opacity 1.1s ease-in-out; }
+.gb-collage.tv-gallery-ready .tv-gallery-next.is-visible { opacity: 1; }
+.tv-gallery-toggle { position: absolute; bottom: 8px; right: 8px; z-index: 2; background: #fff; color: #2a211b; border: 1px solid #ddd; border-radius: 99px; font: inherit; font-size: 12px; padding: 8px 12px; cursor: pointer; }
+.tv-gallery-toggle:focus-visible { outline: 2px solid #9a4316; outline-offset: 2px; }
 @media (prefers-reduced-motion: reduce) {
-  .gb-collage img { animation: none; transform: none; }
+  .gb-collage .tv-gallery-next { transition: none !important; }
 }
