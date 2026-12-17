@@ -18,6 +18,6 @@ test('site sections carry illustrative photos so pages are not plain', () => {
   assert.match(read('routes/public.js'), /class="gb-svc-row"/);
   const home = read('routes/home.js');
   assert.match(home, /gb-step-photo/);
-  assert.match(home, /gb-band-photos/);
+  assert.match(home, /tv-wall-col/);
   assert.match(home, /SPECIALTY_PHOTOS/);
 });

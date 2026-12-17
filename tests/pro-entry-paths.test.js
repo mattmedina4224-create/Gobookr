@@ -7,9 +7,12 @@ const path = require('node:path');
 
 test('homepage gives professionals both claim and create paths', () => {
   const source = fs.readFileSync(path.join(__dirname, '..', 'routes', 'home.js'), 'utf8');
-  assert.match(source, /Find &amp; claim my profile/);
-  assert.match(source, /href="\/join">Create a new profile — 30 days free<\/a>/);
-  assert.match(source, /\$20\/month after your free trial\. Cancel anytime\./);
+  // Homepage section (Dec 2026): one create path and one claim path for professionals.
+  assert.match(source, /href="\/join">Get started for free<\/a>/);
+  assert.match(source, /href="\/search\?type=professionals">Already listed\? Claim your profile<\/a>/);
+  // The price is shown on /join before anyone signs up.
+  const join = fs.readFileSync(path.join(__dirname, '..', 'routes', 'business-account.js'), 'utf8');
+  assert.match(join, /30 days free, then \$20\/month/);
 });
 
 test('new professional signup starts trial and enters onboarding', () => {

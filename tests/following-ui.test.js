@@ -10,7 +10,8 @@ test('following is discoverable from customer navigation and dashboard', () => {
   assert.match(read('routes/pro.js') + read('lib/pro-dashboard-view.js'), /href: '\/dashboard\/pro\/updates'/); // nav items live in lib/pro-dashboard-view.js
 });
 test('profile follow controls remain accessible on mobile and public updates are escaped', () => {
-  assert.match(read('routes/public.js'), /class="profile-follow-mobile">\$\{followHtml\}/);
+  // One follow control in the profile header, which stacks on phones (no hidden duplicate).
+  assert.match(read('routes/public.js'), /class="profile-cta-secondary">\$\{isOwnProfile \? '' : favoriteControl\(pro, ctx, savedHere\)\}\$\{followHtml\}/);
   assert.match(read('public/following.css'), /max-width:640px/);
   assert.match(read('lib/following.js'), /aria-pressed="\$\{following\}"/);
   assert.match(read('lib/following.js'), /e\(update.message\)/);
