@@ -1367,3 +1367,18 @@ body.tv-loading .pro-grid { opacity: .5; transition: opacity .15s var(--gb-ease)
 .pro-dash-nav a { color: var(--gb-ink-2) !important; }
 .pro-dash-nav a:hover { background: var(--gb-cloud) !important; color: var(--gb-ink) !important; }
 .pro-main .pro-text-link { color: var(--gb-iris-ink) !important; }
+
+/* Editorial hero motion: fixed photo crops, staggered movement, static reduced-motion fallback. */
+@keyframes tv-editorial-drift {
+  0%, 100% { transform: scale(1.025) translate3d(0, 0, 0); }
+  50% { transform: scale(1.095) translate3d(1%, -1%, 0); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .gb-collage img { animation: tv-editorial-drift 5s ease-in-out 1 alternate; }
+  .gb-collage-top img { animation-direction: alternate-reverse; }
+  .gb-collage-bottom img { animation-delay: -2s; }
+  .gb-collage:hover img, .gb-hero:focus-within .gb-collage img { animation-play-state: paused; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .gb-collage img { animation: none; transform: none; }
+}
