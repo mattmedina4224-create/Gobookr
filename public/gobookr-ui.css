@@ -944,6 +944,7 @@ td { border-bottom: 1px solid var(--gb-line); padding: 12px; vertical-align: top
 .gb-collage { position: relative; display: grid; grid-template-columns: 1.35fr 1fr; grid-template-rows: 1fr 1fr; gap: 14px; aspect-ratio: 1.08 / 1; min-width: 0; }
 .gb-collage figure { margin: 0; overflow: hidden; border-radius: 22px; background: #F6EDE5; }
 .gb-collage img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.gb-collage picture, .gb-step-photo picture { display: block; width: 100%; height: 100%; } /* editorial photos are served as <picture> (AVIF + WebP) */
 .gb-collage-main { grid-row: span 2; }
 .gb-collage-chip { position: absolute; left: -18px; bottom: 28px; display: flex; gap: 12px; align-items: center; background: var(--gb-white); border: 1px solid #F0E6DD; border-radius: 16px; padding: 12px 16px; box-shadow: 0 18px 40px -18px rgba(42, 33, 27, .28); }
 .gb-collage-chip strong { display: block; font: 700 .9375rem/1.2 var(--gb-font-display); color: var(--gb-ink); }
@@ -1127,7 +1128,8 @@ td { border-bottom: 1px solid var(--gb-line); padding: 12px; vertical-align: top
 }
 .profile-page .profile-head.no-avatar, .profile-v3 .profile-head.no-avatar { grid-template-columns: minmax(0, 1fr) minmax(240px, 300px); }
 @media (max-width: 860px) { .profile-page .profile-head.no-avatar, .profile-v3 .profile-head.no-avatar { grid-template-columns: minmax(0, 1fr); } }
-.gb-collage-bottom img { object-position: 50% 45%; }
+.gb-collage-bottom img { object-position: 40% 45%; }
+.gb-collage-main img { object-position: 50% 30%; }
 
 /* "Browse by service" is one swipeable row at every width; arrow buttons on larger screens */
 .gb-cat-rail-wrap { position: relative; }

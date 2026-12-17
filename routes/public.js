@@ -73,13 +73,13 @@ function profileGlance(pro, bookingUrl) {
 
 // Service shortcuts with illustrative photos at the top of search results.
 const SEARCH_SERVICE_PHOTOS = [
-  { value: 'barber', label: 'Barbers', img: '/images/category-barber-v1.webp' },
-  { value: 'stylist', label: 'Hair', img: '/images/category-hair-v1.webp' },
-  { value: 'nail_technician', label: 'Nails', img: '/images/category-nails-art-v1.webp' },
-  { value: 'eyelash_technician', label: 'Lashes', img: '/images/category-lashes-ext-v1.webp' },
-  { value: 'eyebrow_technician', label: 'Brows', img: '/images/category-brows-tint-v1.webp' },
-  { value: 'massage_therapist', label: 'Massage', img: '/images/category-massage-v1.webp' },
-  { value: 'tattoo_artist', label: 'Tattoo', img: '/images/category-tattoos-v1.webp' },
+  { value: 'barber', label: 'Barbers', img: '/images/editorial/tile-barber-thumb.webp' },
+  { value: 'stylist', label: 'Hair', img: '/images/editorial/tile-stylist-thumb.webp' },
+  { value: 'nail_technician', label: 'Nails', img: '/images/editorial/tile-nails-thumb.webp' },
+  { value: 'eyelash_technician', label: 'Lashes', img: '/images/editorial/tile-lashes-thumb.webp' },
+  { value: 'eyebrow_technician', label: 'Brows', img: '/images/editorial/tile-brows-thumb.webp' },
+  { value: 'massage_therapist', label: 'Massage', img: '/images/editorial/massage-thumb.webp' },
+  { value: 'tattoo_artist', label: 'Tattoo', img: '/images/editorial/tile-tattoo-thumb.webp' },
 ];
 
 const CARD_ICONS = {
