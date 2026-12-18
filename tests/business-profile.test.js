@@ -483,7 +483,8 @@ test('public page: unclaimed, unpublished, preview and published rendering', asy
 
 test('search and importer guards around claimed business pages', () => {
   const pub = fs.readFileSync(path.join(__dirname, '../routes/public.js'), 'utf8');
-  assert.match(pub, /CASE WHEN profile_published_at IS NOT NULL THEN ' ' \|\| COALESCE\(tagline, ''\) \|\| ' ' \|\| COALESCE\(specialties::text, ''\)/, 'name search covers published taglines and specialties');
+  const engine = fs.readFileSync(path.join(__dirname, '../lib/search-engine.js'), 'utf8');
+  assert.match(engine, /CASE WHEN shops\.profile_published_at IS NOT NULL THEN ' ' \|\| COALESCE\(shops\.tagline, ''\) \|\| ' ' \|\| COALESCE\(shops\.specialties::text, ''\)/, 'name search covers published taglines and specialties');
   assert.match(pub, /const published = shop\.claim_status === 'claimed' && Boolean\(shop\.profile_published_at\)/, 'cards show owner content only once published');
   const importer = fs.readFileSync(path.join(__dirname, '../scripts/import-state-shops.js'), 'utf8');
   assert.match(importer, /s\.owner_user_id IS NULL AND s\.claim_status = 'unclaimed'/, 'importer enrichment never touches claimed shops');
