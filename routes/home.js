@@ -102,9 +102,8 @@ module.exports = function (router) {
     const openingsToday = Number((safeAll("SELECT COUNT(*) AS n FROM marketing_campaigns WHERE status = 'published' AND campaign_type IN ('openings-today','last-minute') AND created_at >= CURRENT_DATE")[0] || {}).n) || 0;
     const savedIds = favoriteIds(ctx, featured);
     const body = `
-<link rel="stylesheet" href="/home-specialty-autocomplete.css">
-<script src="/specialty-suggestions.js" defer></script>
-<script src="/home-specialty-autocomplete.js" defer></script>
+<script src="/specialty-suggestions.js?v=2" defer></script>
+<script src="/search-suggest.js?v=1" defer></script>
 <div class="gb-home home-shell">
   <section class="gb-hero home-hero" aria-labelledby="home-title">
     <div class="container">
@@ -113,16 +112,18 @@ module.exports = function (router) {
         <p class="lede">See the work of local barbers, stylists, makeup artists and nail and lash pros, then book where they already take appointments.</p>
 
         <div class="gb-search home-search-card" id="find">
-          <form class="gb-search-form" method="GET" action="/search" role="search">
-            <div class="gb-search-field gb-search-field--suggestions">
+          <form class="gb-search-form" method="GET" action="/search" role="search" data-search-form data-no-radius>
+            <div class="gb-search-field tv-suggest" data-suggest="what">
               <label for="home-q">What</label>
-              <input id="home-q" type="text" name="q" maxlength="100" placeholder="Service, specialty, or name" aria-label="Service, specialty, or professional name" role="combobox" aria-autocomplete="list" aria-controls="home-specialty-suggestions" aria-expanded="false" autocomplete="off" />
-              <div id="home-specialty-suggestions" class="home-specialty-suggestions" role="listbox" aria-label="Matching service and specialty keywords" hidden></div>
-              <span id="home-specialty-status" class="home-specialty-status" role="status" aria-live="polite"></span>
+              <input id="home-q" type="text" inputmode="search" name="q" maxlength="100" placeholder="Service, specialty, or name" aria-label="Service, specialty, or professional name" role="combobox" aria-autocomplete="list" aria-controls="home-q-list" aria-expanded="false" autocomplete="off" enterkeyhint="search" />
+              <div id="home-q-list" class="tv-suggest-list" role="listbox" aria-label="Suggestions" hidden></div>
             </div>
-            <div class="gb-search-field">
+            <div class="gb-search-field tv-suggest" data-suggest="where">
               <label for="home-city">Where</label>
-              <input id="home-city" type="text" name="city" maxlength="100" placeholder="City or ZIP" aria-label="City or ZIP" autocomplete="address-level2" />
+              <input id="home-city" type="text" name="city" maxlength="100" placeholder="City or ZIP" aria-label="City or ZIP" role="combobox" aria-autocomplete="list" aria-controls="home-city-list" aria-expanded="false" autocomplete="off" enterkeyhint="search" data-gps-ready="1" />
+              <button type="button" class="tv-locate-btn" data-locate aria-label="Use my current location" title="Use my current location"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2v3M12 19v3M2 12h3M19 12h3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="12" r="6" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="2" fill="currentColor"/></svg></button>
+              <div id="home-city-list" class="tv-suggest-list" role="listbox" aria-label="Places" hidden></div>
+              <input type="hidden" name="lat" value="" data-geo-lat /><input type="hidden" name="lon" value="" data-geo-lon />
             </div>
             <button class="btn gb-search-submit" type="submit">${ICON.search}<span>Search</span></button>
           </form>
