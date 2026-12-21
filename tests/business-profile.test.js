@@ -73,6 +73,9 @@ function harness() {
   db.exec(migration); db.exec(migration); // forward-safe: applying twice is a no-op
   const team = fs.readFileSync(path.join(__dirname, '../db/migrations/20261206_my_business_team.sql'), 'utf8');
   db.exec(team); db.exec(team);
+  const premium = fs.readFileSync(path.join(__dirname, '../db/migrations/20261221_business_pages.sql'), 'utf8');
+  db.exec(premium); db.exec(premium); // forward-safe: applying twice is a no-op
+  db.exec('CREATE TABLE IF NOT EXISTS reviews (id BIGSERIAL PRIMARY KEY, pro_id BIGINT, customer_id BIGINT, rating INTEGER, comment TEXT, created_at TIMESTAMPTZ DEFAULT CURRENT_TIMESTAMP);');
   const util = require('../lib/util');
   const P = load('lib/shop-profile.js', { '../db': db });
   const PV = load('lib/shop-profile-view.js', { './shop-profile': P });
@@ -450,9 +453,9 @@ test('public page: unclaimed, unpublished, preview and published rendering', asy
   try {
     const unclaimed = await h.request('GET', '/shop/30', null);
     assert.equal(unclaimed.status, 200);
-    assert.match(unclaimed.body, /Claim this business/); assert.match(unclaimed.body, /Unclaimed listing/);
+    assert.match(unclaimed.body, /Claim this business/); assert.match(unclaimed.body, /Unclaimed listing/); assert.match(unclaimed.body, /Business pages are always free/);
     assert.match(unclaimed.body, /Professionals who list this business/); assert.match(unclaimed.body, /has not confirmed them as staff/);
-    assert.match(unclaimed.body, /sp-cover-fallback/, 'no photo → typographic cover, never a stock photo');
+    assert.doesNotMatch(unclaimed.body, /class="bp-cover"|class="bp-logo"/, 'no photo → name-first header: no stock photo, no initials tile');
 
     await h.request('POST', '/dashboard/shop/services', 1, { shop: '10', name: 'Haircut', category: 'barber', price: '45' });
     await h.request('POST', '/dashboard/shop/profile', 1, { shop: '10', section: 'profile', name: 'Fixture Barbers', category_barber: '1', description: 'Our story.', specialties: 'Fades' });
@@ -461,8 +464,8 @@ test('public page: unclaimed, unpublished, preview and published rendering', asy
 
     const base = await h.request('GET', '/shop/10', null);
     assert.doesNotMatch(base.body, /Haircut|Our story|Meet the team/, 'unpublished owner content stays private');
-    assert.match(base.body, /setting up its Tovara page/);
-    assert.match((await h.request('GET', '/shop/10?preview=1', 3)).body, /setting up its Tovara page/, 'preview is owner-only');
+    assert.doesNotMatch(base.body, /setting up its Tovara page|coming soon/i, 'an unpublished page is a finished factual listing, not a placeholder');
+    assert.doesNotMatch((await h.request('GET', '/shop/10?preview=1', 3)).body, /Haircut|<strong>Preview\.<\/strong>/, 'preview is owner-only');
     const preview = await h.request('GET', '/shop/10?preview=1', 1);
     assert.match(preview.body, /<strong>Preview\.<\/strong>/); assert.match(preview.body, /robots="noindex,nofollow"/); assert.match(preview.body, /Haircut/);
 
@@ -471,7 +474,8 @@ test('public page: unclaimed, unpublished, preview and published rendering', asy
     assert.match(live.body, /Haircut/); assert.match(live.body, /\$45/); assert.match(live.body, /Our story/);
     assert.match(live.body, /Meet the team/); assert.match(live.body, /First Pro/); assert.doesNotMatch(live.body, /Second Pro|Listing Tech/, 'only accepted members appear');
     assert.match(live.body, /href="\/book\/12\?source=shop-10"/, 'team Book buttons go through the click-recording redirect');
-    assert.match(live.body, /class="sp-actionbar"/, 'mobile action bar');
+    assert.match(live.body, /class="bp-sticky"/, 'sticky mobile booking bar');
+    assert.match(live.body, /2 Main|1 Main St/); assert.doesNotMatch(live.body, /Not listed/);
     assert.match(live.body, /openstreetmap\.org\/export\/embed\.html/);
     const ld = JSON.parse(live.body.match(/<ld>(.*?)<\/ld>/)[1]);
     assert.equal(ld['@type'], 'BarberShop'); assert.equal(ld.address.postalCode, '80209'); assert.equal(ld.makesOffer[0].itemOffered.name, 'Haircut');
@@ -563,4 +567,102 @@ test('public shop page shows a professional where they stand', async () => {
     await h.request('POST', '/shop/10/join', 2, {});
     assert.match((await h.request('GET', '/shop/10', 2)).body, /Your request to join is waiting for the owner/);
   } finally { await h.db.close(); }
+});
+
+// ---- premium business pages (Dec 2026) ---------------------------------------------------------------------------
+test('premium business page: featured cover, gallery order, team visibility and team reviews', async () => {
+  const h = harness();
+  try {
+    const json = { accept: 'application/json' };
+    h.db.exec(`UPDATE shops SET booking_url = 'https://studio.glossgenius.com/book', phone = '303-555-0100', description = 'Our story.',
+        hours = '{"mon":{"open":"09:00","close":"17:00"},"sun":{"closed":true}}', profile_published_at = CURRENT_TIMESTAMP WHERE id = 10;
+      INSERT INTO shop_photos (id, shop_id, image_url, caption, kind, sort_order) VALUES
+        (101, 10, 'https://img.example/1.jpg', 'Front desk', 'interior', 0), (102, 10, 'https://img.example/2.jpg', '', 'workstation', 1),
+        (103, 10, 'https://img.example/3.jpg', '', 'exterior', 2), (104, 10, 'https://img.example/4.jpg', '', 'portfolio', 3),
+        (201, 20, 'https://img.example/other.jpg', '', 'other', 0);
+      INSERT INTO shop_team_members (shop_id, email, pro_id, status, accepted_at) VALUES (10, 'pro@example.com', 12, 'accepted', CURRENT_TIMESTAMP), (10, 'second@example.com', 13, 'accepted', CURRENT_TIMESTAMP);
+      INSERT INTO reviews (pro_id, customer_id, rating, comment) VALUES (12, 3, 5, 'Great fade.'), (12, 5, 4, 'On time.');`);
+
+    // No cover chosen yet: the first gallery photo leads the page. Never a stock image, never an initials tile.
+    let page = (await h.request('GET', '/shop/10', null)).body;
+    assert.match(page, /class="bp-cover"><img src="https:\/\/img\.example\/1\.jpg"/);
+    assert.match(page, /class="bp-gallery bp-gallery-3"/, '4 photos → a hole-free 3-tile grid, all 4 in the viewer');
+    assert.match(page, /View all 4/);
+    assert.match(page, /Books on GlossGenius/); assert.match(page, /href="\/shop\/10\/book"/);
+    assert.match(page, /From Tovara customers of this team/); assert.match(page, /4\.5/); assert.match(page, /for First Pro/);
+    assert.doesNotMatch(page, /Not listed|coming soon/i);
+    assert.match(page, /Monday/); assert.doesNotMatch(page, /Tuesday/, 'only days the owner entered');
+
+    // Drag-and-drop order: owner only, every photo exactly once, only this shop's photos.
+    assert.equal((await h.request('POST', '/dashboard/shop/photos/order', 5, { shop: '10', ids: [104, 103, 102, 101] }, json)).status, 403, 'another owner is refused');
+    assert.equal((await h.request('POST', '/dashboard/shop/photos/order', 1, { shop: '10', ids: [104, 103, 102, 201] }, json)).status, 409, 'a photo from another shop is rejected');
+    assert.equal((await h.request('POST', '/dashboard/shop/photos/order', 1, { shop: '10', ids: [104, 103] }, json)).status, 409, 'a partial list is rejected');
+    const moved = await h.request('POST', '/dashboard/shop/photos/order', 1, { shop: '10', ids: [104, 103, 102, 101] }, json);
+    assert.equal(moved.status, 200); assert.equal(JSON.parse(moved.body).ok, true);
+    assert.deepEqual(plain(h.db.prepare('SELECT id FROM shop_photos WHERE shop_id = 10 ORDER BY sort_order').all().map((r) => Number(r.id))), [104, 103, 102, 101]);
+
+    // Featured cover from the gallery: owner-scoped; another owner cannot use a photo from this shop.
+    await h.request('POST', '/dashboard/shop/photos/101/cover', 5, { shop: '20' });
+    assert.equal(h.db.prepare('SELECT cover_url FROM shops WHERE id = 20').get().cover_url, '', 'a photo from another shop cannot become your cover');
+    await h.request('POST', '/dashboard/shop/photos/102/cover', 1, { shop: '10' });
+    assert.equal(h.db.prepare('SELECT cover_url FROM shops WHERE id = 10').get().cover_url, 'https://img.example/2.jpg');
+    page = (await h.request('GET', '/shop/10', null)).body;
+    assert.match(page, /class="bp-cover"><img src="https:\/\/img\.example\/2\.jpg"/);
+    assert.match(page, /bp-shot bp-shot-lead" href="https:\/\/img\.example\/4\.jpg"/, 'gallery follows the saved order');
+    const photosTab = (await h.request('GET', '/dashboard/shop?tab=photos&shop=10', 1)).body;
+    assert.match(photosTab, /data-photo-order/); assert.match(photosTab, /<span class="sd-photo-cover">Cover<\/span>/);
+
+    // Hide a member from the public page without removing them; their reviews leave the page with them.
+    const memberId = h.db.prepare('SELECT id FROM shop_team_members WHERE shop_id = 10 AND pro_id = 12').get().id;
+    await h.request('POST', `/dashboard/shop/members/${memberId}/visibility`, 5, { shop: '20', show: '0' });
+    assert.equal(h.db.prepare('SELECT show_on_page FROM shop_team_members WHERE id = ?').get(memberId).show_on_page, true, 'only this shop’s owner can hide');
+    await h.request('POST', `/dashboard/shop/members/${memberId}/visibility`, 1, { shop: '10', show: '0' });
+    page = (await h.request('GET', '/shop/10', null)).body;
+    assert.doesNotMatch(page, /First Pro/); assert.doesNotMatch(page, /id="reviews"/); assert.match(page, /Second Pro/);
+    assert.equal(h.db.prepare('SELECT status FROM shop_team_members WHERE id = ?').get(memberId).status, 'accepted', 'still on the team');
+    assert.match((await h.request('GET', '/dashboard/shop?tab=team&shop=10', 1)).body, /Hidden from your page/);
+    await h.request('POST', `/dashboard/shop/members/${memberId}/visibility`, 1, { shop: '10', show: '1' });
+    assert.match((await h.request('GET', '/shop/10', null)).body, /First Pro/);
+
+    // Weighted completion, most valuable first.
+    const c = h.P.completion({ hours: {} }, { services: 0, photos: 0, team: 0, pendingInvites: 0 });
+    assert.equal(c.items.reduce((t, i) => t + i.weight, 0), 100); assert.equal(c.percent, 0);
+    assert.deepEqual(plain(c.next.slice(0, 2).map((i) => i.key)), ['cover', 'services']);
+    assert.equal(h.P.completion({ hours: {}, cover_url: 'x' }, { services: 3, pricedServices: 0, photos: 0, team: 0, pendingInvites: 0 }).items.find((i) => i.key === 'services').done, false, 'services need at least one price');
+  } finally { await h.db.close(); }
+});
+
+test('business page helpers: open now, safe images, review names, favorite redirects', () => {
+  const P = load('lib/shop-profile.js', { '../db': {} });
+  const hours = { tue: { open: '09:00', close: '17:00' }, sun: { closed: true } };
+  assert.equal(P.openState(hours, new Date('2026-12-22T17:00:00Z')).text, 'Open until 5 PM', 'Tuesday 10 AM in Denver');
+  assert.equal(P.openState(hours, new Date('2026-12-22T15:00:00Z')).text, 'Opens at 9 AM');
+  assert.equal(P.openState(hours, new Date('2026-12-23T01:00:00Z')).text, 'Closed now');
+  assert.equal(P.openState(hours, new Date('2026-12-20T18:00:00Z')).text, 'Closed today');
+  assert.equal(P.openState(hours, new Date('2026-12-21T18:00:00Z')).known, false, 'a day the owner did not enter says nothing');
+  assert.equal(P.openState({}), null);
+  assert.deepEqual(plain(P.hoursRows(hours).map((r) => r.day)), ['tue', 'sun']);
+  assert.equal(P.imageUrl('/qa-samples/business/sample-business-1.webp'), '/qa-samples/business/sample-business-1.webp');
+  assert.equal(P.imageUrl('/uploads/../../etc/passwd'), '');
+  assert.equal(P.imageUrl('/qa-samples/../secret'), '');
+  assert.equal(P.imageUrl('javascript:alert(1)'), '');
+  const PV = load('lib/shop-profile-view.js', { './shop-profile': P });
+  assert.equal(PV.firstNameInitial('Maya Thompson'), 'Maya T.');
+  assert.equal(PV.firstNameInitial(''), 'Tovara customer');
+  const F = load('lib/favorites.js', { '../db': {} });
+  assert.equal(F.shopFavoriteReturnPath('/shop/12', 9), '/shop/12');
+  assert.equal(F.shopFavoriteReturnPath('//evil.example/x', 9), '/shop/9');
+  assert.equal(F.shopFavoriteReturnPath('https://evil.example/shop/1', 9), '/shop/9');
+  assert.equal(F.shopFavoriteReturnPath('/dashboard/customer', 9), '/dashboard/customer');
+  const signedOut = F.shopFavoriteControl({ id: 9, name: 'Studio <b>' }, { currentUser: null });
+  assert.match(signedOut, /href="\/login\?next=%2Fshop%2F9"/); assert.doesNotMatch(signedOut, /<b>/);
+  assert.equal(F.shopFavoriteControl({ id: 9, name: 'S' }, { currentUser: { role: 'pro' } }), '', 'professionals do not get a Save button');
+
+  // Rendering without any owner content: name-first, factual, no placeholders, no sticky bar without a booking path.
+  const shop = { id: 9, name: 'Factual Salon', city: 'Denver', state: 'CO', claim_status: 'unclaimed', street_address: '1 Main St', hours: {}, social_links: {} };
+  const html = PV.renderProfile({ shop, profile: { categories: [], photos: [], services: [], team: [] } });
+  assert.doesNotMatch(html, /bp-cover|bp-logo|bp-sticky|id="reviews"|id="services"|id="photos"/);
+  assert.match(html, /Claim this business/); assert.match(html, /Business pages are always free/);
+  const booked = PV.renderProfile({ shop: { ...shop, booking_url: 'https://x.vagaro.com/s' }, profile: { categories: [], photos: [], services: [], team: [] } });
+  assert.match(booked, /class="bp-sticky"/); assert.match(booked, /Books on Vagaro/);
 });
