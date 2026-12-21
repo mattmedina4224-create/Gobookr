@@ -1,32 +1,29 @@
 {
-  "created_at": "2026-12-15T11:28:04.638Z",
+  "created_at": "2026-12-21T22:05:36.061Z",
   "staging_only": true,
-  "licensed_shops_scanned": 23360,
-  "licensed_active_candidates": 7435,
-  "mapped_beauty_places": 0,
-  "total_candidates": 6535,
-  "with_websites": 0,
+  "licensed_shops_scanned": 23383,
+  "licensed_active_candidates": 7460,
+  "mapped_beauty_places": 2532,
+  "total_candidates": 8328,
+  "with_websites": 877,
   "category_counts": {
-    "hair": 2049,
-    "shop_category_review": 2259,
-    "nails": 936,
-    "barber": 566,
-    "skincare": 397,
-    "lashes": 105,
-    "waxing": 111,
-    "brows": 44,
-    "salon_suites": 14,
-    "massage": 26,
+    "hair": 2855,
+    "shop_category_review": 2264,
+    "nails": 1253,
+    "barber": 741,
+    "skincare": 465,
+    "lashes": 134,
+    "waxing": 138,
+    "brows": 56,
+    "salon_suites": 25,
+    "massage": 216,
     "permanent_makeup": 7,
-    "spray_tanning": 2,
-    "makeup": 15,
-    "tattoo": 4
+    "spray_tanning": 4,
+    "makeup": 17,
+    "tattoo": 132,
+    "other_beauty": 21
   },
-  "errors": [
-    "fetch failed",
-    "Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-    "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  ],
+  "errors": [],
   "source_fields": [
     {
       "name": "lastName",
@@ -135,7 +132,7 @@
     },
     {
       "licensetype": "ACA",
-      "n": "3360"
+      "n": "3362"
     },
     {
       "licensetype": "ACB",
@@ -147,7 +144,7 @@
     },
     {
       "licensetype": "ACD",
-      "n": "3197"
+      "n": "3204"
     },
     {
       "licensetype": "ACU",
@@ -159,7 +156,7 @@
     },
     {
       "licensetype": "ADDC",
-      "n": "857"
+      "n": "860"
     },
     {
       "licensetype": "AIT",
@@ -171,19 +168,19 @@
     },
     {
       "licensetype": "ANT",
-      "n": "371"
+      "n": "373"
     },
     {
       "licensetype": "AP",
-      "n": "41602"
+      "n": "41616"
     },
     {
       "licensetype": "APE",
-      "n": "92706"
+      "n": "92775"
     },
     {
       "licensetype": "APN",
-      "n": "18853"
+      "n": "18866"
     },
     {
       "licensetype": "APT",
@@ -191,11 +188,11 @@
     },
     {
       "licensetype": "ARC",
-      "n": "19034"
+      "n": "19043"
     },
     {
       "licensetype": "AT",
-      "n": "2483"
+      "n": "2484"
     },
     {
       "licensetype": "AUD",
@@ -203,23 +200,23 @@
     },
     {
       "licensetype": "AV",
-      "n": "891"
+      "n": "893"
     },
     {
       "licensetype": "BAR",
-      "n": "9122"
+      "n": "9132"
     },
     {
       "licensetype": "C-APN",
-      "n": "13761"
+      "n": "13792"
     },
     {
       "licensetype": "CDR",
-      "n": "8036"
+      "n": "8076"
     },
     {
       "licensetype": "CDRH",
-      "n": "3256"
+      "n": "3264"
     },
     {
       "licensetype": "CDS",
@@ -231,7 +228,7 @@
     },
     {
       "licensetype": "CHR",
-      "n": "8918"
+      "n": "8919"
     },
     {
       "licensetype": "C-IV",
@@ -243,31 +240,31 @@
     },
     {
       "licensetype": "COR",
-      "n": "3740"
+      "n": "3748"
     },
     {
       "licensetype": "COS",
-      "n": "77750"
+      "n": "77802"
     },
     {
       "licensetype": "COZ",
-      "n": "25543"
+      "n": "25573"
     },
     {
       "licensetype": "CPA",
-      "n": "39656"
+      "n": "39653"
     },
     {
       "licensetype": "CRM",
-      "n": "97"
+      "n": "98"
     },
     {
       "licensetype": "CRMP",
-      "n": "14"
+      "n": "15"
     },
     {
       "licensetype": "C-RXN",
-      "n": "7926"
+      "n": "7958"
     },
     {
       "licensetype": "CST",
@@ -275,7 +272,7 @@
     },
     {
       "licensetype": "CSW",
-      "n": "17908"
+      "n": "17947"
     },
     {
       "licensetype": "DD",
@@ -283,11 +280,11 @@
     },
     {
       "licensetype": "DEN",
-      "n": "16066"
+      "n": "16068"
     },
     {
       "licensetype": "DH",
-      "n": "12095"
+      "n": "12102"
     },
     {
       "licensetype": "DOCAPN",
@@ -311,7 +308,7 @@
     },
     {
       "licensetype": "DR",
-      "n": "69571"
+      "n": "69593"
     },
     {
       "licensetype": "DRP",
@@ -323,7 +320,7 @@
     },
     {
       "licensetype": "EC",
-      "n": "12596"
+      "n": "12602"
     },
     {
       "licensetype": "ECS",
@@ -331,7 +328,7 @@
     },
     {
       "licensetype": "EL",
-      "n": "5962"
+      "n": "5963"
     },
     {
       "licensetype": "EMB",
@@ -339,19 +336,19 @@
     },
     {
       "licensetype": "EMBP",
-      "n": "27"
+      "n": "30"
     },
     {
       "licensetype": "FD",
-      "n": "59"
+      "n": "62"
     },
     {
       "licensetype": "FDP",
-      "n": "198"
+      "n": "204"
     },
     {
       "licensetype": "FES",
-      "n": "286"
+      "n": "287"
     },
     {
       "licensetype": "FH",
@@ -371,11 +368,11 @@
     },
     {
       "licensetype": "HAAP",
-      "n": "360"
+      "n": "361"
     },
     {
       "licensetype": "HAD",
-      "n": "665"
+      "n": "667"
     },
     {
       "licensetype": "HAT",
@@ -387,11 +384,11 @@
     },
     {
       "licensetype": "HST",
-      "n": "5070"
+      "n": "5075"
     },
     {
       "licensetype": "IN",
-      "n": "10149"
+      "n": "10150"
     },
     {
       "licensetype": "ITR",
@@ -407,7 +404,7 @@
     },
     {
       "licensetype": "JP",
-      "n": "11971"
+      "n": "11978"
     },
     {
       "licensetype": "JPWP",
@@ -415,23 +412,23 @@
     },
     {
       "licensetype": "JW",
-      "n": "33301"
+      "n": "33325"
     },
     {
       "licensetype": "LA",
-      "n": "1842"
+      "n": "1846"
     },
     {
       "licensetype": "LOCAL",
-      "n": "7704"
+      "n": "7708"
     },
     {
       "licensetype": "LPC",
-      "n": "20919"
+      "n": "20957"
     },
     {
       "licensetype": "LPCC",
-      "n": "12354"
+      "n": "12392"
     },
     {
       "licensetype": "LPP",
@@ -439,7 +436,7 @@
     },
     {
       "licensetype": "LSW",
-      "n": "9608"
+      "n": "9622"
     },
     {
       "licensetype": "LTD",
@@ -451,11 +448,11 @@
     },
     {
       "licensetype": "MAN",
-      "n": "26243"
+      "n": "26270"
     },
     {
       "licensetype": "ME",
-      "n": "13542"
+      "n": "13546"
     },
     {
       "licensetype": "METPE",
@@ -475,11 +472,11 @@
     },
     {
       "licensetype": "MFT",
-      "n": "3386"
+      "n": "3392"
     },
     {
       "licensetype": "MFTC",
-      "n": "1787"
+      "n": "1791"
     },
     {
       "licensetype": "MI",
@@ -487,7 +484,7 @@
     },
     {
       "licensetype": "MINS",
-      "n": "742"
+      "n": "745"
     },
     {
       "licensetype": "MIV",
@@ -499,7 +496,7 @@
     },
     {
       "licensetype": "MP",
-      "n": "9445"
+      "n": "9447"
     },
     {
       "licensetype": "MPTPE",
@@ -508,6 +505,10 @@
     {
       "licensetype": "MPWP",
       "n": "198"
+    },
+    {
+      "licensetype": "MSA",
+      "n": "1"
     },
     {
       "licensetype": "MSAC",
@@ -687,7 +688,7 @@
     },
     {
       "licensetype": "MSMAN",
-      "n": "24"
+      "n": "25"
     },
     {
       "licensetype": "MSME",
@@ -727,7 +728,7 @@
     },
     {
       "licensetype": "MSMT",
-      "n": "24"
+      "n": "25"
     },
     {
       "licensetype": "MSMWM",
@@ -743,7 +744,7 @@
     },
     {
       "licensetype": "MSNA",
-      "n": "85"
+      "n": "86"
     },
     {
       "licensetype": "MSND",
@@ -751,7 +752,7 @@
     },
     {
       "licensetype": "MSNHA",
-      "n": "3"
+      "n": "4"
     },
     {
       "licensetype": "MSNLC",
@@ -779,7 +780,7 @@
     },
     {
       "licensetype": "MSP",
-      "n": "225"
+      "n": "230"
     },
     {
       "licensetype": "MSPA",
@@ -819,7 +820,7 @@
     },
     {
       "licensetype": "MSPP",
-      "n": "116"
+      "n": "121"
     },
     {
       "licensetype": "MSPRO",
@@ -915,7 +916,7 @@
     },
     {
       "licensetype": "MT",
-      "n": "28827"
+      "n": "28853"
     },
     {
       "licensetype": "MWM",
@@ -931,7 +932,7 @@
     },
     {
       "licensetype": "NA",
-      "n": "196975"
+      "n": "197145"
     },
     {
       "licensetype": "ND",
@@ -951,7 +952,7 @@
     },
     {
       "licensetype": "NMCF",
-      "n": "119"
+      "n": "122"
     },
     {
       "licensetype": "NMDE",
@@ -959,11 +960,11 @@
     },
     {
       "licensetype": "NMF",
-      "n": "122"
+      "n": "124"
     },
     {
       "licensetype": "NMIT",
-      "n": "812"
+      "n": "813"
     },
     {
       "licensetype": "NMTP",
@@ -971,7 +972,7 @@
     },
     {
       "licensetype": "NOF",
-      "n": "58"
+      "n": "59"
     },
     {
       "licensetype": "NR",
@@ -999,7 +1000,7 @@
     },
     {
       "licensetype": "OPT",
-      "n": "3793"
+      "n": "3794"
     },
     {
       "licensetype": "OPV",
@@ -1007,15 +1008,15 @@
     },
     {
       "licensetype": "OSP",
-      "n": "3577"
+      "n": "3580"
     },
     {
       "licensetype": "OT",
-      "n": "9096"
+      "n": "9105"
     },
     {
       "licensetype": "OTA",
-      "n": "2017"
+      "n": "2020"
     },
     {
       "licensetype": "OTAP",
@@ -1031,15 +1032,15 @@
     },
     {
       "licensetype": "PA",
-      "n": "10329"
+      "n": "10340"
     },
     {
       "licensetype": "PAR",
-      "n": "3843"
+      "n": "3845"
     },
     {
       "licensetype": "PC",
-      "n": "5493"
+      "n": "5498"
     },
     {
       "licensetype": "PCS",
@@ -1047,7 +1048,7 @@
     },
     {
       "licensetype": "PDO",
-      "n": "2174"
+      "n": "2177"
     },
     {
       "licensetype": "PDT",
@@ -1059,11 +1060,11 @@
     },
     {
       "licensetype": "PE",
-      "n": "63888"
+      "n": "63914"
     },
     {
       "licensetype": "PHA",
-      "n": "19587"
+      "n": "19589"
     },
     {
       "licensetype": "PHACS",
@@ -1071,11 +1072,11 @@
     },
     {
       "licensetype": "PHAT",
-      "n": "11965"
+      "n": "11977"
     },
     {
       "licensetype": "PHATP",
-      "n": "17901"
+      "n": "17951"
     },
     {
       "licensetype": "PI1",
@@ -1083,7 +1084,7 @@
     },
     {
       "licensetype": "PLS",
-      "n": "4054"
+      "n": "4056"
     },
     {
       "licensetype": "PMT",
@@ -1091,7 +1092,7 @@
     },
     {
       "licensetype": "PN",
-      "n": "50911"
+      "n": "50920"
     },
     {
       "licensetype": "POD",
@@ -1103,7 +1104,7 @@
     },
     {
       "licensetype": "PSLP",
-      "n": "1668"
+      "n": "1670"
     },
     {
       "licensetype": "PSP",
@@ -1111,11 +1112,11 @@
     },
     {
       "licensetype": "PSY",
-      "n": "7475"
+      "n": "7483"
     },
     {
       "licensetype": "PSYC",
-      "n": "3882"
+      "n": "3884"
     },
     {
       "licensetype": "PSYRX",
@@ -1123,11 +1124,11 @@
     },
     {
       "licensetype": "PTA",
-      "n": "3975"
+      "n": "3977"
     },
     {
       "licensetype": "PTL",
-      "n": "21735"
+      "n": "21741"
     },
     {
       "licensetype": "PTLP",
@@ -1135,7 +1136,7 @@
     },
     {
       "licensetype": "PVI",
-      "n": "26"
+      "n": "31"
     },
     {
       "licensetype": "PVT",
@@ -1143,7 +1144,7 @@
     },
     {
       "licensetype": "REG",
-      "n": "23360"
+      "n": "23383"
     },
     {
       "licensetype": "RME",
@@ -1151,15 +1152,15 @@
     },
     {
       "licensetype": "RMT",
-      "n": "364"
+      "n": "365"
     },
     {
       "licensetype": "RN",
-      "n": "240437"
+      "n": "240537"
     },
     {
       "licensetype": "RP",
-      "n": "2657"
+      "n": "2659"
     },
     {
       "licensetype": "RPWP",
@@ -1167,11 +1168,11 @@
     },
     {
       "licensetype": "RTL",
-      "n": "11371"
+      "n": "11380"
     },
     {
       "licensetype": "RW",
-      "n": "6590"
+      "n": "6599"
     },
     {
       "licensetype": "RWWP",
@@ -1179,11 +1180,11 @@
     },
     {
       "licensetype": "RXN",
-      "n": "13104"
+      "n": "13133"
     },
     {
       "licensetype": "SA",
-      "n": "2558"
+      "n": "2560"
     },
     {
       "licensetype": "SEC",
@@ -1191,11 +1192,11 @@
     },
     {
       "licensetype": "SLP",
-      "n": "7237"
+      "n": "7243"
     },
     {
       "licensetype": "SPDO",
-      "n": "416"
+      "n": "418"
     },
     {
       "licensetype": "SPN",
@@ -1207,11 +1208,11 @@
     },
     {
       "licensetype": "ST",
-      "n": "7692"
+      "n": "7698"
     },
     {
       "licensetype": "SWC",
-      "n": "2966"
+      "n": "2973"
     },
     {
       "licensetype": "SWP",
@@ -1359,11 +1360,11 @@
     },
     {
       "licensetype": "VET",
-      "n": "14088"
+      "n": "14094"
     },
     {
       "licensetype": "VT",
-      "n": "4571"
+      "n": "4581"
     },
     {
       "licensetype": "WC",
@@ -1375,7 +1376,7 @@
     },
     {
       "licensetype": "WHO",
-      "n": "1962"
+      "n": "1964"
     },
     {
       "licensetype": "WI",
@@ -1444,7 +1445,7 @@
       "text": "Massage Therapists Provisional Massage Therapist (Historic Only) PMT Individual Do not renew"
     }
   ],
-  "overpass_endpoint": null,
+  "overpass_endpoint": "https://overpass-api.de/api/interpreter",
   "note": "License or OSM listing alone is not sufficient to assert current operation. Verify websites, physical location and category before publishing.",
   "attribution": "OpenStreetMap data © OpenStreetMap contributors; ODbL applies https://www.openstreetmap.org/copyright"
 }
