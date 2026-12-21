@@ -53,10 +53,12 @@ const where = (ctx, fallback) => (/^\/dashboard\/shop\?shop=\d+&(step=[1-6]|tab=
 const origin = (ctx) => process.env.APP_URL || (ctx.req?.headers?.host ? `https://${ctx.req.headers.host}` : 'https://gobookr.com');
 
 function dashboardData(ctx, shop, extra = {}) {
-  const profile = P.loadProfile(shop.id, { fresh: true });
+  const profile = P.loadProfile(shop.id, { fresh: true, includeHidden: true });
   const team = P.teamForOwner(shop.id);
   const pendingInvites = team.filter((m) => m.status === 'pending').length;
-  const completion = P.completion(shop, { services: profile.services.length, photos: profile.photos.length, team: profile.team.length, pendingInvites });
+  const shownTeam = profile.team.filter((m) => m.show_on_page !== false).length;
+  const completion = P.completion(shop, { services: profile.services.length, pricedServices: profile.services.filter((s) => s.price_cents != null).length,
+    photos: profile.photos.length, team: shownTeam, pendingInvites });
   const suggestedStep = (completion.next[0] && completion.next[0].step) || 6;
   const user = ctx.currentUser || {};
   // The owner's own professional profile, for the business ↔ personal workspace switch (never its analytics).
@@ -64,7 +66,7 @@ function dashboardData(ctx, shop, extra = {}) {
   try { pro = db.prepare('SELECT id, business_name, profile_photo_url FROM pro_profiles WHERE user_id = ? ORDER BY id LIMIT 1').get(user.id) || null; } catch (_) { pro = null; }
   return { csrf: ctx.session?.csrf_token || '', profile, team, pendingInvites, completion, suggestedStep, sponsorship: sponsorshipEnabled(), inviteLinks: [],
     user: { email: user.email, name: user.name, role: user.role }, pro,
-    analytics: ShopAnalytics.summary(shop.id), activity: activityFor(shop, profile, team),
+    analytics: ShopAnalytics.summary(shop.id), saves: P.shopSaveCount(shop.id), activity: activityFor(shop, profile, team),
     // Hiring (Business Pro) and Merch Studio are not released yet; their sections say so instead of linking nowhere.
     flags: { hiring: false, merch: false }, ...extra };
 }
@@ -341,6 +343,26 @@ module.exports = function (router) {
   });
 
   // Photos: caption/type, delete, reorder. All scoped by shop_id of a shop this user owns.
+  // Drag-and-drop order (JSON from the photo manager; a plain form post also works). Registered before /photos/:id.
+  router.post('/dashboard/shop/photos/order', async (ctx) => {
+    const o = owner(ctx, { json: /application\/json/.test(String(ctx.req?.headers?.accept || '')) }); if (!o) return;
+    const json = /application\/json/.test(String(ctx.req?.headers?.accept || ''));
+    try {
+      const ids = Array.isArray(ctx.body.ids) ? ctx.body.ids : String(ctx.body.ids || '').split(',').filter(Boolean);
+      P.setPhotoOrder(o.shop.id, ids);
+      if (json) return sendJson(ctx.res, 200, { ok: true });
+      back(ctx, o.shop, 'tab=photos', 'Order updated.');
+    } catch (err) {
+      if (!(err instanceof P.InputError)) throw err;
+      if (json) return sendJson(ctx.res, 409, { ok: false, error: err.message });
+      back(ctx, o.shop, 'tab=photos', err.message, 'error');
+    }
+  });
+  router.post('/dashboard/shop/photos/:id/cover', async (ctx) => {
+    const o = owner(ctx); if (!o) return;
+    const row = P.setCoverFromPhoto(o.shop.id, ctx.currentUser.id, ctx.params.id);
+    back(ctx, o.shop, where(ctx, 'tab=photos'), row ? 'Cover photo updated.' : 'Photo not found.', row ? 'success' : 'error');
+  });
   router.post('/dashboard/shop/photos/:id', async (ctx) => {
     const o = owner(ctx); if (!o) return;
     const kind = P.PHOTO_KINDS[ctx.body.kind] ? ctx.body.kind : 'other';
@@ -504,6 +526,17 @@ module.exports = function (router) {
     const o = owner(ctx); if (!o) return;
     P.moveMember(o.shop.id, Number(ctx.params.id), ctx.body.dir === 'up' ? 'up' : 'down');
     back(ctx, o.shop, 'tab=team', 'Team order updated.');
+  });
+  router.post('/dashboard/shop/members/:id/visibility', async (ctx) => {
+    const o = owner(ctx); if (!o) return;
+    try {
+      const show = ctx.body.show === '1';
+      const row = P.setMemberVisibility(o.shop.id, Number(ctx.params.id), show);
+      back(ctx, o.shop, 'tab=team', row ? (show ? 'Shown on your public page.' : 'Hidden from your public page. They stay on your team.') : 'Team member not found.', row ? 'success' : 'error');
+    } catch (err) {
+      if (!(err instanceof P.InputError)) throw err;
+      back(ctx, o.shop, 'tab=team', err.message, 'error');
+    }
   });
   router.post('/dashboard/shop/invites/:id/cancel', async (ctx) => {
     const o = owner(ctx); if (!o) return;

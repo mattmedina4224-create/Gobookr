@@ -91,3 +91,57 @@
     });
   });
 })();
+
+// Gallery order: drag a photo (mouse) or its handle (touch) to a new place; saved straight away.
+// The ↑/↓ buttons do the same without JavaScript.
+(() => {
+  const list = document.querySelector('[data-photo-order]');
+  if (!list || list.children.length < 2) return;
+  const status = document.querySelector('[data-order-status]');
+  const ids = () => [...list.querySelectorAll('.sd-photo')].map((li) => li.dataset.id);
+  let saved = ids().join(','), dragging = null;
+  const renumber = () => [...list.querySelectorAll('.sd-photo')].forEach((li, i, all) => {
+    const pos = li.querySelector('.sd-photo-pos'); if (pos) pos.textContent = String(i + 1);
+    const up = li.querySelector('[formaction$="dir=up"]'), down = li.querySelector('[formaction$="dir=down"]');
+    if (up) up.disabled = i === 0; if (down) down.disabled = i === all.length - 1;
+  });
+  async function save() {
+    const now = ids(); if (now.join(',') === saved) return;
+    if (status) status.textContent = 'Saving order…';
+    try {
+      const res = await fetch('/dashboard/shop/photos/order', { method: 'POST', credentials: 'same-origin',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify({ _csrf: list.dataset.csrf, shop: list.dataset.shop, ids: now }) });
+      const out = await res.json().catch(() => ({}));
+      if (!res.ok || !out.ok) throw new Error(out.error || 'We couldn’t save that order. Refresh and try again.');
+      saved = now.join(','); if (status) status.textContent = 'Order saved.';
+    } catch (err) { if (status) status.textContent = err.message; }
+  }
+  const itemAt = (x, y) => { const li = document.elementFromPoint(x, y)?.closest('.sd-photo'); return li && li !== dragging && list.contains(li) ? li : null; };
+  list.addEventListener('pointerdown', (ev) => {
+    const handle = ev.pointerType === 'mouse' ? ev.target.closest('.sd-photo-thumb') : ev.target.closest('[data-grip]');
+    const li = handle?.closest('.sd-photo');
+    if (!li || ev.button > 0) return;
+    ev.preventDefault(); dragging = li; li.classList.add('is-dragging'); try { li.setPointerCapture?.(ev.pointerId); } catch (_) { /* synthetic pointer */ }
+  });
+  // While dragging near the top or bottom of the screen, scroll so far-away positions can be reached.
+  let lastY = null, scroller = null;
+  const autoscroll = () => {
+    if (!dragging || lastY == null) { scroller = null; return; }
+    const edge = 90, h = window.innerHeight;
+    const step = lastY < edge ? -Math.ceil((edge - lastY) / 6) : lastY > h - edge ? Math.ceil((lastY - (h - edge)) / 6) : 0;
+    if (step) window.scrollBy(0, step);
+    scroller = requestAnimationFrame(autoscroll);
+  };
+  list.addEventListener('pointermove', (ev) => {
+    if (!dragging) return;
+    lastY = ev.clientY; if (!scroller) scroller = requestAnimationFrame(autoscroll);
+    const over = itemAt(ev.clientX, ev.clientY); if (!over) return;
+    const r = over.getBoundingClientRect();
+    const sameRow = Math.abs(ev.clientY - (r.top + r.height / 2)) < r.height / 2;
+    const after = sameRow ? ev.clientX > r.left + r.width / 2 : ev.clientY > r.top + r.height / 2;
+    list.insertBefore(dragging, after ? over.nextSibling : over); renumber();
+  });
+  const end = () => { if (!dragging) return; dragging.classList.remove('is-dragging'); dragging = null; lastY = null; renumber(); save(); };
+  list.addEventListener('pointerup', end); list.addEventListener('pointercancel', end);
+  list.addEventListener('dragstart', (ev) => ev.preventDefault());
+})();
