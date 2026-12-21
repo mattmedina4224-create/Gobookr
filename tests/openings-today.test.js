@@ -98,14 +98,14 @@ test('opening cards lead to a focused tracked booking path', () => {
 
 
 test('professional profiles surface genuine same-day availability', () => {
-  const src = read('routes/public.js');
-  const css = read('public/styles.css');
+  const src = read('lib/profile-page.js');
+  const css = read('public/gobookr-ui.css');
   assert.match(src, /Profile opening lookup failed/);
   assert.match(src, /status = 'published'.*campaign_type IN \('openings-today','last-minute'\).*created_at >= CURRENT_DATE/s);
-  assert.match(src, /class="profile-opening-banner"/);
+  assert.match(src, /class="pp-opening"/);
   assert.match(src, /source=profile-opening/);
   assert.match(src, /Confirm availability when you book/);
-  assert.match(css, /\.profile-opening-banner/);
+  assert.match(css, /\.pp-opening \{/);
 });
 
 
@@ -200,7 +200,7 @@ test('opening detail pages are shareable and have rich social metadata', () => {
 
 
 test('Openings Today uses one explicit marketplace day boundary everywhere', () => {
-  const source = fs.readFileSync(path.join(__dirname, '..', 'routes', 'public.js'), 'utf8');
+  const source = fs.readFileSync(path.join(__dirname, '..', 'routes', 'public.js'), 'utf8') + fs.readFileSync(path.join(__dirname, '..', 'lib', 'profile-page.js'), 'utf8');
   const currentDateChecks = source.match(/created_at >= CURRENT_DATE/g) || [];
   assert.equal(currentDateChecks.length, 3, 'listing, opening detail, and profile banner must share the same day rule');
 });

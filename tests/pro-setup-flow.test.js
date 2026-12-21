@@ -22,7 +22,7 @@ function app({storageReady=false}={}) {
   }; } };
   const routes = new Map(); const router={get:(url,handler)=>routes.set('GET '+url,handler),post:(url,handler)=>routes.set('POST '+url,handler)};
   const load = (file, dependencies={}) => {const module={exports:{}};vm.runInNewContext(fs.readFileSync(path.join(__dirname,'..',file),'utf8'),{module,exports:module.exports,URL,Buffer,console,process:{env:storageReady?{SUPABASE_URL:'https://fixture.supabase.co',SUPABASE_SERVICE_ROLE_KEY:'test-only'}:{}},fetch:async()=>({ok:true,status:200}),AbortController,setTimeout,clearTimeout,require(id){if(id==='../db')return db;if(id==='../lib/layout')return {layout:({body})=>body};if(id==='../lib/favorites')return {currentSaves:()=>0};if(dependencies[id])return dependencies[id];if(id.startsWith('node:'))return require(id);return require(path.resolve(path.dirname(path.join(__dirname,'..',file)),id));}});return module.exports;};
-  const onboarding=load('routes/onboarding.js');onboarding(router);load('routes/pro.js',{'./onboarding':onboarding})(router);
+  const onboarding=load('routes/onboarding.js');onboarding(router);load('routes/pro.js',{'./onboarding':onboarding,'../lib/portfolio':load('lib/portfolio.js'),'../lib/profile-page':{profilePath:(p)=>'/pro/'+p.id,siteOrigin:()=>'https://gettovara.com'}})(router);
   async function request(method,url,body={},query={},user={id:7,role:'pro'},files={}) {const res={writeHead(status,headers){this.status=status;this.headers=headers;},end(html){this.html=html;}};await routes.get(method+' '+url)({res,body,query,files,currentUser:user,session:{csrf_token:'test-csrf'},params:{}});return res;}
   return {request,profile,photos,services};
 }

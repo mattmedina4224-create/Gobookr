@@ -8,11 +8,10 @@ const COMPLETENESS_ORDER = " ORDER BY (pro_profiles.claim_status = 'claimed') DE
 
 const db = require('../db');
 const { favoriteIds, favoriteControl } = require('../lib/favorites');
-const { followIds, followControl, publicUpdates, renderUpdate } = require('../lib/following');
 const { layout } = require('../lib/layout');
 const { send, redirect, flashFromQuery } = require('../lib/http');
-const { escapeHtml, money, slugCategory, avgRating, stars, initialsFrom } = require('../lib/util');
-const { identifyBookingPlatform, isDirectoryPage } = require('../lib/booking-platforms');
+const { escapeHtml, money, slugCategory, avgRating } = require('../lib/util');
+const { isDirectoryPage } = require('../lib/booking-platforms');
 const { isProPubliclyVisible } = require('../lib/subscription');
 const { sendNotFound } = require('../lib/not-found');
 const profilePage = require('../lib/profile-page');
@@ -47,30 +46,8 @@ function safeExternalUrl(value) {
   if (!clean || clean.length > 2048) return '';
   try { const url = new URL(clean); if (!['http:', 'https:'].includes(url.protocol) || !url.hostname) return ''; url.username = ''; url.password = ''; return url.toString(); } catch (_) { return ''; }
 }
-function categoriesForPro(proId) {
-  const rows = db.prepare('SELECT category FROM pro_categories WHERE pro_id = ? ORDER BY category').all(proId);
-  return rows.length ? rows.map((row) => row.category) : [];
-}
 function categoryBadges(categories) { return (categories || []).map((category) => `<span class="badge category">${escapeHtml(slugCategory(category))}</span>`).join(' '); }
 function verifiedBadge() { return `<span class="verified-badge" title="License verified by Tovara" aria-label="License verified by Tovara"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.2 2.1 3-.4.9 2.9 2.7 1.4-.9 2.9 1.3 2.7-2.4 1.8-.1 3-3 .5-2 2.3-2.7-1.3-2.7 1.3-2-2.3-3-.5-.1-3-2.4-1.8 1.3-2.7-.9-2.9 2.7-1.4.9-2.9 3 .4L12 2.5z"/><path d="M8.4 12.1l2.2 2.2 5-5" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>`; }
-function claimBadge(pro) {
-  if (pro.claim_status === 'unclaimed') return `<span class="badge" style="background:var(--gb-iris-wash);color:var(--gb-midnight);border:1px solid var(--gb-iris-line);">Unclaimed profile</span>`;
-  if (pro.claim_status === 'claim_pending') return `<span class="badge" style="background:#f7f7f7;color:#555;border:1px solid #ddd;">Claim pending</span>`;
-  return '';
-}
-// Facts we already store about a professional, shown so sparse imported profiles stay useful.
-function profileGlance(pro, bookingUrl) {
-  const rows = [];
-  if (pro.workplace_name && pro.workplace_name !== pro.business_name) rows.push(['Works at', escapeHtml(pro.workplace_name)]);
-  const street = [pro.street_address, pro.suite].filter(Boolean).join(', ');
-  const place = [pro.city, [pro.state, pro.zip_code].filter(Boolean).join(' ')].filter(Boolean).join(', ');
-  if (street || place) rows.push(['Location', escapeHtml([street, place].filter(Boolean).join(', '))]);
-  const platform = bookingUrl ? identifyBookingPlatform(bookingUrl) : null;
-  if (platform) rows.push(['Books through', escapeHtml(platform.name)]);
-  if (Number(pro.years_experience) > 0) rows.push(['Experience', `${Number(pro.years_experience)} years`]);
-  if (!rows.length) return '';
-  return `<div class="panel profile-glance"><h2>At a glance</h2><dl class="gb-facts">${rows.map(([label, value]) => `<div><dt>${label}</dt><dd>${value}</dd></div>`).join('')}</dl></div>`;
-}
 
 // Service shortcuts with illustrative photos at the top of search results.
 const SEARCH_SERVICE_PHOTOS = [
@@ -145,12 +122,6 @@ function businessCard(shop) {
     '<div class="market-specialties">' + escapeHtml(((published && (shop.tagline || shop.description)) || labels.join(' · ') || 'Local service business').slice(0, 140)) + '</div>' +
     '<div class="market-meta">' + (location ? '<span class="market-place">' + escapeHtml(location) + '</span>' : '') + distanceHtml + '</div>' +
     '<span class="view-profile">' + action + '</span></div></a>';
-}
-
-function socialLinks(pro) {
-  const links = [['Instagram', safeExternalUrl(pro.instagram_url)], ['TikTok', safeExternalUrl(pro.tiktok_url)], ['Facebook', safeExternalUrl(pro.facebook_url)], ['Website', safeExternalUrl(pro.website_url)]].filter(([, url]) => url);
-  if (!links.length) return '';
-  return `<div class="panel"><h3>Around the web</h3><div style="display:flex;flex-wrap:wrap;gap:8px;">${links.map(([label, url]) => `<a class="btn secondary small" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">${label} <span aria-hidden="true">↗</span></a>`).join('')}</div></div>`;
 }
 
 module.exports = function (router) {
