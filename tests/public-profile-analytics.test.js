@@ -51,14 +51,15 @@ test('public profile hides empty sections for customers and guides owners instea
 
 
 test('professional structured data can use a real portfolio image when no avatar exists', () => {
-  assert.match(src, /image: page\.headshot \|\| \(page\.featured \|\| portfolio\[0\] \|\| \{\}\)\.src \|\| undefined/);
+  assert.match(src, /image: absoluteImage\(page\.headshot\) \|\| absoluteImage\(\(page\.featured \|\| portfolio\[0\] \|\| \{\}\)\.src\) \|\| undefined/);
   assert.match(src, /'@type': 'Person'/);
 });
 
 
 test('professional pages pass a safe photo into social share metadata', () => {
   // Only https images (cover, headshot, first photo) go into link previews; headshots pass safeImageUrl.
-  assert.match(src, /shareImage: \(page\.featured && page\.featured\.src && page\.featured\.src\.startsWith\('https:\/\/'\) \? page\.featured\.src : ''\) \|\| page\.headshot/);
+  assert.match(src, /shareImage: absoluteImage\(page\.featured && page\.featured\.src\) \|\| absoluteImage\(page\.headshot\)/);
+  assert.match(src, /const absoluteImage = \(src\) => \{ const v = String\(src \|\| ''\); if \(v\.startsWith\('https:\/\/'\)\) return v;/);
   assert.match(profileSrc, /const headshot = safeImageUrl\(pro\.profile_photo_url\);/);
   const layout = fs.readFileSync(path.join(__dirname, '..', 'lib', 'layout.js'), 'utf8');
   assert.match(layout, /property="og:image"/);
