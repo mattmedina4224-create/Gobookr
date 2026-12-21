@@ -15,6 +15,9 @@ const { dashboardNav, renderDashboard, PRO_NAV_ITEMS } = require('../lib/pro-das
 const { mergeSetupProfile, setupDestination, PROFILE_FIELDS } = require('../lib/pro-setup');
 const { renderSetupPage } = require('./onboarding');
 const { PROFESSIONAL_CATEGORIES } = require('../lib/pro-categories');
+const portfolioStore = require('../lib/portfolio');
+const { completion: profileCompletion } = require('../lib/profile-completion');
+const { profilePath, siteOrigin } = require('../lib/profile-page');
 const PROFILE_CATEGORIES = PROFESSIONAL_CATEGORIES.map((item) => [item.value, item.label]);
 
 function storageConfig() {
@@ -161,12 +164,25 @@ function dashNav(active) {
   return dashboardNav(active, PRO_NAV_ITEMS);
 }
 
-function portfolioTile(item, i, gradientFor) {
-  const visual = item.image_url ? `<img src="${escapeHtml(item.image_url)}" alt="${escapeHtml(item.caption || 'Portfolio photo')}" loading="lazy" decoding="async" style="width:100%; height:100%; object-fit:cover; display:block;" />` : `<span>${escapeHtml(item.caption)}</span>`;
-  const background = item.image_url ? 'background:#eee;' : `background:${gradientFor(i)};`;
-  return `<div class="portfolio-item" style="${background} overflow:hidden;">${visual}</div>`;
-}
 
+
+// Profile strength + shareable link, shown on the overview and the profile editor. One small counting query.
+function profileStrengthCard(profile, ctx, { compact = false } = {}) {
+  let counts = { photos: 0, services: 0, priced: 0 };
+  try {
+    counts = db.prepare(`SELECT (SELECT COUNT(*) FROM portfolio_items WHERE pro_id = ? AND COALESCE(image_url, '') <> '') AS photos,
+      (SELECT COUNT(*) FROM services WHERE pro_id = ?) AS services, (SELECT COUNT(*) FROM services WHERE pro_id = ? AND price > 0) AS priced`).get(profile.id, profile.id, profile.id) || counts;
+  } catch (err) { console.error('Profile strength counts unavailable', err && err.message); }
+  let featured = false;
+  if (portfolioStore.orderingSupported()) { try { featured = Boolean(db.prepare('SELECT 1 AS f FROM portfolio_items WHERE pro_id = ? AND is_featured LIMIT 1').get(profile.id)); } catch (_) {} }
+  const c = profileCompletion(profile, { photos: Number(counts.photos), services: Number(counts.services), pricedServices: Number(counts.priced), featured });
+  const shareUrl = siteOrigin(ctx) + profilePath(profile);
+  const steps = c.next.slice(0, compact ? 2 : 4);
+  return `<section class="pc-card" aria-labelledby="pc-title"><div class="pc-head"><div><h2 id="pc-title">Profile strength: ${c.percent}%</h2><p>${c.percent >= 100 ? 'Your profile is complete. Keep your photos fresh and share your link.' : 'Complete profiles get more clicks to book. Here is what will help most.'}</p></div><div class="pp-meter" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${c.percent}" aria-label="Profile strength"><b style="width:${c.percent}%"></b></div></div>
+    ${steps.length ? `<ol class="pc-steps">${steps.map((s) => `<li><a href="${s.href}"><span><strong>${escapeHtml(s.label)}</strong><small>${escapeHtml(s.why)}${s.detail ? ' · ' + escapeHtml(s.detail) : ''}</small></span><em>+${s.weight}%</em></a></li>`).join('')}</ol>` : ''}
+    ${profile.onboarding_completed ? `<div class="pc-share"><label class="pp-sr" for="pc-link">Your profile link</label><input id="pc-link" type="text" readonly value="${escapeHtml(shareUrl)}" data-copy-source /><button type="button" class="btn secondary small" data-copy="#pc-link">Copy link</button><a class="btn secondary small" href="${escapeHtml(profilePath(profile))}">View profile</a><span class="pf-status" role="status" aria-live="polite" data-copy-status></span></div>` : ''}
+  </section><script src="/pro-share.js?v=1" defer></script>`;
+}
 
 function setupRedirect(ctx, profile, allowed, destination) {
   const setupStep = String(ctx.body._setup_step || '');
@@ -248,6 +264,7 @@ module.exports = function (router) {
       campaignViews, campaignClicks, liveOpenings, csrf: ctx.session.csrf_token,
       setupCompleted: ctx.query.setup === 'complete',
       emailConfirmation: require('../lib/email-confirmation').dashboardConfirmation(profile, ctx.currentUser),
+      strengthCard: profileStrengthCard(profile, ctx),
     }, dashNav('overview'));
     send(ctx.res, layout({ title: 'Pro dashboard', currentUser: ctx.currentUser, session: ctx.session, flash: flashFromQuery(ctx.query), body }));
   });
@@ -495,7 +512,7 @@ module.exports = function (router) {
     const locationStatus = Number.isFinite(Number(profile.latitude)) && Number.isFinite(Number(profile.longitude))
       ? '<span style="color:#067647;font-weight:700;">Location ready for mileage</span>'
       : '<span class="muted">Location will be refreshed from this address when you save.</span>';
-    const body = `<section class="section container"><div class="dash-layout">${dashNav('profile')}<div><h1>Profile &amp; services</h1><div class="panel pro-identity-panel"><h3>Your professional profile</h3><p class="muted">This is how customers recognize you across Tovara.</p><div class="pro-identity-photo">${profile.profile_photo_url ? `<img src="${escapeHtml(profile.profile_photo_url)}" alt="Your profile photo" />` : `<div class="avatar lg accent-${escapeHtml(profile.accent)}">${escapeHtml(profile.initials || "GB")}</div>`}</div><form method="POST" action="/dashboard/pro/profile-photo" enctype="multipart/form-data" class="pro-photo-form" id="profile-photo-form"><input type="hidden" name="_csrf" value="${escapeHtml(ctx.session.csrf_token)}" /><label class="btn secondary" for="profile_photo">Choose photo</label><input id="profile_photo" name="image" type="file" accept="image/jpeg,image/png,image/webp" required /><button class="btn" type="button" id="profile-photo-crop" disabled>Save photo</button><div class="helptext">Choose from Photos, Camera, or Files. You can crop and position your photo before saving.</div></form>${profile.profile_photo_url ? `<form method="POST" action="/dashboard/pro/profile-photo/remove" class="pro-photo-remove"><input type="hidden" name="_csrf" value="${escapeHtml(ctx.session.csrf_token)}" /><button class="btn ghost small" type="submit">Remove photo</button></form>` : ''}<dialog id="profile-crop-dialog" class="profile-crop-dialog"><form method="dialog"><div class="crop-dialog-head"><strong>Crop profile photo</strong><button class="crop-close" value="cancel" aria-label="Close">×</button></div><div class="crop-stage"><canvas id="profile-crop-canvas" width="640" height="640"></canvas></div><label class="crop-zoom">Zoom <input id="profile-crop-zoom" type="range" min="1" max="3" value="1" step="0.01" /></label><p class="helptext">Drag the photo to position it inside the circle.</p><div class="crop-actions"><button class="btn secondary" value="cancel">Cancel</button><button class="btn" type="button" id="profile-crop-save">Use photo</button></div></form></dialog><script src="/profile-photo-crop.js" defer></script></div><div class="panel professional-details-panel"><h3>Professional details</h3><p class="muted">Start with the identity customers will see when they find you.</p><form id="profile-categories-form" method="POST" action="/dashboard/pro/categories"><input type="hidden" name="_csrf" value="${escapeHtml(ctx.session.csrf_token)}" /></form><form method="POST" action="/dashboard/pro/profile"><input type="hidden" name="_csrf" value="${escapeHtml(ctx.session.csrf_token)}" /><div class="profile-identity-fields"><div class="field"><label for="business_name">Display / professional name</label><input id="business_name" name="business_name" value="${escapeHtml(profile.business_name)}" maxlength="120" autocomplete="name" required /></div>
+    const body = `<section class="section container"><div class="dash-layout">${dashNav('profile')}<div><h1>Profile &amp; services</h1>${profileStrengthCard(profile, ctx, { compact: true })}<div class="panel pro-identity-panel"><h3>Your professional profile</h3><p class="muted">This is how customers recognize you across Tovara.</p><div class="pro-identity-photo">${profile.profile_photo_url ? `<img src="${escapeHtml(profile.profile_photo_url)}" alt="Your profile photo" />` : `<div class="avatar lg accent-${escapeHtml(profile.accent)}">${escapeHtml(profile.initials || "GB")}</div>`}</div><form method="POST" action="/dashboard/pro/profile-photo" enctype="multipart/form-data" class="pro-photo-form" id="profile-photo-form"><input type="hidden" name="_csrf" value="${escapeHtml(ctx.session.csrf_token)}" /><label class="btn secondary" for="profile_photo">Choose photo</label><input id="profile_photo" name="image" type="file" accept="image/jpeg,image/png,image/webp" required /><button class="btn" type="button" id="profile-photo-crop" disabled>Save photo</button><div class="helptext">Choose from Photos, Camera, or Files. You can crop and position your photo before saving.</div></form>${profile.profile_photo_url ? `<form method="POST" action="/dashboard/pro/profile-photo/remove" class="pro-photo-remove"><input type="hidden" name="_csrf" value="${escapeHtml(ctx.session.csrf_token)}" /><button class="btn ghost small" type="submit">Remove photo</button></form>` : ''}<dialog id="profile-crop-dialog" class="profile-crop-dialog"><form method="dialog"><div class="crop-dialog-head"><strong>Crop profile photo</strong><button class="crop-close" value="cancel" aria-label="Close">×</button></div><div class="crop-stage"><canvas id="profile-crop-canvas" width="640" height="640"></canvas></div><label class="crop-zoom">Zoom <input id="profile-crop-zoom" type="range" min="1" max="3" value="1" step="0.01" /></label><p class="helptext">Drag the photo to position it inside the circle.</p><div class="crop-actions"><button class="btn secondary" value="cancel">Cancel</button><button class="btn" type="button" id="profile-crop-save">Use photo</button></div></form></dialog><script src="/profile-photo-crop.js" defer></script></div><div class="panel professional-details-panel"><h3>Professional details</h3><p class="muted">Start with the identity customers will see when they find you.</p><form id="profile-categories-form" method="POST" action="/dashboard/pro/categories"><input type="hidden" name="_csrf" value="${escapeHtml(ctx.session.csrf_token)}" /></form><form method="POST" action="/dashboard/pro/profile"><input type="hidden" name="_csrf" value="${escapeHtml(ctx.session.csrf_token)}" /><div class="profile-identity-fields"><div class="field"><label for="business_name">Display / professional name</label><input id="business_name" name="business_name" value="${escapeHtml(profile.business_name)}" maxlength="120" autocomplete="name" required /></div>
     <div class="field"><label for="professional_handle">Professional handle <span class="muted">(optional)</span></label><div class="handle-input"><span aria-hidden="true">@</span><input id="professional_handle" name="professional_handle" value="${escapeHtml(profile.professional_handle || '')}" maxlength="80" placeholder="mattkutz" autocapitalize="none" autocomplete="off" spellcheck="false" /></div><div class="helptext">Your recognizable name on Tovara. Letters, numbers, periods, underscores, and hyphens.</div></div>
     <div class="field"><label for="bio">About you</label><textarea id="bio" name="bio" rows="4" maxlength="3000" placeholder="Tell customers what you specialize in and what they can expect.">${escapeHtml(profile.bio)}</textarea></div></div>
     <div class="profile-details-divider"><h3>Services &amp; specialties</h3><p class="muted">Choose every category customers should be able to find you under. For example: Hairstylist + Makeup Artist + Weddings.</p></div><div class="profile-category-grid">${categoryOptions}</div><button class="btn secondary profile-category-save" type="submit" form="profile-categories-form">Save categories</button><div class="profile-details-divider"><h3>Booking &amp; workplace</h3><p class="muted">Where customers book you and where you work.</p></div>
@@ -650,14 +667,48 @@ module.exports = function (router) {
 
   router.get('/dashboard/pro/portfolio', async (ctx) => {
     const profile = requirePro(ctx); if (!profile) return;
-    const items = db.prepare('SELECT * FROM portfolio_items WHERE pro_id = ? ORDER BY id DESC').all(profile.id);
-    const accentColors = ['#6d3bf0', '#a06bff', '#e8a33d', '#f2c675', '#1c8a8a', '#4fc7c0', '#d13b6f', '#ef7ba0'];
-    const gradientFor = (i) => `linear-gradient(135deg, ${accentColors[i % accentColors.length]}, ${accentColors[(i + 3) % accentColors.length]})`;
-    const savedPhotoCount = items.filter(item => item.image_url).length;
-    const uploadForm = `<form method="POST" action="/dashboard/pro/portfolio" enctype="multipart/form-data" style="margin-top:16px; max-width:420px;"><input type="hidden" name="_csrf" value="${escapeHtml(ctx.session.csrf_token)}" /><div class="field"><label for="image">New photo</label><input id="image" name="image" type="file" accept="image/jpeg,image/png,image/webp,image/gif,image/heic,image/heif,.jpg,.jpeg,.png,.webp,.gif,.heic,.heif" required /><div class="helptext">On a phone, tap this to choose from Photos or Files.</div></div><div class="field"><label for="caption">Caption (optional)</label><input id="caption" name="caption" maxlength="200" placeholder="e.g. Fresh fade" /></div><button class="btn secondary" type="submit">Upload photo</button></form>`;
-    const nextAction = savedPhotoCount ? `<div class="setup-actions"><a class="btn" href="${profile.onboarding_completed ? '/dashboard/pro' : '/dashboard/pro/onboarding?step=resume'}">${profile.onboarding_completed ? 'Done' : 'Continue setup'}</a></div>` : '';
-    const body = `<link rel="stylesheet" href="/pro-setup.css"><section class="section container"><div class="dash-layout">${dashNav('portfolio')}<div><h1>Portfolio</h1><p class="helptext" style="margin-top:-4px;">Upload photos of your work from your phone, tablet, or computer. JPG, PNG, WEBP, GIF, HEIC and HEIF are supported up to 3 MB. Up to 50 photos per profile.</p><div class="panel"><h2>Your saved photos</h2>${savedPhotoCount ? `<p role="status">${savedPhotoCount} photo${savedPhotoCount === 1 ? '' : 's'} saved. No need to upload it again.</p>` : ''}<div class="portfolio-grid">${items.map((p, i) => `<div style="position:relative;">${portfolioTile(p, i, gradientFor)}${p.caption ? `<div style="margin-top:6px; font-size:14px;">${escapeHtml(p.caption)}</div>` : ''}<form method="POST" action="/dashboard/pro/portfolio/${p.id}/delete" style="margin-top:6px;"><input type="hidden" name="_csrf" value="${escapeHtml(ctx.session.csrf_token)}" /><button class="btn ghost small" type="submit">Remove</button></form></div>`).join('') || '<p class="muted">No portfolio items yet.</p>'}</div>${nextAction}${savedPhotoCount ? `<details class="setup-add"${ctx.query.error ? ' open' : ''}><summary>Add another photo (optional)</summary>${uploadForm}</details>` : uploadForm}</div></div></div></section>`;
+    const items = portfolioStore.load(profile.id).filter((item) => item.image_url);
+    const canOrder = portfolioStore.orderingSupported();
+    const csrf = escapeHtml(ctx.session.csrf_token);
+    const savedPhotoCount = items.length;
+    const uploadForm = `<form method="POST" action="/dashboard/pro/portfolio" enctype="multipart/form-data" style="margin-top:16px; max-width:420px;"><input type="hidden" name="_csrf" value="${csrf}" /><div class="field"><label for="image">New photo</label><input id="image" name="image" type="file" accept="image/jpeg,image/png,image/webp,image/gif,image/heic,image/heif,.jpg,.jpeg,.png,.webp,.gif,.heic,.heif" required /><div class="helptext">On a phone, tap this to choose from Photos or Files.</div></div><div class="field"><label for="caption">Caption (optional)</label><input id="caption" name="caption" maxlength="200" placeholder="e.g. Fresh fade" /></div><button class="btn secondary" type="submit">Upload photo</button></form>`;
+    const nextAction = savedPhotoCount ? `<div class="setup-actions"><a class="btn" href="${profile.onboarding_completed ? '/dashboard/pro' : '/dashboard/pro/onboarding?step=resume'}">${profile.onboarding_completed ? 'Done' : 'Continue setup'}</a><a class="btn secondary" href="/pro/${Number(profile.id)}">See your profile</a></div>` : '';
+    const button = (action, label, text, extra = '') => `<form method="POST" action="${action}"><input type="hidden" name="_csrf" value="${csrf}" /><button class="pf-btn" type="submit" aria-label="${escapeHtml(label)}"${extra}>${text}</button></form>`;
+    const list = items.map((p, i) => `<li class="pf-item${p.is_featured ? ' is-featured' : ''}" data-id="${Number(p.id)}"${canOrder ? ' draggable="true"' : ''}>
+      <div class="pf-thumb">${canOrder ? '<span class="pf-grip" aria-hidden="true">⋮⋮</span>' : ''}<img src="${escapeHtml(p.image_url)}" alt="${escapeHtml(p.caption || 'Portfolio photo ' + (i + 1))}" loading="lazy" decoding="async" />${p.is_featured ? '<span class="pf-cover-badge">Cover</span>' : ''}</div>
+      <div class="pf-meta"><span class="pf-pos">${i + 1}</span><span class="pf-caption">${p.caption ? escapeHtml(p.caption) : '<span class="muted">No caption</span>'}</span></div>
+      <div class="pf-actions">${canOrder ? `${button(`/dashboard/pro/portfolio/${p.id}/move?direction=up`, `Move photo ${i + 1} earlier`, '↑', i === 0 ? ' disabled' : '')}${button(`/dashboard/pro/portfolio/${p.id}/move?direction=down`, `Move photo ${i + 1} later`, '↓', i === items.length - 1 ? ' disabled' : '')}${p.is_featured ? '<span class="pf-btn pf-btn-on">Cover</span>' : button(`/dashboard/pro/portfolio/${p.id}/feature`, `Use photo ${i + 1} as your cover photo`, 'Set cover')}` : ''}${button(`/dashboard/pro/portfolio/${p.id}/delete`, `Remove photo ${i + 1}`, '<svg viewBox="0 0 20 20" width="16" height="16" fill="none" aria-hidden="true"><path d="M5 6h10M8 6V4.5h4V6m-6 0 .7 9.5h6.6L14 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>', ' data-confirm="Remove this photo from your portfolio?"')}</div>
+    </li>`).join('');
+    const intro = canOrder
+      ? '<p class="muted">Drag photos into the order you want customers to see them, or use the arrows. Your cover photo sits at the top of your profile and in link previews.</p>'
+      : '<p class="muted">Photos show newest first.</p>';
+    const body = `<link rel="stylesheet" href="/pro-setup.css"><section class="section container"><div class="dash-layout">${dashNav('portfolio')}<div><h1>Portfolio</h1><p class="helptext" style="margin-top:-4px;">Upload photos of your work from your phone, tablet, or computer. JPG, PNG, WEBP, GIF, HEIC and HEIF are supported up to 3 MB. Up to 50 photos per profile.</p><div class="panel"><h2>Your saved photos</h2>${savedPhotoCount ? `<p role="status">${savedPhotoCount} photo${savedPhotoCount === 1 ? '' : 's'} saved. No need to upload it again.</p>${intro}` : ''}${savedPhotoCount ? `<ol class="pf-list" data-portfolio-order data-csrf="${csrf}">${list}</ol><p class="pf-status" role="status" aria-live="polite" data-order-status></p>` : '<p class="muted">No portfolio items yet.</p>'}${nextAction}${savedPhotoCount ? `<details class="setup-add"${ctx.query.error ? ' open' : ''}><summary>Add another photo (optional)</summary>${uploadForm}</details>` : uploadForm}</div></div></div></section><script src="/portfolio-manager.js?v=1" defer></script>`;
     send(ctx.res, layout({ title: 'Portfolio', currentUser: ctx.currentUser, session: ctx.session, flash: flashFromQuery(ctx.query), body }));
+  });
+
+  // Reorder and cover photo. Every change is limited to the signed-in professional's own photos.
+  router.post('/dashboard/pro/portfolio/order', async (ctx) => {
+    const profile = requirePro(ctx); if (!profile) return;
+    const ids = String(ctx.body.order || '').split(',').map((v) => Number(v)).filter((n) => Number.isInteger(n) && n > 0).slice(0, 60);
+    const result = portfolioStore.setOrder(profile.id, ids);
+    if (String(ctx.req.headers.accept || '').includes('application/json')) {
+      ctx.res.writeHead(result.ok ? 200 : 409, { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' });
+      return ctx.res.end(JSON.stringify({ ok: result.ok, order: result.order || [] }));
+    }
+    redirect(ctx.res, '/dashboard/pro/portfolio?' + (result.ok ? 'success=' + encodeURIComponent('Order saved.') : 'error=' + encodeURIComponent('Reordering is not available yet.')));
+  });
+  router.post('/dashboard/pro/portfolio/:id/move', async (ctx) => {
+    const profile = requirePro(ctx); if (!profile) return;
+    const itemId = Number(ctx.params.id);
+    const direction = ctx.query.direction === 'up' ? 'up' : 'down';
+    const result = Number.isInteger(itemId) && itemId > 0 ? portfolioStore.move(profile.id, itemId, direction) : { ok: false };
+    redirect(ctx.res, '/dashboard/pro/portfolio' + (result.ok ? '' : '?error=' + encodeURIComponent('That photo could not be moved.')));
+  });
+  router.post('/dashboard/pro/portfolio/:id/feature', async (ctx) => {
+    const profile = requirePro(ctx); if (!profile) return;
+    const itemId = Number(ctx.params.id);
+    const result = Number.isInteger(itemId) && itemId > 0 ? portfolioStore.setFeatured(profile.id, itemId) : { ok: false };
+    redirect(ctx.res, '/dashboard/pro/portfolio?' + (result.ok ? 'success=' + encodeURIComponent('Cover photo updated.') : 'error=' + encodeURIComponent('That photo could not be used as your cover.')));
   });
 
   router.post('/dashboard/pro/portfolio', async (ctx) => {
@@ -684,6 +735,11 @@ module.exports = function (router) {
       imageUrl = await uploadPortfolioObject(profile.id, filename, image);
       if (!imageUrl) throw new Error('Supabase Storage is not configured.');
       db.prepare('INSERT INTO portfolio_items (pro_id, caption, accent, image_url) VALUES (?, ?, ?, ?)').run(profile.id, caption, accents[Math.floor(Math.random() * accents.length)], imageUrl);
+      // Once a professional has arranged their photos, a new upload joins the end instead of jumping the queue.
+      if (portfolioStore.orderingSupported()) {
+        try { db.prepare("UPDATE portfolio_items SET sort_order = (SELECT MAX(sort_order) + 1 FROM portfolio_items WHERE pro_id = ?) WHERE pro_id = ? AND sort_order IS NULL AND image_url = ? AND EXISTS (SELECT 1 FROM portfolio_items WHERE pro_id = ? AND sort_order IS NOT NULL)").run(profile.id, profile.id, imageUrl, profile.id); }
+        catch (err) { console.error('Portfolio order append failed', err && err.message); }
+      }
     } catch (err) {
       if (imageUrl) { try { await deletePortfolioObject(imageUrl); } catch (_) {} }
       console.error('Portfolio upload failed', { message: err && err.message, name: err && err.name, storageConfigured: Boolean(storageConfig()), keyType: storageConfig() && storageConfig().serviceKey.startsWith('sb_secret_') ? 'secret' : 'legacy', supabaseHost: storageConfig() ? new URL(storageConfig().baseUrl).host : null });
