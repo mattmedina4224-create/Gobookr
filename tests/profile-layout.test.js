@@ -1,40 +1,41 @@
 'use strict';
 // Public professional profile: server-rendered layout contract (replaces the client-side "V3" tabs).
+// Since the Dec 2026 premium profile the page is rendered by lib/profile-page.js; the intent of each check is unchanged.
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
-const src = fs.readFileSync(path.join(__dirname, '..', 'routes', 'public.js'), 'utf8');
+const route = fs.readFileSync(path.join(__dirname, '..', 'routes', 'public.js'), 'utf8');
+const page = fs.readFileSync(path.join(__dirname, '..', 'lib', 'profile-page.js'), 'utf8');
+const client = fs.readFileSync(path.join(__dirname, '..', 'public', 'profile.js'), 'utf8');
 const nav = fs.readFileSync(path.join(__dirname, '..', 'public', 'site-navigation.js'), 'utf8');
 const css = fs.readFileSync(path.join(__dirname, '..', 'public', 'gobookr-ui.css'), 'utf8');
 
 test('profile is fully server-rendered; no client-side rebuild of the page', () => {
   assert.doesNotMatch(nav, /profile-v3/);
-  assert.match(src, /class="tv-profile-grid"><main>/);
+  assert.match(route, /const page = profilePage\.render\(ctx, pro, \{ isOwn: isOwnProfile \}\);/);
+  assert.match(page, /class="pp\$\{/);
+  assert.doesNotMatch(client, /innerHTML\s*=|fetch\(/, 'the client script enhances (viewer, share); it never rebuilds the page');
 });
 
 test('booking hands off truthfully to the professional’s own scheduling site', () => {
-  assert.match(src, /Opens \$\{escapeHtml\(bookingPlatform\.name\)\}, where/);
-  assert.match(src, /You’ll book on this professional’s own scheduling site\./);
-  assert.doesNotMatch(src + nav, /Real-time availability/);
-  assert.match(src, /bookingHref = '\/book\/' \+ pro\.id/);
+  assert.match(page, /You’ll book on \$\{platform \? escapeHtml\(platform\.name\) : 'their own schedul/);
+  assert.doesNotMatch(route + page + nav, /Real-time availability/);
+  assert.match(page, /const bookingHref = `\/book\/\$\{/);
 });
 
 test('visitors never see empty sections; owners get prompts instead', () => {
-  assert.match(src, /Visitors never see empty sections/);
-  assert.match(src, /Add an About section so customers understand your specialties/);
-  assert.match(src, /Add portfolio photos to show customers your work/);
-  assert.doesNotMatch(src, /No reviews yet/);
-  assert.doesNotMatch(src, /Services coming soon/);
+  for (const placeholder of ['No reviews yet', 'Services coming soon', 'coming soon']) assert.doesNotMatch(page, new RegExp(placeholder));
+  assert.match(page, /\$\{isOwn \? ownerPanel\(pro, data, shareUrl\) : ''\}/);
 });
 
 test('unclaimed profiles explain booking from public facts and offer a claim path', () => {
-  assert.match(src, /Booking with \$\{escapeHtml\(firstName\)\}/);
-  assert.match(src, /Is this your profile\?/);
-  assert.match(src, /href="\/pro\/\$\{pro\.id\}\/claim">Claim this profile/);
+  assert.match(page, /Is this your profile\?/);
+  assert.match(page, /\/claim">Claim this profile/);
+  assert.match(page, /Claiming is free; Tovara Professional is \$20\/month after a 30-day free trial\./);
 });
 
 test('mobile keeps a booking bar that reserves space instead of covering content', () => {
-  assert.match(src, /profile-mobile-actions tv-book-bar/);
-  assert.match(css, /\.tv-profile\.has-book-bar \{ padding-bottom: 92px/);
+  assert.match(page, /class="pp-sticky"/);
+  assert.match(css, /\.pp\.has-sticky \{ padding-bottom: calc\(96px \+ env\(safe-area-inset-bottom\)\); \}/);
 });
