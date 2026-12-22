@@ -1,56 +1,26 @@
 {
  "state": "DE",
  "census_places": 79,
- "places_covered": 13,
- "place_coverage_pct": 16.5,
+ "places_covered": 7,
+ "place_coverage_pct": 8.9,
  "census_counties": 3,
- "counties_covered": 3,
- "counties_uncovered": [],
+ "counties_covered": 2,
+ "counties_uncovered": [
+  "Kent County"
+ ],
  "communities_outside_census_places": [],
  "top_covered_places": [
   {
-   "name": "Newark",
-   "shops": 12
+   "name": "Wilmington",
+   "shops": 5
   },
   {
-   "name": "Wilmington",
-   "shops": 11
+   "name": "Newark",
+   "shops": 3
   },
   {
    "name": "Middletown",
-   "shops": 4
-  },
-  {
-   "name": "Lewes",
-   "shops": 4
-  },
-  {
-   "name": "Bear",
    "shops": 2
-  },
-  {
-   "name": "Milford",
-   "shops": 2
-  },
-  {
-   "name": "Dover",
-   "shops": 2
-  },
-  {
-   "name": "Rehoboth Beach",
-   "shops": 2
-  },
-  {
-   "name": "Dagsboro",
-   "shops": 1
-  },
-  {
-   "name": "Camden",
-   "shops": 1
-  },
-  {
-   "name": "Pike Creek Valley",
-   "shops": 1
   },
   {
    "name": "Selbyville",
@@ -59,62 +29,40 @@
   {
    "name": "Hockessin",
    "shops": 1
+  },
+  {
+   "name": "Lewes",
+   "shops": 1
+  },
+  {
+   "name": "Rehoboth Beach",
+   "shops": 1
   }
  ],
  "uncovered_places_with_held_candidates": [
   {
-   "name": "New Castle",
+   "name": "Dover",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 13
+   "held_candidates": 5
   },
   {
    "name": "Millsboro",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 7
+   "held_candidates": 5
+  },
+  {
+   "name": "New Castle",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Pike Creek Valley",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 3
   },
   {
    "name": "Fenwick Island",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Georgetown",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Newport",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Seaford",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Bridgeville",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Delmar",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Millville",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "North Star",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Pike Creek",
-   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 2
   },
   {
@@ -128,7 +76,12 @@
    "held_candidates": 1
   },
   {
-   "name": "Greenwood",
+   "name": "Delmar",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Millville",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -138,11 +91,11 @@
    "held_candidates": 1
   },
   {
-   "name": "Wilmington Manor",
-   "type": "CENSUS DESIGNATED PLACE",
+   "name": "Newport",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 50,
+ "uncovered_places_without_candidates": 61,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
