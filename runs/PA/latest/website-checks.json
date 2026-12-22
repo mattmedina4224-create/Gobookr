@@ -2,628 +2,1263 @@
  "https://kingcobraprint.com/": {
   "status": "error",
   "error": "ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE",
-  "ms": 103
+  "ms": 97
+ },
+ "https://www.ikonictattoo.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 258
+ },
+ "https://www.centreavespa.com/": {
+  "status": "error",
+  "error": "ECONNRESET",
+  "ms": 300
  },
  "http://fallenangelsx13studios.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 312
- },
- "https://nepatattoo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 325
- },
- "https://www.pressureperfectmassage.com/berwyn.html": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 404
- },
- "https://handandstone.com/locations/harrisburg/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 93
- },
- "https://handandstone.com/locations/philadelphia-logan-square/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 437
+  "ms": 319
  },
  "https://passiondayspallc.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 455
+  "ms": 361
  },
- "https://www.mettarelax.com/": {
+ "https://www.pressureperfectmassage.com/berwyn.html": {
   "status": "live",
   "http_status": 200,
-  "ms": 132
+  "ms": 371
+ },
+ "https://nepatattoo.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 456
+ },
+ "https://astepbeyondmassagetherapy.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 230
+ },
+ "https://handandstone.com/locations/harrisburg/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 253
+ },
+ "https://handandstone.com/locations/philadelphia-logan-square/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 525
  },
  "https://handandstone.com/locations/royersford-collegeville/": {
   "status": "live",
   "http_status": 200,
-  "ms": 130
+  "ms": 338
  },
- "https://zen-village.com/": {
+ "https://www.mettarelax.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 97
+  "ms": 389
  },
  "https://www.lightworkshealingmassage.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 25
+  "ms": 145
  },
- "https://www.centreavespa.com/": {
+ "https://zen-village.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 562
- },
- "https://locations.massageenvy.com/pennsylvania/pittsburgh/1910-settlers-ridge-center-drive.html": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 75
+  "ms": 336
  },
  "http://anewdawnmassage.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 24
+  "ms": 111
  },
- "https://www.handandstonephoenixville.com/": {
+ "https://www.healhands.com/": {
   "status": "live",
   "http_status": 200,
-  "final_url": "https://handandstone.com/locations/phoenixville-oaks/",
-  "ms": 181
+  "ms": 259
+ },
+ "https://handandstone.com/locations/montgomeryville/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 418
  },
  "https://bloodlinesgallery.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 20
+  "ms": 61
+ },
+ "https://orientalmassagepa.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 116
+ },
+ "https://loveandliestattoo.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 238
  },
  "https://locations.massageenvy.com/pa/pittsburgh/680-washington-road.html": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://locations.massageenvy.com/index.html",
-  "ms": 258
- },
- "https://handandstone.com/locations/montgomeryville/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 208
- },
- "https://orientalmassagepa.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 24
- },
- "https://www.healhands.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 128
- },
- "https://astepbeyondmassagetherapy.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 643
- },
- "https://loveandliestattoo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 87
+  "ms": 806
  },
  "https://locations.massageenvy.com/pennsylvania/warrington/1603-main-street-bldg-11-ste-1102b.html": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://locations.massageenvy.com/index.html",
-  "ms": 181
+  "ms": 434
  },
  "https://armaturetattooco.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 103
+  "ms": 171
+ },
+ "https://www.handandstonephoenixville.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://handandstone.com/locations/phoenixville-oaks/",
+  "ms": 754
+ },
+ "https://locations.massageenvy.com/pennsylvania/pittsburgh/1910-settlers-ridge-center-drive.html": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 540
  },
  "https://newbluespa.wixsite.com/19006": {
   "status": "live",
   "http_status": 200,
-  "ms": 98
+  "ms": 233
  },
  "https://yorkpamassage.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 171
- },
- "https://locations.massageenvy.com/pennsylvania/reading/718-woodland-road.html": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 30
- },
- "http://www.southsideink.net/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 13
+  "ms": 229
  },
  "https://elementsmassage.com/mechanicsburg": {
   "status": "live",
   "http_status": 200,
-  "ms": 277
+  "ms": 216
  },
- "https://www.handandstonewarrington.com/": {
+ "https://www.dtxfyme.com/wayne/": {
   "status": "live",
   "http_status": 200,
-  "final_url": "https://handandstone.com/locations/warrington/",
-  "ms": 232
+  "ms": 1436
  },
  "https://handandstone.com/locations/wyomissing": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://handandstone.com/locations/wyomissing/",
-  "ms": 240
+  "ms": 138
+ },
+ "http://www.southsideink.net/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 296
+ },
+ "https://www.sickinkstudio.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 430
+ },
+ "https://www.handandstonewarrington.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://handandstone.com/locations/warrington/",
+  "ms": 622
+ },
+ "https://locations.massageenvy.com/pennsylvania/reading/718-woodland-road.html": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 454
  },
  "https://heartandsoultattoos.com/": {
   "status": "error",
   "error": "UND_ERR_SOCKET",
-  "ms": 143
- },
- "http://gypsytattooparlor.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "http://www.gypsytattooparlor.com/",
-  "ms": 494
- },
- "https://twistedmadhatter.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 153
- },
- "https://www.accentsinink.com/": {
-  "status": "error",
-  "error": "UNABLE_TO_GET_ISSUER_CERT_LOCALLY",
-  "ms": 250
- },
- "https://www.dtxfyme.com/wayne/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1312
- },
- "https://locations.massageenvy.com/pennsylvania/collegeville/161-market-street.html": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 52
+  "ms": 363
  },
  "https://www.whiteoaktattoowc.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://blackwingtattooco.com/",
-  "ms": 638
+  "ms": 749
+ },
+ "http://gypsytattooparlor.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "http://www.gypsytattooparlor.com/",
+  "ms": 882
+ },
+ "https://www.accentsinink.com/": {
+  "status": "error",
+  "error": "UNABLE_TO_GET_ISSUER_CERT_LOCALLY",
+  "ms": 186
+ },
+ "https://twistedmadhatter.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 214
+ },
+ "https://klinefamilyink.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 952
  },
  "https://www.artemismassage.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 211
+  "ms": 194
+ },
+ "https://handandstone.com/locations/quakertown/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 139
  },
  "https://www.studio33tats.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 424
+  "ms": 503
+ },
+ "https://locations.massageenvy.com/pennsylvania/collegeville/161-market-street.html": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 360
  },
  "https://meilingspa19464.business.site/": {
   "status": "dead",
   "http_status": 404,
-  "ms": 166
- },
- "https://kariskin.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://bluetractorguy.com/the-tractor-place-of-nh-llc/",
-  "ms": 491
+  "ms": 419
  },
  "https://handandstone.com/locations/blue-bell": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://handandstone.com/locations/blue-bell/",
-  "ms": 92
+  "ms": 225
  },
- "https://locations.massageenvy.com/pennsylvania/exton/282-main-st.html": {
+ "https://rothrockmassage.com/": {
+  "status": "dead",
+  "error": "EAI_AGAIN",
+  "ms": 762
+ },
+ "https://kariskin.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 39
- },
- "https://handandstone.com/locations/quakertown/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 212
- },
- "https://klinefamilyink.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 878
- },
- "http://www.massagebook.com/biz/InnerHarmony": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 171
- },
- "https://locations.massageenvy.com/pennsylvania/ardmore/44-greenfield-ave.html": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 51
- },
- "https://hhmassage.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 224
+  "final_url": "https://kbeautyinkstudio.com/powder-brows-f-a-q/",
+  "ms": 1006
  },
  "https://www.sacredyestattoo.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 442
+  "ms": 535
  },
- "https://www.optimalmassage.com/": {
+ "https://locations.massageenvy.com/pennsylvania/pittsburgh/5836-forbes-avenue.html": {
   "status": "live",
   "http_status": 200,
-  "ms": 354
+  "ms": 433
  },
- "https://handandstone.com/locations/huntingdon-valley/": {
+ "https://locations.massageenvy.com/pennsylvania/exton/282-main-st.html": {
   "status": "live",
   "http_status": 200,
-  "ms": 98
+  "ms": 297
  },
  "https://scctattoos.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 331
+  "ms": 205
  },
- "https://handandstone.com/locations/conshohocken/": {
+ "https://skindeepphilly.com/": {
+  "status": "error",
+  "http_status": 500,
+  "ms": 826
+ },
+ "https://handandstone.com/locations/huntingdon-valley/": {
   "status": "live",
   "http_status": 200,
-  "ms": 68
+  "ms": 225
  },
  "https://www.originstattoo.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 121
+  "ms": 242
+ },
+ "https://locations.massageenvy.com/pennsylvania/ardmore/44-greenfield-ave.html": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 406
  },
  "https://glenmills.josephanthony.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://josephanthony.com/",
-  "ms": 382
+  "ms": 476
+ },
+ "https://handandstone.com/locations/conshohocken/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 92
+ },
+ "http://www.massagebook.com/biz/InnerHarmony": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.massagebook.com/InnerHarmony?src=external",
+  "ms": 611
  },
  "https://gentlemanjackstattoos.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 163
- },
- "https://localcolortattoo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 193
- },
- "https://handandstone.com/locations/broomall/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 74
- },
- "https://maebellebeauty.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 191
+  "ms": 187
  },
  "https://handandstone.com/locations/wayne-pa": {
   "status": "dead",
   "http_status": 404,
   "final_url": "https://handandstone.com/locations/wayne-pa/",
-  "ms": 297
+  "ms": 207
  },
- "https://www.mandmtattooing.net/": {
+ "https://localcolortattoo.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 131
+  "ms": 241
+ },
+ "https://handandstone.com/locations/broomall/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 102
+ },
+ "https://maebellebeauty.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 276
  },
  "https://814-tattoo-co.business.site/": {
   "status": "dead",
   "http_status": 404,
-  "ms": 298
- },
- "https://www.rechargebodywork.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 166
- },
- "https://www.smpccc.com/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 257
+  "ms": 263
  },
  "https://handandstone.com/locations/exton/": {
   "status": "live",
   "http_status": 200,
-  "ms": 365
+  "ms": 160
+ },
+ "https://www.optimalmassage.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://optimalmassage.com/",
+  "ms": 1203
+ },
+ "https://www.mandmtattooing.net/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 219
+ },
+ "https://www.rechargebodywork.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 296
+ },
+ "https://www.smpccc.com/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 360
  },
  "https://www.pmatattoo.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 378
- },
- "https://integratedtherapeutics.noterro.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 621
+  "ms": 450
  },
  "https://www.risingdawntattoo.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 736
+  "ms": 681
  },
  "https://www.mendme-massagetherapy.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 608
+  "ms": 501
  },
  "https://healthy-concepts.net/": {
   "status": "blocked",
   "http_status": 403,
-  "ms": 261
+  "ms": 177
  },
  "https://gotyourback.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 294
- },
- "https://hutchinsonsystem.massagetherapy.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 188
- },
- "https://www.rockandruthless.com/location": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 138
- },
- "https://www.healthspringspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 160
- },
- "https://handandstone.com/locations/glen-mills/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 65
+  "ms": 238
  },
  "https://www.studiozio.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 509
- },
- "https://www.blackmandalatattoo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 117
+  "ms": 164
  },
  "https://www.darkrstudio.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1087
- },
- "https://handandstone.com/locations/philadelphia-quartermaster/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 289
- },
- "https://handandstone.com/locations/lancaster/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 66
- },
- "https://removery.com/tattoo-removal/locations/pa/pittsburgh/robinson/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 2517
- },
- "https://www.kneadedcareassociatesllc.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 362
- },
- "https://www.vitaltouchwellness.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1728
- },
- "https://velvet-ash-tattoo.square.site/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 164
+  "ms": 817
  },
  "https://www.tattooneonmoon.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.neonmoontattoos.com/",
-  "ms": 1657
+  "ms": 1024
  },
- "https://www.chambersburgmassage.com/": {
+ "https://handandstone.com/locations/glen-mills/": {
   "status": "live",
   "http_status": 200,
-  "ms": 672
+  "ms": 79
  },
- "http://shadyside.pa.lavidamassage.com/": {
+ "https://www.rockandruthless.com/location": {
   "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 214
+  "http_status": 404,
+  "ms": 248
  },
- "http://flyingmonkeytattoo.com/": {
+ "https://hutchinsonsystem.massagetherapy.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 331
+ },
+ "https://www.healthspringspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 185
+ },
+ "https://www.vitaltouchwellness.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1303
+ },
+ "https://integratedtherapeutics.noterro.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1465
+ },
+ "https://hhmassage.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.hhmassage.com/",
+  "ms": 2325
+ },
+ "https://www.blackmandalatattoo.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 201
+ },
+ "https://handandstone.com/locations/lancaster/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 86
+ },
+ "https://handandstone.com/locations/philadelphia-quartermaster/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 199
+ },
+ "https://www.kneadedcareassociatesllc.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 329
+ },
+ "https://velvet-ash-tattoo.square.site/": {
   "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 46
+  "http_status": 404,
+  "ms": 295
  },
- "https://www.neropiercing.com/": {
+ "https://removery.com/tattoo-removal/locations/pa/pittsburgh/robinson/": {
   "status": "live",
   "http_status": 200,
-  "ms": 883
+  "ms": 3282
  },
- "https://www.jesterscourttattoos.com/": {
+ "https://www.revivemodernmassage.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 133
+  "ms": 275
  },
  "https://ink-by-haley.square.site/": {
   "status": "live",
   "http_status": 200,
-  "ms": 400
+  "ms": 472
+ },
+ "http://shadyside.pa.lavidamassage.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 78
+ },
+ "http://flyingmonkeytattoo.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 116
  },
  "http://www.transformationalmt.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://terrywilliams.amtamembers.com/",
-  "ms": 486
+  "ms": 768
  },
  "https://www.kyklops.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 281
+  "ms": 169
  },
- "https://mulanmsg1.grouppayless.com/": {
-  "status": "error",
-  "error": "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR",
-  "ms": 213
- },
- "https://ironelementtattoos.wordpress.com/": {
+ "https://www.jesterscourttattoos.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 180
+  "ms": 243
  },
- "https://tat2.world/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 191
- },
- "https://rothrockmassage.com/": {
-  "status": "dead",
-  "error": "EAI_AGAIN",
-  "ms": 3636
+ "https://www.neropiercing.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1087
  },
  "https://epicdermistattoo.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.epicdermistattoo.com/",
-  "ms": 837
+  "ms": 626
+ },
+ "https://mulanmsg1.grouppayless.com/": {
+  "status": "error",
+  "error": "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR",
+  "ms": 274
+ },
+ "https://tat2.world/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 147
  },
  "https://queenofswordstattoopgh.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.queenofswordstattoopgh.com/",
-  "ms": 509
+  "ms": 403
+ },
+ "https://www.inthebloodtattoo.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 679
  },
  "https://greenteaspapa.wixsite.com/19335": {
   "status": "live",
   "http_status": 200,
-  "ms": 158
+  "ms": 159
  },
- "https://www.hhmassage.com/locations/downingtown-pa": {
+ "http://www.visitsalterra.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 267
- },
- "https://bernvillemedicalmassage.amtamembers.com/service-and-rates": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 262
- },
- "https://www.obsidianparlor.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 251
+  "final_url": "https://www.visitsalterra.com/",
+  "ms": 1322
  },
  "https://www.southsidetattooshop.com/": {
   "status": "live",
   "http_status": 200,
-  "final_url": "http://southsidetattooshop.com/",
-  "ms": 852
+  "final_url": "https://southsidetattooshop.com/",
+  "ms": 938
  },
- "https://maceanddagger.com/": {
+ "https://www.obsidianparlor.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 201
+  "ms": 228
  },
- "https://www.vividskintattoo.com/": {
+ "https://bernvillemedicalmassage.amtamembers.com/service-and-rates": {
   "status": "live",
   "http_status": 200,
-  "ms": 132
+  "ms": 388
  },
  "https://www.modernvintagetattoo.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 318
+  "ms": 233
  },
- "https://www.vagaro.com/bib49v": {
+ "https://lehighvalleyinktattoos.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1306
+  "ms": 515
+ },
+ "https://maceanddagger.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 381
+ },
+ "https://www.vividskintattoo.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 308
+ },
+ "https://www.musclerehabmassage.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 425
  },
  "https://www.lehighvalleysaltcave.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 129
+  "ms": 230
+ },
+ "https://www.stayevol.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 184
+ },
+ "https://www.treichlerchiropt.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 135
+ },
+ "https://www.vagaro.com/bib49v": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 2739
+ },
+ "https://www.myinklyfe.shop/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 201
+ },
+ "https://www.hhmassage.com/locations/downingtown-pa": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.hhmassage.com/locations/downingtown-pa/",
+  "ms": 1648
+ },
+ "https://www.nicetobekneadedllc.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 681
  },
  "https://www.threecirclestherapeutics.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 121
+  "ms": 198
  },
  "https://www.mainlinetherapeutic.com/#home": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.mainlinetherapeutic.com/",
-  "ms": 240
+  "ms": 359
  },
- "https://www.stayevol.com/": {
+ "https://bestasianmassage.wixsite.com/15317": {
   "status": "live",
   "http_status": 200,
-  "ms": 403
+  "ms": 187
  },
- "https://www.musclerehabmassage.com/": {
+ "https://waynetrendynailbar.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 778
- },
- "https://www.treichlerchiropt.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 848
+  "ms": 216
  },
  "https://havertownelectrictattoo.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.havertownelectrictattoo.com/",
-  "ms": 560
+  "ms": 495
+ },
+ "https://tiptopnailmalvern.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.tiptopnailmalvern.com/",
+  "ms": 538
+ },
+ "https://www.ulta.com/stores/mechanicsburg-pa-246": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 441
  },
  "https://www.criticalacclaimtattoos.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 785
+  "ms": 904
  },
- "https://bestasianmassage.wixsite.com/15317": {
+ "https://www.ulta.com/stores/state-college-pa-689": {
   "status": "live",
   "http_status": 200,
-  "ms": 1026
+  "ms": 308
+ },
+ "https://sparklesnailsandspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://m.pragabet536.com/vi-vn/",
+  "ms": 874
+ },
+ "https://www.ulta.com/stores/altoona-pa-204": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 198
+ },
+ "https://suntancity.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.suntancity.com/",
+  "ms": 485
+ },
+ "https://lacquerlounge.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 260
+ },
+ "https://www.rayzortattoos.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 2709
+ },
+ "https://locations.waxcenter.com/pa/doylestown/doylestown-cross-keys-place-shopping-center-1021.html": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 865
+ },
+ "https://www.ulta.com/stores/horsham-pa-265": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 590
+ },
+ "https://www.ulta.com/stores/pittsburgh-pa-1177": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 294
+ },
+ "https://www.lansnails.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 38
+ },
+ "https://locations.waxcenter.com/pa/bethelpark/bethel-park-0694.html": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 60
+ },
+ "https://gopronails.com/": {
+  "status": "error",
+  "error": "UND_ERR_SOCKET",
+  "ms": 163
+ },
+ "https://locations.waxcenter.com/pa/horsham/horsham-0087.html": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 754
+ },
+ "https://locations.waxcenter.com/pa/allentown/allentown-airport-rd.-0565.html": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 783
+ },
+ "https://locations.waxcenter.com/pa/pittsburgh/mccandless-0287.html": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 539
+ },
+ "https://oaksnailsspaphoenixville.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 393
+ },
+ "https://www.ulta.com/stores/homestead-pa-116": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 288
+ },
+ "https://www.ulta.com/stores/stroudsburg-pa-793": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 333
+ },
+ "https://www.amazinglashstudio.com/studios/pa/robinson-township/robinson-township": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 210
+ },
+ "https://www.ulta.com/stores/scranton-pa-1069": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 299
+ },
+ "https://www.ulta.com/stores/pittsburgh-pa-484": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 288
+ },
+ "https://mainlinenails.com/locations/villanova-spa-nails/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 138
+ },
+ "https://www.sunsationaltan.com/robinson": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.sunsationaltan.com/robinson/",
+  "ms": 406
+ },
+ "https://lanailsquakertown.com/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 169
+ },
+ "https://www.ulta.com/stores/collegeville-pa-362": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 223
+ },
+ "https://www.ulta.com/stores/quakertown-pa-427": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 258
+ },
+ "https://www.ulta.com/stores/allentown-pa-1144": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 217
+ },
+ "https://www.ulta.com/stores/warrington-pa-1134": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 268
+ },
+ "https://d-nails-nail-salon.business.site/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 274
+ },
+ "https://locations.waxcenter.com/pa/warrington/warrington-0374.html": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 731
+ },
+ "https://www.ulta.com/stores/newton-square-pa-1247": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 231
  },
  "https://www.aviarytattoos.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://aviarytattoos.com/",
-  "ms": 3198
+  "ms": 3488
  },
- "https://www.rayzortattoos.com/": {
+ "https://infinitynailspa-springfield.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 4496
+  "ms": 541
  },
- "https://www.nicetobekneadedllc.com/": {
+ "http://www.cocosnailspa.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 82
+ },
+ "https://milanlaser.com/locations/pa/west-chester/1115-west-chester-pike": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 675
+ },
+ "https://mynailsandspawestchester.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 393
+ },
+ "https://mainlinenails.com/locations/brandywine-spa-nails/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://mainlinenails.com/brandywine-spa-nails",
+  "ms": 453
+ },
+ "https://www.suntancity.com/find-a-salon/pennsylvania/west-chester/turner-lane": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 521
+ },
+ "https://sunshinenailspa.wixsite.com/sunshine": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 108
+ },
+ "https://lanails-ephrata.godaddysites.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 242
+ },
+ "https://www.ulta.com/stores/pottstown-pa-1395": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 255
+ },
+ "https://mainlinenails.com/locations/providence-spa-nails/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://mainlinenails.com/providence-spa-nails",
+  "ms": 378
+ },
+ "https://locations.waxcenter.com/pa/collegeville/collegeville-0086.html": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 518
+ },
+ "https://www.maknailbar.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 197
+ },
+ "https://locations.waxcenter.com/pa/erie/erie-0607.html": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 66
+ },
+ "https://www.ulta.com/stores/erie-pa-747": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 336
+ },
+ "https://majesticnailsandspaemmaus.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 478
+ },
+ "https://palmbeachtan.com/locations/PA/Lancaster-Manheim-Pike": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://palmbeachtan.com/locations/pa/lancaster-manheim-pike",
+  "ms": 759
+ },
+ "https://hollywoodnailsbensalem.com/": {
+  "status": "error",
+  "http_status": 503,
+  "ms": 333
+ },
+ "https://www.ulta.com/stores/allentown-pa-369": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 212
+ },
+ "https://locations.waxcenter.com/pa/wyomissing/wyomissing-0853.html": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 952
+ },
+ "https://ellanailspapittsburgh.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 124
+ },
+ "https://www.ulta.com/stores/north-wales-pa-1461": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 399
+ },
+ "https://billie-jeanssalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1177
+ },
+ "https://cure-nails-spa.edan.io/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 104
+ },
+ "https://vpnailspapottstown.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 500
+ },
+ "https://www.ulta.com/stores/king-of-prussia-pa-1067": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 278
+ },
+ "https://www.ulta.com/stores/exton-pa-755": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 203
+ },
+ "https://www.lash-palette.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 211
+ },
+ "https://locations.waxcenter.com/pa/pottstown/pottstown-upland-square-shopping-center-1279.html": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 570
+ },
+ "https://www.ulta.com/stores/pittsburgh-pa-1043": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 214
+ },
+ "https://locations.waxcenter.com/pa/philadelphia/roosevelt-blvd-0893.html": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 731
+ },
+ "https://www.ulta.com/stores/west-mifflin-pa-1601": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 240
+ },
+ "https://locations.waxcenter.com/pa/bridgeville/the-piazza-at-south-fayette-1107.html": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 426
+ },
+ "https://locations.waxcenter.com/pa/mcmurray/mcmurray-0572.html": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 453
+ },
+ "https://www.ulta.com/stores/chambersburg-pa-1237": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 215
+ },
+ "https://euphorianailbar.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 375
+ },
+ "https://locations.waxcenter.com/pa/wynnewood/wynnewood-wynnewood-shopping-center-1147.html": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 705
+ },
+ "https://www.cinderellanailsalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 223
+ },
+ "https://bronzed814.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 205
+ },
+ "https://www.manicurelane.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 338
+ },
+ "https://www.salonblancapgh.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 895
+ },
+ "https://www.mokaglow.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 262
+ },
+ "https://www.ulta.com/stores/kennett-square-pa-1362": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 364
+ },
+ "https://milanlaserphilly.com/locations/philadelphia/kingofprussia/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 389
+ },
+ "https://locations.waxcenter.com/pa/exton/exton-0626.html": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 490
+ },
+ "https://locations.waxcenter.com/pa/westchester/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 401
+ },
+ "https://www.chambersburgmassage.com/": {
   "status": "error",
   "error": "UND_ERR_CONNECT_TIMEOUT",
-  "ms": 10311
+  "ms": 10482
+ },
+ "https://abmedspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 163
+ },
+ "https://locations.waxcenter.com/pa/centervalley/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 348
+ },
+ "https://revivalskinstudio.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 290
+ },
+ "https://palmbeachtan.com/locations/PA/York-East-Market-Street": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://palmbeachtan.com/locations/pa/york-east-market-street",
+  "ms": 481
+ },
+ "https://envynailsterminal.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 321
+ },
+ "https://rejuvepod.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 395
+ },
+ "https://www.sweetiesnailsinc.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 419
+ },
+ "https://www.rockettans.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 831
+ },
+ "https://www.solshinetanning.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 227
+ },
+ "https://maby.us/cinderella-nails-and-tanning-43388": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 383
+ },
+ "https://biryo.top/vina-nails-59uxgtu": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://placejuice.com/vina-nails-59uxgtu",
+  "ms": 848
+ },
+ "https://lvnailsdowningtown.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 235
+ },
+ "https://www.climaxnailsllc.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 179
+ },
+ "https://locations.waxcenter.com/pa/philadelphia/philadelphia-university-city-0902.html": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 619
+ },
+ "https://tipstotap.glossgenius.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 437
+ },
+ "https://www.luxurynailsallentown.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 111
+ },
+ "https://yolonailsandsparedlion.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 161
+ },
+ "http://www.thetanningroom.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 122
+ },
+ "https://www.ulta.com/stores/wilkes-barre-pa-416": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 212
+ },
+ "https://www.ulta.com/stores/wyomissing-pa-96": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 201
+ },
+ "https://locations.waxcenter.com/pa/wayne/wayne-gateway-0398.html?utm_source=google&utm_medium=search&utm_content=local-listing&utm_campaign=gmb-listing&utm_term=ewc-gmb": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 424
+ },
+ "https://www.ulta.com/stores/cranberry-township-pa-1011": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 234
+ },
+ "https://www.ulta.com/stores/plymouth-meeting-pa-101": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 210
+ },
+ "https://coolrenewmedspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 276
+ },
+ "https://lespalv.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 207
+ },
+ "https://locations.waxcenter.com/pa/philadelphia/philadelphia-andorra-shopping-center-1145.html": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 476
+ },
+ "https://rubynailsyork.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1175
+ },
+ "https://lynnnails-nailsalon.business.site/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 233
+ },
+ "https://www.hollywoodtanskop.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 210
+ },
+ "https://www.ulta.com/stores/butler-pa-1186": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 251
+ },
+ "https://milanlaser.com/locations/pa/chambersburg/580-walker-road": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1911
+ },
+ "https://www.ulta.com/stores/york-pa-209": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 216
+ },
+ "https://locations.waxcenter.com/pa/brookhaven/brookhaven-0943.html": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 481
+ },
+ "https://velvetnailsspa.com/": {
+  "status": "error",
+  "error": "UND_ERR_SOCKET",
+  "ms": 160
+ },
+ "https://frenchiesnails.com/store/pa-south-hills/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://frenchiesnails.com/location/pa-south-hills/",
+  "ms": 5238
+ },
+ "https://slayed-by-jrenee-829.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 438
+ },
+ "https://www.sunbodies.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 364
  },
  "http://www.brotherskeepertattoopgh.com/": {
+  "status": "error",
+  "error": "TimeoutError",
+  "ms": 15000
+ },
+ "https://bellepalacewarrington.com/": {
   "status": "error",
   "error": "TimeoutError",
   "ms": 15000

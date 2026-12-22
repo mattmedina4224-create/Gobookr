@@ -1,16 +1,15 @@
 {
  "state": "PA",
  "census_places": 1845,
- "places_covered": 47,
- "place_coverage_pct": 2.5,
+ "places_covered": 71,
+ "place_coverage_pct": 3.8,
  "census_counties": 67,
- "counties_covered": 21,
+ "counties_covered": 26,
  "counties_uncovered": [
+  "Armstrong County",
   "Beaver County",
   "Bedford County",
-  "Blair County",
   "Bradford County",
-  "Butler County",
   "Cambria County",
   "Cameron County",
   "Carbon County",
@@ -20,7 +19,6 @@
   "Columbia County",
   "Crawford County",
   "Elk County",
-  "Erie County",
   "Fayette County",
   "Forest County",
   "Fulton County",
@@ -31,17 +29,14 @@
   "Juniata County",
   "Lawrence County",
   "Lebanon County",
-  "Luzerne County",
   "Lycoming County",
   "McKean County",
   "Mercer County",
   "Mifflin County",
-  "Monroe County",
   "Northumberland County",
   "Perry County",
   "Pike County",
   "Potter County",
-  "Schuylkill County",
   "Snyder County",
   "Somerset County",
   "Sullivan County",
@@ -55,19 +50,23 @@
  ],
  "communities_outside_census_places": [
   {
-   "city": "Havertown",
+   "city": "Warrington",
+   "shops": 4
+  },
+  {
+   "city": "Glen Mills",
    "shops": 3
   },
   {
-   "city": "Warrington",
-   "shops": 2
+   "city": "Havertown",
+   "shops": 3
   },
   {
    "city": "Huntingdon Valley",
    "shops": 2
   },
   {
-   "city": "Glen Mills",
+   "city": "Wynnewood",
    "shops": 2
   },
   {
@@ -77,23 +76,103 @@
   {
    "city": "East Bradford Township",
    "shops": 1
+  },
+  {
+   "city": "Cogan Station",
+   "shops": 1
+  },
+  {
+   "city": "Springfield",
+   "shops": 1
+  },
+  {
+   "city": "Newtown Square",
+   "shops": 1
+  },
+  {
+   "city": "Upper Saint Clair",
+   "shops": 1
+  },
+  {
+   "city": "Center Valley",
+   "shops": 1
+  },
+  {
+   "city": "Wilkes-Barre Township",
+   "shops": 1
+  },
+  {
+   "city": "Cranberry Township",
+   "shops": 1
   }
  ],
  "top_covered_places": [
   {
    "name": "Pittsburgh",
-   "shops": 9
-  },
-  {
-   "name": "Downingtown",
-   "shops": 4
+   "shops": 18
   },
   {
    "name": "Philadelphia",
-   "shops": 3
+   "shops": 10
+  },
+  {
+   "name": "Allentown",
+   "shops": 8
   },
   {
    "name": "State College",
+   "shops": 7
+  },
+  {
+   "name": "West Chester",
+   "shops": 7
+  },
+  {
+   "name": "Phoenixville",
+   "shops": 5
+  },
+  {
+   "name": "Emmaus",
+   "shops": 5
+  },
+  {
+   "name": "Downingtown",
+   "shops": 5
+  },
+  {
+   "name": "Wyomissing",
+   "shops": 4
+  },
+  {
+   "name": "Collegeville",
+   "shops": 4
+  },
+  {
+   "name": "Lancaster",
+   "shops": 4
+  },
+  {
+   "name": "Exton",
+   "shops": 4
+  },
+  {
+   "name": "York",
+   "shops": 4
+  },
+  {
+   "name": "Pottstown",
+   "shops": 4
+  },
+  {
+   "name": "Chambersburg",
+   "shops": 4
+  },
+  {
+   "name": "Quakertown",
+   "shops": 3
+  },
+  {
+   "name": "Harrisburg",
    "shops": 3
   },
   {
@@ -101,67 +180,59 @@
    "shops": 3
   },
   {
-   "name": "Phoenixville",
-   "shops": 3
-  },
-  {
-   "name": "Emmaus",
-   "shops": 3
-  },
-  {
-   "name": "West Chester",
-   "shops": 3
-  },
-  {
-   "name": "Lancaster",
-   "shops": 3
-  },
-  {
    "name": "Conshohocken",
    "shops": 3
   },
   {
-   "name": "Quakertown",
-   "shops": 2
-  },
-  {
-   "name": "Harrisburg",
-   "shops": 2
-  },
-  {
-   "name": "York",
-   "shops": 2
-  },
-  {
-   "name": "Wyomissing",
-   "shops": 2
-  },
-  {
-   "name": "Exton",
-   "shops": 2
-  },
-  {
    "name": "Bellefonte",
-   "shops": 2
+   "shops": 3
   },
   {
    "name": "Danville",
-   "shops": 2
+   "shops": 3
   },
   {
-   "name": "Allentown",
-   "shops": 2
+   "name": "Erie",
+   "shops": 3
+  },
+  {
+   "name": "King of Prussia",
+   "shops": 3
   },
   {
    "name": "Wayne",
-   "shops": 1
-  },
-  {
-   "name": "Berwyn",
-   "shops": 1
+   "shops": 2
   },
   {
    "name": "Scranton",
+   "shops": 2
+  },
+  {
+   "name": "North Wales",
+   "shops": 2
+  },
+  {
+   "name": "Mechanicsburg",
+   "shops": 2
+  },
+  {
+   "name": "Reading",
+   "shops": 2
+  },
+  {
+   "name": "Catasauqua",
+   "shops": 2
+  },
+  {
+   "name": "Malvern",
+   "shops": 2
+  },
+  {
+   "name": "Horsham",
+   "shops": 2
+  },
+  {
+   "name": "Berwyn",
    "shops": 1
   },
   {
@@ -169,15 +240,11 @@
    "shops": 1
   },
   {
-   "name": "North Wales",
+   "name": "Dallastown",
    "shops": 1
   },
   {
-   "name": "Mechanicsburg",
-   "shops": 1
-  },
-  {
-   "name": "Collegeville",
+   "name": "Whitehall",
    "shops": 1
   },
   {
@@ -199,101 +266,171 @@
   {
    "name": "McKees Rocks",
    "shops": 1
-  },
-  {
-   "name": "Reading",
-   "shops": 1
-  },
-  {
-   "name": "Philipsburg",
-   "shops": 1
-  },
-  {
-   "name": "Manor",
-   "shops": 1
-  },
-  {
-   "name": "Irwin",
-   "shops": 1
-  },
-  {
-   "name": "Chambersburg",
-   "shops": 1
-  },
-  {
-   "name": "Shiloh",
-   "shops": 1
-  },
-  {
-   "name": "Morgantown",
-   "shops": 1
-  },
-  {
-   "name": "East Petersburg",
-   "shops": 1
-  },
-  {
-   "name": "Leechburg",
-   "shops": 1
-  },
-  {
-   "name": "Bernville",
-   "shops": 1
   }
  ],
  "uncovered_places_with_held_candidates": [
   {
-   "name": "Erie",
+   "name": "Easton",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 29
-  },
-  {
-   "name": "Doylestown",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 10
-  },
-  {
-   "name": "Wilkes-Barre",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 7
-  },
-  {
-   "name": "Milford",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 6
-  },
-  {
-   "name": "Stroudsburg",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 6
+   "held_candidates": 19
   },
   {
    "name": "East Stroudsburg",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 5
+   "held_candidates": 12
   },
   {
-   "name": "Easton",
+   "name": "Wilkes-Barre",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 4
+   "held_candidates": 12
+  },
+  {
+   "name": "Chester",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 8
+  },
+  {
+   "name": "Milford",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 8
+  },
+  {
+   "name": "Pottsville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Brodheadsville",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 6
   },
   {
    "name": "Greensburg",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 4
+   "held_candidates": 6
+  },
+  {
+   "name": "Lansdale",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Monroeville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
   },
   {
    "name": "DuBois",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 3
+   "held_candidates": 5
   },
   {
    "name": "Manheim",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 3
+   "held_candidates": 5
   },
   {
    "name": "Tamaqua",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Willow Grove",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Arlington Heights",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Dormont",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Kingston",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Mount Pocono",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Norristown",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Warren",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Allison Park",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Bala Cynwyd",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Carbondale",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Coopersburg",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Girard",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Hellertown",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Lehighton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Meadville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Monongahela",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Moosic",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Murrysville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Trexlertown",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Washington",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
@@ -303,27 +440,7 @@
    "held_candidates": 3
   },
   {
-   "name": "Whitehall",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Willow Grove",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Allison Park",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Arlington Heights",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Bethel Park",
+   "name": "Bloomsburg",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -333,22 +450,37 @@
    "held_candidates": 2
   },
   {
-   "name": "Brodheadsville",
+   "name": "Bradford",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Carlisle",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Douglassville",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Chester",
+   "name": "Eagle",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "East Greenville",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Coopersburg",
+   "name": "Edinboro",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Dormont",
+   "name": "Edwardsville",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -358,7 +490,32 @@
    "held_candidates": 2
   },
   {
-   "name": "Girard",
+   "name": "Forty Fort",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Frazer",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Fullerton",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Glenshaw",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Hokendauqua",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Jim Thorpe",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -368,12 +525,17 @@
    "held_candidates": 2
   },
   {
-   "name": "Kingston",
+   "name": "Kulpmont",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
    "name": "Lock Haven",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Matamoras",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -388,38 +550,53 @@
    "held_candidates": 2
   },
   {
-   "name": "Monongahela",
+   "name": "New Holland",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Monroeville",
+   "name": "North East",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Norristown",
+   "name": "Oil City",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Pottstown",
+   "name": "Palmerton",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Pottsville",
+   "name": "Palmyra",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Warren",
+   "name": "Plains",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Pocono Pines",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Seneca",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Sharon",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Washington",
-   "type": "INCORPORATED PLACE",
+   "name": "St. Clair",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 2
   },
   {
@@ -428,17 +605,77 @@
    "held_candidates": 2
   },
   {
+   "name": "Wescosville",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Williamsport",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Wind Gap",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Woodland Heights",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Wyoming",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Zelienople",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Audubon",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Baden",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Bentleyville",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Butler",
+   "name": "Brookville",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Carlisle",
+   "name": "Campbelltown",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Carnegie",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Carnot-Moon",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Chadds Ford",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Chalfont",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -453,6 +690,11 @@
    "held_candidates": 1
   },
   {
+   "name": "Colonial Park",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Columbia",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
@@ -463,27 +705,27 @@
    "held_candidates": 1
   },
   {
-   "name": "Dallas",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Davidsville",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "East Greenville",
+   "name": "Drexel Hill",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Elizabethtown",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Edinboro",
+   "name": "Elverson",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Edwardsville",
+   "name": "Fairview",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -498,7 +740,12 @@
    "held_candidates": 1
   },
   {
-   "name": "Forty Fort",
+   "name": "Folsom",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Ford City",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -508,17 +755,17 @@
    "held_candidates": 1
   },
   {
-   "name": "Frazer",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Fullerton",
-   "type": "CENSUS DESIGNATED PLACE",
+   "name": "Franklin Park",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
    "name": "Gibsonia",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Gilbertsville",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
@@ -528,7 +775,17 @@
    "held_candidates": 1
   },
   {
+   "name": "Greencastle",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Hanover",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Hatfield",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -538,27 +795,42 @@
    "held_candidates": 1
   },
   {
-   "name": "Hokendauqua",
+   "name": "Hayti",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Jim Thorpe",
+   "name": "Hermitage",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Kennett Square",
+   "name": "Houtzdale",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "King of Prussia",
-   "type": "CENSUS DESIGNATED PLACE",
+   "name": "Hummelstown",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Lansdale",
+   "name": "Indiana",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Jermyn",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Kane",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Lansford",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -568,13 +840,28 @@
    "held_candidates": 1
   },
   {
+   "name": "Levittown",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Littlestown",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Matamoras",
+   "name": "Macungie",
    "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Media",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Merion Station",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
@@ -588,12 +875,22 @@
    "held_candidates": 1
   },
   {
-   "name": "Mount Pocono",
+   "name": "Monaca",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "New Holland",
+   "name": "Narberth",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "New Market",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "North Belle Vernon",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -603,17 +900,12 @@
    "held_candidates": 1
   },
   {
-   "name": "Oil City",
+   "name": "Oxford",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Palmerton",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Palmyra",
+   "name": "Palo Alto",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -623,8 +915,8 @@
    "held_candidates": 1
   },
   {
-   "name": "Plains",
-   "type": "CENSUS DESIGNATED PLACE",
+   "name": "Penbrook",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
@@ -633,17 +925,7 @@
    "held_candidates": 1
   },
   {
-   "name": "Pocono Pines",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Punxsutawney",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Red Lion",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -653,17 +935,22 @@
    "held_candidates": 1
   },
   {
-   "name": "Seneca",
+   "name": "Rosemont",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Sharon",
+   "name": "Schnecksville",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Schuylkill Haven",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "St. Clair",
+   "name": "Spring House",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
@@ -678,13 +965,73 @@
    "held_candidates": 1
   },
   {
+   "name": "Summit Hill",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Sunbury",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Thorndale",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Trappe",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Treasure Lake",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
+   "name": "Trevose",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Turtle Creek",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Uniontown",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Valley View",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Village Green-Green Ridge",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Villanova",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Walnutport",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "West Hazleton",
    "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "West Hills",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
@@ -696,28 +1043,8 @@
    "name": "West View",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
-  },
-  {
-   "name": "Williamsport",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Woodland Heights",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Wyoming",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Zelienople",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 1703,
+ "uncovered_places_without_candidates": 1619,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
