@@ -1,0 +1,176 @@
+{
+ "state": "NH",
+ "census_places": 100,
+ "places_covered": 8,
+ "place_coverage_pct": 8,
+ "census_counties": 10,
+ "counties_covered": 4,
+ "counties_uncovered": [
+  "Belknap County",
+  "Carroll County",
+  "Cheshire County",
+  "Coos County",
+  "Merrimack County",
+  "Sullivan County"
+ ],
+ "communities_outside_census_places": [
+  {
+   "city": "West Lebanon",
+   "shops": 2
+  },
+  {
+   "city": "Salem",
+   "shops": 2
+  },
+  {
+   "city": "Newington",
+   "shops": 1
+  },
+  {
+   "city": "Merrimack",
+   "shops": 1
+  },
+  {
+   "city": "Seabrook",
+   "shops": 1
+  }
+ ],
+ "top_covered_places": [
+  {
+   "name": "Nashua",
+   "shops": 3
+  },
+  {
+   "name": "Portsmouth",
+   "shops": 2
+  },
+  {
+   "name": "Exeter",
+   "shops": 2
+  },
+  {
+   "name": "Dover",
+   "shops": 2
+  },
+  {
+   "name": "Littleton",
+   "shops": 1
+  },
+  {
+   "name": "Hanover",
+   "shops": 1
+  },
+  {
+   "name": "Epping",
+   "shops": 1
+  },
+  {
+   "name": "Manchester",
+   "shops": 1
+  }
+ ],
+ "uncovered_places_with_held_candidates": [
+  {
+   "name": "Concord",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 9
+  },
+  {
+   "name": "Lebanon",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Durham",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Hudson",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Keene",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Rochester",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Berlin",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Claremont",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Derry",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Laconia",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Londonderry",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Milford",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "New London",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "North Conway",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Peterborough",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Pinardville",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Somersworth",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "South Hooksett",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Suncook",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Wolfeboro",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  }
+ ],
+ "uncovered_places_without_candidates": 72,
+ "source": "U.S. Census Bureau 2020 place-by-county and county code files"
+}
