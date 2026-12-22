@@ -1,37 +1,36 @@
 {
  "state": "WA",
  "census_places": 636,
- "places_covered": 53,
- "place_coverage_pct": 8.3,
+ "places_covered": 88,
+ "place_coverage_pct": 13.8,
  "census_counties": 39,
- "counties_covered": 15,
+ "counties_covered": 24,
  "counties_uncovered": [
   "Adams County",
   "Asotin County",
-  "Chelan County",
-  "Columbia County",
   "Douglas County",
   "Ferry County",
-  "Franklin County",
   "Garfield County",
-  "Grays Harbor County",
-  "Island County",
   "Jefferson County",
-  "Kittitas County",
   "Klickitat County",
   "Lewis County",
   "Lincoln County",
   "Mason County",
-  "Okanogan County",
   "Pend Oreille County",
   "San Juan County",
   "Skamania County",
   "Stevens County",
-  "Wahkiakum County",
-  "Walla Walla County",
-  "Whitman County"
+  "Wahkiakum County"
  ],
  "communities_outside_census_places": [
+  {
+   "city": "Meridian",
+   "shops": 1
+  },
+  {
+   "city": "Lopez Island",
+   "shops": 1
+  },
   {
    "city": "Sivlerdale",
    "shops": 1
@@ -40,58 +39,138 @@
  "top_covered_places": [
   {
    "name": "Seattle",
-   "shops": 97
+   "shops": 375
   },
   {
    "name": "Vancouver",
-   "shops": 19
+   "shops": 59
   },
   {
    "name": "Bellingham",
-   "shops": 12
-  },
-  {
-   "name": "Bremerton",
-   "shops": 12
-  },
-  {
-   "name": "Kirkland",
-   "shops": 8
+   "shops": 34
   },
   {
    "name": "Bellevue",
-   "shops": 6
+   "shops": 23
+  },
+  {
+   "name": "Kirkland",
+   "shops": 23
+  },
+  {
+   "name": "Bremerton",
+   "shops": 23
   },
   {
    "name": "Redmond",
-   "shops": 4
-  },
-  {
-   "name": "Spokane",
-   "shops": 4
-  },
-  {
-   "name": "Tacoma",
-   "shops": 4
+   "shops": 14
   },
   {
    "name": "Lynnwood",
-   "shops": 3
-  },
-  {
-   "name": "Renton",
-   "shops": 3
+   "shops": 10
   },
   {
    "name": "Everett",
-   "shops": 3
+   "shops": 10
+  },
+  {
+   "name": "Renton",
+   "shops": 9
+  },
+  {
+   "name": "Tacoma",
+   "shops": 9
+  },
+  {
+   "name": "Camas",
+   "shops": 8
+  },
+  {
+   "name": "Mount Vernon",
+   "shops": 8
+  },
+  {
+   "name": "Issaquah",
+   "shops": 7
+  },
+  {
+   "name": "Silverdale",
+   "shops": 7
+  },
+  {
+   "name": "Puyallup",
+   "shops": 7
+  },
+  {
+   "name": "Woodinville",
+   "shops": 6
+  },
+  {
+   "name": "Spokane",
+   "shops": 6
   },
   {
    "name": "Burlington",
-   "shops": 3
+   "shops": 5
+  },
+  {
+   "name": "South Hill",
+   "shops": 5
   },
   {
    "name": "Spokane Valley",
+   "shops": 5
+  },
+  {
+   "name": "Tukwila",
+   "shops": 4
+  },
+  {
+   "name": "Burien",
+   "shops": 4
+  },
+  {
+   "name": "Olympia",
+   "shops": 4
+  },
+  {
+   "name": "Bainbridge Island",
+   "shops": 4
+  },
+  {
+   "name": "Shoreline",
+   "shops": 4
+  },
+  {
+   "name": "Kent",
+   "shops": 4
+  },
+  {
+   "name": "Covington",
+   "shops": 4
+  },
+  {
+   "name": "Lacey",
+   "shops": 4
+  },
+  {
+   "name": "Pullman",
+   "shops": 3
+  },
+  {
+   "name": "Poulsbo",
+   "shops": 3
+  },
+  {
+   "name": "Tumwater",
+   "shops": 3
+  },
+  {
+   "name": "Edmonds",
+   "shops": 3
+  },
+  {
+   "name": "Anacortes",
    "shops": 3
   },
   {
@@ -99,249 +178,299 @@
    "shops": 3
   },
   {
-   "name": "Mount Vernon",
+   "name": "Des Moines",
    "shops": 2
   },
   {
-   "name": "Puyallup",
+   "name": "Sequim",
    "shops": 2
   },
   {
-   "name": "Camas",
+   "name": "Richland",
    "shops": 2
   },
   {
-   "name": "Anacortes",
+   "name": "Lakewood",
    "shops": 2
   },
   {
-   "name": "Lacey",
+   "name": "Ridgefield",
    "shops": 2
-  },
-  {
-   "name": "Kennewick",
-   "shops": 2
-  },
-  {
-   "name": "Sammamish",
-   "shops": 2
-  },
-  {
-   "name": "Tukwila",
-   "shops": 2
-  },
-  {
-   "name": "Issaquah",
-   "shops": 2
-  },
-  {
-   "name": "Covington",
-   "shops": 2
-  },
-  {
-   "name": "South Hill",
-   "shops": 2
-  },
-  {
-   "name": "Federal Way",
-   "shops": 2
-  },
-  {
-   "name": "Bothell",
-   "shops": 1
-  },
-  {
-   "name": "Long Beach",
-   "shops": 1
-  },
-  {
-   "name": "Shoreline",
-   "shops": 1
-  },
-  {
-   "name": "Kent",
-   "shops": 1
-  },
-  {
-   "name": "Edmonds",
-   "shops": 1
-  },
-  {
-   "name": "Vashon",
-   "shops": 1
-  },
-  {
-   "name": "Bainbridge Island",
-   "shops": 1
-  },
-  {
-   "name": "Arlington",
-   "shops": 1
-  },
-  {
-   "name": "Lake Forest Park",
-   "shops": 1
-  },
-  {
-   "name": "Battle Ground",
-   "shops": 1
-  },
-  {
-   "name": "Longview",
-   "shops": 1
-  },
-  {
-   "name": "Marysville",
-   "shops": 1
-  },
-  {
-   "name": "Olympia",
-   "shops": 1
   }
  ],
  "uncovered_places_with_held_candidates": [
   {
-   "name": "Burien",
+   "name": "Maple Valley",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 22
+   "held_candidates": 40
   },
   {
    "name": "University Place",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 18
-  },
-  {
-   "name": "Richland",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 16
-  },
-  {
-   "name": "Maple Valley",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 15
+   "held_candidates": 39
   },
   {
    "name": "Enumclaw",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 13
-  },
-  {
-   "name": "Yakima",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 12
-  },
-  {
-   "name": "Wenatchee",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 10
-  },
-  {
-   "name": "Des Moines",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 9
-  },
-  {
-   "name": "Pasco",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 9
-  },
-  {
-   "name": "Woodinville",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 9
-  },
-  {
-   "name": "Graham",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 8
-  },
-  {
-   "name": "Shelton",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 8
-  },
-  {
-   "name": "Ellensburg",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 7
-  },
-  {
-   "name": "Fairwood",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 7
-  },
-  {
-   "name": "Port Angeles",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 7
-  },
-  {
-   "name": "Port Orchard",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 7
-  },
-  {
-   "name": "Bonney Lake",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 6
-  },
-  {
-   "name": "Ferndale",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 6
-  },
-  {
-   "name": "Mountlake Terrace",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 6
-  },
-  {
-   "name": "Chehalis",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 5
-  },
-  {
-   "name": "Mukilteo",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 5
+   "held_candidates": 32
   },
   {
    "name": "Sumner",
    "type": "INCORPORATED PLACE",
+   "held_candidates": 26
+  },
+  {
+   "name": "Graham",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 18
+  },
+  {
+   "name": "Bonney Lake",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 17
+  },
+  {
+   "name": "Mukilteo",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 16
+  },
+  {
+   "name": "Salmon Creek",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 15
+  },
+  {
+   "name": "Shelton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 15
+  },
+  {
+   "name": "Woodland",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 12
+  },
+  {
+   "name": "Aberdeen",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 11
+  },
+  {
+   "name": "Chehalis",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 11
+  },
+  {
+   "name": "SeaTac",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 10
+  },
+  {
+   "name": "Centralia",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 9
+  },
+  {
+   "name": "Fairwood",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 9
+  },
+  {
+   "name": "Ferndale",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 9
+  },
+  {
+   "name": "Port Townsend",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 9
+  },
+  {
+   "name": "East Wenatchee",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 8
+  },
+  {
+   "name": "Fircrest",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 8
+  },
+  {
+   "name": "Snoqualmie",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 8
+  },
+  {
+   "name": "Yelm",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 8
+  },
+  {
+   "name": "Belfair",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Kingston",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Langley",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Mercer Island",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Mount Vista",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Normandy Park",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Chelan",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Colville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Forks",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Montesano",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "White Center",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Black Diamond",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Bryn Mawr-Skyway",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 5
   },
   {
    "name": "Elma",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 4
+   "held_candidates": 5
   },
   {
-   "name": "Port Townsend",
+   "name": "Fife",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Kelso",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "La Center",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Mill Creek",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Selah",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Blaine",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
   {
-   "name": "Poulsbo",
+   "name": "Buckley",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
   {
-   "name": "Salmon Creek",
+   "name": "Connell",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Edgewood",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Five Corners",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 4
   },
   {
-   "name": "Aberdeen",
+   "name": "Goldendale",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Kalama",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Lake Tapps",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Orting",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Town and Country",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Airway Heights",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "Belfair",
+   "name": "Alderwood Manor",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "Centralia",
+   "name": "Cashmere",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Chewelah",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "College Place",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
@@ -351,107 +480,147 @@
    "held_candidates": 3
   },
   {
-   "name": "East Wenatchee",
+   "name": "Everson",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "Kenmore",
+   "name": "Hoquiam",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
-  },
-  {
-   "name": "Stanwood",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Woodland",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Yelm",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Airway Heights",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Alderwood Manor",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Black Diamond",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Bryn Mawr-Skyway",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Chelan",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Cheney",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Chewelah",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Colville",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Eatonville",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Fife",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Kelso",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Langley",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
   },
   {
    "name": "Mossyrock",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 2
+   "held_candidates": 3
   },
   {
-   "name": "Mount Vista",
+   "name": "Packwood",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Rochester",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Sunnyside",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Tonasket",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Union Hill-Novelty Hill",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "West Richland",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Birch Bay",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Oak Harbor",
+   "name": "Carnation",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Orting",
+   "name": "Clarkston",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Cle Elum",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Coupeville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Fall City",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Felida",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Freeland",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Gold Bar",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Granite Falls",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Grayland",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Kittitas",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "La Conner",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Lake Stickney",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "McCleary",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Mill Creek East",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Millwood",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Orchards",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Parkwood",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Rainier",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -461,14 +630,29 @@
    "held_candidates": 2
   },
   {
-   "name": "Snoqualmie",
+   "name": "Ruston",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Walla Walla",
+   "name": "Spanaway",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Sultan",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
+  },
+  {
+   "name": "Toledo",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Algona",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
   },
   {
    "name": "Ashford",
@@ -476,13 +660,23 @@
    "held_candidates": 1
   },
   {
-   "name": "Blaine",
-   "type": "INCORPORATED PLACE",
+   "name": "Bangor Base",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Carnation",
-   "type": "INCORPORATED PLACE",
+   "name": "Bothell East",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Cathcart",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Clallam Bay",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
@@ -491,37 +685,47 @@
    "held_candidates": 1
   },
   {
-   "name": "College Place",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Duvall",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Everson",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Fircrest",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Five Corners",
+   "name": "Cohassett Beach",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Gold Bar",
+   "name": "Cosmopolis",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Goldendale",
+   "name": "Darrington",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Davenport",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Deer Park",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Dollars Corner",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Eastmont",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Four Lakes",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Friday Harbor",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -531,33 +735,13 @@
    "held_candidates": 1
   },
   {
-   "name": "Granite Falls",
+   "name": "Hoodsport",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Kettle Falls",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Grayland",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Hazel Dell",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Hoquiam",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Lake Stickney",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Lake Tapps",
-   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
@@ -566,27 +750,32 @@
    "held_candidates": 1
   },
   {
-   "name": "Liberty Lake",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Lynden",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Mill Creek",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Mill Creek East",
+   "name": "Manchester",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Montesano",
+   "name": "Maple Falls",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Martha Lake",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Morton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Naches",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Napavine",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -596,22 +785,27 @@
    "held_candidates": 1
   },
   {
-   "name": "Newcastle",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Normandy Park",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "North Lynnwood",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Ocean Shores",
+   "name": "North Puyallup",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Omak",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Oroville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Othello",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -621,12 +815,12 @@
    "held_candidates": 1
   },
   {
-   "name": "Packwood",
+   "name": "Parkland",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Parkwood",
+   "name": "Port Angeles East",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
@@ -636,47 +830,77 @@
    "held_candidates": 1
   },
   {
-   "name": "Rochester",
+   "name": "Purdy",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "SeaTac",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Sedro-Woolley",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Spanaway",
+   "name": "Ravensdale",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Sultan",
+   "name": "Reardan",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Tonasket",
+   "name": "Ronald",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Roslyn",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Twisp",
+   "name": "Silvana",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "South Bend",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "West Richland",
+   "name": "Steilacoom",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "White Center",
+   "name": "Stevenson",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Sumas",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Trout Lake",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Vader",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Waitsburg",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Waterville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Wauna",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
@@ -684,8 +908,23 @@
    "name": "White Salmon",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
+  },
+  {
+   "name": "Wilbur",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Winlock",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Wollochet",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 486,
+ "uncovered_places_without_candidates": 403,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
