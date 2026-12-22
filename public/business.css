@@ -40,7 +40,7 @@
 .tb-strength > span:last-child { display: grid; line-height: 1.3; }
 .tb-strength strong { font-size: 14px; color: var(--gb-midnight); }
 .tb-strength small { font-size: 12.5px; color: var(--gb-ink-3); }
-.tb-hero-actions { display: flex; gap: 8px; }
+.tb-hero-actions { display: flex; flex-wrap: wrap; gap: 8px; min-width: 0; }
 
 .tb-count { font-size: 13px; font-weight: 600; color: var(--gb-ink-3); }
 .tb-textlink { display: inline-flex; align-items: center; gap: 6px; margin-top: 14px; color: var(--gb-iris-ink); font-weight: 600; font-size: 14px; text-decoration: none; }
@@ -95,7 +95,7 @@
   .tb-hero-main { align-items: flex-start; gap: 14px; }
   .tb-hero-main > .tb-mark { --s: 52px !important; }
   .tb-hero-side { flex-direction: column; align-items: stretch; gap: 12px; }
-  .tb-hero-actions > * { flex: 1; justify-content: center; }
+  .tb-hero-actions > * { flex: 1 1 160px; justify-content: center; min-width: 0; white-space: normal; text-align: center; }
   .tb-tiles { grid-template-columns: minmax(0, 1fr); }
   .tb-switch > summary, .tb-switch-single { max-width: none; flex: 1; }
   .tb-topbar .tb-switch { flex: 1; }
