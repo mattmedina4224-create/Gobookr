@@ -2,1294 +2,750 @@
  "https://www.fantasticsams.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 175
- },
- "https://www.hautesalonjc.com/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 336
- },
- "https://sofetchhair.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 362
- },
- "http://www.hairplazajc.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 540
- },
- "http://saloncapellikansascity.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 372
+  "ms": 63
  },
  "https://www.greatclips.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 592
+  "ms": 232
+ },
+ "https://www.hautesalonjc.com/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 208
+ },
+ "http://saloncapellikansascity.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 178
+ },
+ "https://sofetchhair.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 250
+ },
+ "http://www.hairplazajc.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 276
  },
  "http://davidsdesignsalon.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 324
+  "ms": 83
  },
  "https://www.smartstyle.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 701
+  "ms": 351
  },
  "https://blucolorsalon.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.essereblu.com/",
-  "ms": 741
- },
- "http://breezeunisexsalon.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 271
- },
- "https://www.vvegazstyle.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 401
- },
- "https://eighteeneight.com/": {
-  "status": "error",
-  "http_status": 520,
-  "ms": 471
- },
- "https://www.plushlifekc.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://plushlifekc.com/",
-  "ms": 1039
+  "ms": 361
  },
  "https://euphoriasalonkc.wordpress.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 357
+  "ms": 102
  },
- "https://theorganicsalonkc.com/": {
+ "https://eighteeneight.com/": {
+  "status": "live",
+  "http_status": 202,
+  "ms": 245
+ },
+ "https://www.vvegazstyle.com/": {
   "status": "live",
   "http_status": 200,
-  "final_url": "https://www.theorganicsalonkc.com/",
-  "ms": 1021
+  "ms": 287
+ },
+ "https://metrodesignstl.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 285
  },
  "https://haircutmenstpetersmo.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 359
+  "ms": 27
  },
  "https://www.greatclips.com/salons/1798": {
   "status": "dead",
   "http_status": 404,
   "final_url": "https://salons.greatclips.com/1798",
-  "ms": 574
+  "ms": 169
  },
- "https://www.supercuts.com/locations/mo/ofallon/ofallon-center-haircuts-82220.html": {
+ "https://www.plushlifekc.com/": {
+  "status": "error",
+  "error": "ETIMEDOUT",
+  "ms": 778
+ },
+ "https://theorganicsalonkc.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 187
+  "final_url": "https://www.theorganicsalonkc.com/",
+  "ms": 621
+ },
+ "http://breezeunisexsalon.com/": {
+  "status": "error",
+  "error": "UND_ERR_SOCKET",
+  "ms": 575
  },
  "https://thecuttingedge-salon.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://thecuttingedgesaloncom.wordpress.com/",
-  "ms": 596
+  "ms": 308
  },
- "https://www.greatclips.com/salons/1010": {
+ "https://www.stltoday.com/places/beauty_spas/salons/beauty_salons/the-hair-syndicate/business_4000050791.html": {
   "status": "live",
   "http_status": 200,
-  "final_url": "https://salons.greatclips.com/us/mo/kansas-city/6322-n-chatham-ave",
-  "ms": 813
- },
- "https://salons.greatclips.com/us/mo/wentzville/1972-wentzville-pkwy": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 291
- },
- "https://www.fantasticsams.com/about/regions/st-louis-mo/fantastic-sams-wentzville-mo": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.fantasticsams.com/salons/fantastic-sams-wentzville-mo",
-  "ms": 218
- },
- "https://www.greatclips.com/salons/8934": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://salons.greatclips.com/us/mo/st-peters/563-mid-rivers-mall-drive",
-  "ms": 124
+  "ms": 281
  },
  "https://www.greatclips.com/salons/1013": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://salons.greatclips.com/us/mo/kansas-city/215c-ne-englewood-rd",
-  "ms": 1033
+  "ms": 530
  },
  "https://www.zaksbarbershop.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 191
+  "ms": 81
+ },
+ "https://www.fantasticsams.com/about/regions/st-louis-mo/fantastic-sams-wentzville-mo": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.fantasticsams.com/salons/fantastic-sams-wentzville-mo",
+  "ms": 99
+ },
+ "https://www.greatclips.com/salons/1010": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://salons.greatclips.com/us/mo/kansas-city/6322-n-chatham-ave",
+  "ms": 473
+ },
+ "https://salons.greatclips.com/us/mo/wentzville/1972-wentzville-pkwy": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 166
  },
  "http://ofallonbarber.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 89
+  "ms": 61
  },
- "https://www.stltoday.com/places/beauty_spas/salons/beauty_salons/the-hair-syndicate/business_4000050791.html": {
-  "status": "blocked",
-  "http_status": 429,
-  "ms": 800
- },
- "https://www.fantasticsams.com/about/regions/st-louis-mo/fantastic-sams-ofallon-mo-0": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 168
+ "https://www.supercuts.com/locations/mo/ofallon/ofallon-center-haircuts-82220.html": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.supercuts.com/locations/nearme/haircut/mo/ofallon/ofallon/82220",
+  "ms": 347
  },
  "https://haircutmensouthcitystlouismo.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 199
+  "ms": 41
  },
  "https://strands-hair.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.strands-hair.com/",
-  "ms": 390
+  "ms": 210
+ },
+ "https://www.fantasticsams.com/about/regions/st-louis-mo/fantastic-sams-ofallon-mo-0": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 196
+ },
+ "https://haircenter.com/": {
+  "status": "live",
+  "http_status": 202,
+  "ms": 146
  },
  "https://www.vakkar.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 374
+  "ms": 226
  },
- "https://salons.greatclips.com/": {
+ "https://www.greatclips.com/salons/8934": {
   "status": "live",
   "http_status": 200,
-  "ms": 39
- },
- "https://haircenter.com/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 295
+  "final_url": "https://salons.greatclips.com/us/mo/st-peters/563-mid-rivers-mall-drive",
+  "ms": 265
  },
  "https://infinitistylesbarberingsalon.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 79
+  "ms": 32
  },
  "https://www.dayora.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 234
+  "ms": 109
+ },
+ "https://salons.greatclips.com/us/mo/osage-beach/4645-osage-beach-parkway": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 214
  },
  "https://www.ladyjanes.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1022
- },
- "https://www.galashairquarters.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 295
- },
- "https://lookafterhairco.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.lookafterhairco.com/",
-  "ms": 879
+  "ms": 914
  },
  "https://revivehairkc.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 93
+  "ms": 27
+ },
+ "https://gumbysbarbershopkc.company.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 468
+ },
+ "https://www.speaksalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 124
  },
  "https://www.salonfdl.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://salonfdl.com/",
-  "ms": 921
- },
- "https://www.speaksalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 177
+  "ms": 856
  },
  "http://silverscreensalon.com/home": {
   "status": "dead",
   "http_status": 404,
-  "ms": 298
- },
- "https://www.midwestbarbery.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 138
- },
- "https://gumbysbarbershopkc.company.site/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 501
- },
- "https://www.delphiniumsalonkc.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 137
+  "ms": 242
  },
  "http://www.wpnss.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.wpnss.com/Default.asp",
-  "ms": 1039
+  "ms": 865
  },
- "https://crispcuts.com/barbershop-independence-mo/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 1174
+ "https://www.midwestbarbery.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 110
+ },
+ "https://www.delphiniumsalonkc.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 114
  },
  "https://brooksidebarbershop.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://slotpragmatic2023.com/",
-  "ms": 1105
- },
- "https://flocksalonandgallery.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.flocksalonandgallery.com/",
-  "ms": 445
- },
- "https://newurbanbarbersalon.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 80
+  "ms": 957
  },
  "http://laflarebarbersalon.com/?utm_source=gmb&utm_medium=referral": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 159
+  "ms": 30
+ },
+ "https://booksy.com/en-us/152254_mrbjays-tonsorium-social_barber-shop_20722_kansas-city": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 147
+ },
+ "https://newurbanbarbersalon.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 42
  },
  "https://www.thehiveozark.com/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 365
+  "status": "live",
+  "http_status": 202,
+  "ms": 203
  },
  "https://www.rezultsalon.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 130
+  "ms": 95
+ },
+ "https://crispcuts.com/barbershop-independence-mo/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 1201
+ },
+ "https://fringesalonwp.com/": {
+  "status": "error",
+  "error": "ECONNRESET",
+  "ms": 98
  },
  "https://salons.greatclips.com/us/mo/desloge/1137-n-desloge-dr": {
   "status": "live",
   "http_status": 200,
-  "ms": 120
- },
- "https://www.yournaturalimage.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 368
+  "ms": 159
  },
  "https://www.fantasticsams.com/salons/fantastic-sams-arnold-mo": {
   "status": "live",
   "http_status": 200,
   "ms": 68
  },
- "https://fringesalonwp.com/": {
-  "status": "error",
-  "error": "ECONNRESET",
-  "ms": 146
- },
  "https://www.thebeautymarkhairstudio.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 180
- },
- "https://pattonryanlounge.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 105
- },
- "https://sportclips.com/us-mo-independence-mo902": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 604
- },
- "https://salonongrand.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 332
+  "ms": 128
  },
  "https://thesalonkc.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.thesalonkc.com/",
-  "ms": 641
+  "ms": 417
  },
- "http://goodtimesbarbershop466.resurva.com/": {
-  "status": "blocked",
-  "http_status": 403,
-  "final_url": "https://goodtimesbarbershop466.resurva.com/",
-  "ms": 205
+ "https://pattonryanlounge.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 26
  },
- "https://www.tressessalon.info/": {
+ "https://sportclips.com/us-mo-independence-mo902": {
   "status": "live",
   "http_status": 200,
-  "ms": 481
+  "ms": 441
+ },
+ "https://salonongrand.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 119
+ },
+ "https://www.yournaturalimage.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 750
  },
  "http://www.s-kcuts.com/": {
   "status": "error",
   "http_status": 402,
   "final_url": "https://www.s-kcuts.com/",
-  "ms": 672
+  "ms": 365
  },
- "https://elysbarberandstyle.com/": {
+ "https://www.tressessalon.info/": {
   "status": "live",
   "http_status": 200,
-  "ms": 270
+  "ms": 215
  },
- "https://metrodesignstl.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 3575
- },
- "https://www.hudsonhawk.com/": {
+ "http://goodtimesbarbershop466.resurva.com/": {
   "status": "blocked",
   "http_status": 403,
-  "ms": 400
+  "final_url": "https://goodtimesbarbershop466.resurva.com/",
+  "ms": 180
  },
  "https://mbossbarber.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.mbossbarber.com/",
-  "ms": 425
+  "ms": 182
  },
- "https://salon529.com/": {
+ "https://elysbarberandstyle.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 383
+  "ms": 227
+ },
+ "https://www.galashairquarters.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1866
+ },
+ "https://flocksalonandgallery.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.flocksalonandgallery.com/",
+  "ms": 1283
+ },
+ "https://www.hudsonhawk.com/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 330
  },
  "http://greenceilingsalon.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 318
+  "ms": 151
+ },
+ "https://salon529.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 279
  },
  "http://www.red-thesalon.com/": {
   "status": "blocked",
   "http_status": 403,
   "final_url": "https://expireddomains.com/domain/red-thesalon.com?utm_source=redi",
-  "ms": 552
- },
- "https://theglamroomkc.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1297
- },
- "https://the-powder-room-213.square.site/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 581
- },
- "https://theartisteditstl.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 558
+  "ms": 290
  },
  "https://foxybosssalon.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.foxybosssalon.com/",
-  "ms": 1248
+  "ms": 629
  },
  "https://www.dmsalon.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 777
+  "ms": 307
  },
- "https://www.laurajerome-salon.com/": {
+ "https://theglamroomkc.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 137
+  "ms": 1242
  },
- "https://www.seulsalonsuites.com/": {
+ "https://theartisteditstl.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 286
+  "ms": 499
+ },
+ "https://the-powder-room-213.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 864
  },
  "https://salonadokc.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 276
+  "ms": 91
+ },
+ "https://www.seulsalonsuites.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 255
+ },
+ "https://www.laurajerome-salon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 133
+ },
+ "https://happydayzhairsalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 140
  },
  "https://theonesalonjoplin.direct.salonservicegroup.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 924
+  "ms": 644
  },
  "http://diamondcutzcomo.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.diamondcutzcomo.com/",
-  "ms": 1197
- },
- "https://happydayzhairsalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 222
+  "ms": 1117
  },
  "http://thesalonk.com/": {
   "status": "blocked",
   "http_status": 403,
   "final_url": "https://www.hugedomains.com/domain_profile.cfm?d=thesalonk.com",
-  "ms": 360
- },
- "https://www.firstimpressionshairsalonbelton.com/": {
-  "status": "error",
-  "error": "ERR_TLS_CERT_ALTNAME_INVALID",
-  "ms": 334
+  "ms": 259
  },
  "https://odessaaddedtouch.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 532
+  "ms": 477
+ },
+ "https://detailed-cuts-llc.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 441
+ },
+ "https://www.dreamhairnow.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 247
  },
  "http://idlehandsgroomingco.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.vagaro.com/idlehandsgroomingllc",
-  "ms": 1558
+  "ms": 1387
  },
- "https://booksy.com/en-us/152254_mrbjays-tonsorium-social_barber-shop_20722_kansas-city": {
+ "https://www.firstimpressionshairsalonbelton.com/": {
   "status": "live",
   "http_status": 200,
-  "final_url": "https://booksy.com/en-us/152254_mrbjay_barber-shop_134838_kansas-city",
-  "ms": 3266
+  "final_url": "https://firstimpressionshairsalonbelton.com/",
+  "ms": 678
  },
- "https://detailed-cuts-llc.square.site/": {
+ "https://adrian-reed.square.site/": {
   "status": "live",
   "http_status": 200,
-  "ms": 637
+  "ms": 604
  },
- "https://www.dreamhairnow.com/": {
+ "https://www.hairpinssalon.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 376
+  "ms": 237
  },
  "https://booradsbarbershop.square.site/": {
   "status": "live",
   "http_status": 200,
-  "ms": 693
+  "ms": 652
+ },
+ "https://crispcuts.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 60
+ },
+ "http://lmafricanbraiding.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 117
+ },
+ "https://a-hairstylist-called-mommy-randi-welch.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 509
+ },
+ "https://shearmadnesskids.com/usa-franchise-locations-contact-info/shear-madness-haircuts-for-kids-in-north-kansas-city-mo/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 161
+ },
+ "https://barber-salon-at-boschertown.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 726
  },
  "https://thehappyhaircutter.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 66
+  "ms": 12
+ },
+ "http://www.choptops.biz/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 381
  },
  "https://haircutmenofallonmo.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 48
+  "ms": 25
  },
  "https://www.buffalomane.com/downtown": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://buffalomane.com/downtown",
-  "ms": 577
+  "ms": 431
  },
- "http://www.choptops.biz/": {
+ "https://whiskeybeardbarber.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 417
+  "ms": 635
  },
  "https://www.vagaro.com/thebarrelhousebarberlouge": {
   "status": "dead",
   "http_status": 404,
   "final_url": "https://www.vagaro.com/PageNotFound.aspx",
-  "ms": 409
- },
- "https://adrian-reed.square.site/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 784
+  "ms": 395
  },
  "https://www.murphyshairstudio.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 184
- },
- "http://www.abetterusalonandretail.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 289
- },
- "https://lookafterhairco.com/locations/st-peters-square-mo/": {
-  "status": "dead",
-  "http_status": 404,
-  "final_url": "https://www.lookafterhairco.com/locations/st-peters-square-mo/",
-  "ms": 390
- },
- "https://salons.greatclips.com/us/mo/grain-valley/1060-ne-mcquerry-rd": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 185
- },
- "https://barber-salon-at-boschertown.square.site/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 988
+  "ms": 100
  },
  "https://casabellasalon.net/": {
   "status": "live",
   "http_status": 200,
-  "ms": 292
+  "ms": 176
+ },
+ "https://salons.greatclips.com/us/mo/grain-valley/1060-ne-mcquerry-rd": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 187
+ },
+ "https://www.ulta.com/stores/blue-springs-mo-501": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 325
  },
  "https://vbarbershop.com/locations/joplin/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://vbarbershop.com/pages/location/joplin/",
-  "ms": 760
- },
- "https://www.merlenorman.com/WebForms/StudioLocator.aspx?65101": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.merlenorman.com/stores",
-  "ms": 579
- },
- "https://www.luxurynailswarrenton.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 40
- },
- "https://www.ulta.com/stores/manchester-mo-294": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 616
- },
- "http://tcnails.net/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 137
- },
- "https://shearmadnesskids.com/usa-franchise-locations-contact-info/shear-madness-haircuts-for-kids-in-north-kansas-city-mo/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://franchise.shearmadnesskids.com/northland-kansas-city-missouri",
-  "ms": 1320
+  "ms": 527
  },
  "https://www.ulta.com/stores/st-joseph-mo-725": {
   "status": "live",
   "http_status": 200,
-  "ms": 747
+  "ms": 442
  },
  "https://qnailsandspa.net/": {
   "status": "blocked",
   "http_status": 403,
   "final_url": "https://www.hugedomains.com/domain_profile.cfm?d=qnailsandspa.net",
-  "ms": 354
+  "ms": 296
  },
- "https://www.ulta.com/stores/florissant-mo-585": {
+ "http://www.abetterusalonandretail.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 942
- },
- "https://www.ulta.com/stores/blue-springs-mo-501": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 921
- },
- "https://www.bladessalonstc.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 76
- },
- "https://www.ulta.com/stores/springfield-mo-600": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 556
- },
- "https://www.ulta.com/stores/washington-mo-742": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 673
- },
- "https://www.ulta.com/stores/branson-mo-634": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 483
- },
- "https://www.beautybrands.com/home.do": {
-  "status": "error",
-  "http_status": 400,
-  "ms": 122
- },
- "http://www.suntastictans.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.suntastictans.co/",
-  "ms": 414
- },
- "https://locations.waxcenter.com/mo/crevecoeur/creve-coeur-0458.html": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 786
- },
- "https://stlsuntan.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 186
- },
- "https://www.aoutletmo.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 59
- },
- "https://www.victoriannails.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 466
- },
- "https://www.makingwavessalonunion.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 414
- },
- "https://www.bathandbodyworks.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 572
- },
- "https://www.laserme123.com/": {
-  "status": "error",
-  "error": "ECONNREFUSED",
-  "ms": 83
- },
- "https://palmbeachtan.com/locations/MO/Springfield-East-Battlefield": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://palmbeachtan.com/locations/mo/springfield-east-battlefield",
-  "ms": 1057
- },
- "https://palmbeachtan.com/locations/MO/St-Peters-Mexico-Road/": {
-  "status": "dead",
-  "http_status": 404,
-  "final_url": "https://palmbeachtan.com/locations/mo/st-peters-mexico-road",
-  "ms": 682
- },
- "https://www.regissalons.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.signaturestyle.com/regissalon",
-  "ms": 691
- },
- "https://salonvoguellc.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 211
- },
- "https://www.ulta.com/stores/fenton-mo-582": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 297
- },
- "https://fitntanstl.com/": {
-  "status": "error",
-  "error": "CERT_HAS_EXPIRED",
-  "ms": 129
- },
- "https://www.ulta.com/stores/liberty-mo-1156": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 435
- },
- "https://nailluxestlouis.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 63
- },
- "http://nailprostl.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://nailprostl.com/",
-  "ms": 549
- },
- "https://newspringwellnesscenter.com/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 183
- },
- "https://www.statebeautystl.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 349
+  "ms": 615
  },
  "https://salonbellezzio.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 322
+  "ms": 165
  },
- "https://antidotesalonkc.com/": {
-  "status": "error",
-  "http_status": 521,
-  "ms": 296
- },
- "https://www.rougebeautybar417.com/": {
+ "https://www.ulta.com/stores/liberty-mo-1156": {
   "status": "live",
   "http_status": 200,
-  "ms": 293
- },
- "https://glamdnailbar.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 2253
- },
- "https://www.districttan.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 251
+  "ms": 244
  },
  "http://polishedkc.com/index.html": {
   "status": "live",
   "http_status": 200,
-  "ms": 257
+  "ms": 137
  },
- "https://thelifestylecenter.com/": {
+ "https://www.districttan.com/": {
   "status": "live",
   "http_status": 200,
-  "final_url": "https://aestheticarestl.com/",
-  "ms": 517
+  "ms": 285
+ },
+ "https://antidotesalonkc.com/": {
+  "status": "error",
+  "http_status": 521,
+  "ms": 333
  },
  "https://poshkc.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.poshkc.com/",
-  "ms": 533
- },
- "https://envynailsandspakansas.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 411
+  "ms": 439
  },
  "https://bloomnailsandspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 316
+  "ms": 264
  },
- "https://baremedspa.com/downtown": {
-  "status": "dead",
-  "http_status": 404,
-  "final_url": "https://www.baremedspa.com/downtown",
-  "ms": 537
- },
- "https://www.ulta.com/stores/springfield-mo-1661": {
+ "https://envynailsandspakansas.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 239
- },
- "https://www.ulta.com/stores/st-louis-mo-1375": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 582
- },
- "https://browart23.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.browart23.com/",
-  "ms": 2574
- },
- "https://emmysnailsmo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1858
- },
- "https://www.kohls.com/sale-event/sephora-at-kohls.jsp": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 108
- },
- "https://californianailsmo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.californianailsmo.com/",
-  "ms": 519
- },
- "https://www.celeslies.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 201
+  "ms": 442
  },
  "https://www.harvestmoonbotanica.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 596
- },
- "https://buffcitysoap.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 562
- },
- "https://palmbeachtan.com/locations/MO/St-Louis-Kennerly-Road": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://palmbeachtan.com/locations/mo/st-louis-kennerly-road",
-  "ms": 542
- },
- "https://butterloveskin.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 242
- },
- "https://www.electrolysisbychandra.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 721
- },
- "https://locations.waxcenter.com/mo/richmondheights/richmond-heights-0773.html": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 586
- },
- "https://www.luxurybrowco.com/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 237
- },
- "https://milanlasercolumbia.com/locations/columbia/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 365
+  "ms": 330
  },
  "https://luxstudiokc.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.luxstudiokc.com/",
-  "ms": 474
+  "ms": 277
  },
- "https://beautybar-nwmo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 352
+ "https://baremedspa.com/downtown": {
+  "status": "dead",
+  "http_status": 404,
+  "final_url": "https://www.baremedspa.com/downtown",
+  "ms": 694
  },
- "https://www.sonderlush.com/": {
+ "https://www.luxurybrowco.com/": {
   "status": "live",
-  "http_status": 200,
-  "ms": 231
- },
- "https://inkedbeautybar.net/contact/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 495
+  "http_status": 202,
+  "ms": 195
  },
  "https://locality.com/place/gallery-nails-raymore-mo": {
   "status": "blocked",
   "http_status": 403,
-  "ms": 267
+  "ms": 70
  },
- "https://www.kohls.com/stores/mo/wentzville-119.shtml": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 55
- },
- "https://loyallashstudio.glossgenius.com/about": {
+ "https://beautybar-nwmo.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 531
- },
- "https://aa-nailspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://naga2000untung.com/",
-  "ms": 855
+  "ms": 200
  },
  "https://www.greattanz.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 291
- },
- "https://dermistique.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.dermistique.com/",
-  "ms": 830
- },
- "https://www.lovelybeautykc.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 371
- },
- "https://clarityfloats.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 236
- },
- "https://www.pureskincarestudio.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://pureskincarestudio.com/",
-  "ms": 486
- },
- "https://www.ulta.com/stores/wentzville-mo-1573": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 534
+  "ms": 138
  },
  "https://www.bellalashco.com/": {
   "status": "dead",
   "http_status": 404,
-  "ms": 172
+  "ms": 150
  },
- "http://www.thebeardedscot.com/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 209
+ "https://loyallashstudio.glossgenius.com/about": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 332
  },
- "https://strobertnailsspa.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 65
+ "https://www.lovelybeautykc.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 256
  },
  "https://theresheglowskc.square.site/": {
   "status": "live",
   "http_status": 200,
-  "ms": 478
- },
- "https://www.beachbumstanningstrobertmo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 423
- },
- "https://www.ulta.com/stores/brentwood-mo-654": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 218
- },
- "https://www.ulta.com/stores/kansas-city-mo-343": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 280
- },
- "https://lashedbygoofygirl.square.site/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 776
+  "ms": 418
  },
  "http://www.tan360kc.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.tan360kc.com/",
-  "ms": 3417
+  "ms": 1341
  },
  "http://www.cicinailsandspakc.com/contact": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 114
+  "ms": 30
  },
- "https://oldflamelaser.com/": {
+ "https://www.ulta.com/stores/kansas-city-mo-343": {
   "status": "live",
   "http_status": 200,
-  "ms": 650
+  "ms": 529
  },
  "https://www.gelnailspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 495
+  "ms": 549
  },
- "https://palmbeachtan.com/locations/mo/st-joseph-north-belt-highway": {
+ "https://www.ulta.com/stores/lees-summit-mo-553": {
   "status": "live",
   "http_status": 200,
-  "ms": 394
- },
- "http://www.beautyworldstl.com/locations-o-fallon.php": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.beautyworldstl.com/locations-o-fallon.php",
-  "ms": 472
+  "ms": 230
  },
  "https://aspensalonandspa.com/newsite/locations/sc.html": {
   "status": "dead",
   "http_status": 404,
   "final_url": "https://www.aspensalonandspa.com/newsite/locations/sc.html",
-  "ms": 641
- },
- "https://www.ulta.com/stores/lees-summit-mo-553": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 356
- },
- "https://bigcedar.com/spa/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 337
- },
- "https://nailsspawentzville.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 2303
- },
- "https://www.primeaestheticstl.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 266
- },
- "https://beautifulyoumed.com/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 256
- },
- "https://www.browthreading.shop/locations/ward-parkway": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 152
+  "ms": 534
  },
  "https://milanlaserkc.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://milanlaser.com/locations/mo/kansas-city",
-  "ms": 1449
+  "ms": 1023
  },
- "https://modernsalonservices.com/": {
+ "https://palmbeachtan.com/locations/mo/st-joseph-north-belt-highway": {
   "status": "live",
   "http_status": 200,
-  "ms": 760
- },
- "http://www.n2totalserenity.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 38
+  "ms": 586
  },
  "https://trendynailbarbluesprings.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 446
+  "ms": 425
  },
- "https://www.massageheights.com/mo/lees-summit/summit-fair.aspx": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 155
- },
- "https://www.trxtattoos.com/": {
+ "https://modernsalonservices.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 215
+  "ms": 586
  },
- "https://www.inkinktat.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 374
- },
- "https://www.massageenvy.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 419
- },
- "https://www.ulta.com/stores/kansas-city-mo-745": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 547
- },
- "https://kenstattooalley.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 131
- },
- "https://beacons.ai/stlink": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 116
- },
- "https://howdytattoo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 223
- },
- "https://massageluxe.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 449
- },
- "https://diegosaenzjrbloodline.as.me/schedule.php": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://diegosaenzjrbloodline.as.me/schedule/89173bfe",
-  "ms": 446
- },
- "https://www.bathandbodyworks.com/stores/bbw01660": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1396
- },
- "https://sunrisemassagespa-massagespa.business.site/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 310
- },
- "https://mercyseattattoo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 523
- },
- "https://goodfellastattookc.com/": {
-  "status": "dead",
-  "error": "EAI_AGAIN",
-  "ms": 648
- },
- "https://www.eldritchbrothers.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 196
- },
- "https://www.ironmoes.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 205
- },
- "https://www.irontigertattoo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 431
- },
- "https://www.evolvetattoocollective.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 321
- },
- "https://thedivinepineapple.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.thedivinepineapple.com/",
-  "ms": 306
- },
- "https://www.oldsoulstattooparlour.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 158
- },
- "https://www.studio1salonofallon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 3345
- },
- "https://foxesdentattoo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "http://www.importantlocalbusinesses.com/",
-  "ms": 602
- },
- "https://www.dreamhouse-tattoo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 148
- },
- "https://www.tattoocolumbia.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1288
- },
- "https://localbeautysalons.net/explore/northeast-tattoo-supply/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 296
- },
- "https://kctattooclub.com/": {
-  "status": "error",
-  "http_status": 520,
-  "ms": 306
- },
- "https://hands-on-demand.square.site/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 667
- },
- "https://www.vagaro.com/us04/massageo": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1852
- },
- "https://www.blackatlastattookc.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 183
- },
- "https://www.kodymillertattoos.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 325
- },
- "http://www.355nailsalon.com/introduction.html": {
+ "https://lookafterhairco.com/": {
   "status": "error",
   "error": "UND_ERR_CONNECT_TIMEOUT",
-  "ms": 10110
+  "ms": 10041
  },
- "https://www.liberation-tattoo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 245
- },
- "https://abovebeyondwellness.com/": {
+ "https://lookafterhairco.com/locations/st-peters-square-mo/": {
   "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 247
- },
- "https://www.neverfadetattoo.com/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 153
- },
- "https://www.ftabodyart.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 605
- },
- "https://myalteredink.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 56
- },
- "https://www.dreamerstattoogallery.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1232
- },
- "https://studio22tattoos.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.studio22tattoos.com/",
-  "ms": 519
- },
- "https://www.nowaketattoo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 559
- },
- "http://beijingfootspa1.placeweb.site/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 247
- },
- "https://www.eastcoastals.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://eastcoastals.com/",
-  "ms": 330
- },
- "https://fortespa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://fortemassage.com/",
-  "ms": 3537
- },
- "https://elementsmassage.com/chesterfield": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 396
+  "error": "UND_ERR_CONNECT_TIMEOUT",
+  "ms": 10098
  },
  "https://refinedbarbercollective.com/": {
   "status": "error",
   "error": "TimeoutError",
-  "ms": 15000
- },
- "https://www.massagefe.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://massagefe.com/",
-  "ms": 598
+  "ms": 15002
  }
 }
