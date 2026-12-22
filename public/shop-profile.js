@@ -1,63 +1,110 @@
+'use strict';
+// Business page: full-screen photo viewer, share, sticky booking bar and "Read more" for long descriptions.
+// Without JavaScript, photos open as plain images and Share is hidden.
 (() => {
-  const root = document.querySelector('.sp');
+  const root = document.querySelector('[data-business]');
   if (!root) return;
-
-  // Share: native share sheet on phones, copy link elsewhere.
-  const toast = root.querySelector('.sp-toast');
-  const flash = (text) => { if (!toast) return; toast.textContent = text; toast.hidden = false; clearTimeout(flash.t); flash.t = setTimeout(() => { toast.hidden = true; }, 2200); };
-  root.querySelectorAll('[data-share]').forEach((btn) => btn.addEventListener('click', async () => {
-    const url = root.dataset.shopUrl || location.href;
-    const title = document.querySelector('.sp-title h1')?.textContent || document.title;
-    try {
-      if (navigator.share && matchMedia('(pointer: coarse)').matches) { await navigator.share({ title, url }); return; }
-      await navigator.clipboard.writeText(url); flash('Link copied');
-    } catch (_) { /* dismissed */ }
-  }));
-
-  // Today's hours, in the visitor's own week.
-  const today = ['sun', 'mon', 'tue', 'wed', 'thu', 'fri', 'sat'][new Date().getDay()];
-  root.querySelector(`.sp-hours tr[data-day="${today}"]`)?.classList.add('is-today');
-
-  // Section nav reflects the section in view.
-  const links = [...document.querySelectorAll('.sp-tabs a')];
-  if (links.length && 'IntersectionObserver' in window) {
-    const byId = new Map(links.map((a) => [a.getAttribute('href').slice(1), a]));
-    const io = new IntersectionObserver((entries) => {
-      entries.filter((en) => en.isIntersecting).forEach((en) => {
-        links.forEach((a) => a.removeAttribute('aria-current'));
-        byId.get(en.target.id)?.setAttribute('aria-current', 'true');
-      });
-    }, { rootMargin: '-40% 0px -55% 0px' });
-    // On desktop the Visit card is sticky and always in view, so it is not tracked there.
-    byId.forEach((_, id) => { const el = document.getElementById(id); if (el && getComputedStyle(el).position !== 'sticky') io.observe(el); });
+  const toast = root.querySelector('[data-toast]');
+  let toastTimer = null;
+  function say(text) {
+    if (!toast) return;
+    toast.textContent = text; toast.hidden = false;
+    clearTimeout(toastTimer); toastTimer = setTimeout(() => { toast.hidden = true; }, 2600);
   }
 
-  // Gallery lightbox: click, arrows, Escape, swipe.
-  const gallery = root.querySelector('[data-gallery]');
-  const box = root.querySelector('.sp-lightbox');
-  if (!gallery || !box || typeof box.showModal !== 'function') return;
-  const items = [...gallery.querySelectorAll('.sp-photo')];
-  const img = box.querySelector('img'), cap = box.querySelector('figcaption'), count = box.querySelector('.sp-lb-count');
-  let index = 0, lastFocus = null;
-  const show = (i) => {
-    index = (i + items.length) % items.length;
-    const it = items[index];
-    img.src = it.dataset.src; img.alt = it.querySelector('img')?.alt || '';
-    cap.textContent = it.dataset.caption || '';
-    count.textContent = `${index + 1} / ${items.length}`;
-  };
-  items.forEach((it, i) => it.addEventListener('click', () => { lastFocus = it; show(i); box.showModal(); }));
-  box.querySelector('.sp-lb-close').addEventListener('click', () => box.close());
-  box.querySelector('.sp-lb-prev').addEventListener('click', () => show(index - 1));
-  box.querySelector('.sp-lb-next').addEventListener('click', () => show(index + 1));
-  box.addEventListener('keydown', (ev) => { if (ev.key === 'ArrowRight') show(index + 1); if (ev.key === 'ArrowLeft') show(index - 1); });
-  box.addEventListener('click', (ev) => { if (ev.target === box) box.close(); });
-  box.addEventListener('close', () => { lastFocus?.focus(); });
-  let startX = null;
-  box.addEventListener('touchstart', (ev) => { startX = ev.touches[0].clientX; }, { passive: true });
-  box.addEventListener('touchend', (ev) => {
-    if (startX == null) return;
-    const dx = ev.changedTouches[0].clientX - startX; startX = null;
-    if (Math.abs(dx) > 40) show(index + (dx < 0 ? 1 : -1));
+  // ---- Share: the phone's share sheet when available, else copy the link.
+  root.querySelectorAll('[data-share]').forEach((btn) => {
+    btn.hidden = false;
+    btn.addEventListener('click', async () => {
+      const url = btn.getAttribute('data-share-url') || window.location.href;
+      const title = btn.getAttribute('data-share-title') || document.title;
+      if (navigator.share) {
+        try { await navigator.share({ title, url }); return; } catch (err) { if (err && err.name === 'AbortError') return; }
+      }
+      try { await navigator.clipboard.writeText(url); say('Link copied'); }
+      catch (_) { window.prompt('Copy this link', url); }
+    });
   });
+
+  // ---- Sticky booking bar (phones): tucked away while the in-page Book button is on screen.
+  const sticky = root.querySelector('.bp-sticky'); const inline = root.querySelector('.bp-actions');
+  if (sticky && inline && 'IntersectionObserver' in window) {
+    sticky.classList.add('is-tucked');
+    new IntersectionObserver((entries) => { for (const e of entries) sticky.classList.toggle('is-tucked', e.isIntersecting || e.boundingClientRect.top > 0); }).observe(inline);
+  }
+
+  // ---- Long bio: show the first lines, expand on request.
+  const bio = root.querySelector('[data-bio]'); const bioToggle = root.querySelector('[data-bio-toggle]');
+  if (bio && bioToggle) bioToggle.addEventListener('click', () => {
+    const open = bio.classList.toggle('is-open');
+    bioToggle.setAttribute('aria-expanded', String(open)); bioToggle.textContent = open ? 'Show less' : 'Read more';
+  });
+
+  // ---- Photo viewer
+  const dialog = root.querySelector('[data-lightbox]');
+  const dataEl = document.getElementById('bp-gallery-data');
+  if (!dialog || !dataEl || typeof dialog.showModal !== 'function') return;
+  let photos = [];
+  try { photos = JSON.parse(dataEl.textContent || '[]'); } catch (_) { photos = []; }
+  if (!photos.length) return;
+  const img = dialog.querySelector('[data-lb-img]'); const caption = dialog.querySelector('[data-lb-caption]');
+  const count = dialog.querySelector('.bp-lb-count');
+  let index = 0; let opener = null;
+
+  function show(i) {
+    index = (i + photos.length) % photos.length;
+    const photo = photos[index];
+    img.src = photo.src; img.alt = photo.caption || `Photo ${index + 1} of ${photos.length}`;
+    caption.textContent = photo.caption || ''; caption.hidden = !photo.caption;
+    count.textContent = `${index + 1} / ${photos.length}`;
+    // Warm the neighbours so swiping feels instant.
+    [index + 1, index - 1].forEach((n) => { const p = photos[(n + photos.length) % photos.length]; if (p) { const pre = new Image(); pre.decoding = 'async'; pre.src = p.src; } });
+  }
+  function open(i, from) {
+    opener = from || null; show(i);
+    dialog.showModal(); document.documentElement.classList.add('bp-lb-open');
+  }
+  function close() { dialog.close(); }
+  dialog.addEventListener('close', () => { document.documentElement.classList.remove('bp-lb-open'); img.removeAttribute('src'); if (opener) opener.focus(); });
+
+  root.addEventListener('click', (event) => {
+    const trigger = event.target.closest('[data-lightbox-index]');
+    if (!trigger || event.metaKey || event.ctrlKey) return;
+    event.preventDefault();
+    open(Number(trigger.getAttribute('data-lightbox-index')) || 0, trigger);
+  });
+  dialog.querySelector('[data-lb-close]').addEventListener('click', close);
+  const prev = dialog.querySelector('[data-lb-prev]'); const next = dialog.querySelector('[data-lb-next]');
+  if (prev) prev.addEventListener('click', () => show(index - 1));
+  if (next) next.addEventListener('click', () => show(index + 1));
+  dialog.addEventListener('keydown', (event) => {
+    if (event.key === 'ArrowLeft') { event.preventDefault(); show(index - 1); }
+    else if (event.key === 'ArrowRight') { event.preventDefault(); show(index + 1); }
+  });
+  // Tap the dark area to close; swipe left/right to move, down to close.
+  dialog.addEventListener('click', (event) => { if (event.target === dialog || event.target.classList.contains('bp-lb-stage')) close(); });
+  let startX = 0; let startY = 0; let tracking = false;
+  dialog.addEventListener('pointerdown', (event) => { if (event.pointerType === 'mouse') return; tracking = true; startX = event.clientX; startY = event.clientY; });
+  dialog.addEventListener('pointerup', (event) => {
+    if (!tracking) return; tracking = false;
+    const dx = event.clientX - startX; const dy = event.clientY - startY;
+    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) show(index + (dx < 0 ? 1 : -1));
+    else if (dy > 90 && Math.abs(dy) > Math.abs(dx)) close();
+  });
+})();
+
+// Section nav: mark the section currently in view.
+(() => {
+  const links = [...document.querySelectorAll('.bp-tabs a')];
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  const byId = new Map(links.map((a) => [a.getAttribute('href').slice(1), a]));
+  const io = new IntersectionObserver((entries) => {
+    entries.filter((en) => en.isIntersecting).forEach((en) => {
+      links.forEach((a) => a.removeAttribute('aria-current'));
+      const a = byId.get(en.target.id); if (!a) return;
+      a.setAttribute('aria-current', 'true');
+      const bar = a.parentElement; if (bar.scrollWidth > bar.clientWidth) bar.scrollTo({ left: Math.max(0, a.offsetLeft - 24), behavior: 'smooth' });
+    });
+  }, { rootMargin: '-35% 0px -60% 0px' });
+  byId.forEach((_, id) => { const el = document.getElementById(id); if (el) io.observe(el); });
 })();

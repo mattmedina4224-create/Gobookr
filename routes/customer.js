@@ -3,7 +3,7 @@
 const db = require('../db');
 const { layout } = require('../lib/layout');
 const { send, redirect, flashFromQuery } = require('../lib/http');
-const { favoriteControl, favoriteReturnPath } = require('../lib/favorites');
+const { favoriteControl, favoriteReturnPath, shopFavoriteControl, shopFavoriteReturnPath } = require('../lib/favorites');
 const { hydratePros } = require('../lib/pro-listing-data');
 const { isProPubliclyVisible } = require('../lib/subscription');
 const { escapeHtml } = require('../lib/util');
@@ -37,6 +37,14 @@ module.exports = function (router) {
       ${visibleIds.has(Number(pro.id)) ? `<div class="favorite-pro-identity">${pro.profile_photo_url ? `<img class="favorite-pro-photo" src="${escapeHtml(pro.profile_photo_url)}" alt="${escapeHtml(pro.business_name)} profile photo" />` : `<div class="favorite-pro-photo avatar accent-${escapeHtml(pro.accent)}">${escapeHtml(pro.initials || "GB")}</div>`}<div><h3><a href="/pro/${pro.id}">${escapeHtml(pro.business_name)}</a></h3>${pro.professional_handle ? `<div class="profile-handle">@${escapeHtml(pro.professional_handle)}</div>` : ""}<p class="muted">${escapeHtml(pro.city)}, ${escapeHtml(pro.state)}</p><a href="/pro/${pro.id}">View profile &amp; booking options</a></div></div>` : '<div><h3>Professional currently unavailable</h3><p class="muted">You can keep this favorite or remove it.</p></div>'}
       ${favoriteControl(pro, ctx, true, '/dashboard/customer')}
     </div>`).join('');
+    // Saved businesses (Dec 2026). One bounded query; before the migration the section simply does not appear.
+    let savedShops = [];
+    try {
+      savedShops = db.prepare(`WITH saved AS (SELECT shop_id, created_at FROM customer_shop_favorites WHERE customer_id = ? ORDER BY created_at DESC LIMIT 100)
+        SELECT s.id, s.name, s.city, s.state, s.neighborhood, s.logo_url, s.claim_status, s.profile_published_at FROM saved f JOIN shops s ON s.id = f.shop_id ORDER BY f.created_at DESC, s.id DESC`).all(ctx.currentUser.id);
+    } catch (_) { savedShops = []; }
+    const savedBusinesses = savedShops.map((shop) => `<div class="panel favorite-dashboard-card"><div><h3><a href="/shop/${Number(shop.id)}">${escapeHtml(shop.name)}</a></h3><p class="muted">${escapeHtml([shop.neighborhood, shop.city, shop.state].filter(Boolean).join(', '))}</p><a href="/shop/${Number(shop.id)}">View business &amp; team</a></div>
+      ${shopFavoriteControl(shop, ctx, true, '/dashboard/customer')}</div>`).join('');
     const body = `
     <section class="section container customer-dashboard">
       <div class="customer-dashboard-hero"><div><p class="muted customer-eyebrow">Your Tovara</p><h1>Find your next professional</h1><p class="muted">Discover someone new or jump back to a professional you already trust.</p></div><a class="btn customer-browse-btn" href="/search">Find a professional</a></div>
@@ -48,6 +56,7 @@ module.exports = function (router) {
         <p class="muted">Your saved professionals, ready when you are. Favorites are private; professionals only see their total Saves.</p>
         ${favorites || '<div class="panel"><p>No favorites yet. When you find someone you like, tap the heart and they’ll be waiting here for you.</p><a class="btn secondary" href="/search">Find professionals</a></div>'}
       </section>
+      ${savedBusinesses ? `<section aria-labelledby="saved-businesses-heading" class="customer-favorites-section"><h2 id="saved-businesses-heading">Saved businesses</h2><p class="muted">Salons, barbershops and studios you saved. Businesses only see their total saves.</p>${savedBusinesses}</section>` : ''}
     </section>`;
 
     send(ctx.res, layout({
@@ -57,6 +66,26 @@ module.exports = function (router) {
       flash: flashFromQuery(ctx.query),
       body
     }));
+  });
+
+  router.post('/favorites/shop/:id', async (ctx) => {
+    const shopId = Number(ctx.params.id);
+    if (!ctx.currentUser) return redirect(ctx.res, `/login?next=${encodeURIComponent('/shop/' + (Number.isSafeInteger(shopId) ? shopId : ''))}`);
+    if (ctx.currentUser.role !== 'customer') return send(ctx.res, 'Favorites are available to customer accounts.', 403);
+    if (!Number.isSafeInteger(shopId) || shopId <= 0 || !['0', '1'].includes(ctx.body.saved)) return send(ctx.res, 'Invalid favorite request.', 400);
+    const returnTo = shopFavoriteReturnPath(ctx.body.return_to, shopId);
+    try {
+      if (ctx.body.saved === '1') {
+        if (!db.prepare('SELECT id FROM shops WHERE id = ?').get(shopId)) return send(ctx.res, 'Business not found.', 404);
+        db.prepare('INSERT INTO customer_shop_favorites (customer_id, shop_id) VALUES (?, ?) ON CONFLICT (customer_id, shop_id) DO NOTHING').run(ctx.currentUser.id, shopId);
+      } else {
+        db.prepare('DELETE FROM customer_shop_favorites WHERE customer_id = ? AND shop_id = ?').run(ctx.currentUser.id, shopId);
+      }
+    } catch (err) {
+      console.error('Business favorite update failed', String(err && err.code || err && err.name || 'Error'));
+      return redirect(ctx.res, returnTo + '?error=' + encodeURIComponent('Could not update Favorites. Please try again.'));
+    }
+    redirect(ctx.res, returnTo + (ctx.body.saved === '1' ? '?success=' + encodeURIComponent('Saved to your Favorites.') : ''));
   });
 
   router.post('/favorites/:id', async (ctx) => {
