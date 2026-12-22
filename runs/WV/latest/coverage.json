@@ -1,14 +1,15 @@
 {
  "state": "WV",
  "census_places": 439,
- "places_covered": 9,
- "place_coverage_pct": 2.1,
+ "places_covered": 8,
+ "place_coverage_pct": 1.8,
  "census_counties": 55,
- "counties_covered": 7,
+ "counties_covered": 6,
  "counties_uncovered": [
   "Barbour County",
   "Boone County",
   "Braxton County",
+  "Brooke County",
   "Cabell County",
   "Calhoun County",
   "Clay County",
@@ -55,32 +56,19 @@
   "Wirt County",
   "Wyoming County"
  ],
- "communities_outside_census_places": [
-  {
-   "city": "Ranson",
-   "shops": 1
-  }
- ],
+ "communities_outside_census_places": [],
  "top_covered_places": [
   {
    "name": "Morgantown",
-   "shops": 3
-  },
-  {
-   "name": "Martinsburg",
-   "shops": 2
+   "shops": 4
   },
   {
    "name": "Charleston",
    "shops": 2
   },
   {
-   "name": "Parkersburg",
-   "shops": 1
-  },
-  {
-   "name": "Wellsburg",
-   "shops": 1
+   "name": "Vienna",
+   "shops": 2
   },
   {
    "name": "Bridgeport",
@@ -91,11 +79,15 @@
    "shops": 1
   },
   {
-   "name": "Vienna",
+   "name": "Beckley",
    "shops": 1
   },
   {
-   "name": "Beckley",
+   "name": "Martinsburg",
+   "shops": 1
+  },
+  {
+   "name": "Parkersburg",
    "shops": 1
   }
  ],
@@ -103,75 +95,30 @@
   {
    "name": "Huntington",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 26
-  },
-  {
-   "name": "South Charleston",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 15
+   "held_candidates": 23
   },
   {
    "name": "Barboursville",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 14
+   "held_candidates": 12
+  },
+  {
+   "name": "South Charleston",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 11
   },
   {
    "name": "Clarksburg",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 8
-  },
-  {
-   "name": "Wheeling",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 6
-  },
-  {
-   "name": "Glenville",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 5
-  },
-  {
-   "name": "Nutter Fort",
    "type": "INCORPORATED PLACE",
    "held_candidates": 5
   },
   {
    "name": "St. Albans",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 5
-  },
-  {
-   "name": "Ceredo",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "Kenova",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 4
+   "held_candidates": 3
   },
   {
    "name": "Buckhannon",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Charles Town",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Milton",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Bath (Berkeley Springs)",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Chester",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -181,8 +128,8 @@
    "held_candidates": 2
   },
   {
-   "name": "Mineralwells",
-   "type": "CENSUS DESIGNATED PLACE",
+   "name": "Kenova",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
@@ -191,28 +138,8 @@
    "held_candidates": 2
   },
   {
-   "name": "Romney",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Star City",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
    "name": "Summersville",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Sutton",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Teays Valley",
-   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 2
   },
   {
@@ -221,12 +148,12 @@
    "held_candidates": 2
   },
   {
-   "name": "Williamstown",
+   "name": "Wheeling",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Anmoore",
+   "name": "Bath (Berkeley Springs)",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -236,8 +163,13 @@
    "held_candidates": 1
   },
   {
-   "name": "Cheat Lake",
-   "type": "CENSUS DESIGNATED PLACE",
+   "name": "Ceredo",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Charles Town",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
@@ -246,12 +178,7 @@
    "held_candidates": 1
   },
   {
-   "name": "Elkview",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Fairmont",
+   "name": "Davis",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -261,22 +188,17 @@
    "held_candidates": 1
   },
   {
-   "name": "Fort Ashby",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Gallipolis Ferry",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Granville",
+   "name": "Fayetteville",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Hinton",
+   "name": "Glenville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Granville",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -286,17 +208,12 @@
    "held_candidates": 1
   },
   {
-   "name": "Jane Lew",
+   "name": "Keyser",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Malden",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Mannington",
+   "name": "Milton",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -306,22 +223,7 @@
    "held_candidates": 1
   },
   {
-   "name": "Parsons",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Petersburg",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Peterstown",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Point Pleasant",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -331,27 +233,12 @@
    "held_candidates": 1
   },
   {
-   "name": "Ripley",
+   "name": "Shepherdstown",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Smithers",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Spencer",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "War",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Welch",
+   "name": "Star City",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -361,6 +248,6 @@
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 378,
+ "uncovered_places_without_candidates": 400,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
