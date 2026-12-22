@@ -1,0 +1,357 @@
+{
+ "state": "OK",
+ "census_places": 837,
+ "places_covered": 22,
+ "place_coverage_pct": 2.6,
+ "census_counties": 77,
+ "counties_covered": 15,
+ "counties_uncovered": [
+  "Adair County",
+  "Alfalfa County",
+  "Atoka County",
+  "Beaver County",
+  "Beckham County",
+  "Blaine County",
+  "Bryan County",
+  "Caddo County",
+  "Cherokee County",
+  "Choctaw County",
+  "Cimarron County",
+  "Coal County",
+  "Cotton County",
+  "Craig County",
+  "Creek County",
+  "Custer County",
+  "Delaware County",
+  "Dewey County",
+  "Ellis County",
+  "Garfield County",
+  "Garvin County",
+  "Grady County",
+  "Grant County",
+  "Greer County",
+  "Harmon County",
+  "Harper County",
+  "Haskell County",
+  "Hughes County",
+  "Jackson County",
+  "Jefferson County",
+  "Johnston County",
+  "Kay County",
+  "Kingfisher County",
+  "Kiowa County",
+  "Latimer County",
+  "Le Flore County",
+  "Lincoln County",
+  "Logan County",
+  "Love County",
+  "Major County",
+  "Mayes County",
+  "McClain County",
+  "McCurtain County",
+  "Murray County",
+  "Noble County",
+  "Nowata County",
+  "Okfuskee County",
+  "Okmulgee County",
+  "Ottawa County",
+  "Pawnee County",
+  "Pittsburg County",
+  "Pontotoc County",
+  "Pushmataha County",
+  "Roger Mills County",
+  "Seminole County",
+  "Sequoyah County",
+  "Texas County",
+  "Tillman County",
+  "Washington County",
+  "Washita County",
+  "Woods County",
+  "Woodward County"
+ ],
+ "communities_outside_census_places": [
+  {
+   "city": "Monkey Island",
+   "shops": 1
+  }
+ ],
+ "top_covered_places": [
+  {
+   "name": "Tulsa",
+   "shops": 16
+  },
+  {
+   "name": "Oklahoma City",
+   "shops": 9
+  },
+  {
+   "name": "Edmond",
+   "shops": 5
+  },
+  {
+   "name": "Owasso",
+   "shops": 4
+  },
+  {
+   "name": "Jenks",
+   "shops": 3
+  },
+  {
+   "name": "Muskogee",
+   "shops": 2
+  },
+  {
+   "name": "Broken Arrow",
+   "shops": 2
+  },
+  {
+   "name": "Stillwater",
+   "shops": 2
+  },
+  {
+   "name": "Warr Acres",
+   "shops": 1
+  },
+  {
+   "name": "Catoosa",
+   "shops": 1
+  },
+  {
+   "name": "Yukon",
+   "shops": 1
+  },
+  {
+   "name": "Bixby",
+   "shops": 1
+  },
+  {
+   "name": "Duncan",
+   "shops": 1
+  },
+  {
+   "name": "Checotah",
+   "shops": 1
+  },
+  {
+   "name": "Marlow",
+   "shops": 1
+  },
+  {
+   "name": "Ardmore",
+   "shops": 1
+  },
+  {
+   "name": "Del City",
+   "shops": 1
+  },
+  {
+   "name": "Moore",
+   "shops": 1
+  },
+  {
+   "name": "Madill",
+   "shops": 1
+  },
+  {
+   "name": "Lawton",
+   "shops": 1
+  },
+  {
+   "name": "Noble",
+   "shops": 1
+  },
+  {
+   "name": "Midwest City",
+   "shops": 1
+  }
+ ],
+ "uncovered_places_with_held_candidates": [
+  {
+   "name": "Durant",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 10
+  },
+  {
+   "name": "Coweta",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Norman",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Altus",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Choctaw",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Henryetta",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Sand Springs",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Sapulpa",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Enid",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Guthrie",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Idabel",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "McAlester",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Ringling",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Wagoner",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Ada",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Bartlesville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Beaver",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Blanchard",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Bokchito",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Bristow",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Broken Bow",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Cheyenne",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Chickasha",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Elk City",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Eufaula",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Locust Grove",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Morris",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Newcastle",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Perkins",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Ponca City",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Quinton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Roland",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Shawnee",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Skiatook",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Tahlequah",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "The Village",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Wilburton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  }
+ ],
+ "uncovered_places_without_candidates": 778,
+ "source": "U.S. Census Bureau 2020 place-by-county and county code files"
+}
