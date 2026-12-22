@@ -1783,6 +1783,16 @@ html.pp-lb-open { overflow: hidden; }
   .bp-member-actions .bp-textlink { padding: 0 6px; }
   .auth-card a, .auth-links a, .pp-report a, .bp-report a, .bp-provenance a { display: inline-block; padding: 10px 0; }
   .bp-map-credit { padding: 8px 10px; }
+  .favorite-control { height: auto !important; }
+  .pro-grid > .favorite-card .favorite-control, .pro-grid > .favorite-card .favorite-form button,
+  .gb-pro-card-wrap .favorite-control, .gb-pro-card-wrap .favorite-form button { width: 44px; height: 44px !important; min-height: 44px; }
+  .pp .pp-where a, .pp-location a, .pp-facts a { min-height: 44px; display: inline-flex; align-items: center; }
+  .specialty-page a[href$=".json"], a[href="/service-catalog.json"], .customer-login-signup a { display: inline-flex; align-items: center; min-height: 44px; }
+  .pp-icon-btn, .bp-icon-btn, .pp-links a, .bp-social a, .tv-pill, .pp-secondary .favorite-control, .bp-secondary .favorite-control { min-height: 44px; }
+  .pp-where a { min-height: 44px; display: inline-flex; align-items: center; }
+  a[href="/forgot-password"], .auth-switch a, form[action="/login"] ~ p a, form[action="/signup"] ~ p a, .back-search, a.back-link { display: inline-flex; align-items: center; min-height: 44px; }
+  input[type="checkbox"], input[type="radio"] { width: 22px; height: 22px; }
+  .pp-report a, .bp-report a, .bp-provenance a, .pp-fineprint a { min-height: 44px; display: inline-flex; align-items: center; }
 }
 /* Horizontal rows of chips scroll with momentum and snap; they never push the page sideways. */
 .gb-svc-row, .bp-tabs .bp-wrap, .bp-chips-scroll, .tv-chip-row, .pp-chips { -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; }

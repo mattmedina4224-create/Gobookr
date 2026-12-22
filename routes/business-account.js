@@ -12,7 +12,7 @@ module.exports = function (router) {
     if (q || city) return redirect(ctx.res, '/join/individual?' + new URLSearchParams(Object.entries({ q, city }).filter(([,value]) => value)).toString());
     const body = `
       <section class="section container" style="max-width:760px;">
-        <div style="margin-bottom:22px;"><a href="/" style="text-decoration:none;">‹ &nbsp;Back</a></div>
+        <div style="margin-bottom:12px;"><a href="/" style="text-decoration:none;display:inline-flex;align-items:center;min-height:44px;">‹ &nbsp;Back</a></div>
         <h1 style="font-size:clamp(34px,6vw,52px);line-height:1.02;margin-bottom:10px;">Join as a professional</h1>
         <p class="muted" style="font-size:18px;margin-bottom:28px;">Are you joining as an individual or a business?</p>
 

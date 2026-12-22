@@ -66,7 +66,7 @@ const CARD_ICONS = {
   store: '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 9.5 5.4 5h13.2L20 9.5M4 9.5h16M4 9.5c0 1.5 1.2 2.5 2.7 2.5s2.6-1 2.6-2.5c0 1.5 1.2 2.5 2.7 2.5s2.7-1 2.7-2.5c0 1.5 1.1 2.5 2.6 2.5S20 11 20 9.5M5.5 12v7h13v-7M10 19v-4h4v4" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>',
 };
 function proCard(pro, ctx, savedIds) {
-  const prices = (pro.services || []).map((s) => Number(s.price)).filter(Number.isFinite);
+  const prices = (pro.services || []).map((s) => Number(s.price)).filter((n) => Number.isFinite(n) && n > 0); // free consultations are not a starting price
   const startingPrice = prices.length ? money(Math.min(...prices)) + '+' : (pro.price_min ? money(pro.price_min) + '+' : '');
   const ratingHtml = pro.rating != null
     ? `<div class="market-rating"><span class="market-star" aria-hidden="true">★</span><strong>${pro.rating}</strong><span class="market-review-count">(${pro.reviewCount} review${pro.reviewCount === 1 ? '' : 's'})</span></div>`
