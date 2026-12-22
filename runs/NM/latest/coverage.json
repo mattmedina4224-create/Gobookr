@@ -17,6 +17,7 @@
   "Guadalupe County",
   "Harding County",
   "Hidalgo County",
+  "Lea County",
   "Lincoln County",
   "Los Alamos County",
   "Luna County",
@@ -32,85 +33,74 @@
   "Socorro County",
   "Taos County",
   "Torrance County",
-  "Union County",
-  "Valencia County"
+  "Union County"
  ],
  "communities_outside_census_places": [],
  "top_covered_places": [
   {
    "name": "Albuquerque",
-   "shops": 17
-  },
-  {
-   "name": "Las Cruces",
-   "shops": 2
-  },
-  {
-   "name": "Rio Rancho",
-   "shops": 2
+   "shops": 7
   },
   {
    "name": "Santa Fe",
-   "shops": 2
+   "shops": 6
   },
   {
-   "name": "Lovington",
+   "name": "Las Cruces",
+   "shops": 3
+  },
+  {
+   "name": "Placitas",
+   "shops": 1
+  },
+  {
+   "name": "Los Lunas",
    "shops": 1
   }
  ],
  "uncovered_places_with_held_candidates": [
   {
-   "name": "Los Alamos",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 10
-  },
-  {
-   "name": "Truth or Consequences",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 8
-  },
-  {
-   "name": "Portales",
+   "name": "Taos",
    "type": "INCORPORATED PLACE",
    "held_candidates": 7
   },
   {
-   "name": "Socorro",
-   "type": "INCORPORATED PLACE",
+   "name": "Los Alamos",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 6
   },
   {
-   "name": "Gallup",
+   "name": "Farmington",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
   {
-   "name": "Taos",
+   "name": "Truth or Consequences",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
   {
-   "name": "Corrales",
+   "name": "Deming",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "Peralta",
+   "name": "Eldorado at Santa Fe",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Hobbs",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "Belen",
+   "name": "Socorro",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 2
+   "held_candidates": 3
   },
   {
-   "name": "Bosque Farms",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Clovis",
+   "name": "Bloomfield",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -120,12 +110,12 @@
    "held_candidates": 2
   },
   {
-   "name": "Los Lunas",
+   "name": "Gallup",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Roswell",
+   "name": "Los Ranchos de Albuquerque",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -135,22 +125,7 @@
    "held_candidates": 1
   },
   {
-   "name": "Alcalde",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Aztec",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Bernalillo",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Bloomfield",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -160,68 +135,33 @@
    "held_candidates": 1
   },
   {
-   "name": "Carlsbad",
+   "name": "Corrales",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Deming",
+   "name": "Las Vegas",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Edgewood",
+   "name": "Lovington",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Farmington",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Hatch",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Hobbs",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Kirtland",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Logan",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Los Chaves",
+   "name": "Madrid",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Magdalena",
+   "name": "Mesilla",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Moriarty",
+   "name": "Portales",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Mountainair",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Picacho Hills",
-   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
@@ -230,16 +170,21 @@
    "held_candidates": 1
   },
   {
-   "name": "Rio Communities",
+   "name": "Rio Rancho",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "White Sands",
+   "name": "Roswell",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Sandia Heights",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 476,
+ "uncovered_places_without_candidates": 487,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
