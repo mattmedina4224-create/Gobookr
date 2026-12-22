@@ -4,13 +4,13 @@ const { isLikelyHuman } = require('../lib/shop-analytics');
 
 const db = require('../db');
 const { favoriteIds, favoriteControl } = require('../lib/favorites');
-const { followIds, followControl, publicUpdates, renderUpdate } = require('../lib/following');
 const { layout } = require('../lib/layout');
 const { send, redirect, flashFromQuery } = require('../lib/http');
-const { escapeHtml, money, slugCategory, avgRating, stars, initialsFrom } = require('../lib/util');
-const { identifyBookingPlatform, isDirectoryPage } = require('../lib/booking-platforms');
+const { escapeHtml, money, slugCategory, avgRating } = require('../lib/util');
+const { isDirectoryPage } = require('../lib/booking-platforms');
 const { isProPubliclyVisible } = require('../lib/subscription');
 const { sendNotFound } = require('../lib/not-found');
+const profilePage = require('../lib/profile-page');
 const businessTeam = require('../lib/business-team');
 const { hydratePros } = require('../lib/pro-listing-data');
 const { suggestPlaces } = require('../lib/geo-search');
@@ -46,30 +46,8 @@ function safeExternalUrl(value) {
   if (!clean || clean.length > 2048) return '';
   try { const url = new URL(clean); if (!['http:', 'https:'].includes(url.protocol) || !url.hostname) return ''; url.username = ''; url.password = ''; return url.toString(); } catch (_) { return ''; }
 }
-function categoriesForPro(proId) {
-  const rows = db.prepare('SELECT category FROM pro_categories WHERE pro_id = ? ORDER BY category').all(proId);
-  return rows.length ? rows.map((row) => row.category) : [];
-}
 function categoryBadges(categories) { return (categories || []).map((category) => `<span class="badge category">${escapeHtml(slugCategory(category))}</span>`).join(' '); }
 function verifiedBadge() { return `<span class="verified-badge" title="License verified by Tovara" aria-label="License verified by Tovara"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.2 2.1 3-.4.9 2.9 2.7 1.4-.9 2.9 1.3 2.7-2.4 1.8-.1 3-3 .5-2 2.3-2.7-1.3-2.7 1.3-2-2.3-3-.5-.1-3-2.4-1.8 1.3-2.7-.9-2.9 2.7-1.4.9-2.9 3 .4L12 2.5z"/><path d="M8.4 12.1l2.2 2.2 5-5" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>`; }
-function claimBadge(pro) {
-  if (pro.claim_status === 'unclaimed') return `<span class="badge tv-badge-quiet">Unclaimed profile</span>`;
-  if (pro.claim_status === 'claim_pending') return `<span class="badge tv-badge-quiet">Claim pending</span>`;
-  return '';
-}
-// Facts we already store about a professional, shown so sparse imported profiles stay useful.
-function profileGlance(pro, bookingUrl) {
-  const rows = [];
-  if (pro.workplace_name && pro.workplace_name !== pro.business_name) rows.push(['Works at', escapeHtml(pro.workplace_name)]);
-  const street = [pro.street_address, pro.suite].filter(Boolean).join(', ');
-  const place = [pro.city, [pro.state, pro.zip_code].filter(Boolean).join(' ')].filter(Boolean).join(', ');
-  if (street || place) rows.push(['Location', escapeHtml([street, place].filter(Boolean).join(', '))]);
-  const platform = bookingUrl ? identifyBookingPlatform(bookingUrl) : null;
-  if (platform) rows.push(['Books through', escapeHtml(platform.name)]);
-  if (Number(pro.years_experience) > 0) rows.push(['Experience', `${Number(pro.years_experience)} years`]);
-  if (!rows.length) return '';
-  return `<div class="panel tv-panel profile-glance"><h2>At a glance</h2><dl class="gb-facts">${rows.map(([label, value]) => `<div><dt>${label}</dt><dd>${value}</dd></div>`).join('')}</dl></div>`;
-}
 
 // Service shortcuts with illustrative photos at the top of search results.
 const SEARCH_SERVICE_PHOTOS = [
@@ -145,11 +123,6 @@ function businessCard(shop) {
     (summary ? '<div class="market-service">' + summary + '</div>' : '') +
     '<div class="market-meta">' + (location ? '<span class="market-place">' + CARD_ICONS.pin + escapeHtml(street ? street + ', ' + location : location) + '</span>' : '') + distanceHtml + '</div>' +
     '</div></a><div class="tv-card-actions">' + (bookUrl ? '<a class="btn tv-card-book" href="' + escapeHtml(bookUrl) + '" target="_blank" rel="noopener">Book <span aria-hidden="true">↗</span></a>' : '') + '<a class="btn secondary tv-card-view view-profile" href="/shop/' + shop.id + '">' + action + '</a></div></div>';
-}
-function socialLinks(pro) {
-  const links = [['Instagram', safeExternalUrl(pro.instagram_url)], ['TikTok', safeExternalUrl(pro.tiktok_url)], ['Facebook', safeExternalUrl(pro.facebook_url)], ['Website', safeExternalUrl(pro.website_url)]].filter(([, url]) => url);
-  if (!links.length) return '';
-  return `<div class="panel tv-panel tv-web-links"><h2>Around the web</h2><div class="tv-link-row">${links.map(([label, url]) => `<a class="btn secondary small" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">${label} <span aria-hidden="true">↗</span></a>`).join('')}</div></div>`;
 }
 
 module.exports = function (router) {
@@ -276,63 +249,26 @@ module.exports = function (router) {
   });
 
   router.get('/pro/:id', async (ctx) => {
-    const proId = Number(ctx.params.id); if (!Number.isInteger(proId) || proId <= 0) return sendNotFound(ctx, 'pro');
-    const pro = db.prepare('SELECT * FROM pro_profiles WHERE id = ?').get(proId); if (!pro) return sendNotFound(ctx, 'pro');
-    const ownProfile = ctx.currentUser && ctx.currentUser.role === 'pro' && db.prepare('SELECT id FROM pro_profiles WHERE user_id = ?').get(ctx.currentUser.id)?.id === pro.id;
-    if (!ownProfile && !isProPubliclyVisible(pro.id)) return sendNotFound(ctx, 'pro');
-    const categories = categoriesForPro(pro.id); const displayCategories = categories.length ? categories : [pro.category];
-    const services = db.prepare('SELECT * FROM services WHERE pro_id = ? ORDER BY price ASC').all(pro.id); const portfolio = db.prepare('SELECT * FROM portfolio_items WHERE pro_id = ? ORDER BY id DESC').all(pro.id);
-    const reviews = db.prepare(`SELECT reviews.*, users.name AS customer_name FROM reviews JOIN users ON users.id = reviews.customer_id WHERE reviews.pro_id = ? ORDER BY reviews.created_at DESC`).all(pro.id);
-    const rating = avgRating(reviews); const isOwnProfile = Boolean(ownProfile); const bookingUrl = directBookingUrl(pro.booking_url);
-    let todayOpening = null;
-    try { todayOpening = db.prepare("SELECT id, available_slots FROM marketing_campaigns WHERE pro_id = ? AND status = 'published' AND campaign_type IN ('openings-today','last-minute') AND created_at >= CURRENT_DATE ORDER BY created_at DESC LIMIT 1").get(pro.id); }
-    catch (err) { console.error('Profile opening lookup failed', err); }
-    const todaySlots = todayOpening && Array.isArray(todayOpening.available_slots) ? todayOpening.available_slots.filter(Boolean).slice(0, 8) : [];
-    const openingHtml = todaySlots.length ? `<div class="profile-opening-banner"><div><span class="badge category">Available today</span><strong>${todaySlots.length === 1 ? 'An appointment just opened up' : todaySlots.length + ' appointments are open today'}</strong><div class="opening-times">${todaySlots.map((slot) => `<span>${escapeHtml(slot)}</span>`).join('')}</div><p>Posted by this professional today. Confirm availability when you book.</p></div>${bookingUrl && !isOwnProfile ? `<a class="btn" href="${escapeHtml('/book/' + pro.id + '?source=profile-opening')}">Book an opening</a>` : ''}</div>` : '';
+    // /pro/123 and the shareable /pro/123-display-name both work; the number is what identifies the profile.
+    const idMatch = /^(\d{1,12})(?:-[a-z0-9-]{0,80})?$/.exec(String(ctx.params.id || ''));
+    const proId = idMatch ? Number(idMatch[1]) : NaN; if (!Number.isInteger(proId) || proId <= 0) return sendNotFound(ctx, 'pro');
+    const pro = profilePage.loadPro(proId); if (!pro) return sendNotFound(ctx, 'pro');
+    // Ownership comes from the signed-in session only: the professional account linked to this profile.
+    const isOwnProfile = Boolean(ctx.currentUser && ctx.currentUser.role === 'pro' && pro.user_id != null && Number(pro.user_id) === Number(ctx.currentUser.id));
+    if (!isOwnProfile && !isProPubliclyVisible(pro.id)) return sendNotFound(ctx, 'pro');
     if (!isOwnProfile && isLikelyHuman(ctx.req)) {
       try { db.prepare("INSERT INTO pro_events (pro_id, event_type, actor_user_id, source) VALUES (?, 'profile_view', ?, ?)").run(pro.id, ctx.currentUser ? ctx.currentUser.id : null, queryText(ctx.query.source, 80).replace(/[^A-Za-z0-9._-]/g, '').slice(0, 80) || 'marketplace'); }
       catch (err) { console.error('Profile view tracking failed', err); }
     }
-    const attributionSource = queryText(ctx.query.source, 80).replace(/[^A-Za-z0-9._-]/g, '').slice(0, 80);
-    const bookingHref = '/book/' + pro.id + (attributionSource ? '?source=' + encodeURIComponent(attributionSource) : '');
-    const websiteUrl = safeExternalUrl(pro.website_url);
-    const noBookingNote = `<p class="profile-no-booking">Online booking isn't listed for ${escapeHtml(pro.business_name)} yet.${websiteUrl ? ` <a href="${escapeHtml(websiteUrl)}" target="_blank" rel="noopener noreferrer">Visit their website</a>` : (pro.workplace_name ? ` Contact ${escapeHtml(pro.workplace_name)} to book.` : '')}</p>`;
-    const bookingPlatform = bookingUrl ? identifyBookingPlatform(bookingUrl) : null;
-    const bookButton = (extra = '') => `<a class="btn block profile-book-btn${extra}" href="${escapeHtml(bookingHref)}" target="_blank" rel="noopener">Book appointment <span aria-hidden="true">↗</span></a>`;
-    const bookHelp = `<p class="tv-book-help">${bookingPlatform ? `Opens ${escapeHtml(bookingPlatform.name)}, where ${escapeHtml(pro.business_name)} takes appointments.` : 'You’ll book on this professional’s own scheduling site.'}</p>`;
-    let ctaHtml;
-    if (isOwnProfile) ctaHtml = `<a class="btn secondary block" href="/dashboard/pro/profile">Manage your profile</a>`;
-    else if (pro.claim_status === 'claim_pending') ctaHtml = `${bookingUrl ? bookButton() + bookHelp : noBookingNote}<div class="booking-unavailable tv-note"><strong>Claim pending</strong><p>Tovara is verifying ownership of this profile.</p></div>`;
-    else if (bookingUrl) ctaHtml = bookButton() + bookHelp;
-    else ctaHtml = `<div class="booking-unavailable tv-note"><strong>Online booking isn’t connected yet</strong>${noBookingNote}</div>`;
-    const claimCard = !isOwnProfile && pro.claim_status === 'unclaimed' ? `<div class="panel tv-panel tv-claim-card"><h2>Is this your profile?</h2><p>Claim it for free to add photos, services and prices, and keep your details current. Tovara verifies ownership before any changes go live.</p><a class="btn secondary block" href="/pro/${pro.id}/claim">Claim this profile</a></div>` : '';
-    const accentColors = ['#6d3bf0','#a06bff','#e8a33d','#f2c675','#1c8a8a','#4fc7c0','#d13b6f','#ef7ba0']; const gradientFor = (i) => `linear-gradient(135deg, ${accentColors[i % accentColors.length]}, ${accentColors[(i + 3) % accentColors.length]})`;
-    const hasLocation = pro.latitude !== null && pro.latitude !== '' && pro.longitude !== null && pro.longitude !== '' && Number.isFinite(Number(pro.latitude)) && Number.isFinite(Number(pro.longitude)); const workplaceHtml = pro.workplace_name ? `<p class="profile-workplace">${escapeHtml(pro.workplace_name)}</p>` : '';
-    const verifiedHtml = pro.license_verified ? `<div class="profile-verified">${verifiedBadge()} <span>License verified by Tovara</span></div>` : ''; const experienceHtml = Number(pro.years_experience) > 0 ? `<span class="stat"><b>${Number(pro.years_experience)}</b> yrs experience</span>` : ''; const priceHtml = pro.price_min && pro.price_max ? `<span class="stat"><b>${money(pro.price_min)}–${money(pro.price_max)}</b> typical range</span>` : '';
-    const bannerOwn = (portfolio.find((p) => p && p.image_url) || {}).image_url || '';
-    const profileBanner = bannerOwn ? `<div class="profile-banner"><img src="${escapeHtml(bannerOwn)}" alt="" onerror="this.parentNode.remove()" /></div>` : '';
-    const profileFollowing = followIds(ctx, [pro]).has(Number(pro.id));
-    const followHtml = isOwnProfile ? '' : followControl(pro, ctx, profileFollowing);
-    const updates = pro.user_id != null ? publicUpdates(pro.id) : [];
-    const updatesHtml = updates.length ? `<section class="panel tv-panel" aria-labelledby="profile-updates"><h2 id="profile-updates">Latest updates</h2>${updates.map(u => renderUpdate(u)).join('')}</section>` : '';
-    const firstName = String(pro.business_name || '').trim().split(/\s+/)[0] || pro.business_name;
-    const sparse = !pro.bio && !services.length && !portfolio.length && !reviews.length && !updates.length;
-    // Visitors never see empty sections. Owners see prompts for what is missing.
-    const aboutHtml = pro.bio ? `<div class="panel tv-panel profile-about"><h2>About</h2><p>${escapeHtml(pro.bio)}</p></div>` : isOwnProfile ? `<div class="panel tv-panel profile-about tv-owner-prompt"><h2>About</h2><p>Add an About section so customers understand your specialties and what to expect.</p></div>` : '';
-    const servicesHtml = services.length ? `<div class="panel tv-panel services-panel"><h2>Services &amp; pricing</h2><div class="tv-service-list">${services.map((s) => `<div class="service-row"><div><div class="name">${escapeHtml(s.name)}</div><div class="duration">${Number(s.duration_minutes) || 0} min${s.description ? ' · ' + escapeHtml(s.description) : ''}</div></div><div class="price-tag">${money(s.price)}</div></div>`).join('')}</div>${!isOwnProfile && bookingUrl ? `<a class="btn secondary block" href="${escapeHtml(bookingHref)}" target="_blank" rel="noopener">See times and book <span aria-hidden="true">↗</span></a>` : ''}</div>` : isOwnProfile ? `<div class="panel tv-panel services-panel tv-owner-prompt"><h2>Services &amp; pricing</h2><p>Add your services and starting prices so customers know what to book.</p></div>` : '';
-    const portfolioHtml = portfolio.length ? `<div class="panel tv-panel"><div class="profile-section-head"><h2>Portfolio</h2><span class="muted">${portfolio.length} photo${portfolio.length === 1 ? '' : 's'}</span></div><div class="portfolio-grid profile-portfolio">${portfolio.map((p,i) => p.image_url ? `<figure><div class="portfolio-item"><img src="${escapeHtml(p.image_url)}" alt="${escapeHtml(p.caption || 'Portfolio photo')}" loading="lazy" /></div>${p.caption ? `<figcaption>${escapeHtml(p.caption)}</figcaption>` : ''}</figure>` : `<figure><div class="portfolio-item" style="background:${gradientFor(i)};"><span>${escapeHtml(p.caption)}</span></div></figure>`).join('')}</div></div>` : isOwnProfile ? '<div class="panel tv-panel tv-owner-prompt"><h2>Portfolio</h2><p>Add portfolio photos to show customers your work.</p></div>' : '';
-    const reviewsHtml = reviews.length ? `<div class="panel tv-panel"><div class="profile-section-head"><h2>Reviews</h2>${rating != null ? `<strong>${rating} ${stars(rating)}</strong>` : ''}</div>${reviews.map((r) => `<div class="review"><div class="review-top"><span class="name">${escapeHtml(r.customer_name)}</span><span class="rating">${stars(r.rating)}</span></div><p>${escapeHtml(r.comment)}</p></div>`).join('')}</div>` : '';
-    // A sparse imported profile still explains, truthfully, how to book this person.
-    const bookingExplainer = sparse && !isOwnProfile ? `<div class="panel tv-panel tv-booking-explainer"><h2>Booking with ${escapeHtml(firstName)}</h2><p>${bookingUrl ? `${escapeHtml(pro.business_name)} takes appointments${bookingPlatform ? ' on ' + escapeHtml(bookingPlatform.name) : ' on their own scheduling site'}. Tovara sends you straight there to pick a time.` : `Online booking isn’t listed for ${escapeHtml(pro.business_name)} yet.${pro.workplace_name ? ' Contact ' + escapeHtml(pro.workplace_name) + ' to book.' : ''}`}</p>${pro.source_name ? `<p class="tv-source">Listed from public information on ${escapeHtml(pro.source_name)}${pro.source_checked_at ? ', checked ' + escapeHtml(new Date(pro.source_checked_at).toLocaleDateString('en-US', { month: 'short', year: 'numeric' })) : ''}.</p>` : ''}</div>` : '';
-    const statBits = [rating != null ? `<span class="stat"><span class="rating">${stars(rating)}</span> <b>${rating}</b> <span class="muted">(${reviews.length} review${reviews.length === 1 ? '' : 's'})</span></span>` : '', experienceHtml, priceHtml].filter(Boolean).join('');
-    const photoHtml = pro.profile_photo_url ? `<div class="avatar lg profile-photo-avatar"><img src="${escapeHtml(pro.profile_photo_url)}" alt="${escapeHtml(pro.business_name)} profile photo" /></div>` : '';
-    const subline = [pro.workplace_name && pro.workplace_name !== pro.business_name ? `<span class="profile-workplace">${escapeHtml(pro.workplace_name)}</span>` : '', `<span class="profile-location">${escapeHtml(pro.city)}, ${escapeHtml(pro.state)}</span>`, hasLocation ? '<span class="profile-distance">Use location for distance</span>' : ''].filter(Boolean).join('<span class="tv-dot" aria-hidden="true">·</span>');
-    const savedHere = favoriteIds(ctx, [pro]).has(Number(pro.id));
-    const body = `<link rel="stylesheet" href="/following.css">${isOwnProfile ? `<div class="container" style="padding-top:20px;"><div class="panel"><strong>${pro.onboarding_completed ? 'Your profile preview' : 'Private draft preview'}</strong><p>${pro.onboarding_completed ? 'Review how your profile appears to customers.' : 'Only you can see this draft. Complete setup before publishing.'}</p><a class="btn secondary" href="/dashboard/pro/onboarding?step=review">Back to review &amp; publish</a></div></div>` : ''}<section class="section container profile-page tv-profile${bookingUrl && !isOwnProfile ? ' has-book-bar' : ''}">${profileBanner}<div class="profile-head tv-profile-hero${bannerOwn ? ' has-banner' : ''}${pro.profile_photo_url ? '' : ' no-avatar'}"${hasLocation ? ` data-lat="${Number(pro.latitude)}" data-lon="${Number(pro.longitude)}"` : ''}><div class="tv-profile-id">${photoHtml}<div class="meta"><div class="profile-categories">${categoryBadges(displayCategories)}${claimBadge(pro)}</div><h1>${escapeHtml(pro.business_name)}${pro.license_verified ? verifiedBadge() : ''}</h1>${pro.professional_handle ? `<div class="profile-handle">@${escapeHtml(pro.professional_handle)}</div>` : ''}<p class="tv-profile-sub">${subline}</p>${statBits ? `<div class="stat-row">${statBits}</div>` : ''}${verifiedHtml}</div></div><div class="cta-col tv-book-card">${ctaHtml}<div class="profile-cta-secondary">${isOwnProfile ? '' : favoriteControl(pro, ctx, savedHere)}${followHtml}</div></div></div>${openingHtml}<div class="tv-profile-grid"><main>${updatesHtml}${aboutHtml}${bookingExplainer}${servicesHtml}${portfolioHtml}${reviewsHtml}</main><aside>${profileGlance(pro, bookingUrl)}${socialLinks(pro)}${claimCard}</aside></div>${!isOwnProfile && bookingUrl ? `<div class="profile-mobile-actions tv-book-bar"><div class="tv-book-bar-text"><strong>${escapeHtml(pro.business_name)}</strong><span>${bookingPlatform ? 'Books on ' + escapeHtml(bookingPlatform.name) : 'Online booking'}</span></div><a class="btn" href="${escapeHtml(bookingHref)}" target="_blank" rel="noopener">Book <span aria-hidden="true">↗</span></a></div>` : ''}</section>`;
+    const page = profilePage.render(ctx, pro, { isOwn: isOwnProfile });
+    // Link previews and search engines need absolute https image URLs.
+    const absoluteImage = (src) => { const v = String(src || ''); if (v.startsWith('https://')) return v; if (v.startsWith('/')) return profilePage.siteOrigin(ctx) + v; return ''; };
+    const { portfolio, reviews, categories } = page.data;
+    const rating = avgRating(reviews);
     const profileUrl = 'https://gobookr.com/pro/' + pro.id;
-    const structuredData = { '@context': 'https://schema.org', '@type': 'Person', name: pro.business_name, url: profileUrl, description: pro.bio || undefined, image: pro.profile_photo_url || (portfolio.find((item) => item.image_url) || {}).image_url || undefined, jobTitle: displayCategories.map(slugCategory).join(', '), address: (pro.city || pro.state) ? { '@type': 'PostalAddress', addressLocality: pro.city || undefined, addressRegion: pro.state || undefined } : undefined, worksFor: pro.workplace_name ? { '@type': 'Organization', name: pro.workplace_name } : undefined };
+    const structuredData = { '@context': 'https://schema.org', '@type': 'Person', name: pro.business_name, url: profileUrl, description: pro.bio || undefined, image: absoluteImage(page.headshot) || absoluteImage((page.featured || portfolio[0] || {}).src) || undefined, jobTitle: (categories.length ? categories : [pro.category]).map(slugCategory).join(', '), address: (pro.city || pro.state) ? { '@type': 'PostalAddress', addressLocality: pro.city || undefined, addressRegion: pro.state || undefined } : undefined, worksFor: pro.workplace_name ? { '@type': 'Organization', name: pro.workplace_name } : undefined };
     if (rating != null && reviews.length) structuredData.aggregateRating = { '@type': 'AggregateRating', ratingValue: rating, reviewCount: reviews.length };
-    const reportLine = isOwnProfile ? '' : `<div class="container listing-report-line"><a href="/report?type=pro&amp;id=${Number(pro.id)}" rel="nofollow">Report this listing</a></div>`;
-    send(ctx.res, layout({ title: `${pro.business_name} · ${pro.city}, ${pro.state}`, description: `View ${pro.business_name}${pro.city ? ' in ' + pro.city + ', ' + pro.state : ''} on Tovara. See services, portfolio, reviews, and booking options.`, canonical: profileUrl, robots: isOwnProfile && !pro.onboarding_completed ? 'noindex, nofollow' : '', structuredData, shareImage: safeExternalUrl(pro.profile_photo_url) || safeExternalUrl((portfolio.find((item) => item.image_url) || {}).image_url), currentUser: ctx.currentUser, session: ctx.session, flash: flashFromQuery(ctx.query), body: body + reportLine }));
+    const trade = (categories.length ? categories : [pro.category]).map(slugCategory).join(', ');
+    send(ctx.res, layout({ title: `${pro.business_name} · ${trade ? trade + ' in ' : ''}${pro.city}, ${pro.state}`, description: `${pro.business_name}${trade ? ', ' + trade.toLowerCase() : ''}${pro.city ? ' in ' + pro.city + ', ' + pro.state : ''}. See work, services, prices and book on Tovara.`, canonical: profileUrl, robots: isOwnProfile && !pro.onboarding_completed ? 'noindex, nofollow' : '', structuredData, shareImage: absoluteImage(page.featured && page.featured.src) || absoluteImage(page.headshot) || absoluteImage(portfolio[0] && portfolio[0].src), currentUser: ctx.currentUser, session: ctx.session, flash: flashFromQuery(ctx.query), body: page.body }));
   });
 };
