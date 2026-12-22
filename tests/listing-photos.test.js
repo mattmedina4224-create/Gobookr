@@ -15,7 +15,8 @@ test('professional and business listings never show stock photos in place of the
 });
 
 test('site sections carry illustrative photos so pages are not plain', () => {
-  assert.match(read('routes/public.js'), /class="gb-svc-row"/);
+  assert.match(read('lib/search-page.js'), /class="gb-svc-row"/);
+  assert.match(read('routes/public.js'), /servicePhotos: SEARCH_SERVICE_PHOTOS/);
   const home = read('routes/home.js');
   assert.match(home, /gb-step-photo/);
   assert.match(home, /tv-wall-col/);

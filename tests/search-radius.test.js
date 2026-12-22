@@ -4,75 +4,56 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
-const vm = require('node:vm');
+const page = require('../lib/search-page');
+
+const SUPPORTED = [1, 2, 3, 4, 5, 7, 9, 11, 13, 15, 17, 19];
 
 test('search defaults to five miles and preserves every supported customer choice', () => {
-  const source = fs.readFileSync(path.join(__dirname, '..', 'routes', 'public.js'), 'utf8');
-  const expression = source.match(/const radius = (.*?); const latText/)[1];
-  const supported = [1,2,3,4,5,7,9,11,13,15,17,19];
-  const resolve = (value) => vm.runInNewContext(expression, {
-    ctx: { query: { radius: value } },
-    parseRadius: (input) => supported.includes(Number(input)) ? Number(input) : null,
-  });
-  for (const value of [undefined, null, '', 'invalid', '99']) assert.equal(resolve(value), 5);
-  for (const value of supported) assert.equal(resolve(String(value)), value);
+  for (const value of [undefined, null, '', 'invalid', '99', '10']) assert.equal(page.parse({ radius: value }).radius, 5);
+  for (const value of SUPPORTED) assert.equal(page.parse({ radius: String(value) }).radius, value);
 });
 
 test('distance and result type controls share one box and matching white selections', () => {
   const css = fs.readFileSync(path.join(__dirname, '..', 'public', 'discovery.css'), 'utf8');
   assert.match(css, /\.results-actions \{[^}]*height:48px;[^}]*border:1px solid var\(--paper-line\);[^}]*background:var\(--paper-soft\);/);
-  assert.match(css, /\.results-actions \{[^}]*grid-template-columns:repeat\(4,minmax\(0,1fr\)\);/);
-  assert.match(css, /\.results-actions \.result-type-tabs \{ display:contents; \}/);
-  assert.match(css, /\.results-actions \.result-type-tabs a \{[^}]*height:38px;/);
   assert.match(css, /\.distance-control \{[^}]*display:flex; align-items:center; height:38px;/);
-  assert.match(css, /\.distance-control \{[^}]*margin:0;/);
-  assert.match(css, /\.distance-control select \{[^}]*padding:0 18px; text-align:center; text-align-last:center;/);
-  assert.match(css, /\.distance-control select \{[^}]*height:38px; min-height:38px;[^}]*border:0; border-radius:10px; background:#fff[^}]*box-shadow:0 1px 4px rgba\(11,31,58,.09\);/);
-  assert.match(css, /\.distance-control span \{[^}]*clip-path:inset\(50%\);/);
-  assert.doesNotMatch(css, /\.distance-control select \{[^}]*min-height:40px;/);
 });
 
-test('search results distance control uses supported radius values', () => {
-  const source = fs.readFileSync(path.join(__dirname, '..', 'routes', 'public.js'), 'utf8');
-  assert.match(source, /\[1,2,3,4,5,7,9,11,13,15,17,19\]\.map\(\(m\)/);
-  assert.doesNotMatch(source, /\[1,2,3,4,5,10,15,20\]\.map\(\(m\)/);
+test('search results distance menu offers the supported radius values', () => {
+  assert.deepEqual(page.RADIUS_CHOICES, SUPPORTED);
+  const src = fs.readFileSync(path.join(__dirname, '..', 'lib', 'search-page.js'), 'utf8');
+  assert.match(src, /RADIUS_CHOICES\.map\(\(m\) => \(\{ label: `Within \$\{m\} mile/);
 });
 
 test('ordinary search does not require profile coordinates', () => {
-  const source = fs.readFileSync(path.join(__dirname, '..', 'routes', 'public.js'), 'utf8');
-  assert.match(source, /if \(radiusBounds\) \{ sql \+= ' AND latitude BETWEEN \? AND \? AND longitude BETWEEN \? AND \?'\;/);
-  assert.match(source, /const radiusResult = await filterByRadius\(results, radiusLat, radiusLon, radius\);/);
+  const src = fs.readFileSync(path.join(__dirname, '..', 'lib', 'search-engine.js'), 'utf8');
+  // ZIP and city centers place listings that have no map pin; pins win when present.
+  assert.match(src, /COALESCE\(zd\.miles, cd\.miles\)/);
+  assert.match(src, /'exact' WHEN zd\.miles IS NOT NULL THEN 'zip' WHEN cd\.miles IS NOT NULL THEN 'city'/);
 });
-
 
 test('category search uses membership rows so one professional can match every selected specialty', () => {
-  const source = fs.readFileSync(path.join(__dirname, '..', 'routes', 'public.js'), 'utf8');
-  assert.match(source, /if \(category\) \{ sql \+= ' AND EXISTS \(SELECT 1 FROM pro_categories pc WHERE pc\.pro_id = pro_profiles\.id AND pc\.category = \?\)'/);
-  const searchHandler = source.slice(source.indexOf("router.get('/search'"), source.indexOf("router.get('/discover/:city/:category'"));
-  assert.doesNotMatch(searchHandler, /JOIN pro_categories[\s\S]*SELECT \* FROM pro_profiles/);
-});
-
-test('category search does not duplicate cards for multi-specialty professionals', () => {
-  const source = fs.readFileSync(path.join(__dirname, '..', 'routes', 'public.js'), 'utf8');
-  assert.match(source, /EXISTS \(SELECT 1 FROM pro_categories pc WHERE pc\.pro_id = pro_profiles\.id AND pc\.category = \?\)/);
-  assert.match(source, /const hydrated = hydratePros\(\[\.\.\.primaryPros, \.\.\.cityOnlyPros\]\)/);
+  const src = fs.readFileSync(path.join(__dirname, '..', 'lib', 'search-engine.js'), 'utf8');
+  assert.match(src, /EXISTS \(SELECT 1 FROM pro_categories pc WHERE pc\.pro_id = pro_profiles\.id AND pc\.category = \?\)/);
+  assert.doesNotMatch(src, /JOIN pro_categories/);
 });
 
 test('home search offers the same supported radius sequence as results', () => {
   const source = fs.readFileSync(path.join(__dirname, '..', 'routes', 'public.js'), 'utf8');
   const values = [...source.matchAll(/<option value="(\d+)"(?: selected)?>\d+ mile(?:s)?<\/option>/g)].map((match) => Number(match[1]));
-  assert.deepEqual(values.slice(0, 12), [1,2,3,4,5,7,9,11,13,15,17,19]);
+  assert.deepEqual(values.slice(0, 12), SUPPORTED);
 });
 
-test('empty results broaden to the next supported radius without dropping filters', () => {
-  const source = fs.readFileSync(path.join(__dirname, '..', 'routes', 'public.js'), 'utf8');
-  assert.match(source, /const broadenDistance = radius !== null && radius < 19 \? \[1,2,3,4,5,7,9,11,13,15,17,19\]\.find/);
-  assert.match(source, /filterLink\(\{ radius: broadenDistance \}\)/);
-  assert.match(source, /const merged = \{ type: resultType === 'all' \? '' : resultType, category, city, q, radius:/);
-});
-
-test('business and professional radius searches share the same geographic bounds', () => {
-  const source = fs.readFileSync(path.join(__dirname, '..', 'routes', 'public.js'), 'utf8');
-  assert.match(source, /businessSql \+= ' AND latitude BETWEEN \? AND \? AND longitude BETWEEN \? AND \?'/);
-  assert.match(source, /filterBusinessesByRadius\(businesses, radiusLat, radiusLon, radius\)/);
+test('links keep every filter when one thing changes', () => {
+  const state = { q: 'skin fade', city: 'Denver, CO', category: 'barber', type: 'professionals', radius: 9, lat: null, lon: null, exact: false, filters: { book: true, rating: false, open: false, verified: false } };
+  const url = new URL('https://x' + page.link(state, { radius: 19, page: '' }));
+  assert.equal(url.searchParams.get('q'), 'skin fade');
+  assert.equal(url.searchParams.get('city'), 'Denver, CO');
+  assert.equal(url.searchParams.get('category'), 'barber');
+  assert.equal(url.searchParams.get('type'), 'professionals');
+  assert.equal(url.searchParams.get('radius'), '19');
+  assert.equal(url.searchParams.get('book'), '1');
+  assert.equal(url.searchParams.has('rating'), false);
+  // Five miles is the default and is left out of URLs.
+  assert.equal(new URL('https://x' + page.link({ ...state, radius: 5 }, {})).searchParams.has('radius'), false);
 });

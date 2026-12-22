@@ -18,7 +18,7 @@ test('service searches map to the trade that normally offers them, and nothing e
   assert.ok(s.args.includes('colorist'));
   // The trade fallback never becomes a per-profile claim.
   assert.equal(explain({ bio: '', categories: ['colorist'] }, 'balayage'), '');
-  const pub = fs.readFileSync(path.join(root, 'routes', 'public.js'), 'utf8');
+  const pub = fs.readFileSync(path.join(root, 'lib', 'search-page.js'), 'utf8');
   assert.match(pub, /No profiles mention/);
   assert.match(pub, /Confirm the service when you book/);
 });
@@ -44,9 +44,11 @@ test('sitemap is an index of bounded child sitemaps', () => {
   assert.equal(fs.existsSync(path.join(root, 'public', 'sitemap.xml')), false);
 });
 
-test('result summary names city listings instead of "0 results"', () => {
-  const pub = fs.readFileSync(path.join(root, 'routes', 'public.js'), 'utf8');
-  assert.match(pub, /!totalResults && cityOnlyGrandTotal \? `\$\{cityOnlyGrandTotal\} listed in/);
+test('result summary counts professionals and businesses, including listings filed under the searched city', () => {
+  const pub = fs.readFileSync(path.join(root, 'lib', 'search-page.js'), 'utf8');
+  assert.match(pub, /professional\$\{result\.proTotal === 1 \? '' : 's'\}/);
+  assert.match(pub, /business\$\{result\.shopTotal === 1 \? '' : 'es'\}/);
+  assert.match(pub, /in or ' : ''\}within/);
 });
 
 test('"City, ST" searches without a map center match the city and state, not the whole string', () => {
@@ -59,6 +61,10 @@ test('"City, ST" searches without a map center match the city and state, not the
   assert.deepEqual(textLocationFilter('Highlands Ranch, co', 'p.').args, ['Highlands Ranch', 'CO']);
   assert.match(textLocationFilter('Highlands Ranch, co', 'p.').sql, /p\.city/);
   assert.deepEqual(textLocationFilter('Lakewood').args, ['%Lakewood%', '%Lakewood%', '%Lakewood%']);
-  assert.equal((src.match(/textLocationFilter\(city/g) || []).length, 3);
+  assert.equal((src.match(/textLocationFilter\(city/g) || []).length, 1, 'openings page');
+  // Search uses the same rule, table-qualified, when a place cannot be mapped.
+  const engine = require('../lib/search-engine');
+  assert.deepEqual(engine.textLocationFilter('Lakewood, CO', 'shops').args, ['Lakewood', 'CO']);
+  assert.match(engine.textLocationFilter('Lakewood, CO', 'shops').sql, /LOWER\(shops\.city\) = LOWER\(\?\) AND UPPER\(shops\.state\) = \?/);
   for (const file of ['pro-entry.js', 'business-team.js', 'pro.js']) assert.doesNotMatch(fs.readFileSync(path.join(root, 'routes', file), 'utf8'), /GOBOOKR (FOR|·)/);
 });
