@@ -1,0 +1,59 @@
+{
+ "state": "NV",
+ "checked_at": "2026-12-22",
+ "candidates": 170,
+ "existing_compared": 0,
+ "publish": 48,
+ "review": 122,
+ "skipped": 0,
+ "enrich_existing": 0,
+ "publish_with_website": 48,
+ "publish_with_street": 46,
+ "publish_with_phone": 44,
+ "review_reasons": {
+  "map_only_without_website": 112,
+  "map_website_not_confirmed_live": 10
+ },
+ "skipped_reasons": {},
+ "publish_categories": {
+  "eyelash_technician": 2,
+  "nail_technician": 24,
+  "stylist": 15,
+  "spray_tan_specialist": 4,
+  "waxing_specialist": 1,
+  "eyebrow_technician": 3,
+  "threading_specialist": 2
+ },
+ "publish_sources": {
+  "OpenStreetMap contributors": 48
+ },
+ "publish_cities": {
+  "Las Vegas": 23,
+  "Henderson": 11,
+  "Reno": 7,
+  "Sparks": 3,
+  "Enterprise": 1,
+  "Paradise": 1,
+  "Carson City": 1,
+  "Elko": 1
+ },
+ "review_cities": {
+  "Las Vegas": 49,
+  "Henderson": 34,
+  "Reno": 14,
+  "Paradise": 7,
+  "Boulder City": 3,
+  "Sunrise Manor": 2,
+  "Gardnerville": 2,
+  "North Las Vegas": 2,
+  "Spring Valley": 2,
+  "Elko": 1,
+  "Round Hill Village": 1,
+  "Carson City": 1,
+  "Sparks": 1,
+  "Indian Hills": 1,
+  "Mesquite": 1,
+  "Winchester": 1
+ },
+ "batches": 1
+}
