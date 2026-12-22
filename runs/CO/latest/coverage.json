@@ -1,8 +1,8 @@
 {
  "state": "CO",
  "census_places": 479,
- "places_covered": 192,
- "place_coverage_pct": 40.1,
+ "places_covered": 189,
+ "place_coverage_pct": 39.5,
  "census_counties": 64,
  "counties_covered": 57,
  "counties_uncovered": [
@@ -55,35 +55,31 @@
  "top_covered_places": [
   {
    "name": "Denver",
-   "shops": 793
+   "shops": 760
   },
   {
    "name": "Colorado Springs",
-   "shops": 555
+   "shops": 541
   },
   {
    "name": "Aurora",
-   "shops": 259
+   "shops": 252
   },
   {
    "name": "Fort Collins",
-   "shops": 212
+   "shops": 196
   },
   {
    "name": "Grand Junction",
-   "shops": 186
-  },
-  {
-   "name": "Lakewood",
-   "shops": 160
+   "shops": 166
   },
   {
    "name": "Littleton",
-   "shops": 156
+   "shops": 157
   },
   {
-   "name": "Boulder",
-   "shops": 132
+   "name": "Lakewood",
+   "shops": 156
   },
   {
    "name": "Westminster",
@@ -91,55 +87,59 @@
   },
   {
    "name": "Centennial",
-   "shops": 122
+   "shops": 120
+  },
+  {
+   "name": "Boulder",
+   "shops": 119
   },
   {
    "name": "Loveland",
-   "shops": 118
+   "shops": 114
   },
   {
    "name": "Arvada",
-   "shops": 113
+   "shops": 109
   },
   {
    "name": "Thornton",
-   "shops": 105
-  },
-  {
-   "name": "Pueblo",
    "shops": 100
   },
   {
-   "name": "Parker",
-   "shops": 93
+   "name": "Pueblo",
+   "shops": 99
   },
   {
    "name": "Longmont",
    "shops": 90
   },
   {
+   "name": "Parker",
+   "shops": 89
+  },
+  {
    "name": "Greeley",
-   "shops": 84
+   "shops": 80
   },
   {
    "name": "Castle Rock",
-   "shops": 70
+   "shops": 71
+  },
+  {
+   "name": "Englewood",
+   "shops": 68
   },
   {
    "name": "Lone Tree",
    "shops": 67
   },
   {
-   "name": "Englewood",
-   "shops": 67
-  },
-  {
    "name": "Highlands Ranch",
-   "shops": 66
+   "shops": 63
   },
   {
    "name": "Greenwood Village",
-   "shops": 65
+   "shops": 62
   },
   {
    "name": "Wheat Ridge",
@@ -151,11 +151,11 @@
   },
   {
    "name": "Brighton",
-   "shops": 46
+   "shops": 45
   },
   {
    "name": "Durango",
-   "shops": 42
+   "shops": 41
   },
   {
    "name": "Lafayette",
@@ -166,20 +166,20 @@
    "shops": 33
   },
   {
-   "name": "Golden",
-   "shops": 31
-  },
-  {
-   "name": "Louisville",
-   "shops": 30
-  },
-  {
    "name": "Montrose",
    "shops": 30
   },
   {
-   "name": "Windsor",
+   "name": "Louisville",
    "shops": 28
+  },
+  {
+   "name": "Golden",
+   "shops": 28
+  },
+  {
+   "name": "Windsor",
+   "shops": 27
   },
   {
    "name": "Pueblo West",
@@ -195,26 +195,36 @@
   },
   {
    "name": "Johnstown",
-   "shops": 20
-  },
-  {
-   "name": "Monument",
-   "shops": 19
+   "shops": 21
   },
   {
    "name": "Delta",
    "shops": 19
   },
   {
-   "name": "Steamboat Springs",
+   "name": "Cañon City",
    "shops": 18
   },
   {
-   "name": "Cañon City",
-   "shops": 18
+   "name": "Monument",
+   "shops": 17
+  },
+  {
+   "name": "Salida",
+   "shops": 17
   }
  ],
  "uncovered_places_with_held_candidates": [
+  {
+   "name": "Columbine",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Ken Caryl",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 5
+  },
   {
    "name": "Applewood",
    "type": "CENSUS DESIGNATED PLACE",
@@ -226,17 +236,7 @@
    "held_candidates": 2
   },
   {
-   "name": "Eads",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
    "name": "Grand Lake",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Julesburg",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -261,16 +261,6 @@
    "held_candidates": 2
   },
   {
-   "name": "Stratmoor",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Aspen Park",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Black Hawk",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
@@ -282,6 +272,11 @@
   },
   {
    "name": "Deer Trail",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Eads",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -306,22 +301,17 @@
    "held_candidates": 1
   },
   {
-   "name": "Idaho Springs",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Idalia",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "La Jara",
+   "name": "Julesburg",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Lakeside",
+   "name": "La Jara",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -346,13 +336,13 @@
    "held_candidates": 1
   },
   {
-   "name": "Sherrelwood",
-   "type": "CENSUS DESIGNATED PLACE",
+   "name": "South Fork",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "South Fork",
-   "type": "INCORPORATED PLACE",
+   "name": "Stratmoor",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
@@ -366,6 +356,6 @@
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 257,
+ "uncovered_places_without_candidates": 262,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
