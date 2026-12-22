@@ -4,7 +4,7 @@
  "places_covered": 17,
  "place_coverage_pct": 2.7,
  "census_counties": 75,
- "counties_covered": 14,
+ "counties_covered": 13,
  "counties_uncovered": [
   "Arkansas County",
   "Ashley County",
@@ -25,6 +25,7 @@
   "Drew County",
   "Franklin County",
   "Fulton County",
+  "Garland County",
   "Grant County",
   "Hempstead County",
   "Hot Spring County",
@@ -71,12 +72,12 @@
  "communities_outside_census_places": [],
  "top_covered_places": [
   {
-   "name": "Conway",
-   "shops": 15
+   "name": "Fayetteville",
+   "shops": 19
   },
   {
-   "name": "Fayetteville",
-   "shops": 11
+   "name": "Conway",
+   "shops": 16
   },
   {
    "name": "North Little Rock",
@@ -91,19 +92,19 @@
    "shops": 3
   },
   {
+   "name": "Springdale",
+   "shops": 3
+  },
+  {
+   "name": "Fort Smith",
+   "shops": 3
+  },
+  {
    "name": "Little Rock",
    "shops": 3
   },
   {
    "name": "Harrison",
-   "shops": 2
-  },
-  {
-   "name": "Fort Smith",
-   "shops": 2
-  },
-  {
-   "name": "Springdale",
    "shops": 2
   },
   {
@@ -116,6 +117,10 @@
   },
   {
    "name": "Jacksonville",
+   "shops": 1
+  },
+  {
+   "name": "Bentonville",
    "shops": 1
   },
   {
@@ -133,30 +138,96 @@
   {
    "name": "Searcy",
    "shops": 1
-  },
-  {
-   "name": "Hot Springs",
-   "shops": 1
   }
  ],
  "uncovered_places_with_held_candidates": [
   {
-   "name": "Atkins",
+   "name": "Cabot",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 9
+  },
+  {
+   "name": "Van Buren",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 9
+  },
+  {
+   "name": "Arkadelphia",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Hot Springs",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Siloam Springs",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Marked Tree",
    "type": "INCORPORATED PLACE",
    "held_candidates": 5
   },
   {
    "name": "Pine Bluff",
    "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Atkins",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
   {
-   "name": "Siloam Springs",
+   "name": "Sherwood",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Stuttgart",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Bryant",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "Cabot",
+   "name": "Manila",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Osceola",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Bald Knob",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Bella Vista",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Charleston",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Imboden",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Magnolia",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -166,17 +237,37 @@
    "held_candidates": 2
   },
   {
+   "name": "Pocahontas",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
    "name": "Texarkana",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Bentonville",
+   "name": "Warren",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Alma",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Bryant",
+   "name": "Belleville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Benton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Cave City",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -201,17 +292,12 @@
    "held_candidates": 1
   },
   {
-   "name": "Hardy",
+   "name": "Leachville",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Hot Springs Village",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Imboden",
+   "name": "Lead Hill",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -221,12 +307,12 @@
    "held_candidates": 1
   },
   {
-   "name": "Malvern",
+   "name": "London",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Manila",
+   "name": "Malvern",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -241,12 +327,22 @@
    "held_candidates": 1
   },
   {
+   "name": "Monette",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Mountain Home",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Osceola",
+   "name": "Mountain View",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Paris",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -261,12 +357,12 @@
    "held_candidates": 1
   },
   {
-   "name": "Stuttgart",
+   "name": "Sulphur Springs",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Sulphur Springs",
+   "name": "Wabbaseka",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -276,6 +372,6 @@
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 577,
+ "uncovered_places_without_candidates": 558,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
