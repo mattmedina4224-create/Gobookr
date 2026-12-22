@@ -1,62 +1,38 @@
 {
  "state": "ND",
- "checked_at": "2026-12-16",
- "candidates": 98,
+ "checked_at": "2026-12-22",
+ "candidates": 17,
  "existing_compared": 0,
- "publish": 10,
- "review": 88,
+ "publish": 4,
+ "review": 13,
  "skipped": 0,
  "enrich_existing": 0,
- "publish_with_website": 10,
- "publish_with_street": 9,
- "publish_with_phone": 9,
+ "publish_with_website": 4,
+ "publish_with_street": 4,
+ "publish_with_phone": 4,
  "review_reasons": {
-  "map_only_without_website": 81,
-  "map_website_not_confirmed_live": 5,
-  "school_or_training_facility": 2
+  "map_only_without_website": 12,
+  "map_website_not_confirmed_live": 1
  },
  "skipped_reasons": {},
  "publish_categories": {
-  "barber": 1,
-  "stylist": 6,
   "nail_technician": 2,
-  "waxing_specialist": 1
+  "stylist": 2
  },
  "publish_sources": {
-  "OpenStreetMap contributors": 10
+  "OpenStreetMap contributors": 4
  },
  "publish_cities": {
-  "Bismarck": 3,
-  "Fargo": 3,
-  "Williston": 1,
-  "Dickinson": 1,
-  "Grand Forks": 1,
+  "Fargo": 2,
+  "Bismarck": 1,
   "Langdon": 1
  },
  "review_cities": {
-  "Fargo": 32,
-  "Dickinson": 11,
-  "Minot": 7,
-  "Grand Forks": 4,
-  "West Fargo": 4,
-  "Bismarck": 4,
-  "Mandan": 3,
-  "Williston": 3,
-  "Valley City": 3,
-  "Lidgerwood": 3,
-  "Minot Afb": 2,
-  "Rolla": 1,
-  "Beach": 1,
-  "Glen Ullin": 1,
-  "Cogswell": 1,
-  "Finley": 1,
-  "Devils Lake": 1,
-  "Mcclusky": 1,
-  "Tolna": 1,
-  "Mayville": 1,
-  "Forman": 1,
-  "Lakota": 1,
-  "Kulm": 1
+  "Fargo": 6,
+  "Dickinson": 3,
+  "Minot": 2,
+  "Williston": 1,
+  "Jamestown": 1
  },
  "batches": 1
 }

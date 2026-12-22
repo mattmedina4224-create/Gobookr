@@ -1,0 +1,38 @@
+{
+ "state": "ND",
+ "checked_at": "2026-12-22",
+ "candidates": 17,
+ "existing_compared": 0,
+ "publish": 4,
+ "review": 13,
+ "skipped": 0,
+ "enrich_existing": 0,
+ "publish_with_website": 4,
+ "publish_with_street": 4,
+ "publish_with_phone": 4,
+ "review_reasons": {
+  "map_only_without_website": 12,
+  "map_website_not_confirmed_live": 1
+ },
+ "skipped_reasons": {},
+ "publish_categories": {
+  "nail_technician": 2,
+  "stylist": 2
+ },
+ "publish_sources": {
+  "OpenStreetMap contributors": 4
+ },
+ "publish_cities": {
+  "Fargo": 2,
+  "Bismarck": 1,
+  "Langdon": 1
+ },
+ "review_cities": {
+  "Fargo": 6,
+  "Dickinson": 3,
+  "Minot": 2,
+  "Williston": 1,
+  "Jamestown": 1
+ },
+ "batches": 1
+}

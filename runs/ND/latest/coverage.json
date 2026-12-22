@@ -1,10 +1,10 @@
 {
  "state": "ND",
  "census_places": 406,
- "places_covered": 6,
- "place_coverage_pct": 1.5,
+ "places_covered": 3,
+ "place_coverage_pct": 0.7,
  "census_counties": 53,
- "counties_covered": 6,
+ "counties_covered": 3,
  "counties_uncovered": [
   "Adams County",
   "Barnes County",
@@ -20,6 +20,7 @@
   "Emmons County",
   "Foster County",
   "Golden Valley County",
+  "Grand Forks County",
   "Grant County",
   "Griggs County",
   "Hettinger County",
@@ -46,34 +47,24 @@
   "Sheridan County",
   "Sioux County",
   "Slope County",
+  "Stark County",
   "Steele County",
   "Stutsman County",
   "Towner County",
   "Traill County",
   "Walsh County",
   "Ward County",
-  "Wells County"
+  "Wells County",
+  "Williams County"
  ],
  "communities_outside_census_places": [],
  "top_covered_places": [
   {
-   "name": "Bismarck",
-   "shops": 3
-  },
-  {
    "name": "Fargo",
-   "shops": 3
+   "shops": 2
   },
   {
-   "name": "Williston",
-   "shops": 1
-  },
-  {
-   "name": "Dickinson",
-   "shops": 1
-  },
-  {
-   "name": "Grand Forks",
+   "name": "Bismarck",
    "shops": 1
   },
   {
@@ -83,96 +74,26 @@
  ],
  "uncovered_places_with_held_candidates": [
   {
+   "name": "Dickinson",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
    "name": "Minot",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 7
-  },
-  {
-   "name": "West Fargo",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "Lidgerwood",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Mandan",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Valley City",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Minot AFB",
-   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Beach",
+   "name": "Jamestown",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Cogswell",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Devils Lake",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Finley",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Forman",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Glen Ullin",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Kulm",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Lakota",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Mayville",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "McClusky",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Rolla",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Tolna",
+   "name": "Williston",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 382,
+ "uncovered_places_without_candidates": 399,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
