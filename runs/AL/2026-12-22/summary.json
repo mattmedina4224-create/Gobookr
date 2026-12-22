@@ -1,0 +1,70 @@
+{
+ "state": "AL",
+ "checked_at": "2026-12-22",
+ "candidates": 49,
+ "existing_compared": 0,
+ "publish": 18,
+ "review": 31,
+ "skipped": 0,
+ "enrich_existing": 0,
+ "publish_with_website": 18,
+ "publish_with_street": 18,
+ "publish_with_phone": 18,
+ "review_reasons": {
+  "map_only_without_website": 28,
+  "map_website_not_confirmed_live": 2,
+  "missing_city": 1
+ },
+ "skipped_reasons": {},
+ "publish_categories": {
+  "massage_therapist": 7,
+  "tattoo_artist": 10,
+  "esthetician": 1
+ },
+ "publish_sources": {
+  "OpenStreetMap contributors": 18
+ },
+ "publish_cities": {
+  "Huntsville": 5,
+  "Birmingham": 2,
+  "Daphne": 1,
+  "Hoover Hoover": 1,
+  "Foley": 1,
+  "Phenix City": 1,
+  "Troy": 1,
+  "Addison": 1,
+  "Madison": 1,
+  "Gadsden": 1,
+  "Guntersville": 1,
+  "Homewood": 1,
+  "Muscle Shoals": 1
+ },
+ "review_cities": {
+  "Oneonta": 3,
+  "Tuscaloosa": 2,
+  "Auburn": 2,
+  "Huntsville": 2,
+  "Muscle Shoals": 2,
+  "Madison": 1,
+  "Orange Beach": 1,
+  "Ozark": 1,
+  "Grayson Valley": 1,
+  "Rainsville": 1,
+  "Opelika": 1,
+  "Homewood": 1,
+  "Trussville": 1,
+  "Stapleton": 1,
+  "Childersburg": 1,
+  "Birmingham": 1,
+  "Bessemer": 1,
+  "(no city)": 1,
+  "Northport": 1,
+  "Athens": 1,
+  "Gulf Shores": 1,
+  "Hazel Green": 1,
+  "Hoover": 1,
+  "Phenix City": 1,
+  "Saraland": 1
+ },
+ "batches": 1
+}
