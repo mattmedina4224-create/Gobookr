@@ -44,7 +44,6 @@
   "King and Queen County",
   "Lancaster County",
   "Lee County",
-  "Lexington city",
   "Louisa County",
   "Lunenburg County",
   "Madison County",
@@ -64,6 +63,7 @@
   "Prince Edward County",
   "Prince George County",
   "Pulaski County",
+  "Radford city",
   "Rappahannock County",
   "Richmond County",
   "Roanoke County",
@@ -87,7 +87,7 @@
  "communities_outside_census_places": [
   {
    "city": "Henrico",
-   "shops": 6
+   "shops": 7
   },
   {
    "city": "Hayes",
@@ -129,19 +129,15 @@
   },
   {
    "name": "Alexandria",
-   "shops": 28
+   "shops": 27
   },
   {
    "name": "Leesburg",
-   "shops": 23
+   "shops": 22
   },
   {
    "name": "Virginia Beach",
    "shops": 18
-  },
-  {
-   "name": "Lynchburg",
-   "shops": 17
   },
   {
    "name": "Ashburn",
@@ -153,6 +149,10 @@
   },
   {
    "name": "Charlottesville",
+   "shops": 16
+  },
+  {
+   "name": "Lynchburg",
    "shops": 16
   },
   {
@@ -181,22 +181,22 @@
   },
   {
    "name": "Chesapeake",
-   "shops": 6
+   "shops": 7
   },
   {
    "name": "Williamsburg",
-   "shops": 6
+   "shops": 7
   },
   {
    "name": "Waynesboro",
    "shops": 6
   },
   {
-   "name": "Suffolk",
+   "name": "Manassas",
    "shops": 5
   },
   {
-   "name": "Vienna",
+   "name": "Suffolk",
    "shops": 5
   },
   {
@@ -209,6 +209,10 @@
   },
   {
    "name": "Sterling",
+   "shops": 5
+  },
+  {
+   "name": "Staunton",
    "shops": 5
   },
   {
@@ -228,11 +232,11 @@
    "shops": 4
   },
   {
-   "name": "Brambleton",
+   "name": "Vienna",
    "shops": 4
   },
   {
-   "name": "Staunton",
+   "name": "Brambleton",
    "shops": 4
   },
   {
@@ -252,19 +256,11 @@
    "shops": 4
   },
   {
-   "name": "Harrisonburg",
-   "shops": 4
-  },
-  {
-   "name": "King George",
-   "shops": 4
-  },
-  {
-   "name": "Manassas",
+   "name": "Hampton",
    "shops": 3
   },
   {
-   "name": "Hampton",
+   "name": "Smithfield",
    "shops": 3
   },
   {
@@ -272,12 +268,16 @@
    "shops": 3
   },
   {
+   "name": "Harrisonburg",
+   "shops": 3
+  },
+  {
    "name": "Chantilly",
    "shops": 3
   },
   {
-   "name": "Great Falls",
-   "shops": 2
+   "name": "King George",
+   "shops": 3
   }
  ],
  "uncovered_places_with_held_candidates": [
@@ -324,11 +324,6 @@
   {
    "name": "Burke",
    "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 11
-  },
-  {
-   "name": "Lexington",
-   "type": "INCORPORATED PLACE",
    "held_candidates": 11
   },
   {
@@ -503,6 +498,11 @@
   },
   {
    "name": "Occoquan",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Radford",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
