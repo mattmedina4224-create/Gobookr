@@ -1,219 +1,325 @@
 {
- "https://www.fleetstreethair.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 45
- },
- "https://www.supercuts.com/locations/nearme/haircut/KY/LEXINGTON/83303---150-LOWRY-LN-STE-122/83303": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 112
- },
- "https://www.maedasalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 199
- },
- "https://salons.greatclips.com/us/ky/radcliff/2031-walmart-way": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 250
- },
- "https://novasalon.com/st-matthews-salon/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 276
- },
- "https://www.greatclips.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 337
- },
- "http://www.wardshairshop.com/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 346
- },
- "https://propsbarbershop.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 155
- },
- "https://scissorsrp.com/": {
+ "https://gopronails.com/": {
   "status": "error",
-  "error": "ECONNRESET",
-  "ms": 243
+  "error": "UND_ERR_SOCKET",
+  "ms": 328
  },
- "https://salons.greatclips.com/": {
+ "https://venetiansalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 343
+ },
+ "https://www.bathandbodyworks.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 449
+ },
+ "https://novasalon.com/": {
   "status": "live",
   "http_status": 200,
   "ms": 251
  },
- "https://beachbeautysalon.net/": {
+ "https://omagisalonspa.com/": {
   "status": "live",
   "http_status": 200,
-  "final_url": "https://www.beachbeautysalon.net/",
-  "ms": 532
+  "ms": 162
  },
- "https://salons.greatclips.com/us/ky/dry-ridge/61-broadway-st": {
+ "https://waxxpot.com/ky/louisville/st-matthews/": {
   "status": "live",
   "http_status": 200,
-  "ms": 288
+  "final_url": "https://waxxpot.com/salons/ky-louisville-st-matthews/",
+  "ms": 736
  },
- "https://www.msvalssalon.com/": {
+ "https://www.ulta.com/stores/louisville-ky-113": {
   "status": "live",
   "http_status": 200,
-  "ms": 192
+  "ms": 768
  },
- "https://www.cutnupbarbershop859.com/": {
+ "https://majesticnailsandspa.business.site/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 208
+ },
+ "https://bgskincare.com/about-our-clinic/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 740
+ },
+ "https://palmbeachtan.com/locations/KY/Crescent-Springs-Clock-Tower-Way": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://palmbeachtan.com/locations/ky/crescent-springs-clock-tower-way",
+  "ms": 1063
+ },
+ "https://www.ulta.com/stores/ashland-ky-1444": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 340
+ },
+ "https://brendabeautysalon.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 63
+  "ms": 104
  },
- "https://f-and-h-hair-braiding.cedule.app/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 46
- },
- "https://www.violetmoonlou.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 74
- },
- "https://salons.greatclips.com/us/ky/elizabethtown/1912-n-dixie-hwy": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 14
- },
- "https://taperedhairky.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 50
- },
- "https://greatclips.com/salons/4876": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://salons.greatclips.com/us/ky/glasgow/2371-happy-valley-rd",
-  "ms": 630
- },
- "https://sportclips.com/us-ky-elizabethtown-ky107": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 310
- },
- "https://salon2020ky.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.salon2020ky.com/",
-  "ms": 770
- },
- "https://salondiscover.com/the-twisted-willow-barbershop-40403/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 67
- },
- "https://salons.greatclips.com/us/ky/richmond/2055-lantern-ridge-dr": {
+ "https://lashtasticlouisville.com/": {
   "status": "live",
   "http_status": 200,
   "ms": 175
  },
- "https://catandlousalon.com/": {
+ "http://belleviemedspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 457
+  "final_url": "https://bellevietoday.com/",
+  "ms": 1214
  },
- "https://www.canvassalonllc.com/": {
+ "https://locations.waxcenter.com/ky/louisville/louisville-middletown-0276.html": {
   "status": "live",
   "http_status": 200,
-  "ms": 446
+  "ms": 732
  },
- "https://www.slaystationbeautystudio.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 149
- },
- "https://salonlofts.com/caitie_forsyth": {
-  "status": "live",
-  "http_status": 202,
-  "ms": 130
- },
- "https://www.costcutters.com/locations/nearme/haircut/ky/madisonville/526-island-ford-rd/17122": {
+ "https://www.electrolysisbysharonthomas.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 311
+  "ms": 325
  },
- "https://klashedonmain.glossgenius.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://glossgenius.com/",
-  "ms": 451
- },
- "https://hairbyrachelelaine.square.site/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 484
- },
- "https://greatclips.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.greatclips.com/",
-  "ms": 78
- },
- "http://getinto-focus.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://getinto-focus.com/",
-  "ms": 298
- },
- "https://maneobsession.glossgenius.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 550
- },
- "https://www.shinersbarbershop.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 112
- },
- "https://www.salon602.com/": {
+ "https://www.bodyrxlouisville.com/": {
   "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 102
+  "error": "ECONNRESET",
+  "ms": 266
  },
- "https://salon-kd.square.site/": {
+ "https://www.ulta.com/stores/newport-ky-703": {
   "status": "live",
   "http_status": 200,
-  "ms": 619
+  "ms": 269
  },
- "https://beechmont-bombshelnpm.business.site/": {
+ "https://medspa810louisville.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.medspa810louisville.com/",
+  "ms": 1562
+ },
+ "https://www.ulta.com/stores/richmond-ky-1487": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 265
+ },
+ "https://emvienailspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 464
+ },
+ "https://www.westbrim.co/": {
   "status": "dead",
   "http_status": 404,
-  "ms": 333
+  "ms": 334
  },
- "https://laced-up-barbershop.square.site/": {
+ "https://www.luxeloungemedspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 937
+  "ms": 418
  },
- "https://booksy.com/en-us/741839_kingdom-cuts-barbershop-reggie_barber-shop_20993_elizabethtown?do=invite&utm_medium=merchant_customer_invite": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1798
- },
- "https://fadedhaircutsformen.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 3316
- },
- "https://www.theowensborobarbershop.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://theowensborobarbershop.com/",
-  "ms": 7497
- },
- "https://www.hairex.com/": {
+ "https://hourglasslex.com/": {
   "status": "error",
-  "error": "UND_ERR_CONNECT_TIMEOUT",
-  "ms": 10213
+  "error": "UND_ERR_SOCKET",
+  "ms": 268
+ },
+ "https://cookstudioandgallery.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.hairstudioandgallery.com/",
+  "ms": 1119
+ },
+ "https://www.sephora.com/happening/stores/kohls-at-elizabethtown": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 214
+ },
+ "https://www.ulta.com/stores/elizabethtown-ky-1763": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 397
+ },
+ "https://www.magnoliaelizabethtown.com/norms-for-men-day-spa": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 235
+ },
+ "https://luxnailsspaelizabethtown.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 325
+ },
+ "https://www.4estheticslounge.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 416
+ },
+ "https://701salonandspa.my.canva.site/copy-of-701-salon-and-spa": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 227
+ },
+ "https://www.aawky.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 345
+ },
+ "https://beautyobsessions.glossgenius.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 417
+ },
+ "https://hinailsprincetonky.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1362
+ },
+ "https://nuvitalinfusion.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "http://www.importantlocalbusinesses.com/",
+  "ms": 767
+ },
+ "http://jbesthetics.glossgenius.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://jbesthetics.glossgenius.com/",
+  "ms": 562
+ },
+ "https://huemedspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 260
+ },
+ "https://angelnails.yolasite.com/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 112
+ },
+ "https://www.ulta.com/stores/lexington-ky-129": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 271
+ },
+ "https://www.ulta.com/stores/paducah-ky-771": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 279
+ },
+ "http://charmedlifeart.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 181
+ },
+ "https://www.inkanddaggertattooco.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 66
+ },
+ "http://www.louisvillepricks.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 41
+ },
+ "https://www.ulta.com/stores/hopkinsville-ky-1327": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 352
+ },
+ "https://merakionmain.as.me/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://merakionmain.as.me/schedule/7829f93a",
+  "ms": 1018
+ },
+ "https://www.suntancity.com/find-a-salon/kentucky/louisville/valley-station": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 749
+ },
+ "https://www.prohibitionartllc.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 101
+ },
+ "https://suntancity.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.suntancity.com/",
+  "ms": 1153
+ },
+ "https://www.kitmassage.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 278
+ },
+ "https://www.ironorchidtattoo.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 291
+ },
+ "https://locations.waxcenter.com/ky/louisville/louisville-central-station-0566.html": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://locations.waxcenter.com/ky/louisville/",
+  "ms": 891
+ },
+ "https://ntouchsalonspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 341
+ },
+ "https://postivewave.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 508
+ },
+ "https://sunnymassage.top888site.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 195
+ },
+ "https://www.bodyrecoverymassage.net/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 425
+ },
+ "https://www.bluegrasstattoo.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 303
+ },
+ "https://jokerzinkwell.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 342
+ },
+ "https://www.cliquelouisville.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 3172
+ },
+ "http://twistedimages.net/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://twistedimages.net/",
+  "ms": 410
+ },
+ "https://thepinktoadstool.squarespace.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 372
+ },
+ "https://thezenzonewellness.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://thezenzonewellness.glossgenius.com/",
+  "ms": 887
+ },
+ "https://www.relaxyoudeserveit.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://relaxyoudeserveit.com/",
+  "ms": 2726
  }
 }
