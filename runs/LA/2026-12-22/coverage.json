@@ -1,0 +1,255 @@
+{
+ "state": "LA",
+ "census_places": 488,
+ "places_covered": 18,
+ "place_coverage_pct": 3.7,
+ "census_counties": 64,
+ "counties_covered": 13,
+ "counties_uncovered": [
+  "Acadia Parish",
+  "Allen Parish",
+  "Assumption Parish",
+  "Avoyelles Parish",
+  "Beauregard Parish",
+  "Bienville Parish",
+  "Caddo Parish",
+  "Caldwell Parish",
+  "Cameron Parish",
+  "Catahoula Parish",
+  "Claiborne Parish",
+  "Concordia Parish",
+  "De Soto Parish",
+  "East Carroll Parish",
+  "East Feliciana Parish",
+  "Evangeline Parish",
+  "Franklin Parish",
+  "Grant Parish",
+  "Iberia Parish",
+  "Iberville Parish",
+  "Jackson Parish",
+  "Jefferson Davis Parish",
+  "LaSalle Parish",
+  "Lafayette Parish",
+  "Lafourche Parish",
+  "Madison Parish",
+  "Morehouse Parish",
+  "Natchitoches Parish",
+  "Plaquemines Parish",
+  "Pointe Coupee Parish",
+  "Red River Parish",
+  "Richland Parish",
+  "Sabine Parish",
+  "St. Bernard Parish",
+  "St. Helena Parish",
+  "St. James Parish",
+  "St. John the Baptist Parish",
+  "St. Landry Parish",
+  "St. Martin Parish",
+  "St. Mary Parish",
+  "St. Tammany Parish",
+  "Tangipahoa Parish",
+  "Tensas Parish",
+  "Union Parish",
+  "Vernon Parish",
+  "Washington Parish",
+  "Webster Parish",
+  "West Baton Rouge Parish",
+  "West Carroll Parish",
+  "West Feliciana Parish",
+  "Winn Parish"
+ ],
+ "communities_outside_census_places": [
+  {
+   "city": "St. George",
+   "shops": 3
+  }
+ ],
+ "top_covered_places": [
+  {
+   "name": "Baton Rouge",
+   "shops": 9
+  },
+  {
+   "name": "Metairie",
+   "shops": 4
+  },
+  {
+   "name": "New Orleans",
+   "shops": 4
+  },
+  {
+   "name": "Bossier City",
+   "shops": 2
+  },
+  {
+   "name": "Sulphur",
+   "shops": 2
+  },
+  {
+   "name": "Houma",
+   "shops": 1
+  },
+  {
+   "name": "Abbeville",
+   "shops": 1
+  },
+  {
+   "name": "Gretna",
+   "shops": 1
+  },
+  {
+   "name": "West Monroe",
+   "shops": 1
+  },
+  {
+   "name": "Elmwood",
+   "shops": 1
+  },
+  {
+   "name": "Prairieville",
+   "shops": 1
+  },
+  {
+   "name": "Alexandria",
+   "shops": 1
+  },
+  {
+   "name": "Monroe",
+   "shops": 1
+  },
+  {
+   "name": "Denham Springs",
+   "shops": 1
+  },
+  {
+   "name": "Luling",
+   "shops": 1
+  },
+  {
+   "name": "Baker",
+   "shops": 1
+  },
+  {
+   "name": "Destrehan",
+   "shops": 1
+  },
+  {
+   "name": "Ruston",
+   "shops": 1
+  }
+ ],
+ "uncovered_places_with_held_candidates": [
+  {
+   "name": "Kenner",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 20
+  },
+  {
+   "name": "Lake Charles",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 16
+  },
+  {
+   "name": "Shreveport",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 12
+  },
+  {
+   "name": "Lafayette",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Harahan",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Belle Chasse",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Mandeville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "New Iberia",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Slidell",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Westwego",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Boutte",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Brusly",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Carencro",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Central",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Chalmette",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Harvey",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Jefferson",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Marrero",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Moss Bluff",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Natchitoches",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Pineville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Thibodaux",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  }
+ ],
+ "uncovered_places_without_candidates": 448,
+ "source": "U.S. Census Bureau 2020 place-by-county and county code files"
+}
