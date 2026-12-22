@@ -1,0 +1,570 @@
+{
+ "state": "MA",
+ "census_places": 248,
+ "places_covered": 52,
+ "place_coverage_pct": 21,
+ "census_counties": 14,
+ "counties_covered": 9,
+ "counties_uncovered": [
+  "Dukes County",
+  "Franklin County",
+  "Hampden County",
+  "Hampshire County",
+  "Nantucket County"
+ ],
+ "communities_outside_census_places": [
+  {
+   "city": "Seekonk",
+   "shops": 2
+  },
+  {
+   "city": "Braintree",
+   "shops": 2
+  },
+  {
+   "city": "Dorchester",
+   "shops": 2
+  },
+  {
+   "city": "Millbury",
+   "shops": 2
+  },
+  {
+   "city": "Chestnut Hill",
+   "shops": 1
+  },
+  {
+   "city": "Charlestown",
+   "shops": 1
+  },
+  {
+   "city": "West Newton",
+   "shops": 1
+  },
+  {
+   "city": "North Andover",
+   "shops": 1
+  },
+  {
+   "city": "North Amherst",
+   "shops": 1
+  },
+  {
+   "city": "Allston",
+   "shops": 1
+  },
+  {
+   "city": "Roslindale",
+   "shops": 1
+  },
+  {
+   "city": "Shrewsbury",
+   "shops": 1
+  },
+  {
+   "city": "Wareham",
+   "shops": 1
+  },
+  {
+   "city": "Norfolk",
+   "shops": 1
+  },
+  {
+   "city": "Canton",
+   "shops": 1
+  },
+  {
+   "city": "Stoughton",
+   "shops": 1
+  },
+  {
+   "city": "Weymouth",
+   "shops": 1
+  },
+  {
+   "city": "North Easton",
+   "shops": 1
+  },
+  {
+   "city": "Westwood",
+   "shops": 1
+  },
+  {
+   "city": "Jamaica Plain",
+   "shops": 1
+  },
+  {
+   "city": "Needham Heights",
+   "shops": 1
+  },
+  {
+   "city": "Hadley",
+   "shops": 1
+  },
+  {
+   "city": "Acton",
+   "shops": 1
+  }
+ ],
+ "top_covered_places": [
+  {
+   "name": "Boston",
+   "shops": 26
+  },
+  {
+   "name": "Cambridge",
+   "shops": 11
+  },
+  {
+   "name": "Medford",
+   "shops": 6
+  },
+  {
+   "name": "Provincetown",
+   "shops": 6
+  },
+  {
+   "name": "Brookline",
+   "shops": 5
+  },
+  {
+   "name": "Woburn",
+   "shops": 4
+  },
+  {
+   "name": "Burlington",
+   "shops": 4
+  },
+  {
+   "name": "Wakefield",
+   "shops": 3
+  },
+  {
+   "name": "Worcester",
+   "shops": 3
+  },
+  {
+   "name": "Randolph Town",
+   "shops": 3
+  },
+  {
+   "name": "Somerville",
+   "shops": 3
+  },
+  {
+   "name": "Teaticket",
+   "shops": 3
+  },
+  {
+   "name": "Stoneham",
+   "shops": 3
+  },
+  {
+   "name": "Everett",
+   "shops": 2
+  },
+  {
+   "name": "Lynnfield",
+   "shops": 2
+  },
+  {
+   "name": "Quincy",
+   "shops": 2
+  },
+  {
+   "name": "Peabody",
+   "shops": 2
+  },
+  {
+   "name": "Fall River",
+   "shops": 2
+  },
+  {
+   "name": "Malden",
+   "shops": 2
+  },
+  {
+   "name": "Arlington",
+   "shops": 2
+  },
+  {
+   "name": "Lexington",
+   "shops": 2
+  },
+  {
+   "name": "Weymouth Town",
+   "shops": 2
+  },
+  {
+   "name": "Northborough",
+   "shops": 1
+  },
+  {
+   "name": "Wilmington",
+   "shops": 1
+  },
+  {
+   "name": "Hudson",
+   "shops": 1
+  },
+  {
+   "name": "Wellesley",
+   "shops": 1
+  },
+  {
+   "name": "Beverly",
+   "shops": 1
+  },
+  {
+   "name": "Chelsea",
+   "shops": 1
+  },
+  {
+   "name": "Melrose",
+   "shops": 1
+  },
+  {
+   "name": "Millis-Clicquot",
+   "shops": 1
+  },
+  {
+   "name": "Great Barrington",
+   "shops": 1
+  },
+  {
+   "name": "Foxborough",
+   "shops": 1
+  },
+  {
+   "name": "Braintree Town",
+   "shops": 1
+  },
+  {
+   "name": "Bellingham",
+   "shops": 1
+  },
+  {
+   "name": "Orleans",
+   "shops": 1
+  },
+  {
+   "name": "Sturbridge",
+   "shops": 1
+  },
+  {
+   "name": "Saugus",
+   "shops": 1
+  },
+  {
+   "name": "Dedham",
+   "shops": 1
+  },
+  {
+   "name": "Salem",
+   "shops": 1
+  },
+  {
+   "name": "Ayer",
+   "shops": 1
+  }
+ ],
+ "uncovered_places_with_held_candidates": [
+  {
+   "name": "Leominster",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 44
+  },
+  {
+   "name": "Fitchburg",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 30
+  },
+  {
+   "name": "Danvers",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 14
+  },
+  {
+   "name": "Gardner",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 12
+  },
+  {
+   "name": "Westfield",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 8
+  },
+  {
+   "name": "Barnstable Town",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Lowell",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Maynard",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Winchester",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Bridgewater Town",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Brockton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Northampton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Norwood",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Plymouth",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Springfield",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Athol",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Haverhill",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Longmeadow",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Pittsfield",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Smith Mills",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Abington",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Amherst Town",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Attleboro",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Belmont",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Franklin Town",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Gloucester",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Milford",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Ware",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "West Concord",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Whitinsville",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Barre",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Belchertown",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Bliss Corner",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Chatham",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "East Pepperell",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Holbrook",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Holyoke",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Hull",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Milton",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Needham",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "North Adams",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "North Attleborough Town",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "North Pembroke",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "North Scituate",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Oak Bluffs",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Salisbury",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Somerset",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "South Deerfield",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Southbridge Town",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Taunton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Topsfield",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Townsend",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Vineyard Haven",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Wareham Center",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Webster",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "West Chatham",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "West Springfield Town",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "West Yarmouth",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Winchendon",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  }
+ ],
+ "uncovered_places_without_candidates": 137,
+ "source": "U.S. Census Bureau 2020 place-by-county and county code files"
+}
