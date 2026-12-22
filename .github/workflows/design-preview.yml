@@ -1,0 +1,71 @@
+name: Design preview screenshots
+# Runs the app against a throwaway local Postgres loaded with invented sample data
+# (tests/fixtures/design), captures desktop/iPhone/Android screenshots of the main pages,
+# and saves them to the design-shots branch for review. Never touches production.
+on:
+  workflow_dispatch:
+  push:
+    branches: ['design/**']
+permissions:
+  contents: write # only to save screenshots to the design-shots branch
+concurrency:
+  group: design-preview-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  screenshots:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_PASSWORD: design
+          POSTGRES_DB: tovara
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U postgres" --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      DATABASE_URL: postgres://postgres:design@localhost:5432/tovara
+      PGPASSWORD: design
+      PORT: '3000'
+      APP_URL: http://localhost:3000
+      BUSINESS_TEAMS_ENABLED: '1'
+      STRIPE_SECRET_KEY: disabled-in-preview
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Install app and screenshot tooling
+        run: |
+          npm install --no-audit --no-fund
+          npm install --no-save --no-audit --no-fund playwright@1
+          npx playwright install --with-deps chromium
+      - name: Load sample database
+        run: |
+          psql -h localhost -U postgres -d tovara -v ON_ERROR_STOP=1 -f tests/fixtures/design/schema.sql
+          psql -h localhost -U postgres -d tovara -v ON_ERROR_STOP=1 -f tests/fixtures/design/seed.sql
+      - name: Start Tovara
+        run: |
+          nohup node server.js > /tmp/server.log 2>&1 &
+          for i in $(seq 1 30); do curl -sf http://localhost:3000/ > /dev/null && break; sleep 1; done
+      - name: Capture screenshots
+        run: node scripts/design-screenshots.js http://localhost:3000 /tmp/shots
+      - name: Server log
+        if: always()
+        run: tail -n 200 /tmp/server.log || true
+      - name: Save to design-shots branch
+        if: always()
+        run: |
+          set -e
+          SHA=$(git rev-parse --short HEAD)
+          BRANCH_SAFE=$(echo "${GITHUB_REF_NAME}" | tr '/' '-')
+          cp /tmp/server.log /tmp/shots/server.log 2>/dev/null || true
+          git config user.name "tovara-design-bot"
+          git config user.email "design-bot@users.noreply.github.com"
+          git fetch origin design-shots || true
+          if git rev-parse --verify origin/design-shots >/dev/null 2>&1; then git checkout -B design-shots origin/design-shots; else git checkout --orphan design-shots && git rm -rf . >/dev/null; fi
+          mkdir -p "$BRANCH_SAFE/$SHA" && cp -r /tmp/shots/. "$BRANCH_SAFE/$SHA/"
+          git add "$BRANCH_SAFE/$SHA"
+          git commit -m "Design screenshots for $GITHUB_REF_NAME at $SHA" || exit 0
+          git push origin design-shots

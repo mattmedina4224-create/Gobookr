@@ -1,0 +1,184 @@
+{
+ "tile-barber": {
+  "id": "34702982",
+  "aspect": 1,
+  "fx": 0.56,
+  "fy": 0.45,
+  "widths": [
+   480,
+   720,
+   1060
+  ],
+  "thumb": true,
+  "thumb_zoom": 1.6
+ },
+ "tile-stylist": {
+  "id": "13714796",
+  "aspect": 1,
+  "fx": 0.48,
+  "fy": 0.5,
+  "widths": [
+   480,
+   720,
+   1060
+  ],
+  "thumb": true
+ },
+ "tile-colorist": {
+  "id": "2799605",
+  "aspect": 1,
+  "fx": 0.6,
+  "fy": 0.45,
+  "widths": [
+   480,
+   720,
+   1060
+  ],
+  "thumb": true
+ },
+ "tile-nails": {
+  "id": "18112333",
+  "aspect": 1,
+  "fx": 0.55,
+  "fy": 0.5,
+  "widths": [
+   480,
+   720
+  ],
+  "thumb": true,
+  "zoom": 1.35
+ },
+ "tile-lashes": {
+  "id": "8554941",
+  "aspect": 1,
+  "fx": 0.45,
+  "fy": 0.55,
+  "widths": [
+   480,
+   720,
+   1060
+  ],
+  "thumb": true
+ },
+ "tile-brows": {
+  "id": "5177994",
+  "aspect": 1,
+  "fx": 0.55,
+  "fy": 0.5,
+  "widths": [
+   480,
+   720,
+   1060
+  ],
+  "thumb": true,
+  "target": 0.64
+ },
+ "tile-esthetician": {
+  "id": "5069493",
+  "aspect": 1,
+  "fx": 0.5,
+  "fy": 0.48,
+  "widths": [
+   480,
+   720,
+   1060
+  ],
+  "target": 0.66
+ },
+ "tile-tattoo": {
+  "id": "8922453",
+  "aspect": 1,
+  "fx": 0.45,
+  "fy": 0.5,
+  "widths": [
+   480,
+   720,
+   1060
+  ],
+  "thumb": true
+ },
+ "tile-makeup": {
+  "id": "32754976",
+  "aspect": 1,
+  "fx": 0.45,
+  "fy": 0.42,
+  "widths": [
+   480,
+   720,
+   1020
+  ]
+ },
+ "tile-wedding": {
+  "id": "20369983",
+  "aspect": 1,
+  "fx": 0.47,
+  "fy": 0.52,
+  "widths": [
+   480,
+   720
+  ],
+  "thumb": true,
+  "zoom": 1.3
+ },
+ "hero-main": {
+  "id": "5178051",
+  "aspect": 0.68,
+  "fx": 0.5,
+  "fy": 0.42,
+  "widths": [
+   480,
+   900
+  ]
+ },
+ "hero-top": {
+  "id": "32329615",
+  "aspect": 1,
+  "fx": 0.5,
+  "fy": 0.35,
+  "widths": [
+   480,
+   800
+  ]
+ },
+ "hero-bottom": {
+  "id": "7755216",
+  "aspect": 1,
+  "fx": 0.42,
+  "fy": 0.45,
+  "widths": [
+   480,
+   800
+  ],
+  "target": 0.64
+ },
+ "step-search": {
+  "id": "7750114",
+  "aspect": 1.7778,
+  "fx": 0.5,
+  "fy": 0.5,
+  "widths": [
+   640,
+   960
+  ]
+ },
+ "step-compare": {
+  "id": "3993116",
+  "aspect": 1.7778,
+  "fx": 0.5,
+  "fy": 0.3,
+  "widths": [
+   640,
+   960
+  ]
+ },
+ "step-book": {
+  "id": "5128230",
+  "aspect": 1.7778,
+  "fx": 0.5,
+  "fy": 0.45,
+  "widths": [
+   640,
+   960
+  ]
+ }
+}

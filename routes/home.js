@@ -20,33 +20,64 @@ const ICON = {
 // until its photo is approved. `photo` records where each image came from, for the approval sheet.
 const CATALOG_VALUES = new Set(PROFESSIONAL_CATEGORIES.map((item) => item.value));
 const SERVICE_TILES = [
-  { value: 'barber', label: 'Barbers', sub: 'Fades, cuts, beards', img: '/images/services/barber-720.webp', alt: "A barber with tattooed forearms cutting a client's hair" },
-  { value: 'stylist', label: 'Hairstylists', sub: 'Cuts, styling, blowouts', img: '/images/services/stylist-720.webp', alt: "A hairstylist working on a client's curly hair in a bright salon" },
-  { value: 'colorist', label: 'Hair Colorists', sub: 'Balayage, highlights', img: '/images/services/colorist-720.webp', alt: "Gloved hands applying color to a client's hair with a brush" },
-  { value: 'nail_technician', label: 'Nail Technicians', sub: 'Manicures, nail art', img: '/images/services/nail_technician-720.webp', alt: "A nail technician painting a client's nails red" },
-  { value: 'eyelash_technician', label: 'Lash Technicians', sub: 'Extensions, lifts', img: '/images/services/eyelash_technician-720.webp', alt: "A lash technician applying eyelash extensions" },
-  { value: 'eyebrow_technician', label: 'Eyebrow Technicians', sub: 'Tinting, shaping, lamination', img: '/images/services/eyebrow_technician-720.webp', alt: "A brow specialist shaping a client's eyebrow" },
+  { value: 'barber', label: 'Barbers', sub: 'Fades, cuts, beards', img: '/images/editorial/tile-barber-720.webp', hi: 1060, alt: "A barber cleaning up a fade with clippers" },
+  { value: 'stylist', label: 'Hairstylists', sub: 'Cuts, styling, blowouts', img: '/images/editorial/tile-stylist-720.webp', hi: 1060, alt: "A hairstylist cutting a section of a client's hair over a comb" },
+  { value: 'colorist', label: 'Hair Colorists', sub: 'Balayage, highlights', img: '/images/editorial/tile-colorist-720.webp', hi: 1060, alt: "A colorist brushing color through a client's hair" },
+  { value: 'nail_technician', label: 'Nail Technicians', sub: 'Manicures, nail art', img: '/images/editorial/tile-nails-720.webp', hi: null, alt: "A nail technician painting a client's nails" },
+  { value: 'eyelash_technician', label: 'Lash Technicians', sub: 'Extensions, lifts', img: '/images/editorial/tile-lashes-720.webp', hi: 1060, alt: "A lash technician placing eyelash extensions with tweezers" },
+  { value: 'eyebrow_technician', label: 'Eyebrow Technicians', sub: 'Tinting, shaping, lamination', img: '/images/editorial/tile-brows-720.webp', hi: 1060, alt: "A brow specialist shaping a client's eyebrow with tweezers" },
   { value: 'waxing_specialist', label: 'Waxing Specialists', sub: 'Face and body', img: '/images/services/waxing_specialist-720.webp', alt: "An esthetician stirring wax in a wax warmer" },
-  { value: 'esthetician', label: 'Estheticians / Skincare', sub: 'Facials, skin treatments', img: '/images/services/esthetician-720.webp', alt: "An esthetician giving a client a facial" },
+  { value: 'esthetician', label: 'Estheticians / Skincare', sub: 'Facials, skin treatments', img: '/images/editorial/tile-esthetician-720.webp', hi: 1060, alt: "An esthetician applying a facial treatment to a relaxed client" },
   { value: 'spray_tan_specialist', label: 'Spray Tan Specialists', sub: 'Sunless tanning', img: null },
   { value: 'permanent_makeup_artist', label: 'Permanent Makeup Artists', sub: 'Microblading, lip blush', img: 'https://images.pexels.com/photos/5128277/pexels-photo-5128277.jpeg?auto=compress&cs=tinysrgb&w=1200', alt: 'Professional eyebrow shaping and microblading treatment in a beauty studio' },
   { value: 'threading_specialist', label: 'Threading Specialists', sub: 'Brows and face', img: '/images/services/threading_specialist-720.webp', alt: "A threading specialist shaping a client's eyebrows with thread" },
-  { value: 'tattoo_artist', label: 'Tattoo Artists', sub: 'Fine line to full sleeves', img: '/images/services/tattoo_artist-720.webp', alt: "A tattoo artist tattooing a client in her studio" },
+  { value: 'tattoo_artist', label: 'Tattoo Artists', sub: 'Fine line to full sleeves', img: '/images/editorial/tile-tattoo-720.webp', hi: 1060, alt: "A tattoo artist working on a client's shoulder in a bright studio" },
   { value: 'massage_therapist', label: 'Massage Therapists', sub: 'Deep tissue, relaxation', img: '/images/services/massage_therapist-720.webp', alt: "A massage therapist massaging a client's neck and shoulders" },
-  { value: 'makeup_artist', label: 'Makeup Artists', sub: 'Events, photoshoots', img: '/images/services/makeup_artist-720.webp', alt: "A makeup artist applying powder to a client's face with a brush" },
-  { value: 'wedding_services', label: 'Wedding Beauty', sub: 'Bridal hair and makeup', img: '/images/services/wedding_services-720.webp', alt: "A stylist finishing a bride's hair with a floral headpiece" },
+  { value: 'makeup_artist', label: 'Makeup Artists', sub: 'Events, photoshoots', img: '/images/editorial/tile-makeup-720.webp', hi: 1020, alt: "A makeup artist applying lip color to a client" },
+  { value: 'wedding_services', label: 'Wedding Beauty', sub: 'Bridal hair and makeup', img: '/images/editorial/tile-wedding-720.webp', hi: null, alt: "A makeup artist finishing a bride's makeup" },
 ].filter((item) => CATALOG_VALUES.has(item.value)); // only link categories the canonical catalog supports
+
+// Each tile has a 720px square plus a larger square: 1600px for the earlier service photos, the real
+// size for the editorial set (hi), or none when the source is too small for a second size (hi: null).
+function tileSrcset(c, ext) {
+  const base = c.img.replace('-720.webp', '');
+  const hi = c.hi === undefined ? 1600 : c.hi;
+  return [`${base}-720.${ext} 720w`, ...(hi ? [`${base}-${hi}.${ext} ${hi}w`] : [])].join(', ');
+}
 
 function serviceTile(c) {
   const media = c.img && c.img.startsWith('https://images.pexels.com/')
     ? `<img src="${escapeHtml(c.img)}" width="720" height="720" alt="${escapeHtml(c.alt)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" />`
     : c.img
-    ? `<picture><source type="image/avif" srcset="${c.img.replace('.webp', '.avif')} 720w, ${c.img.replace('-720.webp', '-1600.avif')} 1600w" sizes="(max-width: 760px) 40vw, 220px" /><img src="${c.img}" srcset="${c.img} 720w, ${c.img.replace('-720.webp', '-1600.webp')} 1600w" sizes="(max-width: 760px) 40vw, 220px" width="720" height="720" alt="${escapeHtml(c.alt)}" loading="lazy" decoding="async" /></picture>`
+    ? `<picture><source type="image/avif" srcset="${tileSrcset(c, 'avif')}" sizes="(max-width: 760px) 40vw, 220px" /><img src="${c.img}" srcset="${tileSrcset(c, 'webp')}" sizes="(max-width: 760px) 40vw, 220px" width="720" height="720" alt="${escapeHtml(c.alt)}" loading="lazy" decoding="async" /></picture>`
     : '<span class="gb-cat-ph" aria-hidden="true"></span>';
   return `<a class="gb-cat home-photo-card${c.img ? '' : ' is-placeholder'}" href="/search?type=professionals&amp;category=${c.value}" data-category="${c.value}">${media}<span class="gb-cat-name">${escapeHtml(c.label)}<span class="gb-cat-sub">${escapeHtml(c.sub)}</span></span></a>`;
 }
 
 const POPULAR_SPECIALTIES = ['Skin fade', 'Balayage', 'Russian manicure', 'Lash extensions', 'Brow lamination', 'Silk press', 'Deep tissue massage', 'Fine-line tattoo', 'Bridal makeup', 'Beard trim'];
+
+// Hero photo wall: three columns of approved editorial photographs that drift
+// continuously (ClassPass-style). Each column's photos are rendered twice so a
+// translateY(-50%) loop is seamless. Motion is pure CSS; editorial-gallery.js
+// only wires the pause button and the reduced-motion default.
+const WALL_COLUMNS = [
+  [['hero-main', 'Barber finishing a client\'s cut'], ['tile-nails', ''], ['tile-barber', ''], ['tile-lashes', '']],
+  [['tile-stylist', ''], ['hero-top', ''], ['tile-esthetician', ''], ['tile-tattoo', ''], ['tile-brows', '']],
+  [['hero-bottom', ''], ['tile-colorist', ''], ['tile-wedding', ''], ['tile-makeup', '']],
+];
+const WALL_SHAPES = ['4 / 5', '1 / 1', '3 / 4', '4 / 5', '1 / 1'];
+function wallPhoto(name, i, col, copy) {
+  const eager = copy === 0 && i < 2;
+  const src = `/images/editorial/${name}-480`;
+  return `<figure class="tv-wall-photo" style="aspect-ratio:${WALL_SHAPES[(i + col) % WALL_SHAPES.length]}"${copy ? ' aria-hidden="true"' : ''}><picture><source type="image/avif" srcset="${src}.avif" /><img src="${src}.webp" alt="" width="480" height="480" ${eager ? 'fetchpriority="low"' : 'loading="lazy"'} decoding="async" /></picture></figure>`;
+}
+function editorialWall() {
+  const cols = WALL_COLUMNS.map((photos, col) => {
+    const set = (copy) => photos.map(([name], i) => wallPhoto(name, i, col, copy)).join('');
+    return `<div class="tv-wall-col"><div class="tv-wall-track">${set(0)}${set(1)}</div></div>`;
+  }).join('');
+  return `<div class="gb-collage tv-wall" data-editorial-gallery role="group" aria-label="Photos of local beauty and grooming professionals at work">${cols}<button class="tv-gallery-toggle" type="button" aria-pressed="false" hidden>Pause photos</button></div>`;
+}
 
 function initials(name) {
   return String(name || '').trim().split(/\s+/).filter(Boolean).slice(0, 2).map((part) => part[0].toUpperCase()).join('') || 'G';
@@ -54,11 +85,11 @@ function initials(name) {
 
 // Small illustrative thumbnails for the popular specialty chips.
 const SPECIALTY_PHOTOS = {
-  'Skin fade': '/images/category-barber-v1.webp', 'Beard trim': '/images/category-barber-v1.webp',
-  'Balayage': '/images/category-hair-v1.webp', 'Silk press': '/images/category-hair-v1.webp',
-  'Russian manicure': '/images/category-nails-art-v1.webp', 'Lash extensions': '/images/category-lashes-ext-v1.webp',
-  'Brow lamination': '/images/category-brows-tint-v1.webp', 'Bridal makeup': '/images/category-hair-v1.webp',
-  'Deep tissue massage': '/images/category-massage-stock-v1.webp', 'Fine-line tattoo': '/images/category-tattoos-v1.webp',
+  'Skin fade': '/images/editorial/tile-barber-thumb.webp', 'Beard trim': '/images/editorial/tile-barber-thumb.webp',
+  'Balayage': '/images/editorial/tile-colorist-thumb.webp', 'Silk press': '/images/editorial/tile-stylist-thumb.webp',
+  'Russian manicure': '/images/editorial/tile-nails-thumb.webp', 'Lash extensions': '/images/editorial/tile-lashes-thumb.webp',
+  'Brow lamination': '/images/editorial/tile-brows-thumb.webp', 'Bridal makeup': '/images/editorial/tile-wedding-thumb.webp',
+  'Deep tissue massage': '/images/editorial/massage-thumb.webp', 'Fine-line tattoo': '/images/editorial/tile-tattoo-thumb.webp',
 };
 
 function homeCard(pro, ctx, savedIds) {
@@ -137,13 +168,10 @@ module.exports = function (router) {
         </ul>
       </div>
 
-      <div class="gb-collage" aria-hidden="true">
-        <figure class="gb-collage-main"><img src="/images/category-hair-v1.webp" alt="" width="720" height="720" fetchpriority="high" decoding="async" /></figure>
-        <figure class="gb-collage-top"><img src="/images/category-barber-v1.webp" alt="" width="720" height="720" decoding="async" /></figure>
-        <figure class="gb-collage-bottom"><img src="/images/category-nails-polish-v1.webp" alt="" width="720" height="1076" decoding="async" /></figure>
-      </div>
+      ${editorialWall()}
     </div>
   </section>
+  <script src="/editorial-gallery.js?v=2" defer></script>
 
   <link rel="stylesheet" href="/specialty-search.css"><a class="specialty-search-launch" href="/search?type=professionals" data-specialty-open aria-label="Open specialty search" aria-controls="specialty-search" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.5 14L3 21l4.3-1.3A9 9 0 1 0 12 3Z" fill="currentColor"/><circle cx="8" cy="12" r="1" fill="white"/><circle cx="12" cy="12" r="1" fill="white"/><circle cx="16" cy="12" r="1" fill="white"/></svg></a><dialog id="specialty-search" aria-labelledby="specialty-search-title"><header class="specialty-chat-header"><span class="specialty-chat-avatar" aria-hidden="true">T</span><span>Tovara<span class="specialty-chat-subtitle">Your specialty finder</span></span><button class="specialty-search-close" type="button" aria-label="Close specialty search">×</button></header><div class="specialty-chat-body"><h2 id="specialty-search-title">What specialty are you looking for?</h2><p>Tell us what you have in mind—razor fades, balayage, black and gray realism, or something else.</p><form method="GET" action="/search"><input type="hidden" name="type" value="professionals"><label class="specialty-input-label" for="specialty-query">Your specialty</label><input id="specialty-query" role="combobox" aria-autocomplete="list" aria-controls="specialty-suggestions" aria-expanded="false" autocomplete="off" name="q" type="search" maxlength="100" required placeholder="Type your specialty…"><div id="specialty-suggestions" class="specialty-suggestions" role="listbox" aria-label="Specialty suggestions" hidden></div><span id="specialty-suggestions-status" class="specialty-suggestions-status" role="status" aria-live="polite"></span><label class="specialty-input-label" for="specialty-city">City or ZIP</label><input id="specialty-city" name="city" maxlength="100" placeholder="Where are you looking?"><button class="btn" type="submit">Show matching pros <span aria-hidden="true">→</span></button></form><p class="specialty-chat-note">Find someone who specializes in your style.</p></div></dialog><script src="/specialty-search.js" defer></script><script src="/specialty-suggestions.js" defer></script><script src="/specialty-autocomplete.js" defer></script>
 
@@ -158,6 +186,25 @@ module.exports = function (router) {
       <button class="gb-rail-btn gb-rail-next" type="button" aria-label="More services" aria-controls="service-rail"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9 6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
       </div>
       <script>(() => { const rail = document.getElementById('service-rail'); if (!rail) return; const wrap = rail.parentNode; const prev = wrap.querySelector('.gb-rail-prev'); const next = wrap.querySelector('.gb-rail-next'); const step = () => Math.max(rail.clientWidth * 0.8, 200); const sync = () => { prev.hidden = rail.scrollLeft < 8; next.hidden = rail.scrollLeft + rail.clientWidth >= rail.scrollWidth - 8; }; prev.addEventListener('click', () => rail.scrollBy({ left: -step() })); next.addEventListener('click', () => rail.scrollBy({ left: step() })); rail.addEventListener('scroll', sync, { passive: true }); window.addEventListener('resize', sync); sync(); })();</script>
+    </div>
+  </section>
+
+  <section class="gb-section" aria-labelledby="home-why-title" style="padding-top:0">
+    <div class="container">
+      <div class="gb-section-head"><div><h2 id="home-why-title">Why Tovara</h2><p>One place to find and book local beauty and personal-care professionals.</p></div></div>
+      <div>
+        <article class="tv-why-card">
+          <h3>For customers</h3>
+          <p>Find the right person, not just the closest chair.</p>
+          <ul>
+            <li>${ICON.check}<span><strong>Real local listings</strong>Built from public business and booking records, then kept current by the professionals who claim them.</span></li>
+            <li>${ICON.check}<span><strong>Compare before you book</strong>See specialties, where they work, services and photos when they’ve added them.</span></li>
+            <li>${ICON.check}<span><strong>Book where they already book</strong>Booking opens the professional’s own scheduling page. Tovara is free for customers.</span></li>
+          </ul>
+          <a class="btn secondary" href="/search?type=professionals">Find a professional</a>
+        </article>
+
+      </div>
     </div>
   </section>
 
@@ -192,41 +239,22 @@ module.exports = function (router) {
     <div class="container">
       <div class="gb-section-head"><div><h2 id="home-how-title">How booking works</h2></div></div>
       <ol class="gb-steps">
-        <li><figure class="gb-step-photo"><img src="/images/category-brows-tint-v1.webp" alt="" width="960" height="636" loading="lazy" decoding="async" /></figure><h3>Search by service and city</h3><p>Look for a service, a specialty like balayage, or a professional by name.</p></li>
-        <li><figure class="gb-step-photo"><img src="/images/category-tattoos-v1.webp" alt="" width="720" height="720" loading="lazy" decoding="async" /></figure><h3>Compare profiles</h3><p>Check where they work, what they offer, and photos of their work when they've added them.</p></li>
-        <li><figure class="gb-step-photo"><img src="/images/category-massage-v1.webp" alt="" width="720" height="720" loading="lazy" decoding="async" /></figure><h3>Book on their site</h3><p>Booking opens the scheduling page the professional already uses, like Booksy or Vagaro.</p></li>
+        <li><figure class="gb-step-photo"><picture><source type="image/avif" srcset="/images/editorial/step-search-640.avif 640w, /images/editorial/step-search-960.avif 960w" sizes="(max-width: 760px) 92vw, 380px" /><img src="/images/editorial/step-search-640.webp" srcset="/images/editorial/step-search-640.webp 640w, /images/editorial/step-search-960.webp 960w" sizes="(max-width: 760px) 92vw, 380px" alt="" width="960" height="540" loading="lazy" decoding="async" /></picture></figure><h3>Search by service and city</h3><p>Look for a service, a specialty like balayage, or a professional by name.</p></li>
+        <li><figure class="gb-step-photo"><picture><source type="image/avif" srcset="/images/editorial/step-compare-640.avif 640w, /images/editorial/step-compare-960.avif 960w" sizes="(max-width: 760px) 92vw, 380px" /><img src="/images/editorial/step-compare-640.webp" srcset="/images/editorial/step-compare-640.webp 640w, /images/editorial/step-compare-960.webp 960w" sizes="(max-width: 760px) 92vw, 380px" alt="" width="960" height="540" loading="lazy" decoding="async" /></picture></figure><h3>Compare profiles</h3><p>Check where they work, what they offer, and photos of their work when they've added them.</p></li>
+        <li><figure class="gb-step-photo"><picture><source type="image/avif" srcset="/images/editorial/step-book-640.avif 640w, /images/editorial/step-book-960.avif 960w" sizes="(max-width: 760px) 92vw, 380px" /><img src="/images/editorial/step-book-640.webp" srcset="/images/editorial/step-book-640.webp 640w, /images/editorial/step-book-960.webp 960w" sizes="(max-width: 760px) 92vw, 380px" alt="" width="960" height="540" loading="lazy" decoding="async" /></picture></figure><h3>Book on their site</h3><p>Booking opens the scheduling page the professional already uses, like Booksy or Vagaro.</p></li>
       </ol>
     </div>
   </section>
 
   <section class="gb-section" aria-labelledby="home-pro-title" style="padding-top:0">
     <div class="container">
-      <div class="gb-pro-band home-pro-claim-entry">
-        <div>
-          <div class="gb-band-photos" aria-hidden="true"><img src="/images/category-barber-v1.webp" alt="" loading="lazy" decoding="async" /><img src="/images/category-nails-art-v1.webp" alt="" loading="lazy" decoding="async" /><img src="/images/category-tattoos-stock-v1.webp" alt="" loading="lazy" decoding="async" /></div>
-          <h2 id="home-pro-title">Get found by clients searching near you.</h2>
-          <p>Already listed? Find and claim your profile. Not on Tovara yet? Create a new profile from scratch.</p>
-          <ul>
-            <li>${ICON.check}Keep your profile accurate and up to date</li>
-            <li>${ICON.check}Send clients to the booking site you already use</li>
-            <li>${ICON.check}Post same-day openings when you have time to fill</li>
-          </ul>
-        </div>
-        <div class="gb-claim-card">
-          <strong>Are you a professional?</strong>
-          <p>Search your name or business to see if you’re already on Tovara.</p>
-          <form class="home-claim-form" method="GET" action="/search" data-no-radius>
-            <input type="hidden" name="type" value="professionals" />
-            <input class="home-claim-input" type="search" name="q" maxlength="100" placeholder="Search your name or business" aria-label="Search your professional profile" />
-            <button class="home-claim-button btn" type="submit">Find &amp; claim my profile</button>
-          </form>
-          <div class="gb-claim-divider">or</div>
-          <div class="home-pro-entry-actions">
-            <a class="home-create-profile btn secondary gb-lg" href="/join">Create a new profile — 30 days free</a>
-            <span class="muted gb-fine">$20/month after your free trial. Cancel anytime.</span>
-          </div>
-        </div>
-      </div>
+      <article class="tv-why-card is-pro">
+        <p class="gb-fine">Built for beauty professionals</p>
+        <h2 id="home-pro-title">Grow your business with Tovara.</h2>
+        <p>Get discovered by new clients, showcase your work and keep the booking system you already love.</p>
+        <a class="btn" href="/join">Get started for free</a>
+        <p style="margin:14px 0 0;"><a class="gb-link" href="/search?type=professionals">Already listed? Claim your profile</a></p>
+      </article>
     </div>
   </section>
 </div>

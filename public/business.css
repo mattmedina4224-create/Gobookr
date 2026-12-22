@@ -260,3 +260,18 @@
 .tb-ai-flag { display: flex; gap: 6px; align-items: center; color: #9A4B12; background: #FFF4E8; border-radius: 8px; padding: 6px 10px; margin: 10px 0 0; font-size: 14px; }
 .tb-field { display: grid; gap: 6px; margin-top: 10px; }
 @media (max-width: 640px) { .tb-ai li { padding: 14px; } .tb-ai-list .tb-ai-copy { flex-direction: column; } .tb-ai-head { flex-direction: column; align-items: flex-start; } }
+
+/* Launch polish (Dec 2026): My Business uses the same light, warm workspace as the pro dashboard.
+   The admin console keeps its charcoal sidebar; business owners get no dark blocks. */
+.tb-body { --ta-side-bg: var(--gb-cloud); --ta-side-text: var(--gb-ink-2); --ta-side-muted: var(--gb-ink-3); --ta-side-hover: rgba(42, 33, 27, .05); --ta-side-active: var(--gb-white); }
+.tb-body .ta-sidebar { border-right: 1px solid var(--gb-line); }
+.tb-body .ta-brand-link, .tb-body .ta-drawer-close { color: var(--gb-midnight); }
+.tb-body .ta-brand-tag { color: var(--gb-ink-3); border-color: var(--gb-line-strong); }
+.tb-body .ta-nav-link:hover, .tb-body .ta-nav-sub:hover { color: var(--gb-midnight); }
+.tb-body .ta-nav-link.is-active, .tb-body .ta-nav-link.is-within, .tb-body .ta-nav-sub.is-active { color: var(--gb-midnight); }
+.tb-body .ta-nav-link.is-active { background: var(--gb-white); box-shadow: inset 3px 0 0 var(--gb-iris), 0 0 0 1px var(--gb-line); font-weight: 600; }
+.tb-body .ta-nav-link.is-active .ta-icon, .tb-body .ta-nav-link.is-within .ta-icon { color: var(--gb-iris-ink); }
+.tb-body .ta-sidebar-foot { border-top-color: var(--gb-line); }
+/* Primary actions use the brand accent (dark text on Peach), not a black button */
+.tb-body .ta-btn:not(.ta-btn-ghost):not(.ta-btn-danger):not(.ta-btn-accent) { background: var(--gb-iris); border-color: var(--gb-iris); color: var(--gb-on-accent); }
+.tb-body .ta-btn:not(.ta-btn-ghost):not(.ta-btn-danger):not(.ta-btn-accent):hover { background: var(--gb-iris-hover); }
