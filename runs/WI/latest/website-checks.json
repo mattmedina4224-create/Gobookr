@@ -2,1681 +2,1091 @@
  "http://www.wickedbeautysalon.com/": {
   "status": "blocked",
   "http_status": 403,
-  "ms": 114
+  "ms": 79
  },
- "https://nerolisalonspa.com/location/east-side/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 91
- },
- "https://www.tangledsalonspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 120
+ "https://iconsalonmilwaukee.tripod.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 133
  },
  "https://www.costcutters.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 139
+  "ms": 216
  },
- "https://www.thecollectivemke.com/": {
+ "https://www.tangledsalonspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 179
+  "ms": 342
  },
- "https://stephaniebarenz.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 285
- },
- "https://scottfreesalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 304
+ "https://spectrumsalon226.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 100
  },
  "http://www.milwaukeestbarbershop.com/downtown/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.milwaukeestreetbarbershop.com/",
-  "ms": 343
+  "ms": 597
+ },
+ "https://www.nerolisalonspa.com/location/east-side/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://nerolisalonspa.com/location/east-side/",
+  "ms": 646
  },
  "https://sportclips.com/us-wi-racine-wi107": {
   "status": "live",
   "http_status": 200,
-  "ms": 356
+  "ms": 646
+ },
+ "https://www.stephaniebarenz.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://stephaniebarenz.com/",
+  "ms": 653
  },
  "https://www.thedrybar.com/locations/Milwaukee/": {
   "status": "blocked",
   "http_status": 403,
   "final_url": "https://www.drybar.com/",
-  "ms": 307
- },
- "https://salons.greatclips.com/salons/2888": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 219
- },
- "https://thenoblemantosa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 149
- },
- "https://www.theshoppemke.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 485
+  "ms": 313
  },
  "http://dicarlosalon.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://dicarlosalonbarbershop.com/",
-  "ms": 542
+  "ms": 571
  },
- "https://lagosalon.com/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 206
- },
- "https://goodhairdaymke.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 67
- },
- "https://salons.greatclips.com/us/wi/bellevue/2360-costco-way": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 33
- },
- "https://mkeshears.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 386
- },
- "https://www.costcutters.com/locations/nearme/haircut/WI/GREEN-BAY/2064-LIME-KILN-RD-STE-6/16667": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 7
+ "https://www.beehivesalonsuites.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 274
  },
  "https://halosalonmke.com/": {
   "status": "error",
   "http_status": 502,
-  "ms": 466
+  "ms": 342
  },
- "https://www.salonfortegb.com/": {
-  "status": "error",
-  "error": "ECONNREFUSED",
-  "ms": 137
- },
- "https://indirasalonspa.com/locations/green-bay/": {
+ "https://thecollectivemke.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 264
- },
- "https://eccosalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 213
- },
- "https://www.fantasticsams.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 63
- },
- "https://salonnevaeh54143.wixsite.com/website": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 77
- },
- "https://www.laposhsalonmke.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 149
+  "final_url": "https://www.thecollectivemke.com/",
+  "ms": 1076
  },
  "https://salonnovaonline.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 960
+  "ms": 580
+ },
+ "https://mkeshears.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 295
+ },
+ "https://thenoblemantosa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 319
+ },
+ "http://www.scottfreesalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://scottfreesalon.com/",
+  "ms": 1372
+ },
+ "http://www.theshoppemke.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.theshoppemke.com/",
+  "ms": 856
+ },
+ "https://goodhairdaymke.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 199
+ },
+ "https://www.prenasishairgallery.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 80
+ },
+ "https://lagosalon.com/": {
+  "status": "error",
+  "error": "UND_ERR_SOCKET",
+  "ms": 374
+ },
+ "http://trendsbytasha.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 119
+ },
+ "http://www.mondashaircare.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 129
+ },
+ "https://www.costcutters.com/locations/nearme/haircut/WI/GREEN-BAY/2064-LIME-KILN-RD-STE-6/16667": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 21
+ },
+ "https://www.salonfortegb.com/": {
+  "status": "error",
+  "error": "ECONNREFUSED",
+  "ms": 306
+ },
+ "https://salons.greatclips.com/us/wi/bellevue/2360-costco-way": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 391
+ },
+ "http://www.greatclips.com/salons/2888": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://salons.greatclips.com/us/wi/milwaukee/1429-n-jefferson-st",
+  "ms": 1368
+ },
+ "http://classactbarber-stylist.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 77
  },
  "https://sportclips.com/us-wi-greenbay-wi303": {
   "status": "live",
   "http_status": 200,
-  "ms": 524
+  "ms": 281
  },
- "https://salons.greatclips.com/us/wi/eau-claire/915-w-clairemont-ave": {
+ "https://www.fantasticsams.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 105
+  "ms": 88
+ },
+ "https://eccosalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 291
+ },
+ "https://salonnevaeh54143.wixsite.com/website": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 78
+ },
+ "https://www.laposhsalonmke.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 121
  },
  "https://newstylesalons.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://newstylesalons.com/cgi-sys/suspendedpage.cgi",
-  "ms": 690
+  "ms": 770
  },
- "https://lumensalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 193
- },
- "https://shearsportscuts.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 792
- },
- "https://groomformen.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 178
- },
- "https://www.dolledlife.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 501
- },
- "https://kingshead.com/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 206
- },
- "https://knicksalonandspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 98
- },
- "https://www.salonblancmke.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1395
- },
- "https://milanlaserappleton.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 310
- },
- "https://www.snipsandgiggles.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 94
- },
- "https://www.artisanhairstudio.net/": {
-  "status": "error",
-  "error": "ECONNRESET",
-  "ms": 72
- },
- "https://www.costcutters.com/locations/nearme/haircut/WI/STEVENS-POINT/492-DIVISION-ST./17094": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 41
- },
- "https://cuttinggroupmilwaukee.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 360
- },
- "https://www.greatclips.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 144
+ "http://mainsalonstudios.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 136
  },
  "https://www.vagaro.com/dapperandcobarbershop/book-now": {
   "status": "live",
   "http_status": 200,
-  "ms": 1251
+  "ms": 1161
+ },
+ "https://www.dolledlife.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 243
+ },
+ "https://lumensalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 256
+ },
+ "https://salons.greatclips.com/us/wi/eau-claire/915-w-clairemont-ave?utm_source=google&utm_medium=organic&utm_campaign=gmb": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 226
+ },
+ "http://www.nerolispa.com/location/downtown/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 261
+ },
+ "https://cuttinggroupmilwaukee.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 217
+ },
+ "https://thedohairdesign.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 210
+ },
+ "http://www.barneysbrother.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 185
+ },
+ "http://www.salonblancmke.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.salonblancmke.com/",
+  "ms": 2228
+ },
+ "https://www.rhbyjen.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 131
+ },
+ "http://www.salonfs.com/NewRichmond": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 108
+ },
+ "https://knicksalonandspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 206
+ },
+ "https://kingshead.com/": {
+  "status": "error",
+  "error": "UND_ERR_SOCKET",
+  "ms": 282
+ },
+ "https://www.snipsandgiggles.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 128
+ },
+ "https://www.greatclips.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 138
+ },
+ "http://groomformen.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://groomformen.com/",
+  "ms": 754
+ },
+ "https://cornercutskidssalon.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 84
+ },
+ "https://milanlaserappleton.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 770
+ },
+ "https://www.artisanhairstudio.net/": {
+  "status": "error",
+  "error": "ECONNRESET",
+  "ms": 171
+ },
+ "https://haircutmenploverwi.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 100
  },
  "https://jils-place-african-hair-braiding-shop.business.site/": {
   "status": "dead",
   "http_status": 404,
-  "ms": 167
+  "ms": 183
  },
- "https://www.shearblissbyamber.com/": {
+ "https://www.costcutters.com/locations/nearme/haircut/WI/STEVENS-POINT/492-DIVISION-ST./17094": {
   "status": "live",
   "http_status": 200,
-  "ms": 132
- },
- "https://www.barberscompanyllc.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 193
- },
- "https://thebarbershops.com/racine/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 314
- },
- "https://strand-on-second.business.site/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 219
- },
- "https://stasimke.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 56
- },
- "https://jcbarbershopbeautysalon.business.site/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 299
- },
- "https://www.foliamilwaukee.com/": {
-  "status": "error",
-  "error": "CERT_HAS_EXPIRED",
-  "ms": 174
- },
- "https://fans-spot-barber-shop.hub.biz/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 56
- },
- "https://thebarbershops.com/waukesha/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 348
- },
- "https://www.cutflixmke.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 100
+  "ms": 104
  },
  "https://ambiance-salon.com/": {
   "status": "blocked",
   "http_status": 403,
   "final_url": "https://www.ambiance-salon.com/",
-  "ms": 691
+  "ms": 508
  },
- "https://solo.to/1of1hairstudio": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 102
- },
- "https://www.beautifullylocd.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 112
- },
- "https://www.geesclippers.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 82
- },
- "https://www.salonkb.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 732
- },
- "https://the-room-hair-design.square.site/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 600
- },
- "https://klorrainesalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 923
- },
- "https://www.vagaro.com/us04/foiledhairsalon/about": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1031
- },
- "https://my-site-109443-101022.square.site/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1413
- },
- "https://glamourhb.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 244
- },
- "https://www.theaudubonsalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 178
- },
- "https://www.trendsalontosa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 71
- },
- "https://www.nerolispa.com/location/downtown/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 2239
- },
- "https://beaujehairsalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 686
- },
- "https://app.squarespacescheduling.com/schedule/c7735388": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 594
- },
- "https://metamorphosisll.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 213
- },
- "https://www.estilo-salon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 200
- },
- "https://booksy.com/en-us/904917_salon-ari_barber-shop_39947_milwaukee": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1383
- },
- "https://www.blindsidebarbers.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 109
- },
- "https://craftsalonmke.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 178
- },
- "https://whimsikidz.square.site/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 445
- },
- "https://www.cheveuxcollective.com/": {
+ "https://www.barberscompanyllc.com/": {
   "status": "live",
   "http_status": 200,
   "ms": 224
  },
+ "https://haircutmenonalaskawi.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 181
+ },
+ "https://www.shearsportscuts.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://shearsportscuts.com/",
+  "ms": 2032
+ },
+ "http://www.salone925.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 167
+ },
+ "https://kismetmadison.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.kismetmadison.com/",
+  "ms": 434
+ },
+ "https://thebarbershops.com/racine/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 465
+ },
+ "https://jcbarbershopbeautysalon.business.site/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 281
+ },
+ "https://strand-on-second.business.site/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 286
+ },
+ "https://www.foliamilwaukee.com/": {
+  "status": "error",
+  "error": "CERT_HAS_EXPIRED",
+  "ms": 222
+ },
+ "https://fans-spot-barber-shop.hub.biz/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 208
+ },
+ "https://thebarbershops.com/waukesha/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 357
+ },
+ "https://stasimke.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 328
+ },
+ "https://my-site-109443-101022.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 745
+ },
+ "https://indirasalonspa.com/locations/green-bay/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 2534
+ },
+ "https://www.cutflixmke.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 309
+ },
+ "https://www.beautifullylocd.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 268
+ },
+ "https://solo.to/1of1hairstudio": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 217
+ },
+ "http://www.geesclippers.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.geesclippers.com/",
+  "ms": 527
+ },
+ "https://salonkb.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.salonkb.com/",
+  "ms": 1054
+ },
+ "https://booksy.com/en-us/904917_salon-ari_barber-shop_39947_milwaukee": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 794
+ },
+ "https://the-room-hair-design.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1000
+ },
+ "https://glamourhb.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 240
+ },
+ "https://www.pinktigerhair.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 198
+ },
+ "http://www.klorrainesalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "http://klorrainesalon.com/",
+  "ms": 1525
+ },
+ "https://www.vagaro.com/us04/foiledhairsalon/about": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1650
+ },
+ "https://app.squarespacescheduling.com/schedule/c7735388": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 564
+ },
+ "https://www.theaudubonsalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 398
+ },
+ "https://www.trendsalontosa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 391
+ },
+ "https://menshairhouse.com/wauwatosa-wi/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 752
+ },
+ "https://beaujehairsalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1248
+ },
+ "https://www.estilo-salon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 338
+ },
+ "https://metamorphosisll.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 507
+ },
+ "https://whimsikidz.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 833
+ },
+ "https://www.blindsidebarbers.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 322
+ },
+ "https://craftsalonmke.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 600
+ },
  "https://nicksbarbershop.jimdofree.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 336
+  "ms": 510
  },
- "https://www.williamjonsalonandspa.com/": {
+ "https://zuriandfloyd.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 253
+  "ms": 823
  },
  "https://totalelegancesalon.com/": {
   "status": "error",
   "error": "ECONNRESET",
-  "ms": 162
+  "ms": 673
+ },
+ "https://www.cheveuxcollective.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 979
+ },
+ "https://menshairhouse.com/new-berlin-wi/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 248
  },
  "https://brewcitybarber.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 221
+  "ms": 659
  },
  "https://studioonsixmke.com/studioonsix/": {
   "status": "live",
   "http_status": 200,
-  "ms": 2116
- },
- "https://www.hancanbarber.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 168
+  "ms": 3051
  },
  "https://bellaandblend.glossgenius.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://glossgenius.com/",
-  "ms": 705
+  "ms": 996
  },
- "https://celebritystatusmkemayfair.com/": {
+ "https://williamjonsalonandspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 185
+  "final_url": "https://www.williamjonsalonandspa.com/",
+  "ms": 1006
  },
  "https://shinesalontosa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 479
+  "ms": 422
  },
- "https://www.melissamariesalon.com/": {
+ "https://celebritystatusmkemayfair.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 206
- },
- "https://salons.greatclips.com/us/wi/west-allis/10230-w-national-ave": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 88
+  "ms": 485
  },
  "https://misinicutsbarbershop.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 446
+  "ms": 743
  },
- "https://ecbc.education/": {
+ "http://www.inspiredinnovationswi.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 773
+ },
+ "https://www.melissamariesalon.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 166
+  "ms": 996
+ },
+ "http://www.headlinersltd.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 742
+ },
+ "https://www.uptowncuts.biz/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 552
  },
  "https://www.tealldoorstudio.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 491
+  "ms": 1243
  },
- "https://www.teaseyourself.com/": {
+ "https://hancanbarber.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 227
+  "final_url": "https://www.hancanbarber.com/",
+  "ms": 1512
  },
- "https://www.trendsettersmishicot.com/": {
+ "http://www.violetbeautymke.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 310
+  "final_url": "https://www.violetbeautymke.com/",
+  "ms": 1274
  },
- "https://menshairhouse.com/new-berlin-wi/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1287
+ "https://www.costcutterssalons.com/salons/mt-horeb-wi/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 506
  },
- "https://menshairhouse.com/wauwatosa-wi/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 2324
- },
- "https://www.debbieshairhayward.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 450
- },
- "https://zuriandfloyd.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1864
- },
- "https://theparlorshop.glossgenius.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 613
- },
- "https://www.violetbeautymke.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 244
- },
- "https://vivaglam.hair/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 390
+ "https://www.hairmonroe.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 523
  },
  "https://www.fantasticsams.com/salons/fantastic-sams-hudson-wi": {
   "status": "live",
   "http_status": 200,
-  "ms": 209
- },
- "https://simplecutssalon.booksy.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://lhkw.app.link/80RnNOibqNb?_p=c11335dc990b64eee31c8ee3e9b2ba",
-  "ms": 1160
- },
- "https://www.livefiore.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 553
+  "ms": 432
  },
  "https://thorps.org/": {
   "status": "error",
   "error": "UND_ERR_SOCKET",
-  "ms": 464
- },
- "https://www.beautymilwaukee.com/": {
-  "status": "blocked",
-  "http_status": 401,
-  "ms": 569
- },
- "https://chipsbarbershop.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 619
+  "ms": 580
  },
  "https://www.4northbeauty.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 866
+  "ms": 671
  },
  "https://www.barbershops.net/barbers/33667/kens-barber-shop/": {
   "status": "error",
   "error": "UND_ERR_SOCKET",
-  "ms": 594
+  "ms": 508
+ },
+ "https://www.beautymilwaukee.com/": {
+  "status": "blocked",
+  "http_status": 401,
+  "ms": 730
+ },
+ "https://jessicasbeautyandbarber.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 217
  },
  "https://www.greatclips.com/salons/1133": {
   "status": "dead",
   "http_status": 404,
   "final_url": "https://salons.greatclips.com/1133",
-  "ms": 385
- },
- "https://www.stcroixbarbers.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 605
- },
- "https://jessicasbeautyandbarber.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 358
- },
- "https://www.locsoflovebeauty.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 502
+  "ms": 443
  },
  "https://suekolves.com/": {
   "status": "error",
   "error": "UND_ERR_SOCKET",
-  "ms": 611
+  "ms": 262
  },
- "http://jerrysbarbershoposhkosh.com/": {
+ "http://www.stcroixbarbers.com/": {
   "status": "live",
   "http_status": 200,
-  "final_url": "http://www.jerrysbarbershoposhkosh.com/",
-  "ms": 759
+  "final_url": "https://www.stcroixbarbers.com/",
+  "ms": 728
+ },
+ "https://www.locsoflovebeauty.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 204
  },
  "https://bluntcutssalon.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 434
+  "ms": 305
  },
  "https://www.vagaro.com/cutinstonesalon": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://mysite.vagaro.com/cutinstonesalon",
-  "ms": 1609
+  "ms": 1253
  },
  "https://square.site/book/8VHBTYPTPKZ0T/studio-205-buffalo-city-wi": {
   "status": "dead",
   "http_status": 404,
-  "ms": 358
+  "ms": 433
+ },
+ "http://jerrysbarbershoposhkosh.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "http://www.jerrysbarbershoposhkosh.com/",
+  "ms": 844
  },
  "https://www.haircuttery.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 314
+  "ms": 552
  },
  "https://www.anniesbarbershop.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 360
+  "ms": 521
+ },
+ "http://www.salonfs.com/RiverFalls": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 414
  },
  "https://studioasalonspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 418
+  "ms": 508
  },
  "https://www.embellishsalonofmosinee.com/hair-by-calandra": {
   "status": "live",
   "http_status": 200,
-  "ms": 263
- },
- "https://www.wesandcosalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 313
- },
- "https://topshelfgb.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1576
+  "ms": 456
  },
  "https://www.luxebeautybarwi.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 205
- },
- "https://www.rejuvenatesalonandspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 399
- },
- "https://duncanedward.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 2590
- },
- "https://www.hisandherstyles.com/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 362
- },
- "https://www.hairforumhairshop.com/": {
-  "status": "error",
-  "error": "UNABLE_TO_GET_ISSUER_CERT_LOCALLY",
-  "ms": 318
- },
- "https://magictouchsaloneasttroy.com/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 489
+  "ms": 530
  },
  "https://www.ladyjanes.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1370
+  "ms": 1360
  },
- "https://1851collective.glossgenius.com/": {
+ "https://duncanedward.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 867
+  "ms": 3005
  },
- "https://www.ulta.com/stores/green-bay-wi-418": {
+ "https://www.hisandherstyles.com/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 919
+ },
+ "https://www.rejuvenatesalonandspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 756
+  "ms": 1214
+ },
+ "https://www.hairforumhairshop.com/": {
+  "status": "error",
+  "error": "UNABLE_TO_GET_ISSUER_CERT_LOCALLY",
+  "ms": 657
+ },
+ "https://wesandcosalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.wesandcosalon.com/",
+  "ms": 1545
  },
  "https://www.sevvamke.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 138
+  "ms": 620
  },
- "https://www.designworkssalon.com/": {
+ "https://www.ulta.com/stores/green-bay-wi-418": {
   "status": "live",
   "http_status": 200,
-  "ms": 149
- },
- "https://www.ulta.com/stores/brookfield-wi-177": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 181
+  "ms": 859
  },
  "http://www.glossnailspa.net/": {
   "status": "live",
   "http_status": 200,
-  "ms": 294
+  "ms": 1027
+ },
+ "https://www.ulta.com/stores/brookfield-wi-177": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1155
  },
  "https://www.lectricbeach.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 168
- },
- "http://www.wigs4utessbeautysupply.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 465
- },
- "http://www.premiumoutlets.com/outlet/pleasant-prairie/stores/the-cosmetic-company-store": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.premiumoutlets.com/outlet/pleasant-prairie/stores",
-  "ms": 572
- },
- "https://www.ulta.com/stores/rib-mountain-wi-577": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 361
+  "ms": 799
  },
  "https://sunseekerstan.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 104
+  "ms": 222
  },
- "https://handcohairstudio.com/": {
+ "https://www.ulta.com/stores/rib-mountain-wi-577": {
   "status": "live",
   "http_status": 200,
-  "ms": 2602
+  "ms": 850
  },
- "https://worldnailsspagreenbay.com/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 79
- },
- "https://www.happynailsspawi.com/": {
+ "https://adara.glossgenius.com/": {
   "status": "live",
   "http_status": 200,
-  "final_url": "https://happynailsspawi.com/",
-  "ms": 2147
+  "ms": 948
  },
- "https://shearenvykaukauna.com/": {
+ "https://locations.waxcenter.com/wi/menomoneefalls/menomonee-falls-0729.html": {
   "status": "live",
   "http_status": 200,
-  "ms": 431
- },
- "http://www.ultimissimo.net/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 2644
- },
- "https://www.yourhairmob.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 220
- },
- "https://glambytk.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 120
- },
- "https://floatmilwaukee.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 59
- },
- "https://corabeautyandspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 542
+  "ms": 974
  },
  "http://polishednailbar.net/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://polishednailbar.net/",
-  "ms": 1221
+  "ms": 1407
  },
- "https://adara.glossgenius.com/": {
+ "https://www.happynailsspawi.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 465
+  "final_url": "https://happynailsspawi.com/",
+  "ms": 2701
  },
  "https://hair-situations-beauty-bar.chrone.work/": {
   "status": "dead",
   "error": "EAI_AGAIN",
-  "ms": 10021
- },
- "https://www.susiessalonllc.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 2049
- },
- "https://www.studiodangelisalonspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1687
+  "ms": 9961
  },
  "https://www.ulta.com/stores/madison-wi-627": {
   "status": "live",
   "http_status": 200,
-  "ms": 191
- },
- "https://www.easttownspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1744
- },
- "https://locations.waxcenter.com/wi/menomoneefalls/menomonee-falls-0729.html": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1865
- },
- "https://www.stylenailsandspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 339
+  "ms": 227
  },
  "https://www.ulta.com/stores/menomonee-falls-wi-1200": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.ulta.com/stores/menomonee-wi-1200",
-  "ms": 710
+  "ms": 370
  },
- "https://splashsoapcompany.com/": {
+ "https://www.stylenailsandspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 678
- },
- "https://www.nicolesinc.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 253
- },
- "https://perfectreflectionsalon.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 171
+  "ms": 250
  },
  "http://www.chicnailsmke.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://mywhiteteens.com/",
-  "ms": 2599
- },
- "https://www.ulta.com/stores/eau-claire-wi-611": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 272
+  "ms": 1291
  },
  "https://www.ulta.com/stores/greenfield-wi-1291": {
   "status": "live",
   "http_status": 200,
-  "ms": 665
- },
- "https://www.apeelskinspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 584
- },
- "https://lnlsalonnspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 7315
+  "ms": 267
  },
  "https://pronailsplover.business.site/": {
   "status": "dead",
   "http_status": 404,
-  "ms": 2533
+  "ms": 167
  },
- "https://www.shadesofyoucf.com/": {
+ "https://www.ulta.com/stores/eau-claire-wi-611": {
   "status": "live",
   "http_status": 200,
-  "ms": 2423
- },
- "https://www.mosaic-salon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 2167
+  "ms": 312
  },
  "https://www.ulta.com/stores/waukesha-wi-591": {
   "status": "live",
   "http_status": 200,
-  "ms": 2686
- },
- "https://amaninatural.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 249
- },
- "https://www.ulta.com/stores/appleton-wi-1706": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 248
- },
- "https://thescizzory.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 196
- },
- "https://www.northernallurehudson.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 240
- },
- "https://evemke.com/": {
-  "status": "error",
-  "error": "CERT_HAS_EXPIRED",
-  "ms": 1497
- },
- "https://www.middletonnails.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 2992
- },
- "https://www.krshairandwaxstudio.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 334
- },
- "https://www.ulta.com/stores/wauwatosa-wi-605": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 193
- },
- "https://bodyscapes-salon-beauty-spa.square.site/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 616
+  "ms": 281
  },
  "https://getpolishd.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 582
+  "ms": 261
  },
- "https://phenixsalonsuites.com/locations-detail/?id=220": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 563
+ "https://evemke.com/": {
+  "status": "error",
+  "error": "CERT_HAS_EXPIRED",
+  "ms": 512
+ },
+ "https://www.ulta.com/stores/appleton-wi-1706": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 505
  },
  "https://futurenailsgreenfi.wixsite.com/website": {
   "status": "live",
   "http_status": 200,
-  "ms": 530
+  "ms": 74
+ },
+ "https://www.ulta.com/stores/wauwatosa-wi-605": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 373
+ },
+ "https://www.middletonnails.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 956
  },
  "https://milanlasermilwaukee.com/locations/milwaukee/greenfield/": {
   "status": "live",
   "http_status": 200,
-  "ms": 748
+  "ms": 515
  },
  "https://elysiannailspaneenah.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 563
- },
- "https://www.sephora.com/happening/stores/kohls-at-oakcreek": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 202
- },
- "https://www.mysalonsuite.com/greenfield/#": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.mysalonsuite.com/greenfield/",
-  "ms": 217
+  "ms": 391
  },
  "https://hairtherapyspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 216
+  "ms": 271
  },
- "https://www.ulta.com/guestservices/ways-to-shop/ulta-beauty-at-target-locations#W": {
-  "status": "dead",
-  "http_status": 404,
-  "final_url": "https://www.ulta.com/guestservices/ways-to-shop/ulta-beauty-at-target-locations",
-  "ms": 474
+ "https://handcohairstudio.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 4720
  },
  "https://cnnailspafranklin.com/": {
   "status": "error",
   "http_status": 503,
-  "ms": 86
- },
- "https://glamournailsfitchburg.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 212
- },
- "https://kingnailsspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 217
- },
- "https://www.suntancity.com/find-a-salon/wisconsin/onalaska/state-highway-16/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1041
- },
- "https://prettyprincessparlor.square.site/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 584
+  "ms": 336
  },
  "https://www.fountainofyouthskinspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 69
- },
- "https://dlashstudiomke.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 311
- },
- "https://www.brightestgb.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 180
+  "ms": 143
  },
  "https://rose-nails-wi-3.hub.biz/": {
   "status": "blocked",
   "http_status": 403,
-  "ms": 150
+  "ms": 136
  },
- "https://birdsongsonline.com/": {
+ "https://glamournailsfitchburg.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 176
- },
- "https://www.renudeestheticsspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 189
- },
- "https://jbnailsspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 302
- },
- "https://touchupthreading.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1945
- },
- "https://www.nourishmke.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 283
- },
- "http://www.basali.com/contact.htm": {
-  "status": "dead",
-  "error": "EAI_AGAIN",
-  "ms": 1941
+  "ms": 339
  },
  "https://www.smittenkittenwax.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1906
+  "ms": 154
+ },
+ "https://www.suntancity.com/find-a-salon/wisconsin/onalaska/state-highway-16/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 849
+ },
+ "https://kingnailsspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 620
  },
  "https://naildesignwauwatosa.com/": {
   "status": "error",
   "error": "UND_ERR_SOCKET",
-  "ms": 1894
- },
- "https://www.eliebleuspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1899
- },
- "https://www.creamcitysoapcompany.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 2518
- },
- "https://beautybarbywhitney.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 684
- },
- "https://tosawellness.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 791
- },
- "https://capitalnailmilwaukee.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 147
- },
- "https://www.spa-solace.com/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 143
+  "ms": 243
  },
  "https://www.qticlesmke.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 192
- },
- "https://salonmayfair.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1060
- },
- "https://www.browtiquemke.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 163
- },
- "https://beautyglamdollz.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 242
- },
- "https://www.radiancenailsnspa.com/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 230
- },
- "https://www.stellas5050.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 376
+  "ms": 153
  },
  "https://zappitydoodah.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 281
+  "ms": 241
  },
- "https://www.myzbrows.com/": {
+ "https://touchupthreading.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 136
+  "ms": 1694
  },
- "https://www.lotusartistrystudio.com/": {
+ "https://capitalnailmilwaukee.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 219
- },
- "https://vidaaestheticsmadison.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 230
- },
- "https://lavishnailloungewi.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 248
- },
- "https://michellesnailsparacine.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 311
+  "ms": 392
  },
  "https://glamournailsmke.com/": {
   "status": "error",
   "error": "UND_ERR_SOCKET",
-  "ms": 196
+  "ms": 240
  },
- "https://lavishloungespa.com/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 189
+ "https://lavishnailloungewi.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 346
+ },
+ "https://cibstyle.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 215
+ },
+ "https://book.squareup.com/appointments/pqyout7fu12srg/location/LCHYRWT60P2V5/services": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 206
+ },
+ "https://www.embraceyourfaceartistry.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 180
+ },
+ "https://mkeoasisnailspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 421
+ },
+ "https://nailzbyluvy.as.me/schedule/9554b0e3": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 645
  },
  "https://tosanailsnspa.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://tosanailsnspa.com/login_up.php",
-  "ms": 2088
+  "ms": 1052
  },
- "https://www.nurturheraesthetic.com/": {
+ "https://21nailshudson.com/": {
   "status": "live",
   "http_status": 200,
-  "final_url": "https://www.nurturheraesthetics.com/",
-  "ms": 500
+  "ms": 242
  },
- "https://cibstyle.com/": {
+ "https://www.ulta.com/stores/mount-pleasant-wi-1148": {
   "status": "live",
   "http_status": 200,
-  "ms": 360
+  "ms": 238
  },
- "https://mkeoasisnailspa.com/": {
+ "https://www.studiodspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 196
+  "ms": 199
  },
- "https://facefoundrie.com/": {
+ "https://ttt-nail-salon.business.site/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 171
+ },
+ "https://www.ulta.com/stores/plover-wi-1363": {
   "status": "live",
   "http_status": 200,
-  "ms": 97
+  "ms": 253
  },
- "https://nailzbyluvy.as.me/schedule/9554b0e3": {
+ "https://www.ulta.com/stores/oshkosh-wi-1271": {
   "status": "live",
   "http_status": 200,
-  "ms": 652
- },
- "https://book.squareup.com/appointments/pqyout7fu12srg/location/LCHYRWT60P2V5/services": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 190
- },
- "https://www.solasalonstudios.com/locations/hales-corners": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 271
- },
- "https://opulentstudiosmedicalspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 4743
+  "ms": 283
  },
  "https://www.platinumbronzetanning.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://platinumbronzetanning.com/",
-  "ms": 275
- },
- "https://brightsmileteethwhiteningstudio.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 136
- },
- "https://sknbarrx.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 80
- },
- "https://wiscohealthwellness.com/listings/appleton/beauty-salons/style-hook-up-llc/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 1122
- },
- "https://www.embraceyourfaceartistry.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 84
- },
- "https://mysite.vagaro.com/ladyrexhairstudio": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 765
- },
- "https://www.archapothecary.com/pages/milwaukee": {
-  "status": "error",
-  "error": "TimeoutError",
-  "ms": 15000
- },
- "https://www.whiplashandbrow.com/": {
-  "status": "dead",
-  "error": "EAI_AGAIN",
-  "ms": 10164
- },
- "https://www.bathandbodyworks.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 266
- },
- "https://21nailshudson.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 149
- },
- "https://bojasalon.ginasplatform.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://bojasalon.ginasplatform.com/profiles/?p=MjJ+VHJhY3l+RmFycmFyfjYyMjA3fnByb2ZpbGV+fn5+MTIvMTYvMjAyNiA1OjI4OjUzIEFN",
-  "ms": 960
- },
- "https://www.beautyresortwi.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 104
- },
- "https://tristanpage.glossgenius.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 416
- },
- "https://hudsonnails.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 160
- },
- "https://www.ulta.com/stores/madison-wi-628": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 480
- },
- "https://the-lash-room-llc-107910.square.site/?mibextid=Zxz2cZ": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 836
- },
- "https://www.ulta.com/stores/mount-pleasant-wi-1148": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 232
- },
- "https://stagespa.com/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 164
- },
- "https://ttt-nail-salon.business.site/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 143
- },
- "https://www.vagaro.com/beautifullyinspiredaestheticss": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 2002
- },
- "https://www.studiodspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 376
- },
- "https://www.ultimatefamilyhaircare.net/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 135
- },
- "https://www.ulta.com/stores/oshkosh-wi-1271": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 351
- },
- "https://www.ulta.com/stores/plover-wi-1363": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 353
+  "ms": 916
  },
  "https://www.newberlinspa.com/blank-2": {
   "status": "live",
   "http_status": 200,
-  "ms": 110
+  "ms": 147
  },
  "https://www.ulta.com/stores/janesville-wi-1130": {
   "status": "live",
   "http_status": 200,
-  "ms": 417
+  "ms": 231
  },
- "https://cutenailspa.com/": {
-  "status": "dead",
-  "error": "EAI_AGAIN",
-  "ms": 287
- },
- "https://www.waxingthecity.com/locations/w178/us/wi/hudson/": {
+ "https://the-lash-room-llc-107910.square.site/?mibextid=Zxz2cZ": {
   "status": "live",
   "http_status": 200,
-  "ms": 172
+  "ms": 1086
  },
  "https://www.ulta.com/stores/pleasant-prairie-wi-345": {
   "status": "live",
   "http_status": 200,
-  "ms": 369
+  "ms": 365
  },
  "https://www.ulta.com/stores/glendale-wi-646": {
   "status": "live",
   "http_status": 200,
-  "ms": 242
- },
- "https://deriah.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 192
- },
- "https://nail-time-st-croix-falls.poi.place/": {
-  "status": "blocked",
-  "http_status": 403,
-  "final_url": "https://nail-time-st-croix-falls.edan.io/",
-  "ms": 367
+  "ms": 369
  },
  "https://www.idealimage.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://idealimage.com/",
-  "ms": 1107
- },
- "https://hudsonmassage.weebly.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 214
- },
- "https://maniatattoos.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 89
- },
- "https://www.saintsandsinnerstattoo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 131
- },
- "https://goodflowerfarm.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 556
- },
- "https://fsinknet.wordpress.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 30
+  "ms": 1146
  },
  "https://locations.waxcenter.com/wi/madison/madison-0679.html": {
   "status": "live",
   "http_status": 200,
-  "ms": 600
+  "ms": 407
  },
- "https://glowbeautygb.glossgenius.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 736
+ "https://nail-time-st-croix-falls.poi.place/": {
+  "status": "blocked",
+  "http_status": 403,
+  "final_url": "https://nail-time-st-croix-falls.edan.io/",
+  "ms": 651
  },
- "http://www.blackmoontattoowi.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 142
- },
- "https://www.browart23.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 3406
- },
- "https://www.threetentaclestattoostudio.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 197
- },
- "https://tattooedmannequin.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 216
- },
- "https://www.benchmarktattoo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 205
- },
- "https://kineticrepose.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 130
- },
- "https://d-chaillc.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 114
- },
- "https://www.chrisackermann.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 133
- },
- "https://www.elysiumtattoomke.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 137
- },
- "https://bombshelltattoo.ink/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 68
- },
- "https://handandstone.com/locations/oak-creek/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 203
- },
- "https://kapowinktattoo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 227
- },
- "https://mikedtattoos.com/contact/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 130
- },
- "https://yinyangmeridian.godaddysites.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 39
- },
- "https://www.bluedragontattooshop.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 594
- },
- "https://bonnierossmassage.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 84
- },
- "https://www.thefoundrytattoocompany.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 101
- },
- "https://omasherburnei.wixsite.com/sunrise-spa": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 71
- },
- "https://momentstattoo.square.site/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 316
- },
- "https://www.the715tattoo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 238
- },
- "https://utopianailspa.com/locations": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1421
- },
- "https://asianfootbodymassage.squarespace.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 158
- },
- "https://venue.ink/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 150
- },
- "https://www.infinitymke.com/": {
+ "https://cutenailspa.com/": {
   "status": "dead",
-  "http_status": 404,
-  "ms": 182
- },
- "https://lowrainmke.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 55
- },
- "http://kinglangart.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 198
- },
- "https://www.massagebook.com/therapists/ElevatedHealing": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 517
+  "error": "EAI_AGAIN",
+  "ms": 1064
  },
  "https://www.vagaro.com/us04/fikaselfcarestudio": {
   "status": "live",
   "http_status": 200,
-  "ms": 1862
+  "ms": 1497
  },
- "https://www.vantagepointtattoos.com/": {
+ "https://utopianailspa.com/locations": {
   "status": "live",
   "http_status": 200,
-  "ms": 210
+  "ms": 1710
  },
- "https://www.jointeffects.net/": {
+ "https://lnlsalonnspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 211
+  "ms": 11403
  },
- "https://nbgad2022.wixsite.com/bamboo-isle-massage": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 109
- },
- "https://luxury-ink.square.site/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 714
- },
- "https://www.questmassage.net/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 257
- },
- "https://www.lilyspamassage.com/service-page/lily-swedish-body-massage": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 173
- },
- "https://www.anchorsendtattoo.com/hudson": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 175
- },
- "https://www.riverwesttattoocompany.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 85
- },
- "https://moontattoos.net/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 76
- },
- "https://www.tattoozuzu.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 82
- },
- "https://www.tattoowisconsin.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 92
- },
- "https://www.stevestattoo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 85
- },
- "https://baldwinsbodyart.com/": {
-  "status": "error",
-  "error": "ECONNRESET",
-  "ms": 146
- },
- "https://essentialbalancehealth.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 86
- },
- "https://gilded-dagger-tattoo.square.site/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 698
- },
- "http://newlifeinkff.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 41
- },
- "https://www.cleopatraink.com/en/studios/madison-tattoo-and-piercing-studio": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 589
- },
- "https://www.riverblufftattooco.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 248
- },
- "https://cvtherapeuticmassage.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 266
- },
- "https://adambombgallerie.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 326
- },
- "https://www.jmccoylmt.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 805
- },
- "https://www.stcroixinktattoo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 160
- },
- "https://www.aqualityfloatspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 126
- },
- "https://locations.massageenvy.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://locations.massageenvy.com/index.html",
-  "ms": 341
- },
- "http://www.atomictattoos.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://atomictattoos.com/",
-  "ms": 445
- },
- "https://trilliummassage.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 2268
- },
- "https://www.reddroommassage.com/": {
+ "https://www.apeelskinspa.com/": {
   "status": "error",
   "error": "UND_ERR_CONNECT_TIMEOUT",
-  "ms": 10146
+  "ms": 10277
  }
 }
