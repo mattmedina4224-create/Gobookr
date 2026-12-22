@@ -1,8 +1,8 @@
 {
  "state": "HI",
  "census_places": 161,
- "places_covered": 16,
- "place_coverage_pct": 9.9,
+ "places_covered": 14,
+ "place_coverage_pct": 8.7,
  "census_counties": 5,
  "counties_covered": 4,
  "counties_uncovered": [
@@ -11,7 +11,7 @@
  "communities_outside_census_places": [
   {
    "city": "Honolulu",
-   "shops": 6
+   "shops": 3
   },
   {
    "city": "Mililani",
@@ -21,26 +21,22 @@
  "top_covered_places": [
   {
    "name": "Pearl City",
-   "shops": 4
+   "shops": 3
   },
   {
    "name": "Aiea",
-   "shops": 4
-  },
-  {
-   "name": "Hilo",
-   "shops": 2
-  },
-  {
-   "name": "Waipahu",
-   "shops": 2
-  },
-  {
-   "name": "Kapolei",
-   "shops": 2
+   "shops": 3
   },
   {
    "name": "Laie",
+   "shops": 1
+  },
+  {
+   "name": "Hilo",
+   "shops": 1
+  },
+  {
+   "name": "Waipahu",
    "shops": 1
   },
   {
@@ -56,7 +52,11 @@
    "shops": 1
   },
   {
-   "name": "Ewa Beach",
+   "name": "Ko Olina",
+   "shops": 1
+  },
+  {
+   "name": "Kapolei",
    "shops": 1
   },
   {
@@ -68,50 +68,37 @@
    "shops": 1
   },
   {
-   "name": "Kapaa",
-   "shops": 1
-  },
-  {
    "name": "Hawi",
    "shops": 1
   },
   {
    "name": "Lahaina",
    "shops": 1
-  },
-  {
-   "name": "Wahiawa",
-   "shops": 1
   }
  ],
  "uncovered_places_with_held_candidates": [
   {
-   "name": "Waianae",
+   "name": "Wahiawa",
    "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 7
-  },
-  {
-   "name": "Kailua",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 6
+   "held_candidates": 14
   },
   {
    "name": "East Honolulu",
    "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 5
+   "held_candidates": 4
   },
   {
-   "name": "Kaneohe",
+   "name": "Kailua",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 4
   },
   {
-   "name": "Halawa",
+   "name": "Kaneohe",
    "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 2
+   "held_candidates": 3
   },
   {
-   "name": "Haleiwa",
+   "name": "Halawa",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 2
   },
@@ -121,12 +108,12 @@
    "held_candidates": 2
   },
   {
-   "name": "Waimea",
+   "name": "Captain Cook",
    "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 2
+   "held_candidates": 1
   },
   {
-   "name": "Captain Cook",
+   "name": "Haleiwa",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
@@ -142,6 +129,11 @@
   },
   {
    "name": "Kahului",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Kapaa",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
@@ -166,11 +158,6 @@
    "held_candidates": 1
   },
   {
-   "name": "Napili-Honokowai",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Olinda",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
@@ -186,11 +173,11 @@
    "held_candidates": 1
   },
   {
-   "name": "Waialua",
+   "name": "Waimalu",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 124,
+ "uncovered_places_without_candidates": 127,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
