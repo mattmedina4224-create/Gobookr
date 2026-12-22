@@ -9,10 +9,12 @@ test('business pages are mobile friendly and connect customers to professionals'
   const view = fs.readFileSync(path.join(__dirname, '..', 'lib', 'shop-profile-view.js'), 'utf8');
   const css = fs.readFileSync(path.join(__dirname, '..', 'public', 'shop-profile.css'), 'utf8');
   assert.match(view, /profile_photo_url/);
-  assert.match(view, /href="\/pro\/\$\{Number\(p\.id\)\}\$\{tag\}"/, 'team cards link to each professional profile');
-  assert.match(view, /Book<span class="sp-long"> an appointment/);
-  assert.match(view, /class="sp-actionbar"/, 'mobile quick actions');
-  assert.match(css, /@media \(max-width: 640px\)/);
-  assert.match(css, /\.sp-actionbar \{ display: flex;/);
-  assert.match(css, /\.sp-team \{ grid-template-columns: 1fr; \}/);
+  assert.match(view, /const profile = `\/pro\/\$\{Number\(p\.id\)\}\$\{tag\}`/, 'team cards link to each professional profile');
+  assert.match(view, /href="\/book\/\$\{Number\(p\.id\)\}\$\{tag\}"/, 'team Book buttons go through the click-recording redirect');
+  assert.match(view, /class="bp-sticky"/, 'sticky mobile booking bar');
+  assert.match(view, /label: 'Book appointment'/);
+  assert.match(css, /@media \(max-width: 900px\)/);
+  assert.match(css, /\.bp-sticky \{ position: fixed;/);
+  assert.match(css, /\.bp-team \{ grid-template-columns: 1fr; \}/);
+  assert.doesNotMatch(view, /coming soon|Not listed|cover-fallback|logo-fallback/i, 'no placeholders or initials tiles');
 });

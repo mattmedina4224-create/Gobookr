@@ -16,9 +16,12 @@ test('marketplace search pages are not treated as a professional booking link', 
 
 test('profile, booking redirect and openings use the direct booking check', () => {
   const src = fs.readFileSync(path.join(__dirname, '..', 'routes', 'public.js'), 'utf8');
+  const profile = fs.readFileSync(path.join(__dirname, '..', 'lib', 'profile-page.js'), 'utf8');
+  // Booking redirect, openings and the search card's Book button in routes/public.js; the profile page in lib/profile-page.js.
   assert.equal((src.match(/directBookingUrl\(pro\.booking_url\)/g) || []).length, 3);
-  assert.doesNotMatch(src, /const bookingUrl = safeExternalUrl\(pro\.booking_url\)/);
-  assert.match(src, /Online booking isn't listed for/);
+  assert.equal((profile.match(/directBookingUrl\(pro\.booking_url\)/g) || []).length, 1);
+  assert.match(profile, /function directBookingUrl\(value\) \{ const url = safeExternalUrl\(value\); return url && !isDirectoryPage\(url\) \? url : ''; \}/);
+  assert.doesNotMatch(src + profile, /const bookingUrl = safeExternalUrl\(pro\.booking_url\)/);
 });
 
 test('homepage shows all 15 services as tiles in one carousel, no separate buttons', () => {

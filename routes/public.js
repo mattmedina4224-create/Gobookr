@@ -1,30 +1,30 @@
 'use strict';
 const { recordSearch } = require('../lib/marketplace-events');
 const { isLikelyHuman } = require('../lib/shop-analytics');
-// Without a text query, owner-managed and more complete profiles come first (real signals only), then newest.
-// Listings customers can act on rank first: claimed, then a working direct booking page (not a marketplace search
-// page), then the pro's own photo and details. Nothing here is shown to customers as a badge or trust claim.
-const COMPLETENESS_ORDER = " ORDER BY (pro_profiles.claim_status = 'claimed') DESC, (pro_profiles.booking_url LIKE 'https://%' AND pro_profiles.booking_url NOT LIKE '%booksy.com/__-__/s/%') DESC, (COALESCE(pro_profiles.profile_photo_url, '') <> '') DESC, (COALESCE(pro_profiles.bio, '') <> '') DESC, pro_profiles.id DESC";
 
 const db = require('../db');
 const { favoriteIds, favoriteControl } = require('../lib/favorites');
-const { followIds, followControl, publicUpdates, renderUpdate } = require('../lib/following');
 const { layout } = require('../lib/layout');
 const { send, redirect, flashFromQuery } = require('../lib/http');
-const { escapeHtml, money, slugCategory, avgRating, stars, initialsFrom } = require('../lib/util');
-const { identifyBookingPlatform, isDirectoryPage } = require('../lib/booking-platforms');
+const { escapeHtml, money, slugCategory, avgRating } = require('../lib/util');
+const { isDirectoryPage } = require('../lib/booking-platforms');
 const { isProPubliclyVisible } = require('../lib/subscription');
 const { sendNotFound } = require('../lib/not-found');
+const profilePage = require('../lib/profile-page');
 const businessTeam = require('../lib/business-team');
 const { hydratePros } = require('../lib/pro-listing-data');
-const specialtySearch = require('../lib/specialty-search');
-const { parseRadius, resolveSearchCenter, cityOnlyFilter, filterByRadius, filterBusinessesByRadius } = require('../lib/geo-search');
-const { PROFESSIONAL_CATEGORIES, PROFESSIONAL_CATEGORY_VALUES, categoryPlural } = require('../lib/pro-categories');
+const { suggestPlaces } = require('../lib/geo-search');
+const searchPage = require('../lib/search-page');
+const searchSuggest = require('../lib/search-suggest');
+const { PROFESSIONAL_CATEGORIES, PROFESSIONAL_CATEGORY_VALUES } = require('../lib/pro-categories');
 const { shopCategoryLabel } = require('../lib/shop-categories');
 
 const CATEGORIES = [{ value: '', label: 'All services' }, ...PROFESSIONAL_CATEGORIES.map((item) => ({ value: item.value, label: item.plural }))];
 const CATEGORY_VALUES = new Set(['', ...PROFESSIONAL_CATEGORY_VALUES]);
-const RESULT_TYPES = new Set(['all', 'professionals', 'businesses']);
+function sendJson(res, payload, maxAge) {
+  res.writeHead(200, { 'Content-Type': 'application/json; charset=utf-8', 'X-Content-Type-Options': 'nosniff', 'Cache-Control': `public, max-age=60, s-maxage=${Number(maxAge) || 60}, stale-while-revalidate=86400` });
+  res.end(JSON.stringify(payload));
+}
 
 function queryText(value, max = 100) { return String(value || '').trim().slice(0, max); }
 // Location text when no map center is known. "Lakewood, CO" must match city = Lakewood and state = CO; matching the
@@ -46,44 +46,27 @@ function safeExternalUrl(value) {
   if (!clean || clean.length > 2048) return '';
   try { const url = new URL(clean); if (!['http:', 'https:'].includes(url.protocol) || !url.hostname) return ''; url.username = ''; url.password = ''; return url.toString(); } catch (_) { return ''; }
 }
-function categoriesForPro(proId) {
-  const rows = db.prepare('SELECT category FROM pro_categories WHERE pro_id = ? ORDER BY category').all(proId);
-  return rows.length ? rows.map((row) => row.category) : [];
-}
 function categoryBadges(categories) { return (categories || []).map((category) => `<span class="badge category">${escapeHtml(slugCategory(category))}</span>`).join(' '); }
 function verifiedBadge() { return `<span class="verified-badge" title="License verified by Tovara" aria-label="License verified by Tovara"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.2 2.1 3-.4.9 2.9 2.7 1.4-.9 2.9 1.3 2.7-2.4 1.8-.1 3-3 .5-2 2.3-2.7-1.3-2.7 1.3-2-2.3-3-.5-.1-3-2.4-1.8 1.3-2.7-.9-2.9 2.7-1.4.9-2.9 3 .4L12 2.5z"/><path d="M8.4 12.1l2.2 2.2 5-5" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>`; }
-function claimBadge(pro) {
-  if (pro.claim_status === 'unclaimed') return `<span class="badge" style="background:var(--gb-iris-wash);color:var(--gb-midnight);border:1px solid var(--gb-iris-line);">Unclaimed profile</span>`;
-  if (pro.claim_status === 'claim_pending') return `<span class="badge" style="background:#f7f7f7;color:#555;border:1px solid #ddd;">Claim pending</span>`;
-  return '';
-}
-// Facts we already store about a professional, shown so sparse imported profiles stay useful.
-function profileGlance(pro, bookingUrl) {
-  const rows = [];
-  if (pro.workplace_name && pro.workplace_name !== pro.business_name) rows.push(['Works at', escapeHtml(pro.workplace_name)]);
-  const street = [pro.street_address, pro.suite].filter(Boolean).join(', ');
-  const place = [pro.city, [pro.state, pro.zip_code].filter(Boolean).join(' ')].filter(Boolean).join(', ');
-  if (street || place) rows.push(['Location', escapeHtml([street, place].filter(Boolean).join(', '))]);
-  const platform = bookingUrl ? identifyBookingPlatform(bookingUrl) : null;
-  if (platform) rows.push(['Books through', escapeHtml(platform.name)]);
-  if (Number(pro.years_experience) > 0) rows.push(['Experience', `${Number(pro.years_experience)} years`]);
-  if (!rows.length) return '';
-  return `<div class="panel profile-glance"><h2>At a glance</h2><dl class="gb-facts">${rows.map(([label, value]) => `<div><dt>${label}</dt><dd>${value}</dd></div>`).join('')}</dl></div>`;
-}
 
 // Service shortcuts with illustrative photos at the top of search results.
 const SEARCH_SERVICE_PHOTOS = [
-  { value: 'barber', label: 'Barbers', img: '/images/category-barber-v1.webp' },
-  { value: 'stylist', label: 'Hair', img: '/images/category-hair-v1.webp' },
-  { value: 'nail_technician', label: 'Nails', img: '/images/category-nails-art-v1.webp' },
-  { value: 'eyelash_technician', label: 'Lashes', img: '/images/category-lashes-ext-v1.webp' },
-  { value: 'eyebrow_technician', label: 'Brows', img: '/images/category-brows-tint-v1.webp' },
-  { value: 'massage_therapist', label: 'Massage', img: '/images/category-massage-v1.webp' },
-  { value: 'tattoo_artist', label: 'Tattoo', img: '/images/category-tattoos-v1.webp' },
+  { value: 'barber', label: 'Barbers', img: '/images/editorial/tile-barber-thumb.webp' },
+  { value: 'stylist', label: 'Hair', img: '/images/editorial/tile-stylist-thumb.webp' },
+  { value: 'nail_technician', label: 'Nails', img: '/images/editorial/tile-nails-thumb.webp' },
+  { value: 'eyelash_technician', label: 'Lashes', img: '/images/editorial/tile-lashes-thumb.webp' },
+  { value: 'eyebrow_technician', label: 'Brows', img: '/images/editorial/tile-brows-thumb.webp' },
+  { value: 'massage_therapist', label: 'Massage', img: '/images/editorial/massage-thumb.webp' },
+  { value: 'tattoo_artist', label: 'Tattoo', img: '/images/editorial/tile-tattoo-thumb.webp' },
 ];
 
+const CARD_ICONS = {
+  pin: '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.6" stroke="currentColor" stroke-width="1.8"/></svg>',
+  person: '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="8" r="3.6" stroke="currentColor" stroke-width="1.8"/><path d="M5 20c.9-3.6 3.6-5.6 7-5.6s6.1 2 7 5.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>',
+  store: '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 9.5 5.4 5h13.2L20 9.5M4 9.5h16M4 9.5c0 1.5 1.2 2.5 2.7 2.5s2.6-1 2.6-2.5c0 1.5 1.2 2.5 2.7 2.5s2.7-1 2.7-2.5c0 1.5 1.1 2.5 2.6 2.5S20 11 20 9.5M5.5 12v7h13v-7M10 19v-4h4v4" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>',
+};
 function proCard(pro, ctx, savedIds) {
-  const prices = (pro.services || []).map((s) => Number(s.price)).filter(Number.isFinite);
+  const prices = (pro.services || []).map((s) => Number(s.price)).filter((n) => Number.isFinite(n) && n > 0); // free consultations are not a starting price
   const startingPrice = prices.length ? money(Math.min(...prices)) + '+' : (pro.price_min ? money(pro.price_min) + '+' : '');
   const ratingHtml = pro.rating != null
     ? `<div class="market-rating"><span class="market-star" aria-hidden="true">★</span><strong>${pro.rating}</strong><span class="market-review-count">(${pro.reviewCount} review${pro.reviewCount === 1 ? '' : 's'})</span></div>`
@@ -95,37 +78,29 @@ function proCard(pro, ctx, savedIds) {
   const specialtyHtml = specialtyLabels ? `<div class="market-specialties" aria-label="Specialties">${specialtyLabels}${extraSpecialties}</div>` : '';
   const hasLocation = pro.latitude !== null && pro.latitude !== '' && pro.longitude !== null && pro.longitude !== '' && Number.isFinite(Number(pro.latitude)) && Number.isFinite(Number(pro.longitude));
   const locationAttrs = hasLocation ? ` data-lat="${Number(pro.latitude)}" data-lon="${Number(pro.longitude)}"` : '';
-  const distanceHtml = pro.cityOnly ? '<span class="market-distance">Distance unavailable</span>' : typeof pro.distanceMiles === 'number' && Number.isFinite(pro.distanceMiles) ? `<span class="market-distance">${pro.distanceMiles.toFixed(1)} mi away</span>` : '';
+  const distanceHtml = pro.distanceText ? `<span class="market-distance">${escapeHtml(pro.distanceText)}</span>` : pro.cityOnly ? '<span class="market-distance">Distance unavailable</span>' : typeof pro.distanceMiles === 'number' && Number.isFinite(pro.distanceMiles) ? `<span class="market-distance">${pro.distanceMiles.toFixed(1)} mi</span>` : '';
   const workplaceHtml = pro.workplace_name && pro.workplace_name !== pro.business_name ? `<div class="market-workplace">${escapeHtml(pro.workplace_name)}</div>` : '';
   const ownPhoto = pro.profile_photo_url || (pro.coverPhoto && pro.coverPhoto.image_url) || '';
   // Only the professional's own photo is ever shown; no photo means a clean name-first card.
-  const photoHtml = ownPhoto ? `<div class="market-cover"><img class="market-cover-img" src="${escapeHtml(ownPhoto)}" alt="${escapeHtml(pro.business_name)}" loading="lazy" decoding="async" onerror="this.closest('.pro-card').classList.add('no-photo');this.parentNode.remove()" /></div>` : '';
+  const photoHtml = ownPhoto ? `<div class="market-cover"><img class="market-cover-img" src="${escapeHtml(ownPhoto)}" alt="${escapeHtml(pro.business_name)}" loading="lazy" decoding="async" onerror="this.closest('.favorite-card').classList.add('no-photo');this.parentNode.remove()" /></div>` : '';
   const claimAction = pro.claim_status === 'unclaimed' ? `<a class="market-claim-link" href="/pro/${pro.id}/claim">Is this you? Claim profile</a>` : '';
-  const place = pro.city ? `<span class="market-place">${escapeHtml(pro.city)}, ${escapeHtml(pro.state)}</span>` : '';
-  return `<div class="favorite-card"><a class="pro-card market-pro-card has-cover${ownPhoto ? '' : ' no-photo'}" href="/pro/${pro.id}"${locationAttrs}>
+  const place = pro.city ? `<span class="market-place">${CARD_ICONS.pin}${escapeHtml(pro.city)}, ${escapeHtml(pro.state)}</span>` : '';
+  const canBook = Boolean(directBookingUrl(pro.booking_url));
+  const actions = `<div class="tv-card-actions">${canBook ? `<a class="btn tv-card-book" href="/book/${pro.id}?source=search" target="_blank" rel="noopener" aria-label="Book ${escapeHtml(pro.business_name)} (opens their booking site)">Book <span aria-hidden="true">↗</span></a>` : ''}<a class="btn secondary tv-card-view" href="/pro/${pro.id}">View profile</a></div>`;
+  return `<div class="favorite-card tv-result tv-result-pro${ownPhoto ? ' has-photo' : ' no-photo'}"><a class="pro-card market-pro-card has-cover${ownPhoto ? '' : ' no-photo'}" href="/pro/${pro.id}"${locationAttrs}>
     ${photoHtml}
     <div class="market-pro-info">
+      <span class="tv-kind">${CARD_ICONS.person}Professional</span>
       <div class="market-name-row"><h3>${escapeHtml(pro.business_name)}</h3>${pro.license_verified ? verifiedBadge() : ''}</div>
       ${pro.professional_handle ? `<div class="market-handle">@${escapeHtml(pro.professional_handle)}</div>` : ''}
-      ${workplaceHtml}
       ${specialtyHtml}
+      ${workplaceHtml}
       ${ratingHtml}
       ${pro.matchReason ? `<div class="market-match-reason">${escapeHtml(pro.matchReason)}</div>` : ''}
       ${serviceNames ? `<div class="market-service">${serviceNames}</div>` : ''}
-      <div class="market-meta">${startingPrice ? `<span class="market-price">From ${startingPrice}</span>` : ''}${place}${distanceHtml}</div>
+      <div class="market-meta">${place}${distanceHtml}${startingPrice ? `<span class="market-price">From ${startingPrice}</span>` : ''}</div>
     </div>
-  </a>${claimAction}${favoriteControl(pro, ctx, savedIds.has(Number(pro.id)))}</div>`;
-}
-// One query for all listed shops (no per-shop lookups). Missing table on older databases leaves cards unchanged.
-function attachShopCategories(shops) {
-  const ids = [...new Set(shops.map((shop) => Number(shop.id)).filter(Number.isInteger))];
-  if (!ids.length) return;
-  try {
-    const rows = db.prepare(`SELECT shop_id, category FROM shop_categories WHERE shop_id IN (${ids.map(() => '?').join(',')}) ORDER BY category`).all(...ids);
-    const byShop = new Map();
-    for (const row of rows) { const key = Number(row.shop_id); if (!byShop.has(key)) byShop.set(key, []); byShop.get(key).push(row.category); }
-    for (const shop of shops) shop.categories = byShop.get(Number(shop.id)) || [];
-  } catch (_) { /* shop_categories not migrated */ }
+  </a>${actions}${claimAction}${favoriteControl(pro, ctx, savedIds.has(Number(pro.id)))}</div>`;
 }
 function shopCategoryLabels(shop) {
   return (shop.categories || []).map(shopCategoryLabel).filter(Boolean);
@@ -135,21 +110,19 @@ function businessCard(shop) {
   const published = shop.claim_status === 'claimed' && Boolean(shop.profile_published_at);
   let logo = ''; try { const u = new URL(String(shop.logo_url || '')); if (['http:', 'https:'].includes(u.protocol)) logo = u.toString(); } catch (_) {}
   const location = [shop.city, shop.state].filter(Boolean).join(', ');
+  const street = String(shop.street_address || '').trim();
   const labels = shopCategoryLabels(shop);
-  const distanceHtml = shop.cityOnly ? '<span class="distance-away">Distance unavailable</span>' : typeof shop.distanceMiles === 'number' && Number.isFinite(shop.distanceMiles) ? '<span class="distance-away">' + shop.distanceMiles.toFixed(1) + ' mi away</span>' : '';
-  const media = published && logo ? '<div class="market-cover"><img class="market-cover-img" src="' + escapeHtml(logo) + '" alt="" loading="lazy" onerror="this.closest(\'.pro-card\').classList.add(\'no-photo\');this.parentNode.remove()" /></div>' : '';
+  const distanceHtml = shop.distanceText ? '<span class="market-distance">' + escapeHtml(shop.distanceText) + '</span>' : shop.cityOnly ? '<span class="distance-away">Distance unavailable</span>' : typeof shop.distanceMiles === 'number' && Number.isFinite(shop.distanceMiles) ? '<span class="distance-away">' + shop.distanceMiles.toFixed(1) + ' mi</span>' : '';
+  const media = published && logo ? '<div class="market-cover"><img class="market-cover-img" src="' + escapeHtml(logo) + '" alt="" loading="lazy" onerror="this.closest(\'.favorite-card\').classList.add(\'no-photo\');this.parentNode.remove()" /></div>' : '';
   const action = shop.claim_status === 'unclaimed' ? 'View &amp; claim business' : 'View business';
-  return '<a class="pro-card business-card has-cover' + (media ? '' : ' no-photo') + '" href="/shop/' + shop.id + '">' + media +
-    '<div class="market-pro-info"><div class="market-name-row"><h3>' + escapeHtml(shop.name) + '</h3></div>' +
-    '<div class="market-specialties">' + escapeHtml(((published && (shop.tagline || shop.description)) || labels.join(' · ') || 'Local service business').slice(0, 140)) + '</div>' +
-    '<div class="market-meta">' + (location ? '<span class="market-place">' + escapeHtml(location) + '</span>' : '') + distanceHtml + '</div>' +
-    '<span class="view-profile">' + action + '</span></div></a>';
-}
-
-function socialLinks(pro) {
-  const links = [['Instagram', safeExternalUrl(pro.instagram_url)], ['TikTok', safeExternalUrl(pro.tiktok_url)], ['Facebook', safeExternalUrl(pro.facebook_url)], ['Website', safeExternalUrl(pro.website_url)]].filter(([, url]) => url);
-  if (!links.length) return '';
-  return `<div class="panel"><h3>Around the web</h3><div style="display:flex;flex-wrap:wrap;gap:8px;">${links.map(([label, url]) => `<a class="btn secondary small" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">${label} <span aria-hidden="true">↗</span></a>`).join('')}</div></div>`;
+  const summary = (published && (shop.tagline || shop.description)) ? escapeHtml(String(shop.tagline || shop.description).slice(0, 140)) : '';
+  const bookUrl = published ? safeExternalUrl(shop.booking_url) : '';
+  return '<div class="favorite-card tv-result tv-result-biz' + (media ? ' has-photo' : ' no-photo') + '"><a class="pro-card business-card has-cover' + (media ? '' : ' no-photo') + '" href="/shop/' + shop.id + '">' + media +
+    '<div class="market-pro-info"><span class="tv-kind tv-kind-biz">' + CARD_ICONS.store + 'Business</span><div class="market-name-row"><h3>' + escapeHtml(shop.name) + '</h3>' + (shop.claim_status === 'claimed' ? '<span class="tv-claimed" title="Claimed by the business">Claimed</span>' : '') + '</div>' +
+    '<div class="market-specialties">' + escapeHtml(labels.join(' · ') || 'Local service business') + '</div>' +
+    (summary ? '<div class="market-service">' + summary + '</div>' : '') +
+    '<div class="market-meta">' + (location ? '<span class="market-place">' + CARD_ICONS.pin + escapeHtml(street ? street + ', ' + location : location) + '</span>' : '') + distanceHtml + '</div>' +
+    '</div></a><div class="tv-card-actions">' + (bookUrl ? '<a class="btn tv-card-book" href="' + escapeHtml(bookUrl) + '" target="_blank" rel="noopener">Book <span aria-hidden="true">↗</span></a>' : '') + '<a class="btn secondary tv-card-view view-profile" href="/shop/' + shop.id + '">' + action + '</a></div></div>';
 }
 
 module.exports = function (router) {
@@ -229,103 +202,25 @@ module.exports = function (router) {
   });
 
   router.get('/search', async (ctx) => {
-    const requestedCategory = queryText(ctx.query.category, 40); const category = CATEGORY_VALUES.has(requestedCategory) ? requestedCategory : '';
-    const city = queryText(ctx.query.city, 100); const q = queryText(ctx.query.q, 100); const requestedType = queryText(ctx.query.type, 20); const resultType = RESULT_TYPES.has(requestedType) ? requestedType : 'all';
-    const radius = parseRadius(ctx.query.radius) ?? 5; const latText = queryText(ctx.query.lat, 30); const lonText = queryText(ctx.query.lon, 30); const lat = Number(latText); const lon = Number(lonText); const hasGps = latText !== '' && lonText !== '' && Number.isFinite(lat) && lat >= -90 && lat <= 90 && Number.isFinite(lon) && lon >= -180 && lon <= 180 && radius !== null;
-    const manualCenter = !hasGps && city && radius ? resolveSearchCenter(city) : null;
-    const radiusBounds = hasGps || manualCenter ? require('../lib/geo-search').boundingBox(hasGps ? lat : manualCenter.latitude, hasGps ? lon : manualCenter.longitude, radius) : null;
-    const radiusLat = hasGps ? lat : (manualCenter ? manualCenter.latitude : null); const radiusLon = hasGps ? lon : (manualCenter ? manualCenter.longitude : null); const hasRadiusCenter = hasGps || Boolean(manualCenter);
-    const cityOnly = !hasGps ? cityOnlyFilter(manualCenter) : null;
-    let sql = "SELECT pro_profiles.* FROM pro_profiles LEFT JOIN subscriptions search_sub ON search_sub.pro_id=pro_profiles.id WHERE ((pro_profiles.user_id IS NULL AND pro_profiles.claim_status IN ('unclaimed','claim_pending') AND COALESCE(pro_profiles.business_name,'') <> '' AND COALESCE(pro_profiles.city,'') <> '' AND COALESCE(pro_profiles.state,'') <> '' AND COALESCE(pro_profiles.source_url,'') <> '' AND COALESCE(pro_profiles.source_name,'') <> '') OR (pro_profiles.user_id IS NOT NULL AND pro_profiles.onboarding_completed=1 AND (search_sub.status='active' OR (search_sub.status='trialing' AND search_sub.trial_ends_at > CURRENT_TIMESTAMP) OR (search_sub.status IN ('past_due','unpaid') AND search_sub.past_due_since IS NOT NULL AND search_sub.past_due_since > CURRENT_TIMESTAMP - INTERVAL '7 days'))))"; const args = [];
-    if(businessTeam.enabled()) sql=sql.replace("search_sub.status='active'",`EXISTS(SELECT 1 FROM (${businessTeam.coverageSql}) sponsored WHERE sponsored.pro_id=pro_profiles.id) OR search_sub.status='active'`);
-    if (category) { sql += ' AND EXISTS (SELECT 1 FROM pro_categories pc WHERE pc.pro_id = pro_profiles.id AND pc.category = ?)'; args.push(category); }
-    if (city && !hasRadiusCenter) { const loc = textLocationFilter(city); sql += loc.sql; args.push(...loc.args); }
-    const textSearch = q ? specialtySearch.buildSearch(q) : null;
-    if (textSearch) { sql += ' AND ' + textSearch.where; args.push(...textSearch.args); }
-    const cityOnlyProSql = cityOnly ? sql + ' AND ' + cityOnly.sql : '';
-    const cityOnlyProArgs = cityOnly ? [...args, ...cityOnly.args] : [];
-    if (radiusBounds) { sql += ' AND latitude BETWEEN ? AND ? AND longitude BETWEEN ? AND ?'; args.push(radiusBounds.minLat, radiusBounds.maxLat, radiusBounds.minLon, radiusBounds.maxLon); }
-    const findPros = (query, params, limit, offset = 0) => {
-      if (textSearch) {
-        const serviceMatch = specialtySearch.predicate('matched.name', textSearch.variants);
-        query = query.replace('SELECT pro_profiles.*', `SELECT pro_profiles.*, (SELECT matched.name FROM services matched WHERE matched.pro_id = pro_profiles.id AND ${serviceMatch.sql} ORDER BY matched.id LIMIT 1) AS matched_service, (${textSearch.order}) AS search_score`);
-        params = [...serviceMatch.args, ...textSearch.orderArgs, ...params];
-      }
-      return db.prepare(query + (textSearch ? ' ORDER BY search_score DESC, id DESC' : COMPLETENESS_ORDER) + ' LIMIT ' + limit + (offset ? ' OFFSET ' + Number(offset) : '')).all(...params);
-    };
-    // Two bounded selects, one bulk hydration: city-only rows never displace radius matches.
-    const primaryPros = resultType === 'businesses' ? [] : findPros(sql, args, 200);
-    const cityOnlyPage = Math.min(Math.max(parseInt(queryText(ctx.query.more, 3), 10) || 1, 1), 40); const cityOnlyOffset = (cityOnlyPage - 1) * 50;
-    const cityOnlyPros = cityOnly && resultType !== 'businesses' ? findPros(cityOnlyProSql, cityOnlyProArgs, 50, cityOnlyOffset).map(pro => ({ ...pro, cityOnly: true })) : [];
-    // One COUNT for the whole city/ZIP list so the page can say how many there are and offer the next page.
-    let cityOnlyTotal = cityOnlyPros.length + cityOnlyOffset;
-    if (cityOnly && resultType !== 'businesses' && (cityOnlyPros.length === 50 || cityOnlyOffset)) { try { cityOnlyTotal = Number(db.prepare(cityOnlyProSql.replace('SELECT pro_profiles.* FROM', 'SELECT COUNT(*) AS n FROM')).get(...cityOnlyProArgs).n) || cityOnlyTotal; } catch (_) {} }
-    const hydrated = hydratePros([...primaryPros, ...cityOnlyPros]);
-    let results = hydrated.filter(pro => !pro.cityOnly);
-    let cityOnlyResults = hydrated.filter(pro => pro.cityOnly);
-    const radiusResult = await filterByRadius(results, radiusLat, radiusLon, radius);
-    results = radiusResult.profiles;
-    if (textSearch) results.sort((a,b) => Number(b.search_score) - Number(a.search_score) || (a.distanceMiles ?? Infinity) - (b.distanceMiles ?? Infinity) || b.id - a.id);
-    if (q) results = results.map(pro => ({ ...pro, matchReason: specialtySearch.explain(pro,q) }));
-    if (q) cityOnlyResults = cityOnlyResults.map(pro => ({ ...pro, matchReason: specialtySearch.explain(pro,q) }));
-    if (resultType === 'businesses') results = [];
-    let businessSql = 'SELECT * FROM shops WHERE 1=1'; const businessArgs = [];
-    if (city && !hasRadiusCenter) { const loc = textLocationFilter(city); businessSql += loc.sql; businessArgs.push(...loc.args); }
-    if (q) { businessSql += " AND name LIKE ?"; businessArgs.push(likeValue(q)); }
-    const cityOnlyBusinessSql = cityOnly ? businessSql + ' AND ' + cityOnly.sql + ' ORDER BY id DESC LIMIT 50' : '';
-    const cityOnlyBusinessArgs = cityOnly ? [...businessArgs, ...cityOnly.args] : [];
-    if (radiusBounds) { businessSql += ' AND latitude BETWEEN ? AND ? AND longitude BETWEEN ? AND ?'; businessArgs.push(radiusBounds.minLat, radiusBounds.maxLat, radiusBounds.minLon, radiusBounds.maxLon); }
-    businessSql += ' ORDER BY id DESC LIMIT 100';
-    let businesses = [];
-    let cityOnlyBusinesses = [];
-    try {
-      if (resultType !== 'professionals') {
-        // Category searches include shops tagged with that category in shop_categories; closed shops are hidden.
-        // Older databases without these columns/tables fall back to the plain shop query (or no shops for a category).
-        // Name searches also match a published page's tagline and specialties.
-        const shopFilter = (sql) => sql.replace(' AND name LIKE ?', " AND (name || CASE WHEN profile_published_at IS NOT NULL THEN ' ' || COALESCE(tagline, '') || ' ' || COALESCE(specialties::text, '') ELSE '' END) LIKE ?").replace('SELECT * FROM shops WHERE 1=1', "SELECT * FROM shops WHERE COALESCE(operational_status,'uncertain') <> 'closed'" + (category ? ' AND EXISTS (SELECT 1 FROM shop_categories sc WHERE sc.shop_id = shops.id AND sc.category = ?)' : ''));
-        const withCategory = (args) => category ? [category, ...args] : args;
-        try {
-          businesses = db.prepare(shopFilter(businessSql)).all(...withCategory(businessArgs));
-          if (cityOnly) cityOnlyBusinesses = db.prepare(shopFilter(cityOnlyBusinessSql)).all(...withCategory(cityOnlyBusinessArgs)).map(shop => ({ ...shop, cityOnly: true }));
-        } catch (err) {
-          if (category) throw err;
-          businesses = db.prepare(businessSql).all(...businessArgs);
-          if (cityOnly) cityOnlyBusinesses = db.prepare(cityOnlyBusinessSql).all(...cityOnlyBusinessArgs).map(shop => ({ ...shop, cityOnly: true }));
-        }
-      }
-    } catch (err) { console.error('Business search unavailable', err); }
-    if (hasRadiusCenter && businesses.length) { const businessRadiusResult = await filterBusinessesByRadius(businesses, radiusLat, radiusLon, radius); businesses = businessRadiusResult.businesses; }
-    if (resultType === 'professionals') businesses = [];
-    attachShopCategories([...businesses, ...cityOnlyBusinesses]);
-    const totalResults = results.length + businesses.length;
-    recordSearch({ req: ctx.req, category, place: manualCenter ? manualCenter.label : (hasGps ? 'Current location' : city), hasQuery: Boolean(q), resultCount: totalResults + (cityOnlyTotal || 0), page: cityOnlyPage });
-    const filterLink = (overrides) => { const merged = { type: resultType === 'all' ? '' : resultType, category, city, q, radius: radius || '', lat: hasGps ? lat : '', lon: hasGps ? lon : '', ...overrides }; const qs = new URLSearchParams(Object.entries(merged).filter(([, v]) => v !== '' && v !== null && v !== undefined)); return `/search?${qs.toString()}`; };
-    const serviceRow = `<nav class="gb-svc-row" aria-label="Browse by service">${SEARCH_SERVICE_PHOTOS.map((item) => `<a href="${filterLink({ category: category === item.value ? '' : item.value, q: '' })}"${category === item.value ? ' class="active" aria-current="true"' : ''}><img src="${item.img}" alt="" width="72" height="72" loading="lazy" decoding="async" /><span>${item.label}</span></a>`).join('')}</nav>`;
-    const centerLabel = hasGps ? 'your location' : (manualCenter ? (manualCenter.zip ? `ZIP ${manualCenter.zip} (${manualCenter.label})` : manualCenter.label) : city);
-    const placeLabel = hasGps ? 'you' : (manualCenter ? (manualCenter.zip ? manualCenter.zip : manualCenter.label) : city);
-    const pluralCategory = category ? ({ barber: 'Barbers', stylist: 'Hairstylists', colorist: 'Colorists', nail_technician: 'Nail technicians', eyelash_technician: 'Lash technicians', eyebrow_technician: 'Brow specialists', waxing_specialist: 'Waxing specialists', tattoo_artist: 'Tattoo artists', massage_therapist: 'Massage therapists', makeup_artist: 'Makeup artists', wedding_services: 'Wedding beauty pros', esthetician: 'Estheticians', permanent_makeup_artist: 'Permanent makeup artists', threading_specialist: 'Threading specialists', spray_tan_specialist: 'Spray tan specialists' }[category] || slugCategory(category)) : '';
-    const resultsHeading = (pluralCategory || (resultType === 'businesses' ? 'Businesses' : resultType === 'professionals' ? 'Professionals' : 'Results')) + (placeLabel ? ' near ' + placeLabel : '');
-    const savedIds = favoriteIds(ctx, [...results, ...cityOnlyResults]);
-    const cityOnlyCount = cityOnlyResults.length + cityOnlyBusinesses.length;
-    const cityOnlyGrandTotal = Math.max(cityOnlyTotal, cityOnlyOffset + cityOnlyResults.length) + cityOnlyBusinesses.length;
-    const cityOnlyShownFrom = cityOnlyCount ? cityOnlyOffset + 1 : 0; const cityOnlyShownTo = cityOnlyOffset + cityOnlyCount;
-    const cityOnlyHasMore = cityOnlyOffset + cityOnlyResults.length < cityOnlyTotal;
-    const cityOnlyHtml = cityOnlyCount ? `<section class="city-only-results" aria-labelledby="city-only-heading"><h2 id="city-only-heading">Also listed in ${escapeHtml(cityOnly.label)}</h2><p class="search-location-note">${cityOnlyShownFrom}–${cityOnlyShownTo} of ${cityOnlyGrandTotal} listed in ${escapeHtml(cityOnly.label)}. Exact locations are not available yet, so these listings may be outside your ${radius}-mile radius.</p><div class="pro-grid">${cityOnlyResults.map(pro => proCard(pro, ctx, savedIds)).join('')}${cityOnlyBusinesses.map(businessCard).join('')}</div>${cityOnlyHasMore ? `<div class="search-more"><a class="btn secondary" href="${filterLink({ more: cityOnlyPage + 1 })}#city-only-heading">Show more in ${escapeHtml(cityOnly.label)}</a></div>` : ''}</section>` : '';
-    let locationNote = !hasRadiusCenter && city ? '<p class="search-location-note">Showing listings that match this location by name. Distance filtering isn’t available for it yet; add the state (like “Denver, CO”) or try a ZIP code.</p>' : hasRadiusCenter && !hasGps ? `<p class="search-location-note">Distances are measured from the center of ${escapeHtml(centerLabel)}.</p>` : '';
-    const broadenDistance = radius !== null && radius < 19 ? [1,2,3,4,5,7,9,11,13,15,17,19].find((m) => m > radius) : null;
-    const emptySearchActions = [
-      broadenDistance ? `<a class="btn" href="${filterLink({ radius: broadenDistance })}">Search within ${broadenDistance} miles</a>` : '',
-      category ? `<a class="btn secondary" href="${filterLink({ category: '' })}">Browse all services</a>` : '',
-      `<a class="btn ghost" href="/#find">Start a new search</a>`,
-    ].filter(Boolean).join('');
-    // A service search answered only by trade (e.g. "balayage" -> colorists) says so once, at page level; no profile is
-    // labelled as offering a service it never listed.
-    const relatedOnly = Boolean(q) && specialtySearch.inferredCategories(q).length > 0 && (results.length + cityOnlyResults.length) > 0 && [...results, ...cityOnlyResults].every((pro) => !pro.matchReason);
-    if (relatedOnly) locationNote = `<p class="search-location-note">No profiles mention “${escapeHtml(q)}” yet, so these are ${escapeHtml(specialtySearch.inferredCategories(q).map((c) => categoryPlural(c).toLowerCase()).join(' and '))} who usually offer it. Confirm the service when you book.</p>` + locationNote;
-    const body = `<section class="section container search-results-page"><div class="gb-search gb-refine"><form class="gb-search-form" method="GET" action="/search" role="search"><div class="gb-search-field"><label for="refine-q">What</label><input id="refine-q" type="text" name="q" maxlength="100" value="${escapeHtml(q)}" placeholder="Service, specialty, or name" autocomplete="off" /></div><div class="gb-search-field"><label for="refine-city">Where</label><input id="refine-city" type="text" name="city" maxlength="100" value="${escapeHtml(city)}" placeholder="City or ZIP" autocomplete="address-level2" /></div>${category ? `<input type="hidden" name="category" value="${escapeHtml(category)}" />` : ''}${resultType !== 'all' ? `<input type="hidden" name="type" value="${escapeHtml(resultType)}" />` : ''}<button class="btn gb-search-submit" type="submit"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="2"/><path d="m20 20-4.2-4.2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Search</span></button></form></div>${serviceRow}<div class="results-toolbar"><div><a class="back-search" href="/#find">‹ Change search</a><h1>${escapeHtml(resultsHeading)}</h1><p>${!totalResults && cityOnlyGrandTotal ? `${cityOnlyGrandTotal} listed in ${escapeHtml(cityOnly.label)}` : `${totalResults} result${totalResults === 1 ? '' : 's'}${hasRadiusCenter ? ' · within ' + radius + ' miles of ' + escapeHtml(centerLabel) : ''}${cityOnlyGrandTotal ? ` · <a href="#city-only-heading">${cityOnlyGrandTotal} more listed in ${escapeHtml(cityOnly.label)}</a>` : ''}`}</p></div><div class="results-actions"><div class="result-type-tabs">${[['all','All'],['professionals','Pros'],['businesses','Businesses']].map(([value,label]) => '<a href="' + filterLink({ type: value === 'all' ? '' : value }) + '" class="' + (resultType === value ? 'active' : '') + '">' + label + '</a>').join('')}</div><label class="distance-control"><span>Distance</span><select onchange="window.location.href=this.value">${[1,2,3,4,5,7,9,11,13,15,17,19].map((m) => '<option value="' + filterLink({ radius:m }) + '"' + (radius === m ? ' selected' : '') + '>' + m + ' mi</option>').join('')}</select></label></div></div>${locationNote}${totalResults ? `<div class="pro-grid">${results.map(pro => proCard(pro, ctx, savedIds)).join('')}${businesses.map(businessCard).join('')}</div>` : cityOnlyCount ? `<p class="search-location-note">Exact addresses aren’t mapped for these listings yet, so they’re shown by city instead of distance.</p>` : `<div class="empty-state"><h3>No exact matches yet</h3><p>Keep your search and broaden one thing at a time. Tovara will keep the rest of your filters in place.</p><div class="empty-search-actions">${emptySearchActions}</div></div>`}${cityOnlyHtml}</section>`;
-    const searchTitle = category ? `${slugCategory(category)} near ${city || 'you'}` : `Personal-service professionals${city ? ' near ' + city : ''}`;
-    send(ctx.res, layout({ title: searchTitle, description: `Find ${category ? slugCategory(category).toLowerCase() : 'personal-service professionals'}${city ? ' in ' + city : ''}. Compare profiles, work, reviews, and booking options on Tovara.`, canonical: 'https://gobookr.com/search' + (category || city ? '?' + new URLSearchParams(Object.entries({ category, city }).filter(([,v])=>v)).toString() : ''), robots: q || hasGps ? 'noindex,follow' : 'index,follow', currentUser: ctx.currentUser, session: ctx.session, flash: flashFromQuery(ctx.query), body }));
+    const page = searchPage.render(ctx, { proCard, businessCard, savedIdsFor: (pros) => favoriteIds(ctx, pros), servicePhotos: SEARCH_SERVICE_PHOTOS });
+    const { params, understood, where, total } = page;
+    recordSearch({ req: ctx.req, category: understood.category, place: where.center ? where.center.label : (params.hasGps ? 'Current location' : where.label), hasQuery: Boolean(params.q), resultCount: total, page: params.page });
+    const category = understood.category; const placeName = where.short === 'you' ? '' : where.short;
+    const searchTitle = category ? `${slugCategory(category)} near ${placeName || 'you'}` : `Personal-service professionals${placeName ? ' near ' + placeName : ''}`;
+    // Only plain category/location browse pages are worth indexing; filtered, paged and text searches are not.
+    const indexable = !params.q && !params.hasGps && params.page === 1 && !Object.values(params.filters).some(Boolean) && params.type === 'all' && total > 0;
+    send(ctx.res, layout({ title: searchTitle, description: `Find ${category ? slugCategory(category).toLowerCase() : 'personal-service professionals'}${placeName ? ' in ' + placeName : ''}. Compare profiles, work, reviews, and booking options on Tovara.`, canonical: 'https://gobookr.com/search' + (category ? '?category=' + encodeURIComponent(category) : ''), robots: indexable ? 'index,follow' : 'noindex,follow', currentUser: ctx.currentUser, session: ctx.session, body: page.body }));
+  });
+
+  // Autocomplete for the What box: trades and services from the catalog (no database), then matching
+  // professional and business names (two small indexed-or-tiny queries, cached at the edge for 10 minutes).
+  router.get('/api/search/suggest', async (ctx) => {
+    const q = queryText(ctx.query.q, 60);
+    const payload = searchSuggest.suggest(q, { near: queryText(ctx.query.near, 100) });
+    sendJson(ctx.res, payload, q.length >= 2 ? 600 : 3600);
+  });
+  router.get('/api/search/places', async (ctx) => {
+    sendJson(ctx.res, { places: suggestPlaces(queryText(ctx.query.q, 60), 6) }, 86400);
   });
 
   router.post('/dashboard/pro/location', async (ctx) => {
@@ -354,46 +249,26 @@ module.exports = function (router) {
   });
 
   router.get('/pro/:id', async (ctx) => {
-    const proId = Number(ctx.params.id); if (!Number.isInteger(proId) || proId <= 0) return sendNotFound(ctx, 'pro');
-    const pro = db.prepare('SELECT * FROM pro_profiles WHERE id = ?').get(proId); if (!pro) return sendNotFound(ctx, 'pro');
-    const ownProfile = ctx.currentUser && ctx.currentUser.role === 'pro' && db.prepare('SELECT id FROM pro_profiles WHERE user_id = ?').get(ctx.currentUser.id)?.id === pro.id;
-    if (!ownProfile && !isProPubliclyVisible(pro.id)) return sendNotFound(ctx, 'pro');
-    const categories = categoriesForPro(pro.id); const displayCategories = categories.length ? categories : [pro.category];
-    const services = db.prepare('SELECT * FROM services WHERE pro_id = ? ORDER BY price ASC').all(pro.id); const portfolio = db.prepare('SELECT * FROM portfolio_items WHERE pro_id = ? ORDER BY id DESC').all(pro.id);
-    const reviews = db.prepare(`SELECT reviews.*, users.name AS customer_name FROM reviews JOIN users ON users.id = reviews.customer_id WHERE reviews.pro_id = ? ORDER BY reviews.created_at DESC`).all(pro.id);
-    const rating = avgRating(reviews); const isOwnProfile = Boolean(ownProfile); const bookingUrl = directBookingUrl(pro.booking_url);
-    let todayOpening = null;
-    try { todayOpening = db.prepare("SELECT id, available_slots FROM marketing_campaigns WHERE pro_id = ? AND status = 'published' AND campaign_type IN ('openings-today','last-minute') AND created_at >= CURRENT_DATE ORDER BY created_at DESC LIMIT 1").get(pro.id); }
-    catch (err) { console.error('Profile opening lookup failed', err); }
-    const todaySlots = todayOpening && Array.isArray(todayOpening.available_slots) ? todayOpening.available_slots.filter(Boolean).slice(0, 8) : [];
-    const openingHtml = todaySlots.length ? `<div class="profile-opening-banner"><div><span class="badge category">Available today</span><strong>${todaySlots.length === 1 ? 'An appointment just opened up' : todaySlots.length + ' appointments are open today'}</strong><div class="opening-times">${todaySlots.map((slot) => `<span>${escapeHtml(slot)}</span>`).join('')}</div><p>Posted by this professional today. Confirm availability when you book.</p></div>${bookingUrl && !isOwnProfile ? `<a class="btn" href="${escapeHtml('/book/' + pro.id + '?source=profile-opening')}">Book an opening</a>` : ''}</div>` : '';
+    // /pro/123 and the shareable /pro/123-display-name both work; the number is what identifies the profile.
+    const idMatch = /^(\d{1,12})(?:-[a-z0-9-]{0,80})?$/.exec(String(ctx.params.id || ''));
+    const proId = idMatch ? Number(idMatch[1]) : NaN; if (!Number.isInteger(proId) || proId <= 0) return sendNotFound(ctx, 'pro');
+    const pro = profilePage.loadPro(proId); if (!pro) return sendNotFound(ctx, 'pro');
+    // Ownership comes from the signed-in session only: the professional account linked to this profile.
+    const isOwnProfile = Boolean(ctx.currentUser && ctx.currentUser.role === 'pro' && pro.user_id != null && Number(pro.user_id) === Number(ctx.currentUser.id));
+    if (!isOwnProfile && !isProPubliclyVisible(pro.id)) return sendNotFound(ctx, 'pro');
     if (!isOwnProfile && isLikelyHuman(ctx.req)) {
       try { db.prepare("INSERT INTO pro_events (pro_id, event_type, actor_user_id, source) VALUES (?, 'profile_view', ?, ?)").run(pro.id, ctx.currentUser ? ctx.currentUser.id : null, queryText(ctx.query.source, 80).replace(/[^A-Za-z0-9._-]/g, '').slice(0, 80) || 'marketplace'); }
       catch (err) { console.error('Profile view tracking failed', err); }
     }
-    const attributionSource = queryText(ctx.query.source, 80).replace(/[^A-Za-z0-9._-]/g, '').slice(0, 80);
-    const bookingHref = '/book/' + pro.id + (attributionSource ? '?source=' + encodeURIComponent(attributionSource) : '');
-    const websiteUrl = safeExternalUrl(pro.website_url);
-    const noBookingNote = `<p class="profile-no-booking">Online booking isn't listed for ${escapeHtml(pro.business_name)} yet.${websiteUrl ? ` <a href="${escapeHtml(websiteUrl)}" target="_blank" rel="noopener noreferrer">Visit their website</a>` : (pro.workplace_name ? ` Contact ${escapeHtml(pro.workplace_name)} to book.` : '')}</p>`;
-    let ctaHtml;
-    if (isOwnProfile) ctaHtml = `<a class="btn secondary block" href="/dashboard/pro/profile">Manage your profile</a>`;
-    else if (pro.claim_status === 'unclaimed') ctaHtml = `${bookingUrl ? `<a class="btn block profile-book-btn" href="${escapeHtml(bookingHref)}">Book Appointment <span aria-hidden="true">↗</span></a>` : noBookingNote}<p class="profile-claim-line">Is this you? <a href="/pro/${pro.id}/claim">Claim this profile</a></p>`;
-    else if (pro.claim_status === 'claim_pending') ctaHtml = `${bookingUrl ? `<a class="btn block profile-book-btn" href="${escapeHtml(bookingHref)}">Book Appointment <span aria-hidden="true">↗</span></a>` : ''}<div class="booking-unavailable" style="margin-top:10px;"><strong>Claim pending</strong><p class="muted" style="margin:4px 0 0;">Tovara is verifying ownership of this profile.</p></div>`;
-    else if (bookingUrl) ctaHtml = `<a class="btn block profile-book-btn" href="${escapeHtml(bookingHref)}">Book Appointment <span aria-hidden="true">↗</span></a><p class="muted" style="font-size:12px;margin:8px 0 0;text-align:center;">You'll book on this professional's scheduling site.</p>`;
-    else ctaHtml = `<div class="booking-unavailable"><strong>Online booking not connected yet</strong><p class="muted" style="margin:4px 0 0;">Check back soon for this professional's booking link.</p></div>`;
-    const accentColors = ['#6d3bf0','#a06bff','#e8a33d','#f2c675','#1c8a8a','#4fc7c0','#d13b6f','#ef7ba0']; const gradientFor = (i) => `linear-gradient(135deg, ${accentColors[i % accentColors.length]}, ${accentColors[(i + 3) % accentColors.length]})`;
-    const hasLocation = pro.latitude !== null && pro.latitude !== '' && pro.longitude !== null && pro.longitude !== '' && Number.isFinite(Number(pro.latitude)) && Number.isFinite(Number(pro.longitude)); const workplaceHtml = pro.workplace_name ? `<p class="profile-workplace">${escapeHtml(pro.workplace_name)}</p>` : '';
-    const verifiedHtml = pro.license_verified ? `<div class="profile-verified">${verifiedBadge()} <span>License verified by Tovara</span></div>` : ''; const experienceHtml = Number(pro.years_experience) > 0 ? `<span class="stat"><b>${Number(pro.years_experience)}</b> yrs experience</span>` : ''; const priceHtml = pro.price_min && pro.price_max ? `<span class="stat"><b>${money(pro.price_min)}–${money(pro.price_max)}</b> typical range</span>` : '';
-    const bannerOwn = (portfolio.find((p) => p && p.image_url) || {}).image_url || '';
-    const profileBanner = bannerOwn ? `<div class="profile-banner"><img src="${escapeHtml(bannerOwn)}" alt="" onerror="this.parentNode.remove()" /></div>` : '';
-    const profileFollowing = followIds(ctx, [pro]).has(Number(pro.id));
-    const followHtml = isOwnProfile ? '' : followControl(pro, ctx, profileFollowing);
-    const updatesHtml = pro.user_id != null ? `<section aria-labelledby="profile-updates"><h2 id="profile-updates">Latest updates</h2>${publicUpdates(pro.id).map(u => renderUpdate(u)).join('') || '<p class="muted">No updates from this professional yet.</p>'}</section>` : '';
-    const body = `<link rel="stylesheet" href="/following.css">${isOwnProfile ? `<div class="container" style="padding-top:20px;"><div class="panel"><strong>${pro.onboarding_completed ? 'Your profile preview' : 'Private draft preview'}</strong><p>${pro.onboarding_completed ? 'Review how your profile appears to customers.' : 'Only you can see this draft. Complete setup before publishing.'}</p><a class="btn secondary" href="/dashboard/pro/onboarding?step=review">Back to review &amp; publish</a></div></div>` : ''}<section class="section container profile-page">${profileBanner}<div class="profile-head${bannerOwn ? ' has-banner' : ''}${pro.profile_photo_url ? '' : ' no-avatar'}"${hasLocation ? ` data-lat="${Number(pro.latitude)}" data-lon="${Number(pro.longitude)}"` : ''}>${pro.profile_photo_url ? `<div class="avatar lg profile-photo-avatar"><img src="${escapeHtml(pro.profile_photo_url)}" alt="${escapeHtml(pro.business_name)} profile photo" /></div>` : ''}<div class="meta"><div class="profile-categories">${categoryBadges(displayCategories)}${claimBadge(pro)}</div><h1>${escapeHtml(pro.business_name)}${pro.license_verified ? verifiedBadge() : ''}</h1>${pro.professional_handle ? `<div class="profile-handle">@${escapeHtml(pro.professional_handle)}</div>` : ''}${workplaceHtml}<div class="profile-location">${escapeHtml(pro.city)}, ${escapeHtml(pro.state)}${hasLocation ? ' <span aria-hidden="true">·</span> <span class="profile-distance">Use location for distance</span>' : ''}</div><div class="stat-row"><span class="stat">${rating != null ? `<span class="rating">${stars(rating)}</span> <b>${rating}</b> <span class="muted">(${reviews.length} review${reviews.length === 1 ? '' : 's'})</span>` : '<b>New</b> <span class="muted">No reviews yet</span>'}</span>${experienceHtml}${priceHtml}</div>${verifiedHtml}</div><div class="cta-col">${ctaHtml}<div class="profile-cta-secondary">${isOwnProfile ? '' : favoriteControl(pro, ctx, favoriteIds(ctx, [pro]).has(Number(pro.id)))}${followHtml}</div></div></div>${openingHtml}<div class="profile-mobile-actions">${!isOwnProfile && bookingUrl ? `<a class="btn block" href="${escapeHtml(bookingHref)}">Book Appointment <span aria-hidden="true">↗</span></a>` : ''}${!isOwnProfile ? favoriteControl(pro, ctx, favoriteIds(ctx, [pro]).has(Number(pro.id))) : ''}</div><div class="profile-follow-mobile">${followHtml}</div><div class="tabs-grid"><main>${updatesHtml}<div class="panel profile-about"><h2>About</h2><p>${escapeHtml(pro.bio) || (isOwnProfile ? 'Add an About section so customers understand your specialties and what to expect.' : 'More details from this professional are coming soon.')}</p></div>${profileGlance(pro, bookingUrl)}<div class="panel"><div class="profile-section-head"><h2>Portfolio</h2><span class="muted">${portfolio.length} photo${portfolio.length === 1 ? '' : 's'}</span></div><div class="portfolio-grid profile-portfolio">${portfolio.length ? portfolio.map((p,i) => p.image_url ? `<figure><div class="portfolio-item"><img src="${escapeHtml(p.image_url)}" alt="${escapeHtml(p.caption || 'Portfolio photo')}" loading="lazy" /></div>${p.caption ? `<figcaption>${escapeHtml(p.caption)}</figcaption>` : ''}</figure>` : `<figure><div class="portfolio-item" style="background:${gradientFor(i)};"><span>${escapeHtml(p.caption)}</span></div></figure>`).join('') : isOwnProfile ? '<p class="muted">Add portfolio photos to show customers your work.</p>' : '<p class="muted">More work from this professional is coming soon.</p>'}</div></div><div class="panel"><div class="profile-section-head"><h2>Reviews</h2>${rating != null ? `<strong>${rating} ${stars(rating)}</strong>` : ''}</div>${reviews.length ? reviews.map((r) => `<div class="review"><div class="review-top"><span class="name">${escapeHtml(r.customer_name)}</span><span class="rating">${stars(r.rating)}</span></div><p>${escapeHtml(r.comment)}</p></div>`).join('') : '<p class="muted">No reviews yet.</p>'}</div></main><aside><div class="panel services-panel"><h2>Services &amp; pricing</h2>${services.length ? services.map((s) => `<div class="service-row"><div><div class="name">${escapeHtml(s.name)}</div><div class="duration">${Number(s.duration_minutes) || 0} min</div></div><div class="price-tag">${money(s.price)}</div></div>`).join('') : '<p class="muted">Services coming soon.</p>'}${!isOwnProfile && bookingUrl ? `<a class="btn block" href="${escapeHtml(bookingHref)}" style="margin-top:18px;">Book Appointment <span aria-hidden="true">↗</span></a>` : ''}</div>${socialLinks(pro)}</aside></div></section>`;
+    const page = profilePage.render(ctx, pro, { isOwn: isOwnProfile });
+    // Link previews and search engines need absolute https image URLs.
+    const absoluteImage = (src) => { const v = String(src || ''); if (v.startsWith('https://')) return v; if (v.startsWith('/')) return profilePage.siteOrigin(ctx) + v; return ''; };
+    const { portfolio, reviews, categories } = page.data;
+    const rating = avgRating(reviews);
     const profileUrl = 'https://gobookr.com/pro/' + pro.id;
-    const structuredData = { '@context': 'https://schema.org', '@type': 'Person', name: pro.business_name, url: profileUrl, description: pro.bio || undefined, image: pro.profile_photo_url || (portfolio.find((item) => item.image_url) || {}).image_url || undefined, jobTitle: displayCategories.map(slugCategory).join(', '), address: (pro.city || pro.state) ? { '@type': 'PostalAddress', addressLocality: pro.city || undefined, addressRegion: pro.state || undefined } : undefined, worksFor: pro.workplace_name ? { '@type': 'Organization', name: pro.workplace_name } : undefined };
+    const structuredData = { '@context': 'https://schema.org', '@type': 'Person', name: pro.business_name, url: profileUrl, description: pro.bio || undefined, image: absoluteImage(page.headshot) || absoluteImage((page.featured || portfolio[0] || {}).src) || undefined, jobTitle: (categories.length ? categories : [pro.category]).map(slugCategory).join(', '), address: (pro.city || pro.state) ? { '@type': 'PostalAddress', addressLocality: pro.city || undefined, addressRegion: pro.state || undefined } : undefined, worksFor: pro.workplace_name ? { '@type': 'Organization', name: pro.workplace_name } : undefined };
     if (rating != null && reviews.length) structuredData.aggregateRating = { '@type': 'AggregateRating', ratingValue: rating, reviewCount: reviews.length };
-    const reportLine = isOwnProfile ? '' : `<div class="container listing-report-line"><a href="/report?type=pro&amp;id=${Number(pro.id)}" rel="nofollow">Report this listing</a></div>`;
-    send(ctx.res, layout({ title: `${pro.business_name} · ${pro.city}, ${pro.state}`, description: `View ${pro.business_name}${pro.city ? ' in ' + pro.city + ', ' + pro.state : ''} on Tovara. See services, portfolio, reviews, and booking options.`, canonical: profileUrl, robots: isOwnProfile && !pro.onboarding_completed ? 'noindex, nofollow' : '', structuredData, shareImage: safeExternalUrl(pro.profile_photo_url) || safeExternalUrl((portfolio.find((item) => item.image_url) || {}).image_url), currentUser: ctx.currentUser, session: ctx.session, flash: flashFromQuery(ctx.query), body: body + reportLine }));
+    const trade = (categories.length ? categories : [pro.category]).map(slugCategory).join(', ');
+    send(ctx.res, layout({ title: `${pro.business_name} · ${trade ? trade + ' in ' : ''}${pro.city}, ${pro.state}`, description: `${pro.business_name}${trade ? ', ' + trade.toLowerCase() : ''}${pro.city ? ' in ' + pro.city + ', ' + pro.state : ''}. See work, services, prices and book on Tovara.`, canonical: profileUrl, robots: isOwnProfile && !pro.onboarding_completed ? 'noindex, nofollow' : '', structuredData, shareImage: absoluteImage(page.featured && page.featured.src) || absoluteImage(page.headshot) || absoluteImage(portfolio[0] && portfolio[0].src), currentUser: ctx.currentUser, session: ctx.session, flash: flashFromQuery(ctx.query), body: page.body }));
   });
 };

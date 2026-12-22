@@ -38,7 +38,7 @@ test('public report form is rate limited, has a honeypot and never edits the lis
 });
 
 test('profiles and business pages link to the report form', () => {
-  assert.match(read('routes/public.js'), /\/report\?type=pro&amp;id=/);
+  assert.match(read('lib/profile-page.js'), /\/report\?type=pro&amp;id=/);
   assert.match(read('routes/shops.js'), /\/report\?type=shop&amp;id=/);
 });
 

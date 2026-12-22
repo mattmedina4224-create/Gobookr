@@ -10,7 +10,9 @@ test('following is discoverable from customer navigation and dashboard', () => {
   assert.match(read('routes/pro.js') + read('lib/pro-dashboard-view.js'), /href: '\/dashboard\/pro\/updates'/); // nav items live in lib/pro-dashboard-view.js
 });
 test('profile follow controls remain accessible on mobile and public updates are escaped', () => {
-  assert.match(read('routes/public.js'), /class="profile-follow-mobile">\$\{followHtml\}/);
+  // Follow sits with the updates it delivers (all screen sizes) and in the desktop booking card.
+  assert.match(read('lib/profile-page.js'), /<h2 id="pp-updates-h">Latest updates<\/h2>\$\{follow\}/);
+  assert.match(read('lib/profile-page.js'), /pp-follow">\$\{follow\}/);
   assert.match(read('public/following.css'), /max-width:640px/);
   assert.match(read('lib/following.js'), /aria-pressed="\$\{following\}"/);
   assert.match(read('lib/following.js'), /e\(update.message\)/);

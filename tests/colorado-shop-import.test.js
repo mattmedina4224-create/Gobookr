@@ -88,8 +88,8 @@ test('generated SQL is unclaimed, ownerless and guarded against duplicates', () 
 });
 
 test('search route includes category-tagged shops and hides closed ones', () => {
-  const src = fs.readFileSync(path.join(__dirname, '..', 'routes', 'public.js'), 'utf8');
-  assert.match(src, /EXISTS \(SELECT 1 FROM shop_categories sc WHERE sc\.shop_id = shops\.id AND sc\.category = \?\)/);
-  assert.match(src, /operational_status,'uncertain'\) <> 'closed'/);
+  const src = fs.readFileSync(path.join(__dirname, '..', 'lib', 'search-engine.js'), 'utf8');
+  assert.match(src, /EXISTS \(SELECT 1 FROM shop_categories sc WHERE sc\.shop_id = shops\.id AND sc\.category IN \(/);
+  assert.match(src, /COALESCE\(shops\.operational_status, 'uncertain'\) <> 'closed'/);
   assert.doesNotMatch(src, /if \(category \|\| resultType === 'professionals'\) businesses = \[\]/);
 });
