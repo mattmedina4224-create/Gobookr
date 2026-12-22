@@ -1,10 +1,10 @@
 {
  "state": "SC",
  "census_places": 472,
- "places_covered": 38,
- "place_coverage_pct": 8.1,
+ "places_covered": 36,
+ "place_coverage_pct": 7.6,
  "census_counties": 46,
- "counties_covered": 20,
+ "counties_covered": 18,
  "counties_uncovered": [
   "Abbeville County",
   "Allendale County",
@@ -18,6 +18,7 @@
   "Dillon County",
   "Edgefield County",
   "Fairfield County",
+  "Florence County",
   "Georgetown County",
   "Hampton County",
   "Jasper County",
@@ -31,6 +32,7 @@
   "Newberry County",
   "Orangeburg County",
   "Saluda County",
+  "Union County",
   "Williamsburg County"
  ],
  "communities_outside_census_places": [
@@ -46,58 +48,50 @@
  "top_covered_places": [
   {
    "name": "Greenville",
-   "shops": 59
+   "shops": 52
   },
   {
    "name": "Charleston",
-   "shops": 37
+   "shops": 35
   },
   {
    "name": "Columbia",
-   "shops": 26
+   "shops": 25
   },
   {
    "name": "Mount Pleasant",
-   "shops": 22
+   "shops": 20
   },
   {
    "name": "Spartanburg",
-   "shops": 13
-  },
-  {
-   "name": "Greer",
-   "shops": 8
+   "shops": 12
   },
   {
    "name": "Simpsonville",
    "shops": 8
   },
   {
-   "name": "Beaufort",
-   "shops": 8
+   "name": "Greer",
+   "shops": 7
   },
   {
    "name": "Lexington",
    "shops": 7
   },
   {
+   "name": "Beaufort",
+   "shops": 6
+  },
+  {
    "name": "Myrtle Beach",
-   "shops": 7
-  },
-  {
-   "name": "Aiken",
    "shops": 5
-  },
-  {
-   "name": "Summerville",
-   "shops": 5
-  },
-  {
-   "name": "Easley",
-   "shops": 4
   },
   {
    "name": "Clemson",
+   "shops": 4
+  },
+  {
+   "name": "Aiken",
    "shops": 4
   },
   {
@@ -105,16 +99,20 @@
    "shops": 4
   },
   {
+   "name": "Easley",
+   "shops": 3
+  },
+  {
    "name": "Seneca",
+   "shops": 3
+  },
+  {
+   "name": "Summerville",
    "shops": 3
   },
   {
    "name": "North Myrtle Beach",
    "shops": 3
-  },
-  {
-   "name": "Goose Creek",
-   "shops": 2
   },
   {
    "name": "Travelers Rest",
@@ -125,16 +123,12 @@
    "shops": 2
   },
   {
-   "name": "Conway",
-   "shops": 2
-  },
-  {
-   "name": "Mauldin",
-   "shops": 2
-  },
-  {
    "name": "Sumter",
    "shops": 2
+  },
+  {
+   "name": "Goose Creek",
+   "shops": 1
   },
   {
    "name": "Duncan",
@@ -157,6 +151,10 @@
    "shops": 1
   },
   {
+   "name": "Conway",
+   "shops": 1
+  },
+  {
    "name": "Landrum",
    "shops": 1
   },
@@ -169,15 +167,15 @@
    "shops": 1
   },
   {
+   "name": "Mauldin",
+   "shops": 1
+  },
+  {
    "name": "Hilton Head Island",
    "shops": 1
   },
   {
    "name": "Piedmont",
-   "shops": 1
-  },
-  {
-   "name": "Florence",
    "shops": 1
   },
   {
@@ -191,17 +189,13 @@
   {
    "name": "Greenwood",
    "shops": 1
-  },
-  {
-   "name": "Union",
-   "shops": 1
   }
  ],
  "uncovered_places_with_held_candidates": [
   {
    "name": "Woodruff",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 19
+   "held_candidates": 17
   },
   {
    "name": "Barnwell",
@@ -229,18 +223,13 @@
    "held_candidates": 9
   },
   {
-   "name": "Lancaster",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 9
-  },
-  {
    "name": "Surfside Beach",
    "type": "INCORPORATED PLACE",
    "held_candidates": 9
   },
   {
-   "name": "Boiling Springs",
-   "type": "CENSUS DESIGNATED PLACE",
+   "name": "Lancaster",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 8
   },
   {
@@ -254,14 +243,19 @@
    "held_candidates": 8
   },
   {
-   "name": "Lake City",
+   "name": "Boiling Springs",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Florence",
    "type": "INCORPORATED PLACE",
    "held_candidates": 7
   },
   {
-   "name": "Anderson",
+   "name": "Lake City",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 6
+   "held_candidates": 7
   },
   {
    "name": "Belton",
@@ -294,16 +288,6 @@
    "held_candidates": 6
   },
   {
-   "name": "West Columbia",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 6
-  },
-  {
-   "name": "Abbeville",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 5
-  },
-  {
    "name": "Blackville",
    "type": "INCORPORATED PLACE",
    "held_candidates": 5
@@ -314,17 +298,7 @@
    "held_candidates": 5
   },
   {
-   "name": "Denmark",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 5
-  },
-  {
    "name": "Hanahan",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 5
-  },
-  {
-   "name": "Orangeburg",
    "type": "INCORPORATED PLACE",
    "held_candidates": 5
   },
@@ -334,12 +308,27 @@
    "held_candidates": 5
   },
   {
+   "name": "St. Andrews",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 5
+  },
+  {
    "name": "Walhalla",
    "type": "INCORPORATED PLACE",
    "held_candidates": 5
   },
   {
-   "name": "Central",
+   "name": "West Columbia",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Anderson",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Denmark",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
@@ -354,12 +343,7 @@
    "held_candidates": 4
   },
   {
-   "name": "North Augusta",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "Pendleton",
+   "name": "Orangeburg",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
@@ -369,23 +353,18 @@
    "held_candidates": 4
   },
   {
-   "name": "St. Andrews",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 4
-  },
-  {
    "name": "Wade Hampton",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 4
   },
   {
-   "name": "Camden",
+   "name": "Abbeville",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "Carolina Forest",
-   "type": "CENSUS DESIGNATED PLACE",
+   "name": "Camden",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
   {
@@ -399,7 +378,17 @@
    "held_candidates": 3
   },
   {
+   "name": "North Augusta",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
    "name": "Olanta",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Pendleton",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
@@ -429,12 +418,12 @@
    "held_candidates": 2
   },
   {
-   "name": "Chesnee",
+   "name": "Central",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Forest Acres",
+   "name": "Chesnee",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -445,11 +434,6 @@
   },
   {
    "name": "Jonesville",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Kiawah Island",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -474,11 +458,6 @@
    "held_candidates": 2
   },
   {
-   "name": "Oak Grove",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 2
-  },
-  {
    "name": "Pawleys Island",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
@@ -489,12 +468,7 @@
    "held_candidates": 2
   },
   {
-   "name": "Sangaree",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "York",
+   "name": "Union",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -519,17 +493,27 @@
    "held_candidates": 1
   },
   {
+   "name": "Carolina Forest",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Conestee",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Cowpens",
-   "type": "INCORPORATED PLACE",
+   "name": "East Camden",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
    "name": "Eutawville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Forest Acres",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -544,7 +528,17 @@
    "held_candidates": 1
   },
   {
+   "name": "Graniteville",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Jenkinsville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Kiawah Island",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -579,8 +573,8 @@
    "held_candidates": 1
   },
   {
-   "name": "New Ellenton",
-   "type": "INCORPORATED PLACE",
+   "name": "Oak Grove",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
@@ -591,11 +585,6 @@
   {
    "name": "Pauline",
    "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Port Royal",
-   "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
@@ -614,12 +603,12 @@
    "held_candidates": 1
   },
   {
-   "name": "Scranton",
-   "type": "INCORPORATED PLACE",
+   "name": "Sangaree",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Sullivan's Island",
+   "name": "Scranton",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -649,11 +638,11 @@
    "held_candidates": 1
   },
   {
-   "name": "Woodfield",
-   "type": "CENSUS DESIGNATED PLACE",
+   "name": "York",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 343,
+ "uncovered_places_without_candidates": 346,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }

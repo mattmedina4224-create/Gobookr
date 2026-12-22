@@ -1,38 +1,38 @@
 {
- "http://www.ivysalonandspa.com/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 102
- },
  "https://urbannirvana.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 129
+  "ms": 113
+ },
+ "http://www.ivysalonandspa.com/": {
+  "status": "error",
+  "error": "UND_ERR_SOCKET",
+  "ms": 136
  },
  "https://www.nomadjamesbeauty.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 182
+  "ms": 147
  },
  "https://www.highwheelbarberco.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 314
+  "ms": 303
  },
  "https://sportclips.com/us-sc-goosecreek-sc206": {
   "status": "live",
   "http_status": 200,
-  "ms": 380
+  "ms": 348
  },
  "https://www.shearfaithstylestudio.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 376
+  "ms": 352
  },
  "https://www.liftlikeablonde.co/": {
   "status": "dead",
   "http_status": 404,
-  "ms": 252
+  "ms": 258
  },
  "http://www.dayspa4seasons.com/": {
   "status": "live",
@@ -42,274 +42,275 @@
  "https://www.alltheravesc.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 260
+  "ms": 291
  },
  "http://14krazor.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 95
- },
- "http://studioluxegreenville.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 66
+  "ms": 72
  },
  "https://www.greatclips.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 201
+  "ms": 176
  },
- "https://www.palmettohairsystemss.com/": {
+ "http://studioluxegreenville.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 57
- },
- "https://sixpencesalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.sixpencesalon.com/",
-  "ms": 550
+  "ms": 83
  },
  "http://www.scissorgirl.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "http://scissorgirl.com/",
-  "ms": 809
+  "ms": 649
+ },
+ "https://sixpencesalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.sixpencesalon.com/",
+  "ms": 480
+ },
+ "https://www.palmettohairsystemss.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 55
  },
  "http://oldcrowbarbers.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 31
+  "ms": 136
  },
  "https://haircutmennortheastcolumbiasc.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 70
+  "ms": 46
  },
  "https://www.mysalonsuite.com/greenville.html": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.mysalonsuite.com/greenville/",
-  "ms": 980
- },
- "https://salons.greatclips.com/us/sc/columbia/10254-two-notch-rd": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 303
- },
- "https://www.tigerlilybeautyco.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 112
+  "ms": 960
  },
  "https://megandiez.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 266
+  "ms": 182
+ },
+ "https://www.tigerlilybeautyco.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 174
  },
  "https://www.supercuts.com/locations/nearme/haircut/sc/clemson/1390-tiger-blvd/82841": {
   "status": "live",
   "http_status": 200,
-  "ms": 59
- },
- "https://www.circabarbershop.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 92
+  "ms": 119
  },
  "https://book.pigtailsandcrewcuts.com/shop_home/103323": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://book.pigtailsandcrewcuts.com/find?storeUnavailable=true",
-  "ms": 597
+  "ms": 579
+ },
+ "https://www.circabarbershop.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 130
+ },
+ "https://salons.greatclips.com/us/sc/columbia/10254-two-notch-rd": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 654
  },
  "https://salons.greatclips.com/us/sc/seneca/13440-clemson-blvd": {
   "status": "live",
   "http_status": 200,
-  "ms": 112
- },
- "https://www.jrothebarberstudio.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 81
+  "ms": 48
  },
  "https://www.londonhairstudiollc.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 52
+  "ms": 31
  },
  "https://hair-by-haley-109400.square.site/": {
   "status": "live",
   "http_status": 200,
-  "ms": 888
+  "ms": 851
  },
  "https://www.hairsalonmarketplace1.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 43
+  "ms": 31
+ },
+ "https://www.jrothebarberstudio.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 85
  },
  "https://hairitisinc.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 48
- },
- "https://bladesandbristlessc.com/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 72
- },
- "https://vbarbershop.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 411
- },
- "https://reggies-unique-cuts.edan.io/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 155
+  "ms": 51
  },
  "https://salons.greatclips.com/us/sc/greer/755-hammett-bridge-rd": {
   "status": "live",
   "http_status": 200,
-  "ms": 124
+  "ms": 18
+ },
+ "https://bladesandbristlessc.com/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 108
  },
  "https://www.mixsalonstudios.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 259
+  "ms": 73
+ },
+ "https://reggies-unique-cuts.edan.io/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 141
  },
  "https://creationhairstudiobyliz.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 194
+  "ms": 131
  },
- "https://www.elevationssalongreenville.com/": {
+ "https://vbarbershop.com/": {
   "status": "live",
   "http_status": 200,
-  "final_url": "https://elevationssalongreenville.com/",
-  "ms": 1986
- },
- "https://salonadelle.com/salon-in-greenville/": {
-  "status": "error",
-  "http_status": 521,
-  "ms": 161
+  "ms": 558
  },
  "https://salons.greatclips.com/us/sc/lexington/851-highway-378": {
   "status": "live",
   "http_status": 200,
-  "ms": 174
+  "ms": 19
  },
  "https://www.thegreenvillehairbar.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://thegreenvillehairbar.com/",
-  "ms": 121
+  "ms": 275
  },
  "https://www.theoxfordbarberco.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 105
+  "ms": 114
+ },
+ "https://www.elevationssalongreenville.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://elevationssalongreenville.com/",
+  "ms": 2266
  },
  "https://braidedtoperfection.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 76
+  "ms": 79
+ },
+ "https://www.brassbeardbarbershop.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 105
  },
  "https://sharkeyscutsforkids.com/locations/greenville/south-carolina-greenville/": {
   "status": "dead",
   "http_status": 404,
   "final_url": "https://www.sharkeyscutsforkids.com/locations/greenville/south-carolina-greenville/",
-  "ms": 539
- },
- "https://www.brassbeardbarbershop.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 87
+  "ms": 770
  },
  "https://haircutmenpelhamgreenvillesc.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 63
- },
- "https://www.blacksheepbarbershopgreer.com/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 42
+  "ms": 37
  },
  "https://hawkfade.com/greenville/": {
   "status": "live",
   "http_status": 200,
-  "ms": 273
+  "ms": 209
+ },
+ "https://www.blacksheepbarbershopgreer.com/": {
+  "status": "error",
+  "error": "UND_ERR_SOCKET",
+  "ms": 72
  },
  "https://www.themailroombarberco.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 289
- },
- "https://www.stylesconfidentialsc.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 82
+  "ms": 300
  },
  "https://www.braids-weaves.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 223
+  "ms": 184
+ },
+ "https://www.stylesconfidentialsc.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 118
  },
  "https://theknottyspot.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 95
+  "ms": 87
  },
  "https://www.kingsqueensbarberbeauty.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 112
+  "ms": 125
  },
  "https://nationalities-barbershop-salon.business.site/": {
   "status": "dead",
   "http_status": 404,
-  "ms": 196
- },
- "https://bjs-xclusive-kutz.business.site/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 208
+  "ms": 193
  },
  "https://www.katekandel.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 267
+  "ms": 230
+ },
+ "https://bjs-xclusive-kutz.business.site/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 162
  },
  "https://www.frontlinehairdesigns.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 107
- },
- "https://salons.greatclips.com/us/sc/columbia/4611-hardscrabble-rd": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 36
+  "ms": 122
  },
  "https://www.blushsalonsc.com/": {
   "status": "dead",
   "http_status": 404,
-  "ms": 124
+  "ms": 133
  },
- "https://www.millmainbarbershop.com/": {
+ "https://salons.greatclips.com/us/sc/columbia/4611-hardscrabble-rd": {
   "status": "live",
   "http_status": 200,
-  "ms": 164
+  "ms": 15
+ },
+ "https://eyeamprettyllc.as.me/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://eyeamprettyllc.as.me/schedule/22cec927",
+  "ms": 1051
  },
  "https://thebrassbeesalon.com/": {
   "status": "error",
   "error": "UND_ERR_SOCKET",
-  "ms": 61
+  "ms": 76
+ },
+ "https://www.millmainbarbershop.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 285
  },
  "https://www.maneandmagnolia.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 67
+  "ms": 98
  },
  "https://www.covenhaircraft.com/": {
   "status": "live",
@@ -319,885 +320,876 @@
  "https://carolinahairstudios.com/": {
   "status": "error",
   "error": "UND_ERR_SOCKET",
-  "ms": 49
+  "ms": 99
  },
  "https://www.barbershopcolumbia.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 353
+  "ms": 496
+ },
+ "https://teasehairupstate.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 2288
  },
  "https://www.bloomhairlounge.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 85
- },
- "https://casameka.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.casameka.com/",
-  "ms": 256
- },
- "https://eyeamprettyllc.as.me/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://eyeamprettyllc.as.me/schedule/22cec927",
-  "ms": 1250
+  "ms": 90
  },
  "https://www.cavemanhaircuts.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 90
- },
- "https://www.supercuts.com/locations/nearme/haircut/SC/MYRTLE-BEACH/825-3-MARKET-PLACE-DR/82536": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 10
- },
- "https://www.chopbarbershop.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 101
+  "ms": 295
  },
  "https://app.greatclips.com/salon/9073/": {
   "status": "live",
   "http_status": 200,
-  "ms": 323
+  "ms": 317
+ },
+ "https://www.supercuts.com/locations/nearme/haircut/SC/MYRTLE-BEACH/825-3-MARKET-PLACE-DR/82536": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 17
+ },
+ "https://www.chopbarbershop.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 80
  },
  "https://costcutterssc.com/salon/harbison-shopping-center/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://costcutterssc.com/",
-  "ms": 767
+  "ms": 991
  },
- "https://dieselbarbershop.com/": {
+ "https://casameka.com/": {
   "status": "live",
   "http_status": 200,
-  "final_url": "https://www.dieselbarbershop.com/",
-  "ms": 403
+  "final_url": "https://www.casameka.com/",
+  "ms": 950
  },
  "https://www.broadstreetbarbershop.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 78
- },
- "https://www.kellyhylton.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 81
- },
- "https://shearvintagesalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.shearvintagesalon.com/",
-  "ms": 2690
- },
- "https://teasehairupstate.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 2325
- },
- "https://charlestonhairandmakeup.com/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 64
+  "ms": 83
  },
  "https://www.mysalonsuite.com/charleston": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.mysalonsuite.com/charleston/",
-  "ms": 489
+  "ms": 573
+ },
+ "https://dieselbarbershop.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.dieselbarbershop.com/",
+  "ms": 631
+ },
+ "https://charlestonhairandmakeup.com/": {
+  "status": "error",
+  "error": "UND_ERR_SOCKET",
+  "ms": 70
+ },
+ "https://www.kellyhylton.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 86
  },
  "https://www.salonlargo.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 221
+  "ms": 228
  },
  "https://olliverluxhairsociety.com/": {
   "status": "error",
   "error": "UND_ERR_SOCKET",
-  "ms": 244
+  "ms": 127
  },
- "https://www.styleseat.com/crystalsamuel": {
+ "https://www.edenwestsalon.com/": {
   "status": "live",
   "http_status": 200,
-  "final_url": "https://www.styleseat.com/m/v/crystalsamuel",
-  "ms": 420
- },
- "https://www.tabularasacharleston.com/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 339
+  "ms": 93
  },
  "https://studentlife.cofc.edu/cougar-cutz.php": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://charleston.edu/office-student-life/",
-  "ms": 510
+  "ms": 299
  },
- "https://www.edenwestsalon.com/": {
+ "https://www.styleseat.com/crystalsamuel": {
   "status": "live",
   "http_status": 200,
-  "ms": 566
+  "final_url": "https://www.styleseat.com/m/v/crystalsamuel",
+  "ms": 320
  },
- "https://supercuts.com/": {
+ "https://www.tabularasacharleston.com/": {
+  "status": "error",
+  "error": "UND_ERR_SOCKET",
+  "ms": 154
+ },
+ "https://www.drybarshops.com/service/locator/detail/?slug=charleston": {
   "status": "live",
   "http_status": 200,
-  "final_url": "https://www.supercuts.com/",
-  "ms": 156
+  "ms": 266
  },
  "https://celebrityzbarbershop.com/north-charleston/dorchester-rd-100/": {
   "status": "dead",
   "http_status": 404,
   "final_url": "https://www.celebrityzbarbershop.com/north-charleston/dorchester-rd-100",
-  "ms": 432
+  "ms": 383
+ },
+ "https://supercuts.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.supercuts.com/",
+  "ms": 165
  },
  "https://www.kidsadventurecutz.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 13
- },
- "https://www.drybarshops.com/service/locator/detail/?slug=charleston": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 341
- },
- "https://salons.greatclips.com/us/sc/bluffton/103-buckwalter-place-blvd": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 89
+  "ms": 66
  },
  "https://www.canvashair.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 619
+  "ms": 602
+ },
+ "https://salons.greatclips.com/us/sc/bluffton/103-buckwalter-place-blvd": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 122
+ },
+ "https://www.harrisonjamessalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 574
+ },
+ "https://hairflow-109271.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 427
  },
  "https://www.ixartistry.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 72
+  "ms": 146
+ },
+ "https://saloninternationalofcharleston.com/": {
+  "status": "error",
+  "error": "UND_ERR_SOCKET",
+  "ms": 79
  },
  "https://www.thepurehairartistry.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.purehairartistry.com/",
-  "ms": 352
+  "ms": 344
  },
- "https://saloninternationalofcharleston.com/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 66
- },
- "https://hairflow-109271.square.site/": {
+ "https://shearvintagesalon.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 533
+  "final_url": "https://www.shearvintagesalon.com/",
+  "ms": 5255
  },
  "https://www.clippercrafthairco.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 116
+  "ms": 139
  },
  "https://www.bloomsaloncharleston.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 67
+  "ms": 106
  },
  "https://sportclips.com/us-aiken-whiskey-road-sc405": {
   "status": "live",
   "http_status": 200,
-  "ms": 280
- },
- "https://www.harrisonjamessalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 847
- },
- "https://www.vagaro.com/thepinkparrothair": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 2184
+  "ms": 267
  },
  "https://thehairvixens.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://shop.thehairvixens.com/",
-  "ms": 1087
- },
- "https://blomedry.com/mount-pleasant-sc/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 116
- },
- "https://marcmadness-barber-services.square.site/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 674
- },
- "https://www.causeys-barbershop.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 80
- },
- "https://elysiumsalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 542
- },
- "http://places.singleplatform.com/island-trendz/menu?ref=google": {
-  "status": "live",
-  "http_status": 202,
-  "ms": 108
+  "ms": 940
  },
  "https://willydominicanpapibarber.square.site/": {
   "status": "live",
   "http_status": 200,
-  "ms": 694
+  "ms": 373
+ },
+ "https://marcmadness-barber-services.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 633
+ },
+ "https://blomedry.com/mount-pleasant-sc/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 124
+ },
+ "https://www.causeys-barbershop.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 105
+ },
+ "https://elysiumsalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 520
+ },
+ "http://places.singleplatform.com/island-trendz/menu?ref=google": {
+  "status": "live",
+  "http_status": 202,
+  "ms": 113
  },
  "https://www.stella-nova.com/downtown-nav": {
   "status": "live",
   "http_status": 200,
-  "ms": 155
+  "ms": 88
  },
  "https://salons.greatclips.com/us/sc/beaufort/330-robert-smalls-pkwy": {
   "status": "live",
   "http_status": 200,
-  "ms": 222
+  "ms": 29
  },
  "https://barrellibarber.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 315
+  "ms": 263
  },
  "https://www.palmettofamilyhair.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://palmettofamilyhair.com/",
-  "ms": 139
- },
- "https://www.frankssalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 83
- },
- "https://gracesalonspasc.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 306
- },
- "https://julep.glossgenius.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 517
- },
- "https://www.saltandslatehairco.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 147
- },
- "https://www.kaiblondesalon.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 11
+  "ms": 197
  },
  "https://barbersofthelowcountry.com/beaufort-barbershop/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1086
- },
- "https://salons.greatclips.com/us/sc/myrtle-beach/1221-38th-ave-n": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 20
+  "ms": 1262
  },
  "https://www.solasalonstudios.com/salon-professional/laura-lane-northcutt": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://book.solasalonstudios.com/northhouse-salon/pro",
-  "ms": 1001
+  "ms": 1002
  },
- "https://lowcountrybarbershop.com/": {
+ "https://www.frankssalon.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 103
+  "ms": 119
  },
- "https://salons.greatclips.com/us/sc/conway/2709-church-st": {
+ "https://www.vagaro.com/thepinkparrothair": {
   "status": "live",
   "http_status": 200,
-  "ms": 133
- },
- "https://sheniqlystyled.as.me/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://sheniqlystyled.as.me/schedule/f300bf6f",
-  "ms": 1072
- },
- "https://beautifulsalon.co/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 42
- },
- "https://www.vagaro.com/thecutsalon": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1660
- },
- "https://thewhitehousesalon.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 28
- },
- "http://thespaat310.net/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 56
- },
- "https://firstclassbarbersgvillesc.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 44
- },
- "https://www.twenty4west.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 43
- },
- "https://www.palmettostylesalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 122
- },
- "https://kingsmangroomingstudio.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1190
+  "ms": 4244
  },
  "http://www.beeflowerhair.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.vagaro.com/beeflower",
-  "ms": 2752
+  "ms": 2004
+ },
+ "https://gracesalonspasc.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 280
+ },
+ "https://www.kaiblondesalon.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 50
+ },
+ "https://www.saltandslatehairco.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 197
+ },
+ "https://salons.greatclips.com/us/sc/myrtle-beach/1221-38th-ave-n": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 25
+ },
+ "https://julep.glossgenius.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 553
+ },
+ "https://lowcountrybarbershop.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 109
+ },
+ "https://salons.greatclips.com/us/sc/conway/2709-church-st": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 29
+ },
+ "https://www.vagaro.com/thecutsalon": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 2071
+ },
+ "https://colormesmiley.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 731
+ },
+ "https://beautifulsalon.co/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 73
+ },
+ "https://sheniqlystyled.as.me/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://sheniqlystyled.as.me/schedule/f300bf6f",
+  "ms": 1100
+ },
+ "https://thewhitehousesalon.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 66
+ },
+ "http://thespaat310.net/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 77
+ },
+ "https://firstclassbarbersgvillesc.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 101
+ },
+ "https://www.twenty4west.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 61
+ },
+ "https://www.palmettostylesalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 153
  },
  "http://libertyfinecuts.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 446
+  "ms": 454
+ },
+ "http://studio405parkway.publishpath.com/": {
+  "status": "error",
+  "error": "UND_ERR_CONNECT_TIMEOUT",
+  "ms": 10340
+ },
+ "https://nthakut.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 125
  },
  "https://www.salon401.co/about.html": {
   "status": "live",
   "http_status": 200,
-  "ms": 192
+  "ms": 182
  },
  "https://www.kristyhyde.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.kristyhydehair.com/",
-  "ms": 361
+  "ms": 467
  },
  "https://www.blushmidtownsalon.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 153
+  "ms": 110
  },
  "https://www.kbandcohairlounge.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://kbandcohairlounge.com/",
-  "ms": 392
- },
- "https://nthakut.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 273
- },
- "https://www.rusocialspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 118
+  "ms": 441
  },
  "https://thevillagesalonmtp.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 174
+  "ms": 206
  },
  "https://www.riverfallsspa.com/": {
   "status": "error",
   "error": "UND_ERR_SOCKET",
-  "ms": 94
+  "ms": 96
  },
- "https://blomedry.com/greenville-sc/": {
+ "https://kingsmangroomingstudio.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 21
+  "ms": 1779
  },
- "https://www.vagaro.com/buzzkillcuts": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 2089
- },
- "https://lexington-gentlemens-salon.square.site/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 381
+ "http://www.davidsonmane.com/": {
+  "status": "error",
+  "error": "UND_ERR_CONNECT_TIMEOUT",
+  "ms": 10235
  },
  "https://www.verbbeauty.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 153
+  "ms": 163
+ },
+ "https://www.vagaro.com/buzzkillcuts": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 2041
  },
  "https://riobodywax.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 154
+  "ms": 119
  },
  "https://www.avedacharleston.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 240
+  "ms": 276
  },
- "https://www.bluemercury.com/": {
+ "https://lexington-gentlemens-salon.square.site/": {
   "status": "live",
   "http_status": 200,
-  "final_url": "https://bluemercury.com/",
-  "ms": 572
+  "ms": 558
+ },
+ "https://www.southerncouturemakeup.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 147
  },
  "https://greenvillesc.spaviadayspa.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://spaviadayspa.com/locations/greenville-sc/",
-  "ms": 495
+  "ms": 408
  },
- "https://www.southerncouturemakeup.com/": {
+ "https://www.bluemercury.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 145
+  "final_url": "https://bluemercury.com/",
+  "ms": 584
  },
- "https://www.thebrowningstudio.net/": {
+ "https://www.lashbardowntown.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 102
+  "ms": 183
  },
  "https://salonsbyjc.com/location/south-carolina-greenville/": {
   "status": "live",
   "http_status": 200,
-  "ms": 209
- },
- "https://sweathouz.com/augusta-road-book-now/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 117
- },
- "http://princessnailssc.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 66
+  "ms": 278
  },
  "https://orchardnailspasc.com/": {
   "status": "dead",
   "error": "EAI_AGAIN",
-  "ms": 396
- },
- "http://sunrisenailspa.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 49
- },
- "https://magicnailsandbeauty.com/": {
-  "status": "error",
-  "error": "ECONNRESET",
-  "ms": 38
- },
- "https://shopgreenridge.com/directory/general/polished-at-greenridge/": {
-  "status": "error",
-  "http_status": 502,
-  "ms": 45
- },
- "https://www.ulta.com/stores/myrtle-beach-sc-276": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 425
+  "ms": 400
  },
  "https://www.ulta.com/stores/spartanburg-sc-609": {
   "status": "live",
   "http_status": 200,
-  "ms": 744
+  "ms": 515
  },
- "https://colormesmiley.square.site/": {
+ "https://www.thebrowningstudio.net/": {
   "status": "live",
   "http_status": 200,
-  "ms": 2501
+  "ms": 383
+ },
+ "http://princessnailssc.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 131
+ },
+ "http://sunrisenailspa.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 156
+ },
+ "https://www.ulta.com/stores/myrtle-beach-sc-276": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 397
+ },
+ "https://sweathouz.com/augusta-road-book-now/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 293
+ },
+ "https://magicnailsandbeauty.com/": {
+  "status": "error",
+  "error": "ECONNRESET",
+  "ms": 161
+ },
+ "https://shopgreenridge.com/directory/general/polished-at-greenridge/": {
+  "status": "error",
+  "http_status": 502,
+  "ms": 197
+ },
+ "https://www.ulta.com/stores/greenville-sc-192": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 312
+ },
+ "https://www.so2spa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://hyde.salon/",
+  "ms": 838
+ },
+ "https://www.ulta.com/stores/columbia-sc-462": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 204
+ },
+ "https://driftgreenville.com/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 156
  },
  "https://lavishnailsgreersc.com//": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://lavishnailsgreersc.com/",
-  "ms": 209
- },
- "https://www.purebalancefloatspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://cokhidotdaphk.com/",
-  "ms": 242
- },
- "https://www.ulta.com/stores/greenville-sc-192": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 413
- },
- "https://driftgreenville.com/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 105
- },
- "https://www.ulta.com/stores/columbia-sc-462": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 209
- },
- "https://brazilianwaxandspabyclaudia.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 250
- },
- "https://www.ulta.com/stores/mt-pleasant-sc-201": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 219
- },
- "https://hollywood-nails-duncan.edan.io/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 35
- },
- "https://www.elitemedspaandlaser.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 56
+  "ms": 538
  },
  "https://revivedaesthetics.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://thepushmed.com/",
-  "ms": 1023
- },
- "https://www.morrisjeanandfriends.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 42
+  "ms": 859
  },
  "https://www.buffcitysoap.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://buffcitysoap.com/",
-  "ms": 832
+  "ms": 650
+ },
+ "https://www.ulta.com/stores/mt-pleasant-sc-201": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 171
+ },
+ "https://hollywood-nails-duncan.edan.io/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 127
+ },
+ "https://brazilianwaxandspabyclaudia.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 293
+ },
+ "https://www.morrisjeanandfriends.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 92
+ },
+ "https://www.elitemedspaandlaser.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 117
  },
  "https://www.nicetobekneadedmassagesc.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
   "ms": 41
  },
- "http://studio405parkway.publishpath.com/": {
-  "status": "error",
-  "error": "UND_ERR_CONNECT_TIMEOUT",
-  "ms": 10300
- },
  "https://www.luxurynailsspasc.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 43
+  "ms": 72
  },
  "https://happynailsnorthmyrtlebeach.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 42
+  "ms": 59
+ },
+ "https://vintagehairstudio.us/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 124
  },
  "https://solarnailsspartanburg.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 43
+  "ms": 35
+ },
+ "https://www.ulta.com/stores/seneca-sc-1307": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 217
+ },
+ "https://balancemassageandspa.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 62
+ },
+ "https://sheilaselectrolysis.com/": {
+  "status": "error",
+  "error": "DEPTH_ZERO_SELF_SIGNED_CERT",
+  "ms": 94
  },
  "https://palmbeachtan.com/locations/SC/Cherrydale": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://palmbeachtan.com/locations/sc/cherrydale",
-  "ms": 865
+  "ms": 886
  },
- "https://www.ulta.com/stores/seneca-sc-1307": {
+ "https://www.purebalancefloatspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 234
- },
- "https://sheilaselectrolysis.com/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 51
- },
- "https://balancemassageandspa.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 55
- },
- "https://www.modavitasalonspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 268
+  "final_url": "https://doctornotemusic.com/",
+  "ms": 1064
  },
  "https://www.about-face.biz/": {
   "status": "dead",
   "http_status": 404,
-  "ms": 156
+  "ms": 104
  },
  "https://www.ulta.com/stores/greer-sc-1407": {
   "status": "live",
   "http_status": 200,
-  "ms": 227
+  "ms": 186
  },
- "http://www.davidsonmane.com/": {
-  "status": "error",
-  "error": "UND_ERR_CONNECT_TIMEOUT",
-  "ms": 10210
+ "https://www.modavitasalonspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 403
  },
  "https://www.queenbspasc.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 43
+  "ms": 46
  },
- "https://www.backto30.com/": {
+ "https://libertenails.com/": {
   "status": "live",
   "http_status": 200,
-  "final_url": "https://backto30.com/",
-  "ms": 319
+  "ms": 112
  },
  "https://www.ulta.com/stores/easley-sc-1621": {
   "status": "live",
   "http_status": 200,
-  "ms": 210
+  "ms": 202
+ },
+ "https://www.greenpapayasalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 111
  },
  "https://greenville.woodhousespas.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://locations.woodhousespas.com/south-carolina/greenville/1025-woodruff-rd/",
-  "ms": 401
- },
- "https://libertenails.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 104
- },
- "https://www.greenpapayasalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 98
- },
- "http://makeupbysri.com/": {
-  "status": "error",
-  "http_status": 500,
-  "ms": 592
- },
- "https://lavishnailspasimpsonville.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 192
- },
- "https://www.evolvegvl.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 131
+  "ms": 485
  },
  "https://mimosanailspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 160
+  "ms": 177
  },
- "https://mychicmd.com/": {
+ "https://www.backto30.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 228
+  "final_url": "https://backto30.com/",
+  "ms": 529
  },
- "https://dripworx.com/": {
+ "https://lavishnailspasimpsonville.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1469
+  "ms": 296
+ },
+ "https://www.evolvegvl.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 189
  },
  "https://locations.waxcenter.com/sc/greenville/greenville-0875.html": {
   "status": "live",
   "http_status": 200,
-  "ms": 275
+  "ms": 258
  },
- "https://www.ulta.com/stores/lexington-sc-1263": {
+ "https://mychicmd.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 212
+  "final_url": "https://mychicmd.com/password",
+  "ms": 441
+ },
+ "http://makeupbysri.com/": {
+  "status": "error",
+  "http_status": 500,
+  "ms": 981
  },
  "http://thilenailbar.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 46
+  "ms": 33
+ },
+ "https://www.ulta.com/stores/lexington-sc-1263": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 207
+ },
+ "https://dripworx.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1614
  },
  "https://nailcareatthecave.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.nailcareatthecave.com/",
-  "ms": 441
+  "ms": 395
  },
  "https://lvnailloungeandspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 149
- },
- "https://milanlaser.com/locations/sc/greenville/1140-woodruff-road": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1868
- },
- "https://www.platinumglo.online/": {
-  "status": "blocked",
-  "http_status": 403,
-  "final_url": "https://thefranciscoguide.com/generic/platinum-glo-yoni-and-beauty-bar/",
-  "ms": 209
+  "ms": 189
  },
  "https://www.spableudayspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 340
+  "ms": 308
+ },
+ "https://www.vagaro.com/us03/jeanmariesbrazilianbodywax": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1573
  },
  "https://amodnailspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 211
+  "ms": 256
  },
  "https://palmbeachtan.com/locations/SC/Lexington-851-US-378": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://palmbeachtan.com/locations/sc/lexington-851-us-378",
-  "ms": 514
+  "ms": 543
  },
  "https://www.skinbydaek.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 145
+  "ms": 143
  },
  "https://website--685107733141894206361-nailsalon.business.site/": {
   "status": "dead",
   "http_status": 404,
-  "ms": 157
+  "ms": 169
  },
- "https://www.artofaestheticsmedspa.com/": {
+ "https://www.platinumglo.online/": {
+  "status": "blocked",
+  "http_status": 403,
+  "final_url": "https://thefranciscoguide.com/generic/platinum-glo-yoni-and-beauty-bar/",
+  "ms": 483
+ },
+ "https://www.lovethebeautystudio.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 119
+ },
+ "https://www.salon-surreal.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 94
+  "ms": 594
  },
  "https://kutenail.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 41
+  "ms": 39
+ },
+ "https://www.artofaestheticsmedspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 142
+ },
+ "https://www.sparklenailspasc.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 298
  },
  "https://www.ulta.com/stores/greenville-sc-1427": {
   "status": "live",
   "http_status": 200,
-  "ms": 202
+  "ms": 213
  },
- "https://venusnailsspacolumbia.com/": {
+ "https://www.otanisstudios.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 371
+  "ms": 192
  },
  "https://alphanailspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 172
+  "ms": 211
  },
- "https://www.otanisstudios.com/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 106
+ "https://venusnailsspacolumbia.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 458
+ },
+ "http://elitedesignnails.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 94
+ },
+ "https://almarose.com/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 126
  },
  "https://ultratantoday.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://palmbeachtan.com/",
-  "ms": 427
- },
- "https://vintagehairstudio.us/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 2500
- },
- "https://www.vagaro.com/us03/jeanmariesbrazilianbodywax": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 2487
+  "ms": 331
  },
  "https://www.barebeautyloft.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 501
- },
- "https://almarose.com/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 154
- },
- "https://www.salon-surreal.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1211
- },
- "https://www.nextonspa.com/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 236
- },
- "http://elitedesignnails.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 346
- },
- "http://www.barebeautyinstitute.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.barebeautyinstitute.com/",
-  "ms": 878
+  "ms": 253
  },
  "https://nailbarsc.com/": {
   "status": "blocked",
   "http_status": 403,
-  "ms": 574
+  "ms": 209
  },
  "https://www.thealtarspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 360
+  "ms": 124
  },
- "https://www.ulta.com/stores/north-myrtle-beach-sc-1019": {
+ "https://caskay-esthetics.square.site/": {
   "status": "live",
   "http_status": 200,
-  "ms": 262
+  "ms": 441
  },
  "https://palmbeachtan.com/locations/SC/Village-at-Sandhill": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://palmbeachtan.com/locations/sc/village-at-sandhill",
-  "ms": 1129
+  "ms": 710
  },
- "https://caskay-esthetics.square.site/": {
+ "http://www.barebeautyinstitute.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1041
+  "final_url": "https://www.barebeautyinstitute.com/",
+  "ms": 798
  },
  "https://www.lespahiltonhead.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 947
+  "ms": 614
+ },
+ "https://www.ulta.com/stores/north-myrtle-beach-sc-1019": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 233
  },
  "https://www.ulta.com/stores/summerville-sc-425": {
   "status": "live",
   "http_status": 200,
-  "ms": 268
- },
- "https://exquisitenailsaiken.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 849
+  "ms": 172
  },
  "https://aloeveracosmetics.com/": {
   "status": "live",
@@ -1208,542 +1200,355 @@
   "status": "live",
   "http_status": 200,
   "final_url": "https://palmbeachtan.com/locations/sc/north-myrtle",
-  "ms": 531
+  "ms": 527
  },
  "https://thecinziaspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 393
+  "ms": 464
  },
- "https://queennailssc.com/": {
+ "https://thebeautiqueskinco.com/?y_source=1_MjMwNTk1OTEtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D": {
   "status": "live",
   "http_status": 200,
-  "ms": 187
+  "final_url": "https://spaashton.com/?y_source=1_MjMwNTk1OTEtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
+  "ms": 339
  },
- "https://www.sparklenailspasc.com/": {
+ "https://spaazure.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 2602
- },
- "https://flashnailsc.com/contact": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://flashnailsc.com/wp-content/uploads/2024/10/contact.jpg",
-  "ms": 1423
+  "ms": 281
  },
  "https://minktotal.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 310
+  "ms": 368
+ },
+ "https://charlestonplace.com/spa-wellness": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 248
+ },
+ "https://www.bellelina.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 127
  },
  "https://thenowmassage.com/downtown-greenville/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.thenowmassage.com/boutique/downtown-greenville",
-  "ms": 830
+  "ms": 1044
  },
- "https://spaazure.com/": {
+ "https://flashnailsc.com/contact": {
   "status": "live",
   "http_status": 200,
-  "ms": 288
- },
- "https://thebeautiqueskinco.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://spaashton.com/",
-  "ms": 497
- },
- "https://charlestonplace.com/spa-wellness": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 264
+  "final_url": "https://flashnailsc.com/wp-content/uploads/2024/10/contact.jpg",
+  "ms": 1442
  },
  "https://www.dannonkcollard.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 130
- },
- "https://www.bellelina.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 205
+  "ms": 212
  },
  "https://www.eastbaynailspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 251
+  "ms": 170
  },
  "https://www.sephora.com/happening/stores/charleston-king-street": {
   "status": "blocked",
   "http_status": 403,
-  "ms": 270
+  "ms": 227
  },
  "https://thenailplacechs.com/": {
   "status": "error",
   "error": "ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE",
-  "ms": 330
+  "ms": 104
+ },
+ "https://salonadelle.com/salon-in-greenville/": {
+  "status": "error",
+  "error": "TimeoutError",
+  "ms": 15001
+ },
+ "https://exquisitenailsaiken.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1927
  },
  "https://stores.bluemercury.com/sc/charleston/34797": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://stores.bluemercury.com/",
-  "ms": 590
+  "ms": 465
  },
  "https://www.saltspaandyoga.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 216
+  "ms": 117
  },
  "https://www.francismarionhotel.com/the-spa-of-charleston/": {
   "status": "live",
   "http_status": 200,
-  "ms": 471
- },
- "https://cosbar.com/pages/store-events-cos-bar-charleston": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 664
- },
- "https://gopronails.com/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 130
+  "ms": 293
  },
  "https://www.pinkdotbeautybar.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1082
+  "ms": 888
  },
- "https://www.studiorylee.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 395
- },
- "https://www.skinlabchs.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.mtpleasantdermatology.com/",
-  "ms": 771
- },
- "https://salonalexandria.com/": {
+ "https://gopronails.com/": {
   "status": "error",
   "error": "UND_ERR_SOCKET",
-  "ms": 384
+  "ms": 91
  },
- "https://www.blinkcharleston.com/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 328
- },
- "https://luxia.hayven.ai/": {
+ "https://www.earthlingdayspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 317
+  "ms": 769
+ },
+ "https://cosbar.com/pages/store-events-cos-bar-charleston": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 632
  },
  "https://www.mesalonanddayspa.com/": {
   "status": "blocked",
   "http_status": 403,
   "final_url": "https://www.dreezyworld.com/",
-  "ms": 4758
+  "ms": 3903
  },
- "https://www.tressessalonstudio.com/": {
+ "https://www.studiorylee.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 313
+  "ms": 343
  },
- "https://www.earthlingdayspa.com/": {
+ "https://www.skinlabchs.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1601
+  "final_url": "https://www.mtpleasantdermatology.com/",
+  "ms": 729
  },
- "https://www.restore.com/locations/sc-mt-pleasant-north-sc012": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 384
+ "https://commoncitizensalon.com/": {
+  "status": "error",
+  "error": "UND_ERR_SOCKET",
+  "ms": 485
+ },
+ "https://www.blinkcharleston.com/": {
+  "status": "error",
+  "error": "UND_ERR_SOCKET",
+  "ms": 500
+ },
+ "https://luxia.hayven.ai/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 551
  },
  "https://palmbeachtan.com/locations/SC/The-Market-Oakland": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://palmbeachtan.com/locations/sc/the-market-oakland",
-  "ms": 533
+  "ms": 515
+ },
+ "https://www.tressessalonstudio.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 671
+ },
+ "https://www.restore.com/locations/sc-mt-pleasant-north-sc012": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 707
  },
  "https://www.pure-electrolysis.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 474
- },
- "https://modernnailsmountpleasant.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 593
+  "ms": 709
  },
  "https://locations.woodhousespas.com/dir/sc/charleston/10-westedge-st.": {
   "status": "dead",
   "http_status": 404,
-  "ms": 394
+  "ms": 727
  },
- "https://amazingnailsspa.com/": {
+ "https://modernnailsmountpleasant.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 393
+  "ms": 1087
  },
  "https://soltwellness.com/": {
   "status": "error",
   "error": "UND_ERR_SOCKET",
-  "ms": 359
- },
- "https://majesticnailscharleston.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 506
- },
- "https://nailssodepcharleston.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 152
- },
- "https://stylishnails2114.com/": {
-  "status": "dead",
-  "error": "EAI_AGAIN",
-  "ms": 1729
+  "ms": 315
  },
  "https://freecoatnails.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 850
+  "ms": 873
+ },
+ "https://amazingnailsspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 599
+ },
+ "https://majesticnailscharleston.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 463
+ },
+ "https://stylishnails2114.com/": {
+  "status": "dead",
+  "error": "EAI_AGAIN",
+  "ms": 1794
+ },
+ "http://phenixsalonsuites-sc.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1611
  },
  "https://www.restore.com/locations/sc-south-mt-pleasant-sc004": {
   "status": "live",
   "http_status": 200,
-  "ms": 22
+  "ms": 53
+ },
+ "https://nailssodepcharleston.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 263
  },
  "https://lanailsunlimited.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 751
+  "ms": 555
+ },
+ "https://ovme.com/pages/patriots-plaza-mt-pleasant-sc": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 297
+ },
+ "https://alchemywest.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 101
+ },
+ "https://www.radiantrays.co/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 494
  },
  "https://thebestnailbar.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 467
+  "ms": 503
  },
  "https://www.waxingthecity.com/locations/w137/us/sc/mount-pleasant": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.waxingthecity.com/locations/w137/us/sc/mount-pleasant/",
-  "ms": 327
- },
- "https://ovme.com/pages/patriots-plaza-mt-pleasant-sc": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 441
- },
- "https://inails4906.simplepos.us/new-home": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 202
- },
- "https://www.ulta.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 65
- },
- "http://nailstudioofnorthaugusta.com/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 72
- },
- "https://www.skynchic.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 401
- },
- "https://www.radiantrays.co/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 969
- },
- "https://alchemywest.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 66
- },
- "https://maynailsalonandspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 205
+  "ms": 430
  },
  "https://www.ulta.com/stores/columbia-sc-207": {
   "status": "live",
   "http_status": 200,
-  "ms": 211
- },
- "https://palmbeachtan.com/locations/SC/Myrtle-Beach/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://palmbeachtan.com/locations/sc/myrtle-beach",
-  "ms": 537
+  "ms": 271
  },
  "https://www.ulta.com/stores/rock-hill-sc-737": {
   "status": "live",
   "http_status": 200,
-  "ms": 296
- },
- "https://noirethenailbarmountpleasant.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 944
- },
- "https://thehiddentrough.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 605
- },
- "http://phenixsalonsuites-sc.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 2343
- },
- "https://www.exquisitenailsfranklin.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://exquisitenailsfranklin.com/",
-  "ms": 239
+  "ms": 213
  },
  "https://www.oasedayspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 253
+  "ms": 96
+ },
+ "https://www.skynchic.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 526
  },
  "https://www.spaataryaplace.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 271
- },
- "https://www.ulta.com/stores/myrtle-beach-sc-1034": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 218
- },
- "https://grandnailslexington.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 111
+  "ms": 41
  },
  "https://pureonmain.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.pureonmain.com/",
-  "ms": 417
+  "ms": 299
+ },
+ "https://grandnailslexington.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 82
  },
  "https://theaolifestyle.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.theaolifestyle.com/",
-  "ms": 441
- },
- "https://www.totalitymed.com/location/downtown-charleston": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.totalitymed.com/location/downtown-charleston/",
-  "ms": 2046
- },
- "https://naturalfarmacy.net/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 68
- },
- "https://www.ulta.com/stores/greenwood-sc-1002": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 234
- },
- "https://www.ulta.com/stores/sumter-sc-1569": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 227
- },
- "https://www.ulta.com/stores/indian-land-sc-1352": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 207
- },
- "http://advancemassagesc.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 43
- },
- "https://lushlanguage.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 196
- },
- "https://www.trudieharris.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 110
- },
- "https://handandstone.com/locations/lexington-2/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 274
- },
- "https://www.vagaro.com/graffitibodywax": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://mysite.vagaro.com/graffitibodywax",
-  "ms": 1681
- },
- "https://palmbeachtan.com/locations/SC/Irmo-Saint-Andrews-Road": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://palmbeachtan.com/locations/sc/irmo-saint-andrews-road",
-  "ms": 734
- },
- "https://www.trilogysalon-spa.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 144
- },
- "https://www.recklesshearttattoo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 279
- },
- "https://simplymassagegreenville.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 182
- },
- "https://www.blindtigertattoo.co/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 218
- },
- "https://www.ouchstudios.com/": {
-  "status": "blocked",
-  "http_status": 403,
-  "final_url": "https://www.hugedomains.com/domain_profile.cfm?d=ouchstudios.com",
-  "ms": 161
- },
- "https://rawbodypiercing.com/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 76
- },
- "https://www.handandstonegreenville.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "http://handandstone.com/locations/greenville/",
-  "ms": 864
- },
- "https://www.copperfinchtattoo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 211
- },
- "https://www.handandstonegreer.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "http://handandstone.com/locations/greer/",
-  "ms": 623
- },
- "https://new-lotus-therapy.business.site/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 127
- },
- "https://www.lotusmassagegreenville.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 89
- },
- "https://inkslingersgreer.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 124
- },
- "https://www.silverserpenttattoos.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 144
- },
- "https://www.myrtlebeachink.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 116
- },
- "https://elementsmassage.com/mount-pleasant": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 177
- },
- "https://www.montage.com/palmettobluff/spa/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 49
- },
- "https://www.mainstreetstudiotattoo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://mainstreetstudiotattoo.com/",
-  "ms": 1082
+  "ms": 261
  },
  "https://www.eatatbasil.com/columbia/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://eatatbasil.com/columbia-temporarily-closed/",
-  "ms": 1792
+  "ms": 454
  },
- "https://inksclusivetattoostudio.square.site/": {
+ "https://www.ulta.com/stores/myrtle-beach-sc-1034": {
   "status": "live",
   "http_status": 200,
-  "ms": 357
+  "ms": 232
  },
- "https://www.beaufortmassagetherapy.com/": {
+ "https://www.ulta.com/stores/sumter-sc-1569": {
   "status": "live",
   "http_status": 200,
-  "ms": 128
+  "ms": 195
  },
- "https://www.effervescenceyogaspasc.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 35
- },
- "https://square.site/book/1D5XD81CV00Q5/truth-n-art-tattoo-and-art-gallery-spartanburg-sc": {
+ "https://www.ulta.com/stores/greenwood-sc-1002": {
   "status": "live",
   "http_status": 200,
-  "ms": 394
+  "ms": 226
  },
- "https://greenvillefitnessrehab.com/": {
-  "status": "error",
-  "http_status": 502,
-  "ms": 303
- },
- "https://oceantidesmassagestudio.massagetherapy.com/": {
+ "https://naturalfarmacy.net/": {
   "status": "live",
   "http_status": 200,
-  "ms": 447
+  "ms": 78
  },
- "https://purplelotusbodyart.com/": {
+ "https://www.ulta.com/stores/indian-land-sc-1352": {
   "status": "live",
   "http_status": 200,
-  "ms": 626
+  "ms": 220
  },
- "https://app.inkzup.com/shops?add_booking=1745385926280x175545175848517630": {
+ "https://palmbeachtan.com/locations/SC/Irmo-Saint-Andrews-Road": {
   "status": "live",
   "http_status": 200,
-  "ms": 1223
+  "final_url": "https://palmbeachtan.com/locations/sc/irmo-saint-andrews-road",
+  "ms": 536
+ },
+ "https://maynailsalonandspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 261
+ },
+ "https://noirethenailbarmountpleasant.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1259
+ },
+ "https://www.exquisitenailsfranklin.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://exquisitenailsfranklin.com/",
+  "ms": 1029
  },
  "http://bangssalonbeaufort.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "http://www.bangssalonbeaufort.com/",
-  "ms": 2679
+  "ms": 2467
  },
- "https://www.herotattoo.com/south-carolina/conway-tattoo-shop/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1611
+ "https://www.totalitymed.com/location/downtown-charleston": {
+  "status": "error",
+  "error": "TimeoutError",
+  "ms": 15001
  }
 }
