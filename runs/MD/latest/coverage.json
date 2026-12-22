@@ -1,37 +1,34 @@
 {
  "state": "MD",
  "census_places": 532,
- "places_covered": 90,
- "place_coverage_pct": 16.9,
+ "places_covered": 81,
+ "place_coverage_pct": 15.2,
  "census_counties": 24,
- "counties_covered": 22,
+ "counties_covered": 21,
  "counties_uncovered": [
+  "Dorchester County",
   "Kent County",
   "Somerset County"
  ],
  "communities_outside_census_places": [
   {
    "city": "Nottingham",
-   "shops": 10
-  },
-  {
-   "city": "Forest Hill",
-   "shops": 6
+   "shops": 9
   },
   {
    "city": "Clarksville",
-   "shops": 4
+   "shops": 3
   },
   {
-   "city": "Halethorpe",
-   "shops": 2
-  },
-  {
-   "city": "Linthicum Heights",
+   "city": "Forest Hill",
    "shops": 2
   },
   {
    "city": "Loch Raven",
+   "shops": 2
+  },
+  {
+   "city": "Halethorpe",
    "shops": 2
   },
   {
@@ -55,6 +52,18 @@
    "shops": 1
   },
   {
+   "city": "Raspeburg",
+   "shops": 1
+  },
+  {
+   "city": "Conowingo",
+   "shops": 1
+  },
+  {
+   "city": "Linthicum Heights",
+   "shops": 1
+  },
+  {
    "city": "Govans",
    "shops": 1
   },
@@ -63,49 +72,25 @@
    "shops": 1
   },
   {
-   "city": "Sandy Spring",
-   "shops": 1
-  },
-  {
    "city": "Hanover",
-   "shops": 1
-  },
-  {
-   "city": "Raspeburg",
-   "shops": 1
-  },
-  {
-   "city": "Conowingo",
    "shops": 1
   }
  ],
  "top_covered_places": [
   {
-   "name": "Bel Air",
-   "shops": 47
+   "name": "Baltimore",
+   "shops": 33
   },
   {
-   "name": "Baltimore",
-   "shops": 45
+   "name": "Bel Air",
+   "shops": 30
   },
   {
    "name": "Glen Burnie",
-   "shops": 17
-  },
-  {
-   "name": "Rockville",
-   "shops": 12
+   "shops": 13
   },
   {
    "name": "Lutherville",
-   "shops": 11
-  },
-  {
-   "name": "Silver Spring",
-   "shops": 11
-  },
-  {
-   "name": "Laurel",
    "shops": 10
   },
   {
@@ -113,55 +98,43 @@
    "shops": 10
   },
   {
+   "name": "Laurel",
+   "shops": 9
+  },
+  {
    "name": "Annapolis",
-   "shops": 10
+   "shops": 9
   },
   {
-   "name": "Columbia",
+   "name": "Rockville",
    "shops": 8
-  },
-  {
-   "name": "Abingdon",
-   "shops": 7
-  },
-  {
-   "name": "Edgewood",
-   "shops": 7
-  },
-  {
-   "name": "Frederick",
-   "shops": 7
-  },
-  {
-   "name": "Westminster",
-   "shops": 6
-  },
-  {
-   "name": "Hagerstown",
-   "shops": 6
-  },
-  {
-   "name": "Pasadena",
-   "shops": 6
   },
   {
    "name": "Prince Frederick",
    "shops": 5
   },
   {
-   "name": "College Park",
+   "name": "Columbia",
    "shops": 5
   },
   {
-   "name": "Perry Hall",
+   "name": "Westminster",
    "shops": 5
   },
   {
-   "name": "Gaithersburg",
+   "name": "Edgewood",
    "shops": 5
   },
   {
-   "name": "Bethesda",
+   "name": "Frederick",
+   "shops": 5
+  },
+  {
+   "name": "Silver Spring",
+   "shops": 5
+  },
+  {
+   "name": "Pasadena",
    "shops": 5
   },
   {
@@ -173,7 +146,19 @@
    "shops": 4
   },
   {
+   "name": "Abingdon",
+   "shops": 4
+  },
+  {
+   "name": "College Park",
+   "shops": 4
+  },
+  {
    "name": "Hyattsville",
+   "shops": 4
+  },
+  {
+   "name": "Perry Hall",
    "shops": 4
   },
   {
@@ -181,19 +166,15 @@
    "shops": 4
   },
   {
-   "name": "Potomac",
-   "shops": 4
-  },
-  {
    "name": "Lusby",
    "shops": 3
   },
   {
-   "name": "Riverdale Park",
+   "name": "Parkville",
    "shops": 3
   },
   {
-   "name": "Parkville",
+   "name": "Gaithersburg",
    "shops": 3
   },
   {
@@ -209,35 +190,51 @@
    "shops": 3
   },
   {
-   "name": "Aberdeen",
+   "name": "Hagerstown",
    "shops": 3
   },
   {
-   "name": "Cockeysville",
-   "shops": 3
-  },
-  {
-   "name": "Waldorf",
-   "shops": 3
-  },
-  {
-   "name": "Oakland",
-   "shops": 3
-  },
-  {
-   "name": "Elkton",
-   "shops": 3
-  },
-  {
-   "name": "White Marsh",
-   "shops": 3
-  },
-  {
-   "name": "Kensington",
+   "name": "Riverdale Park",
    "shops": 2
   },
   {
-   "name": "Berlin",
+   "name": "Aberdeen",
+   "shops": 2
+  },
+  {
+   "name": "Denton",
+   "shops": 2
+  },
+  {
+   "name": "Ballenger Creek",
+   "shops": 2
+  },
+  {
+   "name": "Cockeysville",
+   "shops": 2
+  },
+  {
+   "name": "Severn",
+   "shops": 2
+  },
+  {
+   "name": "Fulton",
+   "shops": 2
+  },
+  {
+   "name": "Oakland",
+   "shops": 2
+  },
+  {
+   "name": "Elkton",
+   "shops": 2
+  },
+  {
+   "name": "Catonsville",
+   "shops": 2
+  },
+  {
+   "name": "Elkridge",
    "shops": 2
   }
  ],
@@ -245,60 +242,60 @@
   {
    "name": "Essex",
    "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 33
+   "held_candidates": 26
   },
   {
-   "name": "Middle River",
+   "name": "Bethesda",
    "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 18
+   "held_candidates": 21
+  },
+  {
+   "name": "Towson",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 17
   },
   {
    "name": "Takoma Park",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 16
+   "held_candidates": 15
   },
   {
-   "name": "Carney",
+   "name": "Middle River",
    "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 11
-  },
-  {
-   "name": "Severna Park",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 10
+   "held_candidates": 12
   },
   {
    "name": "Mount Airy",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 9
+   "held_candidates": 8
   },
   {
-   "name": "Urbana",
+   "name": "Severna Park",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 8
   },
   {
-   "name": "Crofton",
+   "name": "Rising Sun",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Rosedale",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 7
   },
   {
-   "name": "Wheaton",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 7
+   "name": "Cambridge",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
   },
   {
-   "name": "Clarksburg",
+   "name": "Odenton",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 6
   },
   {
-   "name": "Fort Washington",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 5
-  },
-  {
-   "name": "Kettering",
+   "name": "Carney",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 5
   },
@@ -308,18 +305,18 @@
    "held_candidates": 5
   },
   {
-   "name": "Woodlawn",
+   "name": "Urbana",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 5
   },
   {
-   "name": "Burtonsville",
+   "name": "Aspen Hill",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 4
   },
   {
-   "name": "Capitol Heights",
-   "type": "INCORPORATED PLACE",
+   "name": "Burtonsville",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 4
   },
   {
@@ -333,27 +330,22 @@
    "held_candidates": 4
   },
   {
+   "name": "Fort Washington",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 4
+  },
+  {
    "name": "Frostburg",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
   {
-   "name": "Glenn Dale",
+   "name": "Jessup",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 4
   },
   {
-   "name": "Maryland City",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "Savage",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "Suitland",
+   "name": "Kettering",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 4
   },
@@ -363,7 +355,17 @@
    "held_candidates": 4
   },
   {
-   "name": "Aspen Hill",
+   "name": "Wheaton",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Woodlawn",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Bel Air North",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 3
   },
@@ -373,28 +375,28 @@
    "held_candidates": 3
   },
   {
-   "name": "Chesapeake Beach",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
    "name": "Chillum",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "Deale",
+   "name": "Clarksburg",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "Friendship Heights Village",
+   "name": "Crofton",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "Garrison",
+   "name": "Glenn Dale",
    "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Greenbelt",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
   {
@@ -403,23 +405,18 @@
    "held_candidates": 3
   },
   {
-   "name": "Pocomoke City",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
    "name": "Poolesville",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "Randallstown",
+   "name": "Redland",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "Thurmont",
-   "type": "INCORPORATED PLACE",
+   "name": "Wildewood",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 3
   },
   {
@@ -438,37 +435,27 @@
    "held_candidates": 2
   },
   {
-   "name": "Bel Air North",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Brandywine",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 2
-  },
-  {
    "name": "Burnt Mills",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Camp Springs",
+   "name": "Capitol Heights",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Chesapeake Beach",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Friendship Heights Village",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Fruitland",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Glenarden",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Jarrettsville",
+   "name": "Garrison",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 2
   },
@@ -493,7 +480,7 @@
    "held_candidates": 2
   },
   {
-   "name": "Linthicum",
+   "name": "Maryland City",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 2
   },
@@ -513,18 +500,33 @@
    "held_candidates": 2
   },
   {
+   "name": "North Kensington",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Pocomoke City",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
    "name": "Queenstown",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Redland",
+   "name": "Randallstown",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Wildewood",
+   "name": "Suitland",
    "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Thurmont",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
@@ -533,7 +535,7 @@
    "held_candidates": 1
   },
   {
-   "name": "Brooklyn Park",
+   "name": "Brandywine",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
@@ -548,6 +550,11 @@
    "held_candidates": 1
   },
   {
+   "name": "Camp Springs",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Chester",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
@@ -558,17 +565,7 @@
    "held_candidates": 1
   },
   {
-   "name": "Chevy Chase",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Clinton",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Cloverly",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
@@ -583,7 +580,7 @@
    "held_candidates": 1
   },
   {
-   "name": "Eckhart Mines",
+   "name": "Deale",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
@@ -593,8 +590,13 @@
    "held_candidates": 1
   },
   {
-   "name": "Green Valley",
-   "type": "CENSUS DESIGNATED PLACE",
+   "name": "Fruitland",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Glenarden",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
@@ -609,16 +611,6 @@
   },
   {
    "name": "Highland",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Hillandale",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Huntingtown",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
@@ -638,6 +630,11 @@
    "held_candidates": 1
   },
   {
+   "name": "Linthicum",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Martin's Additions",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
@@ -650,36 +647,6 @@
   {
    "name": "Mount Rainier",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "National Harbor",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "New Market",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "North Kensington",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Ocean Pines",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Owings",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Oxon Hill",
-   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
@@ -698,17 +665,17 @@
    "held_candidates": 1
   },
   {
+   "name": "Savage",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Seabrook",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
    "name": "Shady Side",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "South Laurel",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
@@ -728,11 +695,6 @@
    "held_candidates": 1
   },
   {
-   "name": "Union Bridge",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Upper Marlboro",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
@@ -746,18 +708,8 @@
    "name": "West Ocean City",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
-  },
-  {
-   "name": "White Oak",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Woodsboro",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 339,
+ "uncovered_places_without_candidates": 357,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }

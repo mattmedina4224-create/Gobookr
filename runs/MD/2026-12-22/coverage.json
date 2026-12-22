@@ -1,0 +1,715 @@
+{
+ "state": "MD",
+ "census_places": 532,
+ "places_covered": 81,
+ "place_coverage_pct": 15.2,
+ "census_counties": 24,
+ "counties_covered": 21,
+ "counties_uncovered": [
+  "Dorchester County",
+  "Kent County",
+  "Somerset County"
+ ],
+ "communities_outside_census_places": [
+  {
+   "city": "Nottingham",
+   "shops": 9
+  },
+  {
+   "city": "Clarksville",
+   "shops": 3
+  },
+  {
+   "city": "Forest Hill",
+   "shops": 2
+  },
+  {
+   "city": "Loch Raven",
+   "shops": 2
+  },
+  {
+   "city": "Halethorpe",
+   "shops": 2
+  },
+  {
+   "city": "Mount Washington",
+   "shops": 1
+  },
+  {
+   "city": "Phoenix",
+   "shops": 1
+  },
+  {
+   "city": "Belcamp",
+   "shops": 1
+  },
+  {
+   "city": "Churchville",
+   "shops": 1
+  },
+  {
+   "city": "Glenwood",
+   "shops": 1
+  },
+  {
+   "city": "Raspeburg",
+   "shops": 1
+  },
+  {
+   "city": "Conowingo",
+   "shops": 1
+  },
+  {
+   "city": "Linthicum Heights",
+   "shops": 1
+  },
+  {
+   "city": "Govans",
+   "shops": 1
+  },
+  {
+   "city": "Joppa",
+   "shops": 1
+  },
+  {
+   "city": "Hanover",
+   "shops": 1
+  }
+ ],
+ "top_covered_places": [
+  {
+   "name": "Baltimore",
+   "shops": 33
+  },
+  {
+   "name": "Bel Air",
+   "shops": 30
+  },
+  {
+   "name": "Glen Burnie",
+   "shops": 13
+  },
+  {
+   "name": "Lutherville",
+   "shops": 10
+  },
+  {
+   "name": "Ellicott City",
+   "shops": 10
+  },
+  {
+   "name": "Laurel",
+   "shops": 9
+  },
+  {
+   "name": "Annapolis",
+   "shops": 9
+  },
+  {
+   "name": "Rockville",
+   "shops": 8
+  },
+  {
+   "name": "Prince Frederick",
+   "shops": 5
+  },
+  {
+   "name": "Columbia",
+   "shops": 5
+  },
+  {
+   "name": "Westminster",
+   "shops": 5
+  },
+  {
+   "name": "Edgewood",
+   "shops": 5
+  },
+  {
+   "name": "Frederick",
+   "shops": 5
+  },
+  {
+   "name": "Silver Spring",
+   "shops": 5
+  },
+  {
+   "name": "Pasadena",
+   "shops": 5
+  },
+  {
+   "name": "Fallston",
+   "shops": 4
+  },
+  {
+   "name": "Edgewater",
+   "shops": 4
+  },
+  {
+   "name": "Abingdon",
+   "shops": 4
+  },
+  {
+   "name": "College Park",
+   "shops": 4
+  },
+  {
+   "name": "Hyattsville",
+   "shops": 4
+  },
+  {
+   "name": "Perry Hall",
+   "shops": 4
+  },
+  {
+   "name": "Perryville",
+   "shops": 4
+  },
+  {
+   "name": "Lusby",
+   "shops": 3
+  },
+  {
+   "name": "Parkville",
+   "shops": 3
+  },
+  {
+   "name": "Gaithersburg",
+   "shops": 3
+  },
+  {
+   "name": "Eldersburg",
+   "shops": 3
+  },
+  {
+   "name": "Ilchester",
+   "shops": 3
+  },
+  {
+   "name": "North East",
+   "shops": 3
+  },
+  {
+   "name": "Hagerstown",
+   "shops": 3
+  },
+  {
+   "name": "Riverdale Park",
+   "shops": 2
+  },
+  {
+   "name": "Aberdeen",
+   "shops": 2
+  },
+  {
+   "name": "Denton",
+   "shops": 2
+  },
+  {
+   "name": "Ballenger Creek",
+   "shops": 2
+  },
+  {
+   "name": "Cockeysville",
+   "shops": 2
+  },
+  {
+   "name": "Severn",
+   "shops": 2
+  },
+  {
+   "name": "Fulton",
+   "shops": 2
+  },
+  {
+   "name": "Oakland",
+   "shops": 2
+  },
+  {
+   "name": "Elkton",
+   "shops": 2
+  },
+  {
+   "name": "Catonsville",
+   "shops": 2
+  },
+  {
+   "name": "Elkridge",
+   "shops": 2
+  }
+ ],
+ "uncovered_places_with_held_candidates": [
+  {
+   "name": "Essex",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 26
+  },
+  {
+   "name": "Bethesda",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 21
+  },
+  {
+   "name": "Towson",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 17
+  },
+  {
+   "name": "Takoma Park",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 15
+  },
+  {
+   "name": "Middle River",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 12
+  },
+  {
+   "name": "Mount Airy",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 8
+  },
+  {
+   "name": "Severna Park",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 8
+  },
+  {
+   "name": "Rising Sun",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Rosedale",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Cambridge",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Odenton",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Carney",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Reisterstown",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Urbana",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Aspen Hill",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Burtonsville",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Colesville",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Damascus",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Fort Washington",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Frostburg",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Jessup",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Kettering",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Westernport",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Wheaton",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Woodlawn",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Bel Air North",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Brunswick",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Chillum",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Clarksburg",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Crofton",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Glenn Dale",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Greenbelt",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Langley Park",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Poolesville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Redland",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Wildewood",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Adelphi",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Arnold",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Ashton-Sandy Spring",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Burnt Mills",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Capitol Heights",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Chesapeake Beach",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Friendship Heights Village",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Garrison",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Jefferson",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Kemp Mill",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "La Plata",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Leonardtown",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Maryland City",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Milford Mill",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Morningside",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Mountain Lake Park",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "North Kensington",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Pocomoke City",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Queenstown",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Randallstown",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Suitland",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Thurmont",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Bowleys Quarters",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Brandywine",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Cabin John",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Calverton",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Camp Springs",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Chester",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Chestertown",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Clinton",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Colmar Manor",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Crownsville",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Deale",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Ellerslie",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Fruitland",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Glenarden",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Halfway",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Hebron",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Highland",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Hurlock",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Lake Shore",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Leisure World",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Linthicum",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Martin's Additions",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Midland",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Mount Rainier",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Pleasant Hills",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Preston",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Queensland",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Savage",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Seabrook",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Shady Side",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "St. Michaels",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Stevensville",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Taneytown",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Upper Marlboro",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Vienna",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "West Ocean City",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  }
+ ],
+ "uncovered_places_without_candidates": 357,
+ "source": "U.S. Census Bureau 2020 place-by-county and county code files"
+}
