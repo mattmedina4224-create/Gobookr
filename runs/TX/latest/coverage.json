@@ -1,8 +1,8 @@
 {
  "state": "TX",
  "census_places": 1837,
- "places_covered": 927,
- "place_coverage_pct": 50.5,
+ "places_covered": 926,
+ "place_coverage_pct": 50.4,
  "census_counties": 254,
  "counties_covered": 243,
  "counties_uncovered": [
@@ -21,15 +21,15 @@
  "communities_outside_census_places": [
   {
    "city": "Cypress",
-   "shops": 316
+   "shops": 314
   },
   {
    "city": "New Caney",
-   "shops": 70
+   "shops": 71
   },
   {
    "city": "Kingwood",
-   "shops": 61
+   "shops": 63
   },
   {
    "city": "Porter",
@@ -41,7 +41,15 @@
   },
   {
    "city": "Flint",
-   "shops": 12
+   "shops": 13
+  },
+  {
+   "city": "Horizon",
+   "shops": 11
+  },
+  {
+   "city": "Del Valle",
+   "shops": 11
   },
   {
    "city": "Mainsfield",
@@ -50,14 +58,6 @@
   {
    "city": "Shenendoah",
    "shops": 10
-  },
-  {
-   "city": "Del Valle",
-   "shops": 10
-  },
-  {
-   "city": "Horizon",
-   "shops": 9
   },
   {
    "city": "San Antonio Tx",
@@ -142,10 +142,6 @@
   {
    "city": "Dallas Tx",
    "shops": 3
-  },
-  {
-   "city": "Arlingotn",
-   "shops": 2
   },
   {
    "city": "Grande Praire",
@@ -240,10 +236,6 @@
    "shops": 2
   },
   {
-   "city": "Mequite",
-   "shops": 2
-  },
-  {
    "city": "Balch Spring",
    "shops": 2
   },
@@ -269,6 +261,10 @@
   },
   {
    "city": "Red Oak Tx",
+   "shops": 1
+  },
+  {
+   "city": "Arlingotn",
    "shops": 1
   },
   {
@@ -696,10 +692,6 @@
    "shops": 1
   },
   {
-   "city": "San Elizario Tx",
-   "shops": 1
-  },
-  {
    "city": "Greenvile",
    "shops": 1
   },
@@ -825,6 +817,10 @@
   },
   {
    "city": "Magnollia",
+   "shops": 1
+  },
+  {
+   "city": "Mequite",
    "shops": 1
   },
   {
@@ -1242,60 +1238,64 @@
   {
    "city": "Foest Hill",
    "shops": 1
+  },
+  {
+   "city": "Bertam",
+   "shops": 1
   }
  ],
  "top_covered_places": [
   {
    "name": "Houston",
-   "shops": 4083
+   "shops": 4105
   },
   {
    "name": "San Antonio",
-   "shops": 2491
+   "shops": 2495
   },
   {
    "name": "Dallas",
-   "shops": 1874
+   "shops": 1885
   },
   {
    "name": "Austin",
-   "shops": 1561
+   "shops": 1590
   },
   {
    "name": "Fort Worth",
-   "shops": 1180
+   "shops": 1191
   },
   {
    "name": "El Paso",
-   "shops": 861
+   "shops": 862
   },
   {
    "name": "Plano",
-   "shops": 714
+   "shops": 720
   },
   {
    "name": "Katy",
-   "shops": 633
+   "shops": 640
   },
   {
    "name": "Arlington",
-   "shops": 619
+   "shops": 617
   },
   {
    "name": "Frisco",
-   "shops": 603
+   "shops": 595
   },
   {
    "name": "Spring",
-   "shops": 526
+   "shops": 525
   },
   {
    "name": "Lubbock",
-   "shops": 442
+   "shops": 449
   },
   {
    "name": "Corpus Christi",
-   "shops": 396
+   "shops": 391
   },
   {
    "name": "McAllen",
@@ -1303,19 +1303,19 @@
   },
   {
    "name": "Sugar Land",
-   "shops": 343
+   "shops": 340
   },
   {
    "name": "Irving",
-   "shops": 341
+   "shops": 339
   },
   {
    "name": "Round Rock",
-   "shops": 329
+   "shops": 333
   },
   {
    "name": "Garland",
-   "shops": 329
+   "shops": 328
   },
   {
    "name": "Amarillo",
@@ -1327,11 +1327,11 @@
   },
   {
    "name": "Richardson",
-   "shops": 293
+   "shops": 297
   },
   {
    "name": "McKinney",
-   "shops": 280
+   "shops": 282
   },
   {
    "name": "Southlake",
@@ -1339,11 +1339,11 @@
   },
   {
    "name": "Lewisville",
-   "shops": 257
+   "shops": 259
   },
   {
    "name": "Rockwall",
-   "shops": 256
+   "shops": 258
   },
   {
    "name": "Brownsville",
@@ -1351,19 +1351,19 @@
   },
   {
    "name": "Waco",
-   "shops": 250
+   "shops": 254
   },
   {
    "name": "Pearland",
+   "shops": 244
+  },
+  {
+   "name": "Odessa",
    "shops": 241
   },
   {
    "name": "Tyler",
-   "shops": 237
-  },
-  {
-   "name": "Odessa",
-   "shops": 235
+   "shops": 236
   },
   {
    "name": "Conroe",
@@ -1371,35 +1371,35 @@
   },
   {
    "name": "Humble",
-   "shops": 231
+   "shops": 230
   },
   {
    "name": "Midland",
-   "shops": 226
+   "shops": 228
   },
   {
    "name": "Allen",
-   "shops": 221
+   "shops": 224
   },
   {
    "name": "Pasadena",
-   "shops": 216
+   "shops": 224
   },
   {
    "name": "Abilene",
-   "shops": 200
+   "shops": 204
+  },
+  {
+   "name": "Georgetown",
+   "shops": 201
+  },
+  {
+   "name": "New Braunfels",
+   "shops": 199
   },
   {
    "name": "Mission",
    "shops": 199
-  },
-  {
-   "name": "Mesquite",
-   "shops": 198
-  },
-  {
-   "name": "Georgetown",
-   "shops": 197
   },
   {
    "name": "Keller",
@@ -1483,6 +1483,11 @@
    "held_candidates": 1
   },
   {
+   "name": "Brushy Creek",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Carbon",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
@@ -1519,6 +1524,11 @@
   },
   {
    "name": "Fort Davis",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Fort Hood",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
@@ -1573,6 +1583,11 @@
    "held_candidates": 1
   },
   {
+   "name": "Lackland AFB",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Malone",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
@@ -1599,6 +1614,11 @@
   },
   {
    "name": "Palmer",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Pecan Plantation",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
@@ -1658,6 +1678,11 @@
    "held_candidates": 1
   },
   {
+   "name": "Sunray",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Texline",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
@@ -1676,8 +1701,13 @@
    "name": "Welch",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
+  },
+  {
+   "name": "West Odessa",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 856,
+ "uncovered_places_without_candidates": 851,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
