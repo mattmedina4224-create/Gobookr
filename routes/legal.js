@@ -1,11 +1,14 @@
 'use strict';
 
 const { layout } = require('../lib/layout');
+const { siteUrl } = require('../lib/site-url');
 const { send } = require('../lib/http');
 
 function page(ctx, title, content) {
   send(ctx.res, layout({
     title,
+    description: `${title} for Tovara, the directory for local barbers, stylists and beauty professionals.`,
+    canonical: siteUrl(ctx.req.url.split('?')[0]),
     currentUser: ctx.currentUser,
     session: ctx.session,
     body: `<section class="section container"><div class="panel" style="max-width:900px;margin:0 auto;line-height:1.65;">${content}</div></section>`,

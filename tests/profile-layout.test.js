@@ -31,7 +31,7 @@ test('visitors never see empty sections; owners get prompts instead', () => {
 
 test('unclaimed profiles explain booking from public facts and offer a claim path', () => {
   assert.match(page, /Is this your profile\?/);
-  assert.match(page, /\/claim">Claim this profile/);
+  assert.match(page, /\/claim" rel="nofollow">Claim this profile/);
   assert.match(page, /Claiming is free; Tovara Professional is \$20\/month after a 30-day free trial\./);
 });
 

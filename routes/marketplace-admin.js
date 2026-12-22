@@ -133,7 +133,7 @@ module.exports = function (router) {
     let listing = null;
     try { listing = reports.findListing(String(ctx.query.type || ''), ctx.query.id); } catch (_) {}
     if (!listing) return redirect(ctx.res, '/search');
-    send(ctx.res, layout({ title: 'Report this listing', currentUser: ctx.currentUser, session: ctx.session, description: 'Report an inaccurate or inappropriate listing on Tovara.', body: reportForm(ctx, listing) }));
+    send(ctx.res, layout({ title: 'Report this listing', robots: 'noindex,follow', currentUser: ctx.currentUser, session: ctx.session, description: 'Report an inaccurate or inappropriate listing on Tovara.', body: reportForm(ctx, listing) }));
   });
 
   router.post('/report', async (ctx) => {
@@ -147,7 +147,7 @@ module.exports = function (router) {
     if (!result.ok) {
       const listing = reports.findListing(type, id);
       if (!listing) return redirect(ctx.res, '/search');
-      return send(ctx.res, layout({ title: 'Report this listing', currentUser: ctx.currentUser, session: ctx.session, body: reportForm(ctx, listing, { error: result.error, values: b }) }), 400);
+      return send(ctx.res, layout({ title: 'Report this listing', robots: 'noindex,follow', currentUser: ctx.currentUser, session: ctx.session, body: reportForm(ctx, listing, { error: result.error, values: b }) }), 400);
     }
     send(ctx.res, layout({ title: 'Report sent', currentUser: ctx.currentUser, session: ctx.session, body: `<section class="section container report-page"><div class="report-card"><h1>Thanks, we'll check it</h1><p>Your report about ${e(result.listing.name)} is in Tovara's review queue.</p><a class="btn secondary" href="${e(result.listing.href)}">Back to the listing</a></div></section>` }));
   });

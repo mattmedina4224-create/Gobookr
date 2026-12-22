@@ -1,36 +1,35 @@
 'use strict';
 
+// Behaviour of robots.txt, sitemaps and landing pages is covered in local-seo.test.js.
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 
 const root = path.join(__dirname, '..');
-const server = fs.readFileSync(path.join(root, 'server.js'), 'utf8');
 
-test('launch SEO endpoints use the canonical Tovara domain', () => {
-  assert.match(server, /Sitemap: https:\/\/gobookr\.com\/sitemap\.xml/);
-  assert.match(server, /https:\/\/gobookr\.com\/openings/);
-  assert.match(server, /https:\/\/gobookr\.com\/pro\//);
-  assert.match(server, /https:\/\/gobookr\.com\/shop\//);
-  assert.match(server, /https:\/\/gobookr\.com\/discover\//);
-  assert.match(server, /'https:\/\/gobookr\.com\/'/);
-  // A static public/sitemap.xml would shadow the dynamic sitemap; it must not come back.
+test('no static robots or sitemap file can shadow the generated ones', () => {
   assert.equal(fs.existsSync(path.join(root, 'public', 'sitemap.xml')), false);
-  assert.match(server, /sitemapindex/);
+  assert.equal(fs.existsSync(path.join(root, 'public', 'robots.txt')), false);
 });
 
-test('robots keeps private account surfaces out of search', () => {
-  assert.match(server, /Disallow: \/dashboard\//);
-  assert.match(server, /Disallow: \/admin/);
-  assert.match(server, /Disallow: \/login/);
-  assert.match(server, /Disallow: \/signup/);
+test('search-facing pages take their address from one place', () => {
+  for (const file of ['server.js', 'routes/public.js', 'routes/shops.js', 'routes/home.js', 'routes/local.js', 'lib/sitemaps.js', 'lib/seo-local.js', 'lib/shop-profile-view.js']) {
+    assert.doesNotMatch(fs.readFileSync(path.join(root, file), 'utf8'), /https:\/\/gobookr\.com\/(pro|shop|discover|search|openings|sitemap)/, file);
+  }
 });
 
-test('dynamic sitemap includes public discovery inventory', () => {
-  assert.match(server, /claim_status IN \('unclaimed','claim_pending'\)/);
-  assert.match(server, /source_url/);
-  assert.match(server, /source_name/);
-  assert.match(server, /pro_categories/);
-  assert.match(server, /LIMIT 5000/);
+test('account, claim and report pages are marked noindex', () => {
+  const read = (file) => fs.readFileSync(path.join(root, file), 'utf8');
+  assert.match(read('routes/claim.js'), /title: `Claim \$\{pro\.business_name\}`, robots: 'noindex,follow'/);
+  assert.match(read('routes/shops.js'), /title:`Claim \$\{shop\.name\}`, robots:'noindex,follow'/);
+  assert.match(read('routes/marketplace-admin.js'), /title: 'Report this listing', robots: 'noindex,follow'/);
+  assert.equal((read('routes/auth.js').match(/robots: 'noindex,follow'/g) || []).length, 4);
+});
+
+test('the Search Console tag appears only for a well-formed token', () => {
+  const { layout } = require('../lib/layout');
+  const page = (token) => { process.env.GOOGLE_SITE_VERIFICATION = token; try { return layout({ title: 'T', currentUser: null, session: null, body: '' }); } finally { delete process.env.GOOGLE_SITE_VERIFICATION; } };
+  assert.match(page('abcDEF_123-abcDEF_123-abcd'), /<meta name="google-site-verification" content="abcDEF_123-abcDEF_123-abcd" \/>/);
+  assert.doesNotMatch(page('"><script>'), /google-site-verification/);
 });

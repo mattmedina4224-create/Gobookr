@@ -5,8 +5,12 @@ const { layout } = require('../lib/layout');
 const { send, flashFromQuery } = require('../lib/http');
 const { escapeHtml } = require('../lib/util');
 const ShopProfile = require('../lib/shop-profile');
+const { shopCategoryLabel } = require('../lib/shop-categories');
 const { renderProfile, structuredData, metaDescription } = require('../lib/shop-profile-view');
 const ShopAnalytics = require('../lib/shop-analytics');
+const { siteUrl } = require('../lib/site-url');
+const seo = require('../lib/seo-local');
+const { localLinks, breadcrumbData } = require('./local');
 const { shopFavoriteControl } = require('../lib/favorites');
 
 // Public fields only: never contact emails, outreach notes or other internal columns.
@@ -25,7 +29,7 @@ module.exports = function (router) {
     const id = Number(ctx.params.id);
     const shop = Number.isInteger(id) && id > 0 ? db.prepare('SELECT id, owner_user_id, claim_status, booking_url FROM shops WHERE id = ?').get(id) : null;
     const booking = shop ? ShopProfile.publicUrl(shop.booking_url) : '';
-    if (!shop || !booking || !/^https?:\/\//i.test(booking)) return send(ctx.res, layout({ title: 'Booking not available', currentUser: ctx.currentUser, session: ctx.session, body: '<section class="section container"><div class="panel"><h1>Online booking is not connected</h1><p>This business has not added a booking link yet.</p></div></section>' }), 404);
+    if (!shop || !booking || !/^https?:\/\//i.test(booking)) return send(ctx.res, layout({ title: 'Booking not available', robots: 'noindex,follow', currentUser: ctx.currentUser, session: ctx.session, body: '<section class="section container"><div class="panel"><h1>Online booking is not connected</h1><p>This business has not added a booking link yet.</p></div></section>' }), 404);
     const isOwner = Boolean(shop.claim_status === 'claimed' && ctx.currentUser && Number(shop.owner_user_id) === Number(ctx.currentUser.id));
     ShopAnalytics.record(shop.id, 'booking_click', { req: ctx.req, isOwner });
     ctx.res.writeHead(302, { Location: booking, 'Cache-Control': 'no-store', 'Referrer-Policy': 'strict-origin-when-cross-origin' });
@@ -60,13 +64,20 @@ module.exports = function (router) {
     const origin = siteOrigin(ctx);
     const body = renderProfile({ shop, profile, listedPros, mode, canEdit: isOwner, relationship, csrf: ctx.session?.csrf_token || '', reviews,
       saveControl: shopFavoriteControl(shop, ctx, saved), saveControlCompact: shopFavoriteControl(shop, ctx, saved), shareUrl: `${origin}/shop/${Number(shop.id)}` });
-    const shopUrl = 'https://gobookr.com/shop/' + shop.id;
+    const shopUrl = siteUrl('/shop/' + shop.id);
+    const local = localLinks({ state: shop.state, city: shop.city, categories: profile.categories });
+    const business = structuredData(shop, profile, full, shopUrl);
+    const graph = local.crumbs.length ? (({ '@context': context, ...node }) => ({ '@context': context, '@graph': [node, breadcrumbData([...local.crumbs, { name: shop.name, path: '/shop/' + shop.id }])] }))(business) : business;
+    // Chains and suites repeat a name within a city; the street keeps each page's title distinct (indexed lookup).
+    const street = String(shop.street_address || '').trim();
+    const twin = street && db.prepare("SELECT 1 AS twin FROM shops WHERE LOWER(name) = LOWER(?) AND LOWER(city) = LOWER(?) AND UPPER(state) = UPPER(?) AND id <> ? LIMIT 1").get(shop.name, shop.city, shop.state, shop.id);
+    const kind = shopCategoryLabel(profile.categories[0]);
     const cover = full ? (ShopProfile.publicUrl(shop.cover_url) || ShopProfile.publicUrl(profile.photos[0] && profile.photos[0].image_url)) : '';
     send(ctx.res, layout({
-      title: shop.name + (shop.city ? ' · ' + shop.city + ', ' + shop.state : ''),
-      description: metaDescription(shop, profile, full), canonical: shopUrl, robots: mode === 'preview' ? 'noindex,nofollow' : '',
-      structuredData: structuredData(shop, profile, full), shareImage: cover,
-      currentUser: ctx.currentUser, session: ctx.session, flash: flashFromQuery(ctx.query), body: body + (isOwner || mode === 'preview' || !claimed ? '' : `<div class="bp-wrap bp-report"><a href="/report?type=shop&amp;id=${Number(shop.id)}" rel="nofollow">Report this listing</a></div>`),
+      title: shop.name + (twin ? ', ' + street : '') + (shop.city ? ' · ' + (kind ? kind + ' in ' : '') + shop.city + ', ' + shop.state : ''),
+      description: metaDescription(shop, profile, full), canonical: shopUrl, robots: mode === 'preview' ? 'noindex,nofollow' : seo.shopIsIndexable(shop) ? '' : 'noindex,follow',
+      structuredData: graph, shareImage: cover,
+      currentUser: ctx.currentUser, session: ctx.session, flash: flashFromQuery(ctx.query), body: body + (mode === 'preview' ? '' : local.html) + (isOwner || mode === 'preview' || !claimed ? '' : `<div class="bp-wrap bp-report"><a href="/report?type=shop&amp;id=${Number(shop.id)}" rel="nofollow">Report this listing</a></div>`),
     }));
   });
   router.get('/shop/:id/claim', async (ctx) => {
@@ -77,7 +88,7 @@ module.exports = function (router) {
     const action = pending ? '<div class="panel"><strong>Claim request pending</strong><p class="muted">Tovara will verify ownership before transferring control of this business page.</p></div>' :
       signedIn ? `<form method="POST" action="/shop/${shop.id}/claim"><input type="hidden" name="_csrf" value="${escapeHtml(ctx.session?.csrf_token || '')}"><button class="btn" type="submit">Request to claim this shop</button></form>` :
       `<a class="btn" href="/signup?claim_shop=${shop.id}">Create an account to claim</a> <a class="btn secondary" href="/login?claim_shop=${shop.id}">Log in</a>`;
-    send(ctx.res, layout({ title:`Claim ${shop.name}`, currentUser:ctx.currentUser, session:ctx.session, body:`<section class="section container tv-claim-page"><div class="tv-claim-layout"><div class="card tv-claim-main"><span class="badge">Unclaimed business</span><h1>Claim ${escapeHtml(shop.name)}</h1><p class="lede">If you own or manage this business, request control of its Tovara business page.</p><div class="tv-claim-listing"><strong>${escapeHtml(shop.name)}</strong><span class="muted">${escapeHtml(shop.city)}, ${escapeHtml(shop.state)}</span><a href="/shop/${shop.id}">View business page</a></div>${action}</div><aside class="tv-claim-steps" aria-label="How claiming works"><h2>How claiming works</h2><ol><li><strong>Sign in or create a free account</strong><span>Use the email you manage the business with.</span></li><li><strong>Request the page</strong><span>Tovara verifies that you own or manage the business before handing over control.</span></li><li><strong>Build your free page</strong><span>Add photos, services, hours and your team. Business pages are free.</span></li></ol><p>The page stays public while we review.</p></aside></div></section>` }));
+    send(ctx.res, layout({ title:`Claim ${shop.name}`, robots:'noindex,follow', currentUser:ctx.currentUser, session:ctx.session, body:`<section class="section container tv-claim-page"><div class="tv-claim-layout"><div class="card tv-claim-main"><span class="badge">Unclaimed business</span><h1>Claim ${escapeHtml(shop.name)}</h1><p class="lede">If you own or manage this business, request control of its Tovara business page.</p><div class="tv-claim-listing"><strong>${escapeHtml(shop.name)}</strong><span class="muted">${escapeHtml(shop.city)}, ${escapeHtml(shop.state)}</span><a href="/shop/${shop.id}">View business page</a></div>${action}</div><aside class="tv-claim-steps" aria-label="How claiming works"><h2>How claiming works</h2><ol><li><strong>Sign in or create a free account</strong><span>Use the email you manage the business with.</span></li><li><strong>Request the page</strong><span>Tovara verifies that you own or manage the business before handing over control.</span></li><li><strong>Build your free page</strong><span>Add photos, services, hours and your team. Business pages are free.</span></li></ol><p>The page stays public while we review.</p></aside></div></section>` }));
   });
 
   router.post('/shop/:id/claim', async (ctx) => {

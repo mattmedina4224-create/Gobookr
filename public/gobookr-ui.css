@@ -15,12 +15,12 @@
    ========================================================================== */
 
 /* 1. Fonts — Inter & Inter Display, self-hosted Latin subsets (OFL, see /fonts/LICENSE-Inter.txt) */
-@font-face { font-family: "Inter"; font-style: normal; font-weight: 400; font-display: swap; src: url("/fonts/Inter-Regular.woff") format("woff"); }
-@font-face { font-family: "Inter"; font-style: normal; font-weight: 500; font-display: swap; src: url("/fonts/Inter-Medium.woff") format("woff"); }
-@font-face { font-family: "Inter"; font-style: normal; font-weight: 600; font-display: swap; src: url("/fonts/Inter-SemiBold.woff") format("woff"); }
-@font-face { font-family: "Inter"; font-style: normal; font-weight: 700 900; font-display: swap; src: url("/fonts/Inter-Bold.woff") format("woff"); }
-@font-face { font-family: "Inter Display"; font-style: normal; font-weight: 600; font-display: swap; src: url("/fonts/InterDisplay-SemiBold.woff") format("woff"); }
-@font-face { font-family: "Inter Display"; font-style: normal; font-weight: 700 900; font-display: swap; src: url("/fonts/InterDisplay-Bold.woff") format("woff"); }
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 400; font-display: swap; src: url("/fonts/Inter-Regular.woff2") format("woff2"), url("/fonts/Inter-Regular.woff") format("woff"); }
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 500; font-display: swap; src: url("/fonts/Inter-Medium.woff2") format("woff2"), url("/fonts/Inter-Medium.woff") format("woff"); }
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 600; font-display: swap; src: url("/fonts/Inter-SemiBold.woff2") format("woff2"), url("/fonts/Inter-SemiBold.woff") format("woff"); }
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 700 900; font-display: swap; src: url("/fonts/Inter-Bold.woff2") format("woff2"), url("/fonts/Inter-Bold.woff") format("woff"); }
+@font-face { font-family: "Inter Display"; font-style: normal; font-weight: 600; font-display: swap; src: url("/fonts/InterDisplay-SemiBold.woff2") format("woff2"), url("/fonts/InterDisplay-SemiBold.woff") format("woff"); }
+@font-face { font-family: "Inter Display"; font-style: normal; font-weight: 700 900; font-display: swap; src: url("/fonts/InterDisplay-Bold.woff2") format("woff2"), url("/fonts/InterDisplay-Bold.woff") format("woff"); }
 
 /* 2. Tokens ---------------------------------------------------------------- */
 :root {
@@ -1807,3 +1807,17 @@ a, button, summary, [role="button"], [role="switch"] { -webkit-tap-highlight-col
   *, *::before, *::after { scroll-behavior: auto !important; }
   .btn:active, .tv-chip:active, .favorite-control:active { transform: none !important; }
 }
+
+/* Local landing pages (/discover): breadcrumbs, city index and pager. */
+.tv-crumbs ol { display: flex; flex-wrap: wrap; gap: 4px 0; margin: 0 0 16px; padding: 0; list-style: none; font-size: var(--gb-text-sm); color: var(--gb-ink-3); }
+.tv-crumbs li + li::before { content: "/"; margin: 0 8px; color: var(--gb-line-strong, var(--gb-line)); }
+.tv-crumbs a { display: inline-block; padding: 6px 0; color: var(--gb-iris-ink); text-decoration: none; }
+.tv-crumbs a:hover { text-decoration: underline; }
+.tv-crumbs span { display: inline-block; padding: 6px 0; }
+.tv-local-sub { margin: 40px 0 16px; font-size: 1.25rem; }
+/* The toolbar already draws a rule above the first link block. */
+.tv-local .results-toolbar + .seo-related { margin-top: 24px; padding-top: 0; border-top: 0; }
+.tv-local .seo-related + .seo-related { margin-top: 32px; }
+.tv-city-index { margin-top: 24px; }
+.tv-pager { display: flex; align-items: center; justify-content: center; gap: 16px; margin-top: 32px; color: var(--gb-ink-3); }
+@media (min-width: 900px) { .tv-city-index { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
