@@ -1,10 +1,10 @@
 {
  "state": "MI",
  "census_places": 743,
- "places_covered": 108,
- "place_coverage_pct": 14.5,
+ "places_covered": 109,
+ "place_coverage_pct": 14.7,
  "census_counties": 83,
- "counties_covered": 45,
+ "counties_covered": 46,
  "counties_uncovered": [
   "Alcona County",
   "Alger County",
@@ -25,7 +25,6 @@
   "Hillsdale County",
   "Huron County",
   "Ionia County",
-  "Iosco County",
   "Iron County",
   "Kalkaska County",
   "Lake County",
@@ -89,12 +88,16 @@
   {
    "city": "White Lake",
    "shops": 1
+  },
+  {
+   "city": "Northville Township",
+   "shops": 1
   }
  ],
  "top_covered_places": [
   {
    "name": "Ann Arbor",
-   "shops": 30
+   "shops": 29
   },
   {
    "name": "Sterling Heights",
@@ -105,15 +108,15 @@
    "shops": 19
   },
   {
-   "name": "Detroit",
-   "shops": 12
-  },
-  {
    "name": "Okemos",
    "shops": 12
   },
   {
    "name": "Traverse City",
+   "shops": 11
+  },
+  {
+   "name": "Detroit",
    "shops": 11
   },
   {
@@ -133,15 +136,15 @@
    "shops": 9
   },
   {
+   "name": "Monroe",
+   "shops": 8
+  },
+  {
    "name": "Novi",
    "shops": 7
   },
   {
    "name": "Wyandotte",
-   "shops": 7
-  },
-  {
-   "name": "Dundee",
    "shops": 7
   },
   {
@@ -157,11 +160,11 @@
    "shops": 6
   },
   {
-   "name": "Monroe",
+   "name": "Cheboygan",
    "shops": 6
   },
   {
-   "name": "Cheboygan",
+   "name": "Dundee",
    "shops": 6
   },
   {
@@ -254,6 +257,11 @@
   }
  ],
  "uncovered_places_with_held_candidates": [
+  {
+   "name": "Lincoln Park",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 25
+  },
   {
    "name": "Kalamazoo",
    "type": "INCORPORATED PLACE",
@@ -520,11 +528,6 @@
    "held_candidates": 2
   },
   {
-   "name": "Howell",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
    "name": "Ishpeming",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
@@ -562,11 +565,6 @@
   {
    "name": "Roseville",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Sand Lake",
-   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 2
   },
   {
