@@ -1,4386 +1,2503 @@
 {
- "http://www.seventysevensalon.com/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 132
- },
- "https://www.bellapearlsalon.com/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 178
- },
- "https://www.theretreatonline.com/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 205
- },
- "https://mindyshairaffair.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 245
- },
- "http://www.bishopsbs.com/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 358
- },
- "https://www.vanityjunkie.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 53
- },
- "https://salons.greatclips.com/us/or/hillsboro/7337-ne-imbrie-drive": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 423
- },
- "https://booksy.com/en-us/instant-experiences/widget/634494?instant_experiences_enabled=true&ig_ix=true&is_fb=1": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 442
- },
- "https://salons.greatclips.com/us/or/hillsboro/6577-se-tualatin-valley-hwy": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 73
- },
- "https://www.studiomilano.biz/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://garuda69.site/",
-  "ms": 781
- },
- "https://top-stylists.square.site/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 645
- },
- "https://www.greatclips.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 153
- },
- "http://www.refugebarbershop.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 79
- },
- "https://www.modastudiosportland.com/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 146
- },
- "http://www.chelseasalonpdx.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 172
- },
- "http://thephixhairstudio.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 43
- },
- "https://www.entrusthair.com/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 247
- },
- "http://evolutionhairdesign-hub.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 37
- },
- "https://www.salonhavana.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://havanasalon.com/",
-  "ms": 1353
- },
- "https://www.b2beautyandbarber.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 85
- },
- "https://southshoreartisticsalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 828
- },
- "https://www.supercuts.com/locations/nearme/haircut/OR/Portland/Hollywood-District/8525": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 113
- },
- "https://www.salonmoxiepdx.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 151
- },
- "http://www.hollywoodbarber.net/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 47
- },
- "https://www.hairendipitypdx.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 335
- },
- "https://www.42ndstreetstation.net/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 226
- },
- "http://www.coralfuentes.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 78
- },
- "https://www.callidorapdx.com/": {
-  "status": "error",
-  "error": "CERT_HAS_EXPIRED",
-  "ms": 1657
- },
- "https://www.zuzuorganicsalon.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 75
- },
- "https://www.thefancysalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 194
- },
- "https://www.220salon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 120
- },
- "https://metromanhairsalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 138
- },
- "http://thehairportsalon.net/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 70
- },
- "https://www.salon26hair.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 146
- },
- "https://www.techartsalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 226
- },
- "http://www.wallflowerssalon.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 282
- },
- "https://luminarysalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://luminary.salon/",
-  "ms": 512
- },
- "https://salons.greatclips.com/us/or/portland/4124-se-82nd-ave": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 28
- },
- "http://www.houseofsmithsalon.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 42
- },
- "http://www.chachihair.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://triosalem.salon/",
-  "ms": 618
- },
- "https://thebarbersonline.com/location/?location=hillsboro": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 2263
- },
- "http://twistedlocks.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 253
- },
- "https://www.sessionstudiopdx.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 552
- },
- "https://app.greatclips.com/salon/1812/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 407
- },
- "https://www.studioonepdx.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 210
- },
- "http://thecatwalkhairstudio.net/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 30
- },
- "https://avenuehair.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 186
- },
- "https://www.hairportsalonandbeautysupply.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 36
- },
- "https://www.smartstyle.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 122
- },
- "https://sonderbeautybend.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.sonderbeautybend.com/",
-  "ms": 247
- },
- "http://www.bendbarberhouse.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 166
- },
- "https://www.lemondropsalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 89
- },
- "https://www.tangerinehairsalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 98
- },
- "https://beaumondecollege.com/": {
-  "status": "error",
-  "http_status": 500,
-  "ms": 2074
- },
- "https://www.landkbarbershop.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 45
- },
- "https://www.bellasalonmurrayhill.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://movemedancenfitness.com/",
-  "ms": 1531
- },
- "https://www.salonestilobend.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1090
- },
- "https://zantesalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://netcomdomainsforsale.com/",
-  "ms": 855
- },
- "https://www.derossobrothers.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://linktr.ee/derossobrothers",
-  "ms": 231
- },
- "https://mosaichair.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1975
- },
- "https://www.perfectlooksalons.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://perfectlooksalons.com/",
-  "ms": 4074
- },
- "https://www.rumisimone.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 2267
- },
- "http://enhanceportland.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 43
- },
- "http://www.ceremonyportland.com/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 159
- },
- "https://rudysbarbershop.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 175
- },
- "https://app.greatclips.com/salon/1806/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 71
- },
- "http://passionfamilyhaircare.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 46
- },
- "https://www.pdxprimphair.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 14
- },
- "https://www.acutabovepdx.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 215
- },
- "http://www.brickandmortarpdx.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 50
- },
- "https://joebarber80.wixsite.com/joesbarbershop": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 80
- },
- "https://www.hartzohairshop.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 65
- },
- "https://www.regissalons.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.signaturestyle.com/regissalon",
-  "ms": 311
- },
- "https://rhbarbers.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://oldgrowthbarber.com/",
-  "ms": 292
- },
- "https://www.heritagebarbershop.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 119
- },
- "http://creampdx.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 174
- },
- "https://hairm-w.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 39
- },
- "https://www.junosalonportland.com/": {
-  "status": "error",
-  "http_status": 521,
-  "ms": 115
- },
- "http://www.fyisalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "http://www.fyisalon.com/index.html",
-  "ms": 314
- },
- "https://www.zahair.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 252
- },
- "https://www.glowboutiquesalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 170
- },
- "https://www.solasalonstudios.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 172
- },
- "https://fringesalonstudio.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.fringesalonstudio.com/",
-  "ms": 291
- },
- "http://sixninehairdesign.com/": {
-  "status": "blocked",
-  "http_status": 403,
-  "final_url": "https://prediksitoto188-jitu.cyou/prediksi-togel-sdy-hari-ini-11-juli-2023/amp/",
-  "ms": 190
- },
- "https://manlyandsons.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "http://www.manlyandsons.com/",
-  "ms": 178
- },
- "https://bestcoastbarberco.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 99
- },
- "https://www.aesop.com/us/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 109
- },
- "https://www.pdxwuntwo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 95
- },
- "https://www.goldandarrowsalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 100
- },
- "https://pulsesalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 96
- },
- "https://www.azurasalonspabend.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1701
- },
- "https://www.gp-salon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 5011
- },
- "https://urbantopiaspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 78
- },
- "https://www.hautecoiffurepdx.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 38
- },
- "http://www.bridgetownbarbersociety.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 138
- },
- "https://www.clubhousepdx.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 189
- },
- "https://chromepdx.com/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 247
- },
- "https://app.greatclips.com/salon/1821/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 151
- },
- "http://www.moxieforhair.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 412
- },
- "https://dosha.org/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 247
- },
- "https://eurocutspdx.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 186
- },
- "https://www.completedesignshairstudio.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 339
- },
- "https://www.brilliantsalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 292
- },
- "https://www.bkhair.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 427
- },
- "https://whatsthebuzzpdx.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://whatsthebuzzpdx.glossgenius.com/",
-  "ms": 876
- },
- "http://bostoncutterssalonforcolor.blogspot.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 465
- },
- "https://halosalonportland.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.halosalonportland.com/",
-  "ms": 941
- },
- "https://venusalluresalonandspa.com/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 84
- },
- "http://northendbarbercompany.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 137
- },
- "https://www.supercuts.com/locations/or/eugene/willamette-sq-shopping-center-haircuts-82368.html": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 161
- },
- "https://www.blueprintmodernhair.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 105
- },
- "https://www.frenchcuthairpdx.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://frenchcuthairpdx.com/",
-  "ms": 1022
- },
- "https://50thavenuesalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 3047
- },
- "https://www.kelzbeauty.com/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 130
- },
- "https://www.dandjsbarbershop.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 2189
- },
- "https://dthairdesign07.wixsite.com/dthairdesign": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 135
- },
- "https://square.site/book/VH5YVHJ316QMT/bosscuts-salem-or": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 216
- },
- "https://sugarmeportland.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 105
- },
- "https://www.jtsbarbershophillsboro.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 127
- },
- "https://www.pinnsalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 105
- },
- "https://www.obsidianhairspa.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 56
- },
- "https://www.carbonsalonpdx.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 94
- },
- "https://thebarbersonline.com/location/canyon-road/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 1272
- },
- "https://salemwisp.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 168
- },
- "https://thebarbersonline.com/location/?location=wilsonville": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1481
- },
- "https://www.maisondeburgundy.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 113
- },
- "https://www.houseofcolorhairsalon.com/": {
-  "status": "error",
-  "http_status": 502,
-  "ms": 286
- },
- "https://sagekidssalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 117
- },
- "https://www.sitstillkids.com/locations/lake-oswego": {
-  "status": "dead",
-  "http_status": 404,
-  "final_url": "https://sitstillkids.com/locations/lake-oswego",
-  "ms": 328
- },
- "https://sportclips.com/us-or-westlinn-or105": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 297
- },
- "https://www.briochique.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 40
- },
- "https://beardedladyelectrology.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 166
- },
- "https://www.oranjstudio.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 122
- },
- "https://beauty-by-maryssa.square.site/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.beautybymaryssa.com/",
-  "ms": 714
- },
- "https://sportclips.com/us-or-clackamas-or104": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 231
- },
- "https://www.elmonicahair.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 98
- },
- "http://www.twystsalon.net/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 61
- },
- "https://www.drybarshops.com/service/locator/detail/?slug=happy-valley": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 267
- },
- "https://formation-hair.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 89
- },
- "https://sportclips.com/us-or-corvallis-or304": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://sportclips.com/",
-  "ms": 251
- },
- "https://www.vagaro.com/bluefadedbarber/book-now": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1101
- },
- "http://haircutsarefun.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://haircutsarefun.com/",
-  "ms": 285
- },
- "https://www.trueheartbarbershop.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 126
- },
- "https://talk-of-the-town-salon.square.site/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 741
- },
- "https://www.thelighteningsocietysalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 186
- },
- "https://hairtherapypdx.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 70
- },
- "https://salons.greatclips.com/us/or/grants-pass/211-ne-terry-ln": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 213
- },
- "https://booksy.com/en-us/37525_diamond-cuts-barbershop_barber-shop_134595_salem": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1629
- },
- "http://prostylessalons.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 163
- },
- "https://kamisalonpdx.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 177
- },
- "https://www.sweetdreamsbarbershop.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 74
- },
- "https://www.hairmgrooming.com/contact-us/downtown-portland/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://hairmgrooming.com/contact-us/downtown-portland",
-  "ms": 476
- },
- "http://aspensalonpdx.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 170
- },
- "https://propagandapdx.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 140
- },
- "https://www.treschicbridgeport.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.treschiclakeoswego.com/",
-  "ms": 189
- },
- "https://www.waynewertz.com/kcc/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 399
- },
- "https://www.supercuts.com/locations/nearme/haircut/OR/MEDFORD/1345-CENTER-DR-STE-E/8893?prevStep=sd": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 46
- },
- "https://thebarbersonline.com/location/coburg-station/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 960
- },
- "https://www.541fades-styles.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 70
- },
- "https://valleys-barbershop.square.site/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 964
- },
- "https://cut4cutstudio.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 385
- },
- "http://www.belmontbarbershoppdx.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.belmontbarbershoppdx.com/",
-  "ms": 882
- },
- "https://www.timstrims.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 383
- },
- "https://boneheadsbarber.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 457
- },
- "https://www.trinitysalonnewberg.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.cashmeresalonnewberg.com/",
-  "ms": 358
- },
- "https://www.theblockbarbershop.com/home": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 176
- },
- "https://darkstarbarbers.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 87
- },
- "https://www.seasidebarber.com/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 238
- },
- "https://www.identityhairspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 2772
- },
- "https://fadedculture-102003.square.site/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 585
- },
- "https://www.townbarberpdx.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 98
- },
- "https://barberqlakeoswego.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 175
- },
- "https://www.moesbeautyco.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 141
- },
- "https://valeriumbeauty.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 243
- },
- "https://hairbymoecuts.square.site/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 711
- },
- "https://www.westbrookhairdesign.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 969
- },
- "https://www.zekethebarber.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 698
- },
- "https://www.thegentlemensdenusa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 178
- },
- "https://shalom-beauty-salon-or.hub.biz/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 61
- },
- "https://www.strangepowerspdx.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 115
- },
- "https://www.treschiclakeoswego.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 18
- },
- "https://brothersbarbershop.pro/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 128
- },
- "https://mysite.vagaro.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 191
- },
- "https://fellasbarber.shop/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 130
- },
- "https://barberjohn.square.site/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 702
- },
- "https://www.gigisalon.org/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 126
- },
- "https://bouffanthairsalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.bouffanthairsalon.com/",
-  "ms": 188
- },
- "http://swedesbarbershop.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 29
- },
- "https://www.magnumo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 110
- },
- "https://www.supercuts.com/locations/nearme/haircut/or/portland/6525-sw-beaverton-hillsdale-hw/82411": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 40
- },
- "https://www.greenhairpdx.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 191
- },
- "https://rudysbarbershop.com/blogs/locations/northeast-portland-barbershop": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 295
- },
- "http://matteblacksalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.matteblacksalon.com/",
-  "ms": 1176
- },
- "https://www.supercuts.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 13
- },
- "https://dosha.org/about/locations/westlinn": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 91
- },
- "https://www.salondolcebrookings.com/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 117
- },
- "https://westlinnhairport.net/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 92
- },
- "http://www.dreadgoddess.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 98
- },
- "http://www.lucas--lucas.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 96
- },
- "http://www.dapperbarberco.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 47
- },
- "http://www.rooksbarbershop.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 76
- },
- "http://www.besalonspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 101
- },
- "http://www.visavispdx.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 38
- },
- "http://evergreensalonpdx.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 36
- },
- "https://twistedmane.weebly.com/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 210
- },
- "http://www.hairapypdx.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 43
- },
- "https://www.haircutsarefun.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://haircutsarefun.com/",
-  "ms": 404
- },
- "https://book.solasalonstudios.com/lloyd-district/location": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1250
- },
- "https://sportclips.com/us-or-tigard-or107": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 297
- },
- "https://salons.greatclips.com/us/or/beaverton/10755-sw-beaverton-hillsdale-hwy": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 26
- },
- "https://app.greatclips.com/salon/1826/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 165
- },
- "http://www.chameleonnw.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://tufamax.com/boojum518-0ffajpzx.html",
-  "ms": 436
- },
- "https://www.annastasias.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 422
- },
- "https://www.revolutionpdx.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 112
- },
- "https://psstyles.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 189
- },
- "https://hairarchitectspdx.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.hairarchitectspdx.com/",
-  "ms": 838
- },
- "https://shena-beauty-salon-by-dv.business.site/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 202
- },
- "http://www.new-visions-salon.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 53
- },
- "https://www.crescendosalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 132
- },
- "https://perfectlooksalons.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 2072
- },
- "https://www.salondesirepdx.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://salondesirepdx.com/",
-  "ms": 378
- },
- "https://enzohairstudio.weebly.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 156
- },
- "https://www.snipsandstyles.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 559
- },
- "http://bondstreetbarbershop.com/": {
-  "status": "error",
-  "error": "UND_ERR_CONNECT_TIMEOUT",
-  "ms": 10165
- },
- "http://www.zensalonatthelanding.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.zensalonatthelanding.com/",
-  "ms": 417
- },
- "http://www.naturallookssalon.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 30
- },
- "https://salons.greatclips.com/us/or/hillsboro/2239-nw-185th-ave": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 68
- },
- "https://thebarbersonline.com/location/sellwood/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 812
- },
- "http://www.watchyourheadhair.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 52
- },
- "https://www.sharkeyscutsforkidstigard.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://sharkeyscutsforkidstigard.com/",
-  "ms": 463
- },
- "http://gingersalon.com/locations#location34": {
-  "status": "error",
-  "error": "UND_ERR_CONNECT_TIMEOUT",
-  "ms": 10322
- },
- "https://www.supercuts.com/locations/nearme/haircut/OR/Happy-Valley/Johnson-Creek-Crossing/80070": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 13
- },
- "https://www.gingerandmaude.com/locations/tigard": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 203
- },
- "http://www.sarasbarbershop.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 138
- },
- "https://lakegrovebarbershop.weebly.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 281
- },
- "https://www.barbessalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 288
- },
- "https://thebarbersonline.com/location/peterkort/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1027
- },
- "https://www.splendoron13th.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 371
- },
- "http://deluxesalonportland.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 141
- },
- "https://www.nwcollege.edu/tualatin-campus/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 383
- },
- "https://www.coteriesalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 203
- },
- "http://www.chouchoupdx.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 169
- },
- "https://sportclips.com/us-or-beaverton-or102": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 256
- },
- "https://www.akemisalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://hairbyjaimejean.com/",
-  "ms": 394
- },
- "http://broadwaybarbershop.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 49
- },
- "https://shearcreations.net/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 2249
- },
- "https://thebarbersonline.com/location/scholls-ferry/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1204
- },
- "https://salons.greatclips.com/us/or/portland/7303-sw-garden-home-rd": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 203
- },
- "https://www.empyrebarbers.com/south-hillsboro": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 342
- },
- "http://www.littleclippers.com/": {
-  "status": "error",
-  "http_status": 400,
-  "ms": 117
- },
- "https://www.supercuts.com/locations/nearme/haircut/or/portland/230-nw-lost-springs-ter-ste-20/81471": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 44
- },
- "https://www.mascolassalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 188
- },
- "https://honeycombsalonandspa.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 178
- },
- "https://salons.greatclips.com/us/or/portland/4768-nw-bethany-blvd": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 258
- },
- "https://www.mintbeautylounge.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 317
- },
- "https://contextsalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 312
- },
- "http://www.cloakanddaggerbarbers.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 377
- },
- "https://www.nwcollege.edu/beaverton-campus/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 136
- },
- "https://www.tickleclipssalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 260
- },
- "https://bishops.co/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 411
- },
- "https://www.oakbarbershop.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 441
- },
- "https://www.supercuts.com/locations/nearme/haircut/OR/Portland/Powell-Square/82795": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 13
- },
- "https://tldesignsalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 524
- },
- "https://www.logikthesalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 428
- },
- "https://salon29.squarespace.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 183
- },
- "https://urbanasparasalon.square.site/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 350
- },
- "https://salons.greatclips.com/us/or/hillsboro/880-ne-25th-st": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 347
- },
- "https://www.sostylesandbarber.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://sostylesandbarber.com/",
-  "ms": 2241
- },
- "http://www.manlyandsons.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 84
- },
- "http://www.perfectlooksalons.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "http://perfectlooksalons.com/",
-  "ms": 3333
- },
- "https://www.haircutsarefun.com/location/beaverton-or": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://haircutsarefun.com/location/beaverton-or/",
-  "ms": 378
- },
- "https://barberqbarbershop.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 181
- },
- "https://appelnouveausalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 178
- },
- "https://www.gildedopalsalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 132
- },
- "https://www.malvahouse.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 165
- },
- "https://sportclips.com/us-or-sherwood-or115": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 212
- },
- "https://antique-barbershop.com/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 224
- },
- "http://www.tedisaacssalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 217
- },
- "http://atouchofvanitysalon.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 162
- },
- "https://www.supercuts.com/locations/nearme/haircut/OR/WILSONVILLE/25725-SW-GWEN-DR-STE-B/81553": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 13
- },
- "https://roughcutbarbershop.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 611
- },
- "https://www.transformations-salon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 218
- },
- "https://app.greatclips.com/salon/7136/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 182
- },
- "https://www.vagaro.com/rsvugk": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 2416
- },
- "https://salons.greatclips.com/us/or/wood-village/22741-ne-park-ln": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 210
- },
- "https://www.signaturestyle.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 111
- },
- "https://app.greatclips.com/salon/8992/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 205
- },
- "https://www.salonfuss.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 97
- },
- "http://www.loloswestmorelandbarbershop.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.loloswestmorelandbarbershop.com/",
-  "ms": 630
- },
- "https://salons.greatclips.com/us/or/tigard/14250-sw-barrows-rd": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 24
- },
- "https://salons.greatclips.com/us/or/hillsboro/2471-se-tualatin-valley-hwy": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 48
- },
- "https://app.greatclips.com/salon/1803/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 148
- },
- "https://www.zibasalonbeaverton.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 69
- },
- "https://salons.greatclips.com/us/or/beaverton/6117-sw-murray-blvd": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 274
- },
- "http://www.denevbeauty.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 37
- },
- "https://eighteeneight.com/": {
-  "status": "error",
-  "http_status": 520,
-  "ms": 354
- },
- "https://bellavitasherwood.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 78
- },
- "https://gillyssalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://gillyssalon.com/index.html",
-  "ms": 537
- },
- "https://www.beautypdx.com/": {
-  "status": "error",
-  "error": "ECONNREFUSED",
-  "ms": 113
- },
- "http://www.bamboosalonandspabend.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 45
- },
- "https://thebarbersonline.com/location/happy-valley/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 985
- },
- "https://slabsoap.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 295
- },
- "https://www.rmcf.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 228
- },
- "http://www.apollosalon.com/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 211
- },
- "https://www.creativehairstyles.net/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1985
- },
- "https://thebarbersonline.com/location/progress-ridge/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1184
- },
- "http://sweeteasebend.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 150
- },
- "https://app.greatclips.com/salon/1852/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 68
- },
- "https://thebarbersonline.com/location/sherwood/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1118
- },
- "https://salons.greatclips.com/us/or/aloha/17683-sw-farmington-rd": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 54
- },
- "https://www.edwardjones.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.edwardjones.com/us-en",
-  "ms": 542
- },
- "https://salons.greatclips.com/us/or/hillsboro/7462-e-main-street": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 16
- },
- "https://www.roots-salon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://roots-salon.com/",
-  "ms": 522
- },
- "https://thebarbersonline.com/location/oregon-city/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1230
- },
- "https://issesalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 409
- },
- "http://poshe-salon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 545
- },
- "https://www.edensalonclackamas.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 206
- },
- "https://thebarbersonline.com/location/tualatin/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 982
- },
- "http://element909.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://netcomdomainsforsale.com/",
-  "ms": 1173
- },
- "https://www.vitalitysalonpdx.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 788
- },
- "https://www.supercuts.com/locations/nearme/haircut/OR/Troutdale/The-Commons/82797": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 39
- },
- "https://www.hairdousa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://hairdousa.com/",
-  "ms": 1025
- },
- "https://amazesalon2.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 613
- },
- "http://ritzsalonlo.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 514
- },
- "https://www.nbsalonspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 921
- },
- "http://www.platformartistic.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 176
- },
- "https://www.pigtailsandcrewcuts.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://pigtailsandcrewcuts.com/",
-  "ms": 963
- },
- "https://thebarbersonline.com/location/tanasbourne-central/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 918
- },
- "https://lakeoswegotangles.wixsite.com/tangleshairstudio": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 142
- },
- "https://sportclips.com/us-or-lakeoswego-or111": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 220
- },
- "https://www.paradigm-salon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 293
- },
- "https://thebarbersonline.com/location/clackamas/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 756
- },
- "https://studio77salon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 189
- },
- "http://www.gotfreshhair.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 372
- },
- "http://www.scissorandcombpdx.com/": {
-  "status": "error",
-  "http_status": 409,
-  "ms": 455
- },
- "https://studio590eugene.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 476
- },
- "https://www.nwcollege.edu/springfield-campus/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 618
- },
- "https://www.bohobellasalon.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 128
- },
- "https://davesplacesalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.davesplacesalon.com/",
-  "ms": 731
- },
- "https://www.nwcollege.edu/medford-campus/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 583
- },
- "http://www.sarahndipitysalonmedford.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.sarahndipitysalonmedford.com/",
-  "ms": 947
- },
- "https://salons.greatclips.com/us/or/medford/1374-center-dr": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 249
- },
- "https://www.hairmgrooming.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://hairmgrooming.com/",
-  "ms": 533
- },
- "https://www.scissorheadsalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 292
- },
- "https://salons.greatclips.com/us/or/medford/1200-biddle-rd": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 125
- },
- "https://www.glorifyhouseofbeauty.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 194
- },
  "https://luminouswell-being.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 236
+  "ms": 134
  },
  "https://oliviasonline.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 433
- },
- "https://shop.saloninteractive.com/store/DeCoSalon": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 746
+  "ms": 340
  },
  "https://www.waterstonespa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 649
- },
- "https://www.vintagesalonkf.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1293
- },
- "https://www.emzblendz.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://emzblendz.com/",
-  "ms": 901
+  "ms": 498
  },
  "https://www.merlenormanstudio.com/OR/ROSEBURG/mn-7782/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.merlenormanstudio.com/",
-  "ms": 508
- },
- "https://beautifymelashandspa.com/": {
-  "status": "error",
-  "http_status": 503,
-  "ms": 219
- },
- "https://gorgeousnailandspahillsboro.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 421
- },
- "http://www.kimssalonbeaverton.com/": {
-  "status": "dead",
-  "error": "EAI_AGAIN",
-  "ms": 10011
+  "ms": 637
  },
  "https://evolveskincare.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 148
- },
- "https://www.ulta.com/stores/medford-or-497": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 690
- },
- "http://www.facesbyvivian.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 161
+  "ms": 152
  },
  "https://bogotanning.com/tualatin": {
   "status": "live",
   "http_status": 200,
-  "ms": 445
+  "ms": 524
+ },
+ "https://beautifymelashandspa.com/": {
+  "status": "error",
+  "http_status": 503,
+  "ms": 762
+ },
+ "http://www.facesbyvivian.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 27
+ },
+ "https://www.ulta.com/stores/medford-or-497": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 894
+ },
+ "https://gorgeousnailandspahillsboro.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 897
  },
  "http://www.spapure.info/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 83
- },
- "http://www.redlotusskincaresalon.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 186
+  "ms": 11
  },
  "https://www.lmusalon.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://lmusalon.com/",
-  "ms": 496
+  "ms": 306
  },
- "https://palmbeachtan.com/locations/OR/Hillsboro-North-West-Stucki-Ave": {
+ "http://www.redlotusskincaresalon.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 78
+ },
+ "https://silkface.skincaretherapy.net/": {
   "status": "live",
   "http_status": 200,
-  "final_url": "https://palmbeachtan.com/locations/or/hillsboro-north-west-stucki-ave",
-  "ms": 1432
+  "ms": 205
  },
  "https://www.nichemassagepdx.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://nichemassagepdx.com/",
-  "ms": 396
+  "ms": 258
+ },
+ "https://www.urbanwaxx.com/": {
+  "status": "live",
+  "http_status": 202,
+  "ms": 217
+ },
+ "https://bendspa.com/": {
+  "status": "error",
+  "error": "ECONNRESET",
+  "ms": 112
  },
  "https://www.midorilashes.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 414
- },
- "http://www.massageoregon.com/": {
-  "status": "dead",
-  "error": "EAI_AGAIN",
-  "ms": 576
+  "ms": 472
  },
  "https://palmbeachtan.com/locations/OR/Portland-North-East-Broadway": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://palmbeachtan.com/locations/or/portland-north-east-broadway",
-  "ms": 747
- },
- "https://bendspa.com/": {
-  "status": "error",
-  "error": "ECONNRESET",
-  "ms": 206
- },
- "https://www.lovelylashesandskincare.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 313
+  "ms": 765
  },
  "https://www.ulta.com/stores/tigard-or-1053": {
   "status": "live",
   "http_status": 200,
-  "ms": 178
+  "ms": 276
  },
- "https://www.urbanwaxx.com/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 392
- },
- "https://gptnailsspa.com/": {
+ "https://www.emzblendz.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 146
+  "final_url": "https://emzblendz.com/",
+  "ms": 1492
  },
- "http://newimagelhr.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 41
+ "https://www.lovelylashesandskincare.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 356
  },
  "https://polishdayspapdx.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 119
+  "ms": 167
  },
- "http://www.spabeaverton.com/": {
+ "https://palmbeachtan.com/locations/OR/Hillsboro-North-West-Stucki-Ave": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://palmbeachtan.com/locations/or/hillsboro-north-west-stucki-ave",
+  "ms": 1614
+ },
+ "http://newimagelhr.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 89
+  "ms": 194
  },
- "https://silkface.skincaretherapy.net/": {
+ "https://vanderveercenter.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 582
- },
- "http://www.plumerianailspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 311
+  "ms": 474
  },
  "https://celebritymedspa.com/": {
   "status": "blocked",
   "http_status": 403,
-  "ms": 279
+  "ms": 298
  },
- "https://essanceskincare.com/": {
+ "http://www.spabeaverton.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 205
+ },
+ "https://www.solasalonstudios.com/locations/pearl-district": {
   "status": "live",
   "http_status": 200,
-  "ms": 254
+  "ms": 147
+ },
+ "https://gptnailsspa.com/": {
+  "status": "error",
+  "error": "ETIMEDOUT",
+  "ms": 594
  },
  "https://stores.kiehls.com/or/portland/712-nw-23rd-ave.html": {
   "status": "blocked",
   "http_status": 403,
   "final_url": "https://www.kiehls.com/or/portland/712-nw-23rd-ave.html",
-  "ms": 172
+  "ms": 290
+ },
+ "https://essanceskincare.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 360
+ },
+ "https://www.urbanbeautybar.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 319
  },
  "https://www.ulta.com/stores/keizer-or-464": {
   "status": "live",
   "http_status": 200,
-  "ms": 161
+  "ms": 253
  },
- "https://www.solasalonstudios.com/locations/pearl-district": {
+ "https://www.lush.com/us/en_us/shops/lush-cosmetics-clackamas-town-center?id=US407": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 42
+ },
+ "http://www.plumerianailspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 311
- },
- "https://www.urbanbeautybar.com/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 214
- },
- "https://vanderveercenter.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 679
+  "ms": 954
  },
  "http://www.benddayspa.com/": {
   "status": "blocked",
   "http_status": 403,
   "final_url": "https://forsale.godaddy.com/forsale/benddayspa.com?utm_source=tdfs&utm_medium=sn_affiliate_click&utm_campaign=tdfs_godaddy_dls&traffic_type=tdfs&traffic_id=godaddy_dls",
-  "ms": 299
- },
- "https://www.lush.com/us/en_us/shops/lush-cosmetics-clackamas-town-center?id=US407": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 86
+  "ms": 609
  },
  "https://www.sephora.com/happening/stores/portland-clackamas": {
   "status": "blocked",
   "http_status": 403,
-  "ms": 80
- },
- "https://www.olenasdayspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 96
+  "ms": 175
  },
  "https://www.clochebeauty.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://clochebeauty.com/password",
-  "ms": 741
- },
- "https://www.liveedgeecosalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 199
+  "ms": 923
  },
  "https://www.ulta.com/stores/springfield-or-1129": {
   "status": "live",
   "http_status": 200,
-  "ms": 379
+  "ms": 482
+ },
+ "https://www.maccosmetics.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 300
+ },
+ "https://www.pcnorthwest.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 253
+ },
+ "https://www.liveedgeecosalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 320
  },
  "http://www.thenailparlour.net/": {
   "status": "dead",
   "error": "ENOTFOUND",
   "ms": 42
  },
- "https://www.pcnorthwest.com/": {
+ "https://www.eyebrowplus.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 106
+  "ms": 438
  },
- "https://www.tanrepublic.com/tan-republic-lake-oswego-bridgeport-lake-oswego-or": {
+ "https://www.olenasdayspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 171
+  "ms": 435
  },
  "https://stylishthreadingandbeauty.godaddysites.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 77
- },
- "https://www.eyebrowplus.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 426
- },
- "https://www.vigammedicalspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 93
+  "ms": 65
  },
  "https://fancynailshillsboro.weebly.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 179
+  "ms": 105
  },
- "https://angelnailsspatanasbourne.com/": {
+ "https://www.tanrepublic.com/tan-republic-lake-oswego-bridgeport-lake-oswego-or": {
   "status": "live",
   "http_status": 200,
-  "ms": 104
+  "ms": 381
+ },
+ "https://www.vigammedicalspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 108
  },
  "http://lenagelnails.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 82
+  "ms": 97
+ },
+ "https://urbanwaxx.com/locations/tanasbourne/": {
+  "status": "live",
+  "http_status": 202,
+  "ms": 149
  },
  "https://palmbeachtan.com/locations/OR/Portland-North-East-102nd-Avenue": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://palmbeachtan.com/locations/or/portland-north-east-102nd-avenue",
-  "ms": 516
+  "ms": 597
  },
  "https://echonaturalbeauty.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.echonaturalbeauty.com/",
-  "ms": 914
+  "ms": 1159
  },
- "https://urbanwaxx.com/locations/tanasbourne/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 220
- },
- "https://www.kananipearl.com/": {
+ "https://angelnailsspatanasbourne.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 238
- },
- "https://www.ksnailsandspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://ksnailsandspa.com/",
-  "ms": 332
- },
- "https://tekostudio.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 134
- },
- "https://www.thairapypdx.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 125
+  "ms": 420
  },
  "https://stores.bluemercury.com/or/portland/34834/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://stores.bluemercury.com/",
-  "ms": 271
+  "ms": 201
  },
- "https://www.gingersalon.com/": {
-  "status": "error",
-  "error": "UND_ERR_CONNECT_TIMEOUT",
-  "ms": 10046
+ "https://www.luxtan.co/": {
+  "status": "live",
+  "http_status": 202,
+  "ms": 228
+ },
+ "https://www.kananipearl.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 385
+ },
+ "https://www.thairapypdx.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 80
+ },
+ "https://tekostudio.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 291
+ },
+ "https://www.adoredayspa.net/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 139
  },
  "https://pearlmedspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 87
+  "ms": 239
  },
- "https://www.luxtan.co/": {
-  "status": "error",
-  "http_status": 520,
-  "ms": 321
- },
- "https://www.maccosmetics.com/": {
+ "https://www.ksnailsandspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1066
+  "final_url": "https://ksnailsandspa.com/",
+  "ms": 709
+ },
+ "https://www.spasasse.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 287
+ },
+ "https://reflectspa.com/": {
+  "status": "error",
+  "error": "ECONNRESET",
+  "ms": 287
  },
  "https://www.cryopdx.com/": {
   "status": "blocked",
   "http_status": 403,
   "final_url": "https://www.hugedomains.com/domain_profile.cfm?d=cryopdx.com",
-  "ms": 156
- },
- "https://www.spasasse.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 117
- },
- "https://reflectspa.com/": {
-  "status": "error",
-  "error": "ECONNRESET",
-  "ms": 153
- },
- "https://thebeautycollectivepdx.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.ettemedi.com/",
-  "ms": 305
+  "ms": 599
  },
  "https://www.sephora.com/happening/stores/portland": {
   "status": "blocked",
   "http_status": 403,
-  "ms": 255
- },
- "http://nailgardensalon.com/": {
-  "status": "blocked",
-  "http_status": 403,
-  "final_url": "https://expireddomains.com/domain/nailgardensalon.com?utm_source=redi",
-  "ms": 301
+  "ms": 235
  },
  "https://hushtan.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 162
+  "ms": 188
  },
  "https://www.sunsuptanningcenters.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "http://sunsuptanningcenters.com/",
-  "ms": 419
+  "ms": 707
  },
- "https://www.ulta.com/stores/portland-or-1404": {
+ "https://www.aboutfaceandmore.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 165
+  "ms": 244
+ },
+ "http://nailgardensalon.com/": {
+  "status": "blocked",
+  "http_status": 403,
+  "final_url": "https://expireddomains.com/domain/nailgardensalon.com?utm_source=redi",
+  "ms": 653
+ },
+ "https://thebeautycollectivepdx.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.ettemedi.com/",
+  "ms": 978
  },
  "https://www.thesugarmamapdx.com/": {
   "status": "live",
   "http_status": 200,
   "ms": 488
  },
- "https://www.ulta.com/stores/bend-or-1386": {
+ "https://www.healthynailsandspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 362
+  "ms": 296
  },
  "https://stores.maccosmetics.com/us/or/portland/615-nw-23rd-street": {
   "status": "dead",
   "http_status": 404,
-  "ms": 287
+  "ms": 266
  },
- "https://www.ulta.com/stores/roseburg-or-1509": {
+ "https://www.ulta.com/stores/portland-or-1404": {
   "status": "live",
   "http_status": 200,
-  "ms": 256
+  "ms": 387
+ },
+ "https://www.ulta.com/stores/bend-or-1386": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 404
  },
  "https://www.tanrepublic.com/locations#!/l/eugene/2570-willamette-street/1255085": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.tanrepublic.com/locations",
-  "ms": 18
+  "ms": 65
+ },
+ "http://www.fingersandtoessalonspa.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 25
+ },
+ "https://www.ulta.com/stores/roseburg-or-1509": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 335
+ },
+ "https://www.optimasalons.com/beaverton": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 275
+ },
+ "https://tiffanys-nails.edan.io/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 36
  },
  "https://www.freshfacesrx.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://freshfacesrx.com/",
-  "ms": 1236
- },
- "https://www.healthynailsandspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 482
- },
- "http://www.fingersandtoessalonspa.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 85
- },
- "https://tiffanys-nails.edan.io/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 113
- },
- "https://www.kitsunesalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 202
- },
- "https://www.ulta.com/stores/salem-or-1413": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 245
- },
- "https://headquarters-hairsalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 109
+  "ms": 1763
  },
  "https://shannonkasten.glossgenius.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 457
+  "ms": 278
+ },
+ "https://www.kitsunesalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 257
+ },
+ "https://www.coralstorybeauty.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 356
+ },
+ "https://headquarters-hairsalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 326
+ },
+ "https://www.salonnyla.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 344
+ },
+ "http://venturanailsspa.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 151
  },
  "https://nailsuncorked.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.nailsuncorked.com/",
-  "ms": 639
+  "ms": 836
  },
- "https://locations.waxcenter.com/or/portland/portland-0307.html": {
+ "https://www.ulta.com/stores/salem-or-1413": {
   "status": "live",
   "http_status": 200,
-  "ms": 263
+  "ms": 720
  },
- "https://www.salonnyla.com/": {
+ "https://www.solasalonstudios.com/locations/streets-of-tanasbourne": {
   "status": "live",
   "http_status": 200,
-  "ms": 129
- },
- "http://venturanailsspa.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 37
- },
- "https://www.labellenails.net/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 151
- },
- "https://www.aboutfaceandmore.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1083
- },
- "https://www.coralstorybeauty.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 394
- },
- "http://www.expnails.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 132
- },
- "https://maxnailsalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 184
- },
- "https://www.lush.com/us/en_us/shops/lush-cosmetics-portland?id=US408": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 20
+  "ms": 18
  },
  "https://www.tresjolienailspa.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://tresjolienailspa.com/",
-  "ms": 303
+  "ms": 356
  },
- "https://www.adoredayspa.net/": {
+ "https://locations.waxcenter.com/or/portland/portland-0307.html": {
   "status": "live",
   "http_status": 200,
-  "final_url": "https://adoredayspa.net/",
-  "ms": 1645
+  "ms": 698
+ },
+ "https://www.lush.com/us/en_us/shops/lush-cosmetics-portland?id=US408": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 13
+ },
+ "http://www.expnails.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 189
+ },
+ "https://www.labellenails.net/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 600
  },
  "https://aurapdx.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.aurapdx.com/",
-  "ms": 288
+  "ms": 359
  },
- "https://www.solasalonstudios.com/locations/streets-of-tanasbourne": {
+ "https://maxnailsalon.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 255
+  "ms": 464
  },
  "https://www.aesop.com/us/r/aesop-nw-23rd-avenue/": {
   "status": "blocked",
   "http_status": 403,
-  "ms": 111
+  "ms": 282
+ },
+ "https://www.thelashlounge.com/or-portland-nw-23rd/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 341
+ },
+ "https://birch-blond.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 452
  },
  "https://www.urbanaestheticsbymelissa.com/": {
   "status": "dead",
   "http_status": 404,
-  "ms": 213
+  "ms": 360
  },
  "https://vstarnailspabeaverton.com/": {
   "status": "blocked",
   "http_status": 403,
   "ms": 128
  },
- "https://www.bellinispdx.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 316
- },
  "https://aqua-nails-v1-menu.onrender.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 236
+  "ms": 351
  },
  "https://www.luminoussalon.net/": {
   "status": "live",
   "http_status": 200,
-  "ms": 103
+  "ms": 192
+ },
+ "https://www.bellinispdx.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 532
  },
  "https://www.epicdayspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 183
- },
- "http://www.breathepdx.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 113
- },
- "https://birch-blond.square.site/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 670
- },
- "https://theportlandgirl.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 195
- },
- "https://thedragontree.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 326
+  "ms": 332
  },
  "https://palmbeachtan.com/locations/OR/Salem-Commercial-Street-South-East": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://palmbeachtan.com/locations/or/salem-commercial-street-south-east",
-  "ms": 601
+  "ms": 560
+ },
+ "http://www.breathepdx.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 360
+ },
+ "https://theportlandgirl.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 371
+ },
+ "https://urbanwaxx.com/locations/division/": {
+  "status": "live",
+  "http_status": 202,
+  "ms": 26
+ },
+ "https://thedragontree.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 474
+ },
+ "https://z-nails-spa.edan.io/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 167
+ },
+ "https://www.retreat4108.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 459
+ },
+ "http://www.massageoregon.com/": {
+  "status": "dead",
+  "error": "EAI_AGAIN",
+  "ms": 5789
+ },
+ "https://www.wigswearhouse.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 452
+ },
+ "https://www.sugaringnyc.com/locations/sugaring-hair-removal-happy-valley/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 115
+ },
+ "https://urbanrosepdx.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 361
+ },
+ "https://lushnailsandspahappyvalley.business.site/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 280
+ },
+ "https://www.maquillageesthetics.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 37
  },
  "https://rusticelegancesalon.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.rusticelegancesalon.com/",
-  "ms": 497
- },
- "https://urbanwaxx.com/locations/division/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 239
- },
- "https://www.wigswearhouse.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 289
- },
- "https://www.retreat4108.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 329
- },
- "https://z-nails-spa.edan.io/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 60
- },
- "https://urbanrosepdx.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 118
- },
- "https://www.sugaringnyc.com/locations/sugaring-hair-removal-happy-valley/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 129
- },
- "https://lushnailsandspahappyvalley.business.site/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 169
+  "ms": 888
  },
  "https://www.iheartblushsalon.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 74
- },
- "https://www.maquillageesthetics.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 12
- },
- "https://www.modanails.com/": {
-  "status": "error",
-  "error": "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR",
-  "ms": 130
+  "ms": 174
  },
  "https://www.islandstylecryobeauty.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 114
+  "ms": 45
  },
  "http://www.michellecookesthetics.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 211
+  "ms": 112
  },
- "https://www.revebeautypdx.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 214
+ "https://www.modanails.com/": {
+  "status": "error",
+  "error": "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR",
+  "ms": 260
  },
  "https://crystal-nails-beauty-salon-nail-salon.business.site/": {
   "status": "dead",
   "http_status": 404,
-  "ms": 159
+  "ms": 181
  },
  "https://mytwinnails.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 83
+  "ms": 154
+ },
+ "https://frenchiesnails.com/location/or-beaverton/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 253
  },
  "https://locations.waxcenter.com/or/hillsboro/hillsboro-tanasbourne-town-center-0309.html": {
   "status": "live",
   "http_status": 200,
-  "ms": 392
+  "ms": 367
  },
- "https://bellospa.com/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 243
- },
- "https://www.thelashlounge.com/or-portland-nw-23rd/": {
+ "https://www.revebeautypdx.com/": {
   "status": "live",
   "http_status": 200,
-  "final_url": "https://www.thelashlounge.com/locations/or/portland/nw-23rd/",
-  "ms": 2020
- },
- "http://browsbyfee.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.browsbyfee.com/",
-  "ms": 1077
+  "ms": 417
  },
  "https://pamperedtipstoes.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 37
- },
- "https://www.optimasalons.com/beaverton": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://optimasalons.com/locations/oregon/beaverton/",
-  "ms": 2950
- },
- "https://bollywoodbrowz.com/": {
-  "status": "error",
-  "error": "UNABLE_TO_GET_ISSUER_CERT_LOCALLY",
-  "ms": 103
- },
- "https://onyxpnw.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 129
+  "ms": 91
  },
  "https://vagaro.com/fringeandhue": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.vagaro.com/fringeandhue",
-  "ms": 1884
+  "ms": 1264
  },
- "https://mesmereyeslashes.com/home": {
+ "http://browsbyfee.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 85
+  "final_url": "https://www.browsbyfee.com/",
+  "ms": 797
+ },
+ "https://bellospa.com/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 316
+ },
+ "https://bollywoodbrowz.com/": {
+  "status": "error",
+  "error": "UNABLE_TO_GET_ISSUER_CERT_LOCALLY",
+  "ms": 174
  },
  "https://www.nowandzensalonboutique.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 475
+  "ms": 308
+ },
+ "https://mesmereyeslashes.com/home": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 98
  },
  "https://www.mountainroseherbs.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://mountainroseherbs.com/",
-  "ms": 634
+  "ms": 548
+ },
+ "https://onyxpnw.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 273
  },
  "https://summermedspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 120
+  "ms": 86
  },
  "https://www.optimizeupdx.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 583
- },
- "https://mississippinailsandspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 340
+  "ms": 457
  },
  "https://www.citynailsandspaoregon.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 131
- },
- "https://estheticsbyaubrie.square.site/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 479
- },
- "https://snazzynailsspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 153
- },
- "https://columbialaserskincenter.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 178
+  "ms": 119
  },
  "https://web.archive.org/web/20201017183009/https://sites.google.com/site/sarnailsspa/home": {
   "status": "blocked",
   "http_status": 429,
-  "ms": 299
+  "ms": 78
  },
- "https://www.zensationswaldport.com/": {
+ "https://mississippinailsandspa.com/": {
+  "status": "error",
+  "error": "ETIMEDOUT",
+  "ms": 579
+ },
+ "https://www.luxenailseugene.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 90
+  "ms": 2282
  },
- "https://www.perfecteyebrowthreading.us/": {
+ "https://estheticsbyaubrie.square.site/": {
   "status": "live",
   "http_status": 200,
-  "ms": 534
+  "ms": 646
  },
- "https://frenchiesnails.com/location/or-beaverton/": {
+ "https://snazzynailsspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1770
- },
- "https://www.ulta.com/stores/corvallis-or-791": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 157
- },
- "https://www.bestlifeelectrolysis.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 92
+  "ms": 298
  },
  "https://www.pinkpoppynails.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 259
+  "ms": 180
  },
- "https://www.saltbend.com/": {
+ "https://www.zensationswaldport.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 89
+  "ms": 228
  },
- "https://dahlianailspapdx.com/": {
+ "https://lashdimensions.glossgenius.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 182
- },
- "https://marjoriemaypdx.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 94
+  "ms": 217
  },
  "https://glamorousnailsandspawestlinn.com/": {
   "status": "blocked",
   "http_status": 403,
   "final_url": "https://expireddomains.com/domain/glamorousnailsandspawestlinn.com?utm_source=redi",
-  "ms": 336
+  "ms": 184
  },
- "https://lashdimensions.glossgenius.com/": {
+ "https://columbialaserskincenter.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 492
+  "ms": 613
  },
- "https://evanailsandspatigard.com/": {
+ "https://www.ulta.com/stores/corvallis-or-791": {
   "status": "live",
   "http_status": 200,
-  "ms": 174
+  "ms": 347
  },
- "https://www.radiantskincareandmakeupdesign.com/": {
+ "https://www.bestlifeelectrolysis.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 203
+  "ms": 314
  },
  "https://www.hellosugar.salon/or-portland-belmont": {
   "status": "blocked",
   "http_status": 429,
-  "ms": 418
+  "ms": 109
  },
- "https://www.luxenailseugene.com/": {
+ "https://www.saltbend.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 3420
+  "ms": 237
+ },
+ "https://dahlianailspapdx.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 431
+ },
+ "https://evanailsandspatigard.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 257
+ },
+ "https://www.perfecteyebrowthreading.us/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1192
+ },
+ "https://marjoriemaypdx.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 379
  },
  "https://locations.waxcenter.com/or/gresham/gresham-gresham-station-1000.html": {
   "status": "live",
   "http_status": 200,
-  "ms": 15
- },
- "https://deluxenailswestlinn.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 258
- },
- "https://www.purebeautology.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 120
- },
- "https://www.pnwelectrology.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 94
- },
- "https://wshollywoodnails.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 2242
- },
- "https://www.westwoodsbeautyspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 228
+  "ms": 6
  },
  "https://luxeatelierspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 395
+  "ms": 262
+ },
+ "https://www.radiantskincareandmakeupdesign.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 450
+ },
+ "https://www.purebeautology.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 213
+ },
+ "https://deluxenailswestlinn.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 435
  },
  "https://664marias.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 253
- },
- "https://www.fourteenthavenuesalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 188
+  "ms": 27
  },
  "http://studiomsalem.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://studiomsalem.com/",
-  "ms": 515
+  "ms": 141
  },
  "https://viviaspa.fillout.com/book-now": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 430
- },
- "https://palmbeachtan.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 588
- },
- "http://flydragonspa.com/": {
   "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 47
+  "http_status": 404,
+  "ms": 96
  },
- "https://luxtan.co/lake-oswego-or/": {
-  "status": "error",
-  "http_status": 520,
-  "ms": 484
+ "https://www.pnwelectrology.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 361
+ },
+ "https://wshollywoodnails.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 2323
  },
  "https://adorenailsportland.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 2111
+  "ms": 1816
  },
- "https://www.bathandbodyworks.com/": {
+ "https://www.fourteenthavenuesalon.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 225
+  "ms": 113
  },
- "https://www.sophiasnails.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 121
- },
- "http://www.b-nailslincolncity.com/": {
+ "http://flydragonspa.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 45
- },
- "https://sunsuptanningcenters.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 141
+  "ms": 11
  },
  "https://locations.waxcenter.com/or/tualatin/tualatin-lake-oswego-0417.html": {
   "status": "live",
   "http_status": 200,
-  "ms": 392
+  "ms": 5
  },
- "https://lepetitastoriaspa.com/": {
+ "https://www.westwoodsbeautyspa.com/": {
   "status": "live",
   "http_status": 200,
-  "final_url": "http://ww19.lepetitastoriaspa.com/",
-  "ms": 1019
+  "ms": 578
+ },
+ "https://luxtan.co/lake-oswego-or/": {
+  "status": "live",
+  "http_status": 202,
+  "ms": 204
+ },
+ "https://www.bathandbodyworks.com/": {
+  "status": "error",
+  "http_status": 307,
+  "ms": 72
+ },
+ "https://palmbeachtan.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 440
+ },
+ "http://www.b-nailslincolncity.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 31
+ },
+ "https://www.sophiasnails.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 101
+ },
+ "https://imagestudios360.com/studio_locations/image-studios-portland/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 166
+ },
+ "https://albanailsspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 385
+ },
+ "https://4everyoungantiaging.com/bridgeport/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 198
  },
  "https://www.tanrepublic.com/locations#!/l/west-linn/22000-willamette-drive/1255033": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.tanrepublic.com/locations",
-  "ms": 87
+  "ms": 159
  },
- "https://4everyoungantiaging.com/bridgeport/": {
+ "https://stores.saloncentric.com/or/portland/5403": {
   "status": "live",
   "http_status": 200,
-  "ms": 119
+  "ms": 108
  },
- "https://www.mytiffanynailsandspa.com/": {
-  "status": "error",
-  "error": "ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE",
-  "ms": 151
+ "https://sunsuptanningcenters.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 436
  },
  "https://hillsdalenails.webs.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 26
+  "ms": 81
+ },
+ "https://www.mytiffanynailsandspa.com/": {
+  "status": "error",
+  "error": "ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE",
+  "ms": 155
  },
  "https://www.browbetty.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://browbetty.com/",
-  "ms": 356
+  "ms": 487
  },
- "https://stores.saloncentric.com/or/portland/5403": {
+ "https://lepetitastoriaspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 298
- },
- "https://iconnails.com/": {
-  "status": "error",
-  "error": "UNABLE_TO_GET_ISSUER_CERT_LOCALLY",
-  "ms": 98
+  "final_url": "http://ww19.lepetitastoriaspa.com/",
+  "ms": 1128
  },
  "http://www.meravbeautique.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 158
+  "ms": 174
+ },
+ "https://iconnails.com/": {
+  "status": "error",
+  "error": "UNABLE_TO_GET_ISSUER_CERT_LOCALLY",
+  "ms": 227
+ },
+ "http://www.nailsavvyspa.com/": {
+  "status": "error",
+  "error": "UND_ERR_SOCKET",
+  "ms": 309
  },
  "https://www.soleilmedicalspa.com/": {
   "status": "blocked",
   "http_status": 403,
-  "ms": 289
+  "ms": 309
+ },
+ "https://benitoitenails.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 255
  },
  "https://palmbeachtan.com/locations/OR/Tigard-South-West-Hazel-Fern-Road": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://palmbeachtan.com/locations/or/tigard-south-west-hazel-fern-road",
-  "ms": 763
- },
- "https://albanailsspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1312
- },
- "https://imagestudios360.com/studio_locations/image-studios-portland/": {
-  "status": "dead",
-  "http_status": 404,
-  "final_url": "https://imagestudios.co/studio_locations/image-studios-portland/",
-  "ms": 1200
- },
- "https://benitoitenails.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 260
- },
- "https://www.merlenorman.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.merlenorman.com/homepage",
-  "ms": 288
+  "ms": 824
  },
  "https://www.westhillssalon.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 40
+  "ms": 10
+ },
+ "https://www.servelloskincare.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 357
+ },
+ "https://fingerbangpdx.com/se-division/": {
+  "status": "error",
+  "error": "ECONNREFUSED",
+  "ms": 90
  },
  "https://www.cedarhillscrossing.com/store/Sunflower-Beauty-Salon/2138837595/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.cedarhillscrossing.com/store/Sunflower-Beauty-Salon/2138837595",
-  "ms": 300
+  "ms": 513
  },
- "https://www.vagaro.com/roguenailsandwax": {
+ "https://www.merlenorman.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1693
+  "final_url": "https://www.merlenorman.com/homepage",
+  "ms": 569
  },
- "https://www.ulta.com/stores/beaverton-or-188": {
+ "https://bouffanthairsalon.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 376
- },
- "https://fingerbangpdx.com/se-division/": {
-  "status": "error",
-  "error": "ECONNREFUSED",
-  "ms": 190
+  "final_url": "https://www.bouffanthairsalon.com/",
+  "ms": 420
  },
  "http://portlandfootspa.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 42
+  "ms": 28
+ },
+ "https://www.ulta.com/stores/beaverton-or-188": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 861
  },
  "https://vivenailspahillsboro.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 166
+  "ms": 506
  },
  "https://www.rejuvenationdayspa.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://rejuvenationdayspa.com/",
-  "ms": 473
+  "ms": 930
+ },
+ "https://www.vagaro.com/roguenailsandwax": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 2062
  },
  "http://places.singleplatform.com/omnia-salon--day-spa/menu?ref=google": {
   "status": "live",
-  "http_status": 202,
-  "ms": 95
- },
- "https://vnailsandspalakeoswego.com/": {
-  "status": "live",
   "http_status": 200,
-  "ms": 214
- },
- "https://exclusivesalonproducts.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.jcsportsbarandgrill.com/",
-  "ms": 330
+  "ms": 209
  },
  "https://www.sephora.com/happening/stores/bridgeport-village": {
   "status": "blocked",
   "http_status": 403,
-  "ms": 86
+  "ms": 50
+ },
+ "https://www.laseraway.com/locations/or/portland-tualatin/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 57
  },
  "https://palmbeachtan.com/locations/OR/Hillsboro-North-East-Cornell-Road": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://palmbeachtan.com/locations/or/hillsboro-north-east-cornell-road",
-  "ms": 549
+  "ms": 600
  },
  "https://www.restore.com/locations/or-tigard-or002": {
   "status": "dead",
   "http_status": 404,
-  "ms": 689
- },
- "https://www.laseraway.com/locations/or/portland-tualatin/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 93
+  "ms": 872
  },
  "https://stores.bluemercury.com/or/tigard/34823/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://stores.bluemercury.com/",
-  "ms": 112
+  "ms": 131
  },
  "https://www.lisagskincare.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 93
+  "ms": 106
  },
- "https://royalluxenailsspacg.com/": {
+ "https://locations.waxcenter.com/or/beaverton/beaverton-0196.html": {
   "status": "live",
   "http_status": 200,
-  "ms": 172
+  "ms": 4
  },
- "https://www.idealimage.com/": {
+ "https://vnailsandspalakeoswego.com/": {
   "status": "live",
   "http_status": 200,
-  "final_url": "https://idealimage.com/",
-  "ms": 1133
+  "ms": 420
  },
- "http://luxurynailsportland.com/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 57
+ "https://exclusivesalonproducts.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.jcsportsbarandgrill.com/",
+  "ms": 542
  },
  "https://voguenailsportland.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 36
+  "ms": 56
  },
- "https://www.ulta.com/stores/portland-or-708": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 390
+ "http://www.elitenailsandskincare.net/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 25
+ },
+ "https://www.devapdx.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 11
  },
  "http://www.nwnailspa.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://nwnailspa.com/",
-  "ms": 238
+  "ms": 175
  },
- "http://www.elitenailsandskincare.net/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 11
- },
- "https://www.devapdx.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 36
- },
- "https://locations.waxcenter.com/or/beaverton/beaverton-0196.html": {
+ "https://royalluxenailsspacg.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 405
+  "ms": 435
+ },
+ "https://www.ulta.com/stores/portland-or-708": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 428
  },
  "http://www.justhairbeauty.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 39
+  "ms": 27
+ },
+ "https://www.madison-reed.com/colorbar/locations/tigard": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 744
  },
  "https://uniquenailsbeaverton.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 86
+  "ms": 10
  },
- "https://shampoodollssalon.com/": {
+ "https://www.idealimage.com/": {
   "status": "live",
   "http_status": 200,
-  "final_url": "https://www.shampoodollssalon.com/",
-  "ms": 310
+  "final_url": "https://idealimage.com/",
+  "ms": 1645
  },
- "https://www.ibrowthreadingsalon.com/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 113
+ "https://www.thelashlounge.com/or-portland-bethany-village/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 231
  },
  "https://www.saloncentric.com/": {
   "status": "blocked",
   "http_status": 403,
-  "ms": 78
+  "ms": 68
+ },
+ "http://luxurynailsportland.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 482
+ },
+ "https://www.ibrowthreadingsalon.com/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 142
+ },
+ "https://sugarmeportland.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 225
+ },
+ "https://www.massageenvy.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 57
+ },
+ "https://urbanwaxx.com/": {
+  "status": "live",
+  "http_status": 202,
+  "ms": 108
  },
  "https://palmbeachtan.com/locations/OR/McLoughlin-McLoughlin-Boulevard": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://palmbeachtan.com/locations/or/mcloughlin-mcloughlin-boulevard",
-  "ms": 524
+  "ms": 558
+ },
+ "http://deluxenailsandspaportland.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 25
  },
  "https://www.bogotanning.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://bogotanning.com/",
-  "ms": 288
+  "ms": 326
  },
- "https://www.thelashlounge.com/or-portland-bethany-village/": {
+ "https://maniandpedisalon.com/": {
   "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.thelashlounge.com/",
-  "ms": 636
- },
- "https://www.madison-reed.com/colorbar/locations/tigard": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1446
- },
- "https://urbanwaxx.com/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 210
- },
- "https://www.massageenvy.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 229
+  "http_status": 202,
+  "ms": 226
  },
  "https://www.ulta.com/stores/tualatin-or-258": {
   "status": "live",
   "http_status": 200,
-  "ms": 384
- },
- "https://maniandpedisalon.com/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 137
- },
- "http://deluxenailsandspaportland.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 47
- },
- "https://mimosanailbar.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 201
+  "ms": 413
  },
  "https://www.salonservicesnw.com/": {
   "status": "blocked",
   "http_status": 403,
   "final_url": "https://www.salonservicespro.com/",
-  "ms": 239
+  "ms": 146
  },
- "https://palmbeachtan.com/locations/OR/Portland-North-West-21st": {
+ "https://mimosanailbar.com/": {
   "status": "live",
   "http_status": 200,
-  "final_url": "https://palmbeachtan.com/locations/or/portland-north-west-21st",
-  "ms": 574
+  "ms": 314
  },
  "https://eclipseairbrushtanning.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://agenpkvqq.com/",
-  "ms": 1095
- },
- "https://paradisenailspabeaverton.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 148
- },
- "https://www.cypressportland.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 206
- },
- "http://classynailsmilwaukie.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 88
+  "ms": 915
  },
  "https://www.ulta.com/stores/beaverton-or-493": {
   "status": "live",
   "http_status": 200,
-  "ms": 365
+  "ms": 330
  },
- "https://www.imagenailcare.com/": {
+ "https://palmbeachtan.com/locations/OR/Portland-North-West-21st": {
   "status": "live",
   "http_status": 200,
-  "final_url": "https://imagenailcare.com/",
-  "ms": 335
+  "final_url": "https://palmbeachtan.com/locations/or/portland-north-west-21st",
+  "ms": 806
+ },
+ "https://paradisenailspabeaverton.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 447
  },
  "https://www.tanrepublic.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 18
- },
- "http://nails2000oregon.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 21
- },
- "http://galanailsandspa.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 55
- },
- "https://sassynailandspacanby.com/about": {
-  "status": "error",
-  "http_status": 503,
-  "ms": 146
+  "ms": 65
  },
  "https://www.top-ten-nails.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1183
+  "ms": 950
+ },
+ "http://classynailsmilwaukie.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 216
+ },
+ "https://www.cypressportland.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 266
+ },
+ "http://nails2000oregon.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 113
+ },
+ "http://galanailsandspa.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 68
+ },
+ "http://www.redcarpetnails.biz/": {
+  "status": "dead",
+  "error": "EAI_AGAIN",
+  "ms": 1028
  },
  "https://www.soakbox.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 298
+  "ms": 291
  },
  "https://www.tanrepublic.com/tan-republic-portland-division-crossing-portland-or": {
   "status": "dead",
   "http_status": 404,
-  "ms": 96
+  "ms": 158
  },
- "https://www.ulta.com/stores/gresham-or-322": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 383
+ "https://www.imagenailcare.com/": {
+  "status": "error",
+  "error": "ETIMEDOUT",
+  "ms": 645
  },
- "https://palmbeachtan.com/locations/OR/Wood-Village-North-East-Glisan-Street": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://palmbeachtan.com/locations/or/wood-village-north-east-glisan-street",
-  "ms": 536
+ "https://sassynailandspacanby.com/about": {
+  "status": "error",
+  "http_status": 503,
+  "ms": 405
  },
  "https://www.blissnailandspas.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 405
+  "ms": 26
  },
  "http://www.miracleeyebrowthreading.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 431
- },
- "https://vvnailsbar.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 45
+  "ms": 33
  },
  "https://nails-by-donna.poi.place/": {
   "status": "blocked",
   "http_status": 403,
   "final_url": "https://nails-by-donna.edan.io/",
-  "ms": 671
+  "ms": 134
  },
- "http://www.amorenail.com/": {
+ "https://vvnailsbar.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 33
+ },
+ "https://palmbeachtan.com/locations/OR/Wood-Village-North-East-Glisan-Street": {
   "status": "live",
   "http_status": 200,
-  "ms": 691
+  "final_url": "https://palmbeachtan.com/locations/or/wood-village-north-east-glisan-street",
+  "ms": 606
+ },
+ "https://www.ulta.com/stores/gresham-or-322": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 577
  },
  "http://maxnailslo.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 97
+  "ms": 30
  },
- "https://www.tanrepublic.com/tan-republic-tigard-south-tigard-or": {
+ "http://www.amorenail.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 287
- },
- "https://www.sallybeauty.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 219
+  "ms": 340
  },
  "https://www.tanrepublic.com/tan-republic-wilsonville-wilsonville-or": {
   "status": "live",
   "http_status": 200,
-  "ms": 448
+  "ms": 185
+ },
+ "https://www.sallybeauty.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.sallybeauty.com/on/demandware.store/Sites-SA-Site/default/PX-Show?url=aHR0cHM6Ly93d3cuc2FsbHliZWF1dHkuY29tL29uL2RlbWFuZHdhcmUuc3RvcmUvU2l0ZXMtU0EtU2l0ZQ%3d%3d&frame=1797963404385",
+  "ms": 419
+ },
+ "https://www.tanrepublic.com/tan-republic-tigard-south-tigard-or": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 488
+ },
+ "https://shampoodollssalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.shampoodollssalon.com/",
+  "ms": 2437
+ },
+ "https://usanailshair.wixsite.com/mysite": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 57
+ },
+ "http://creativexperiencesalon.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 29
+ },
+ "https://haircutmenbendor.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 14
+ },
+ "https://thebloomproject.org/": {
+  "status": "error",
+  "error": "ECONNRESET",
+  "ms": 75
+ },
+ "https://www.infinitenailsalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 411
+ },
+ "https://velvetgoldminecollective.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 157
  },
  "https://www.lunchboxwax.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.radiantwaxing.com/?utm_source=lbwredirect",
-  "ms": 585
- },
- "https://bukkii.io/": {
-  "status": "error",
-  "error": "UND_ERR_CONNECT_TIMEOUT",
-  "ms": 10114
- },
- "http://www.nailsavvyspa.com/": {
-  "status": "error",
-  "error": "UND_ERR_CONNECT_TIMEOUT",
-  "ms": 10391
- },
- "http://www.redcarpetnails.biz/": {
-  "status": "dead",
-  "error": "EAI_AGAIN",
-  "ms": 10033
- },
- "https://www.infinitenailsalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 8127
- },
- "https://usanailshair.wixsite.com/mysite": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 4390
- },
- "http://creativexperiencesalon.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 2896
+  "ms": 684
  },
  "https://gardennailshillsboro.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 7821
- },
- "https://www.servelloskincare.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://servelloskincare.com/",
-  "ms": 13061
- },
- "https://haircutmenbendor.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 286
- },
- "https://thebloomproject.org/": {
-  "status": "error",
-  "error": "ECONNRESET",
-  "ms": 113
- },
- "https://velvetgoldminecollective.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 146
+  "ms": 455
  },
  "https://spa-w.com/": {
   "status": "error",
   "error": "ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE",
-  "ms": 216
- },
- "https://www.tanrepublic.com/tan-republic-sherwood-sherwood-or": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 8063
- },
- "https://prosolarnailsbend.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 291
+  "ms": 169
  },
  "https://www.topsolarnails.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 261
+  "ms": 93
+ },
+ "https://www.tanrepublic.com/tan-republic-sherwood-sherwood-or": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 570
  },
  "https://oregonbodyandbath.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 395
+  "ms": 424
+ },
+ "https://prosolarnailsbend.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 517
+ },
+ "https://xenanaspa.com/": {
+  "status": "live",
+  "http_status": 202,
+  "ms": 278
  },
  "https://luxurynailbarportland.com/": {
   "status": "error",
   "error": "ECONNRESET",
-  "ms": 395
+  "ms": 109
  },
- "https://xenanaspa.com/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 477
+ "https://locations.waxcenter.com/or/clackamas/clackamas-0308.html": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 4
+ },
+ "https://ck-nails-hair.business.site/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 287
  },
  "https://www.luxenailstudio.com/": {
   "status": "blocked",
   "http_status": 403,
   "final_url": "https://www.hugedomains.com/domain_profile.cfm?d=luxenailstudio.com",
-  "ms": 627
- },
- "https://ck-nails-hair.business.site/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 505
+  "ms": 444
  },
  "http://bellasbeautysupply.weebly.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 538
+  "ms": 129
  },
  "https://organicbronzebar.com/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 531
+  "status": "live",
+  "http_status": 202,
+  "ms": 155
+ },
+ "http://www.tlcnailsandspa.com/": {
+  "status": "dead",
+  "error": "EAI_AGAIN",
+  "ms": 1191
  },
  "https://northwestmedispa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1031
+  "ms": 821
  },
  "https://www.browbeautyandbeyond.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 361
+  "ms": 256
  },
- "https://vnsnailspaportland.com/": {
+ "https://www.perfectsolarnails.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 429
+  "ms": 153
  },
  "https://spalakeoswego.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 410
- },
- "https://locations.waxcenter.com/or/clackamas/clackamas-0308.html": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 780
- },
- "https://www.perfectsolarnails.com/": {
-  "status": "error",
-  "error": "CERT_HAS_EXPIRED",
-  "ms": 725
+  "ms": 319
  },
  "https://www.myarianails.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://myarianails.com/",
-  "ms": 1009
- },
- "http://www.tlcnailsandspa.com/": {
-  "status": "dead",
-  "error": "EAI_AGAIN",
-  "ms": 10078
- },
- "https://rejuvenationmassageandwellness.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 666
+  "ms": 427
  },
  "https://brewingwellness.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 567
+  "ms": 78
+ },
+ "https://rejuvenationmassageandwellness.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 201
  },
  "https://www.lavienailsbeauty.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 779
+  "ms": 271
+ },
+ "https://www.phagans-schools.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 149
+ },
+ "https://vnsnailspaportland.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 558
  },
  "https://www.sephora.com/happening/stores/portland-washington-square": {
   "status": "blocked",
   "http_status": 403,
-  "ms": 274
+  "ms": 42
  },
  "https://www.borgheseaesthetics.com/": {
   "status": "dead",
   "http_status": 404,
-  "ms": 347
+  "ms": 183
  },
  "https://www.bridgeportnails.com/": {
   "status": "blocked",
   "http_status": 403,
-  "final_url": "https://ufaclub877.online/%E0%B9%82%E0%B8%9B%E0%B8%A3%E0%B9%82%E0%B8%A1%E0%B8%8A%E0%B8%B1%E0%B9%88%E0%B8%99/",
-  "ms": 1316
- },
- "https://unique-threading-salon-109226.square.site/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 707
- },
- "https://www.waxingthecity.com/locations/w692/us/or/hillsboro/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 483
- },
- "https://www.pnwbrowstudio.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 129
+  "final_url": "https://bata.ceo/",
+  "ms": 604
  },
  "https://www.advancedaesthetics.center/": {
   "status": "live",
   "http_status": 200,
-  "ms": 369
+  "ms": 123
+ },
+ "https://www.pnwbrowstudio.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 29
+ },
+ "https://www.waxingthecity.com/locations/w692/us/or/hillsboro/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 255
+ },
+ "https://unique-threading-salon-109226.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 474
  },
  "http://diamondnailsnspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 234
+  "ms": 255
  },
- "https://www.adornwaxandskin.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 96
- },
- "https://www.laseraway.com/locations/or/beaverton/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 292
- },
- "https://www.admireaesthetics.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 102
- },
- "https://www.gervaiseugene.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 185
+ "https://elitemedispabend.com/": {
+  "status": "blocked",
+  "http_status": 429,
+  "final_url": "https://elitemedispabend.com/.captcha/uixahxeiKuezohb1zeivihith3naoGoh?redirect=%2f",
+  "ms": 518
  },
  "https://4seasonsnailandspa.us/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://salon300west.com/stylists/",
-  "ms": 2414
+  "ms": 1216
+ },
+ "https://www.adornwaxandskin.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 256
  },
  "https://admireretreat.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 232
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 84
  },
- "https://www.weightlosspnw.com/": {
+ "https://www.laseraway.com/locations/or/beaverton/": {
   "status": "live",
   "http_status": 200,
-  "ms": 67
+  "ms": 443
  },
- "https://www.solasalonstudios.com/locations/medford-oregon": {
+ "https://www.admireaesthetics.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 289
+  "ms": 199
+ },
+ "https://www.gervaiseugene.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 150
  },
  "https://iwantcolor.net/": {
   "status": "live",
   "http_status": 200,
-  "ms": 442
+  "ms": 94
+ },
+ "https://www.weightlosspnw.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 134
  },
  "https://trust-salon.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1737
+  "ms": 1045
  },
- "https://milanlaserportland.com/": {
+ "https://www.solasalonstudios.com/locations/medford-oregon": {
   "status": "live",
   "http_status": 200,
-  "final_url": "https://milanlaser.com/locations/or/portland",
-  "ms": 1104
+  "ms": 323
  },
  "https://www.avalonbend.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 164
- },
- "https://miraclenailsandspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 203
+  "ms": 138
  },
  "https://www.teascapepdx.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 56
+  "ms": 29
  },
- "https://elitemedispabend.com/": {
+ "https://miraclenailsandspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1534
+  "ms": 280
  },
  "https://wolfsbane-tattoo-collective.business.site/": {
   "status": "dead",
   "http_status": 404,
-  "ms": 216
+  "ms": 163
  },
  "https://samsonstattoocollective.com/moo-manu-tattoo": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 19
+  "ms": 27
  },
  "http://www.sacredgroundmassage.com/": {
   "status": "dead",
   "http_status": 404,
   "final_url": "https://www.sacredgroundmassage.com/",
-  "ms": 247
+  "ms": 185
+ },
+ "https://milanlaserportland.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://milanlaser.com/locations/or/portland",
+  "ms": 1168
+ },
+ "http://www.serenityspaportland.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 10
+ },
+ "https://www.gaealanahealingarts.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 25
+ },
+ "https://powelltattoospdx.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 30
  },
  "http://www.molallarivermassage.blogspot.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "http://molallarivermassage.blogspot.com/",
-  "ms": 291
+  "ms": 391
  },
  "https://www.tigerlilyportland.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 195
- },
- "http://www.serenityspaportland.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 35
- },
- "https://www.gaealanahealingarts.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 51
- },
- "https://powelltattoospdx.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 41
- },
- "https://novatattoostudio.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 103
+  "ms": 396
  },
  "https://www.thebirdhousetattoo.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 94
+  "ms": 201
  },
  "https://www.lunaspapdx.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 89
- },
- "https://esoterictattooart.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 353
+  "ms": 242
  },
  "https://www.evertruetattoo.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://evertruetattoo.com/",
-  "ms": 167
+  "ms": 131
  },
- "https://www.thrivebodypdx.com/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 194
- },
- "https://perfectnailsmedford.com/": {
+ "https://esoterictattooart.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1239
- },
- "https://portlandmassagestudio.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 127
+  "ms": 489
  },
  "https://bodyawaremassage.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 291
+  "ms": 208
+ },
+ "https://www.thrivebodypdx.com/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 164
  },
  "https://www.blacklisttattoo.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 96
+  "ms": 130
  },
  "http://carols-massage.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 153
+  "ms": 138
  },
  "http://www.wellness-180.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 64
- },
- "https://www.albatrosstattoo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://kamukenzo188.us/promotion",
-  "ms": 474
+  "ms": 10
  },
  "http://www.robertsirch.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 71
- },
- "https://ravishinkacademy.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 138
- },
- "https://www.touchoflightmassage.biz/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 88
+  "ms": 26
  },
  "https://www.salonhalloo.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 2510
+  "ms": 2002
+ },
+ "https://www.touchoflightmassage.biz/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 22
+ },
+ "https://portlandmassagestudio.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 475
+ },
+ "https://perfectnailsmedford.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1411
  },
  "https://www.transcendbodywork.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 526
- },
- "https://cgwc.org/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.cgwc.org/",
-  "ms": 413
- },
- "https://locations.massageenvy.com/oregon/portland/1517-ne-broadway.html": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://locations.massageenvy.com/index.html",
-  "ms": 484
- },
- "https://www.muscleandbonepdx.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 91
- },
- "https://suitectattoo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 60
+  "ms": 318
  },
  "https://www.handandstoneprogressridge.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://handandstone.com/locations/beaverton-progress-ridge/",
-  "ms": 621
+  "ms": 235
  },
- "https://www.mortalemblem.com/": {
+ "https://locations.massageenvy.com/oregon/portland/1517-ne-broadway.html": {
   "status": "live",
   "http_status": 200,
-  "ms": 94
- },
- "http://www.pepilmt.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 75
- },
- "https://thepedicuresalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1938
- },
- "http://bodyinharmonypdx.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 80
+  "final_url": "https://locations.massageenvy.com/index.html",
+  "ms": 322
  },
  "https://radtattoocompany.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 286
+  "ms": 186
  },
- "http://5starasianfootmassage.club/": {
+ "https://ravishinkacademy.com/": {
+  "status": "error",
+  "error": "ETIMEDOUT",
+  "ms": 580
+ },
+ "https://www.muscleandbonepdx.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 49
- },
- "https://www.medicalmassagehillsboro.com/": {
-  "status": "error",
-  "error": "ECONNRESET",
-  "ms": 198
- },
- "https://www.seasons-therapeutic-massage.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 176
- },
- "http://lemonteamassage.club/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 80
- },
- "https://www.fortunetattoopdx.com/": {
-  "status": "error",
-  "error": "ERR_TLS_CERT_ALTNAME_INVALID",
-  "ms": 261
+  "ms": 29
  },
  "http://www.authenticmassagetherapyllc.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.authenticmassagetherapyllc.com/",
-  "ms": 828
+  "ms": 326
+ },
+ "https://cgwc.org/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.cgwc.org/",
+  "ms": 488
+ },
+ "http://www.pepilmt.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 84
+ },
+ "http://bodyinharmonypdx.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 31
  },
  "https://juliedecker.massagetherapy.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 424
+  "ms": 89
+ },
+ "http://5starasianfootmassage.club/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 23
+ },
+ "https://www.mortalemblem.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 266
+ },
+ "https://www.derossobrothers.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://linktr.ee/derossobrothers",
+  "ms": 353
+ },
+ "https://suitectattoo.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 330
+ },
+ "http://lemonteamassage.club/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 11
+ },
+ "https://www.medicalmassagehillsboro.com/": {
+  "status": "error",
+  "error": "CERT_HAS_EXPIRED",
+  "ms": 145
+ },
+ "https://healinghandspdx.massagetherapy.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.abmpmembers.com/profile/NicoleSime",
+  "ms": 154
+ },
+ "https://www.seasons-therapeutic-massage.com/": {
+  "status": "error",
+  "http_status": 500,
+  "ms": 216
  },
  "http://www.naturalmanualtherapymassage.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 42
+  "ms": 27
+ },
+ "https://www.fortunetattoopdx.com/": {
+  "status": "error",
+  "error": "ERR_TLS_CERT_ALTNAME_INVALID",
+  "ms": 161
  },
  "https://captainjackstattoo.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 99
+  "ms": 144
  },
- "https://elementsmassage.com/portland-pearl-district": {
+ "https://thepedicuresalon.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 193
+  "ms": 2218
  },
  "https://www.murderinkpdx.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 92
+  "ms": 26
+ },
+ "https://elementsmassage.com/portland-pearl-district": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 241
  },
  "http://www.feilongspa.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 133
+  "ms": 117
  },
  "http://www.dustinkendigtattoos.com/": {
   "status": "dead",
   "http_status": 404,
-  "ms": 278
- },
- "https://www.alchemywellnesspdx.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 157
+  "ms": 211
  },
  "https://www.rosewatertattoo.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 252
+  "ms": 231
  },
- "https://www.skeletonkeytattooportland.com/": {
+ "https://www.massagemagicpdx.com/": {
+  "status": "error",
+  "error": "ETIMEDOUT",
+  "ms": 394
+ },
+ "https://www.alchemywellnesspdx.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 270
- },
- "https://www.fuzzypitstattoo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 66
- },
- "https://linktr.ee/straydogtattoopdx": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 82
+  "ms": 304
  },
  "https://keepsaketattooing.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 93
+  "ms": 285
  },
- "https://beststudioever.com/": {
+ "https://www.skeletonkeytattooportland.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 211
+  "ms": 442
+ },
+ "http://taylorlmt.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 38
  },
  "https://handandstone.com/locations/portland-nw": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://handandstone.com/locations/portland-nw/",
-  "ms": 149
+  "ms": 163
+ },
+ "https://bukkii.io/": {
+  "status": "error",
+  "error": "UND_ERR_CONNECT_TIMEOUT",
+  "ms": 10307
  },
  "https://www.brasada.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.brasadaranch.com/",
-  "ms": 250
- },
- "https://www.thenowmassage.com/boutique/portland-pearl-district": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 653
- },
- "http://taylorlmt.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 36
+  "ms": 437
  },
  "https://www.itsallaboutyouskincare.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 110
- },
- "https://www.wildrosetattoo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 98
- },
- "https://www.thestudiolapine.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 266
- },
- "https://fortune-tree-asian-spa.business.site/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 190
- },
- "https://hotstonespastayton.business.site/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 201
- },
- "https://mementoink.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 53
+  "ms": 312
  },
  "https://desertsun.studio/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 292
+  "ms": 12
  },
- "https://alliancetattooseugene.com/": {
+ "https://www.wildrosetattoo.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 73
+  "ms": 257
+ },
+ "https://fortune-tree-asian-spa.business.site/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 182
  },
  "https://fitformbodywork.massagetherapy.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.abmp.com/",
-  "ms": 833
+  "ms": 610
+ },
+ "http://www.inclusioninktattoo.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 66
  },
  "https://its-all-goad-massage.square.site/": {
   "status": "live",
   "http_status": 200,
-  "ms": 563
+  "ms": 356
  },
- "http://www.lombardstreettattoo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 101
+ "https://hotstonespastayton.business.site/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 177
  },
  "https://www.darkcreaturestattoo.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 54
+  "ms": 41
  },
- "https://move541.com/": {
+ "https://alliancetattooseugene.com/": {
   "status": "live",
   "http_status": 200,
-  "final_url": "https://massage-eugene.com/",
-  "ms": 304
- },
- "https://www.direwolftattoocompany.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 72
+  "ms": 138
  },
  "https://www.jankybird.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 88
+  "ms": 120
+ },
+ "https://www.bodyofworkwellness.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 181
+ },
+ "https://mementoink.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 340
  },
  "http://www.greshamtattoo.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
   "ms": 30
  },
- "http://www.inclusioninktattoo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Finclusioninktattoo",
-  "ms": 419
- },
- "https://www.bodyofworkwellness.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 179
- },
  "https://oblivionart.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 81
+  "ms": 105
  },
  "https://adornbodyart.com/adorn-east/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 242
+  "status": "live",
+  "http_status": 202,
+  "ms": 122
  },
- "https://www.phagans-schools.com/": {
+ "https://move541.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 5552
+  "final_url": "https://massage-eugene.com/",
+  "ms": 405
+ },
+ "http://www.lombardstreettattoo.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 364
+ },
+ "https://www.direwolftattoocompany.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 319
+ },
+ "http://greshammassage.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 199
+ },
+ "https://www.orthopedicmedicalmassage.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 108
+ },
+ "https://www.massagebook.com/Cottage_Grove~Massage~julia-serra": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 284
+ },
+ "https://www.earthandmuscle.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 166
+ },
+ "https://www.thestudiolapine.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1114
+ },
+ "https://www.familytradition.co/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 147
+ },
+ "https://anatomytattoo.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 170
+ },
+ "https://www.touchwellnessmassage.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 489
+ },
+ "https://www.angrytoadsucks.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 265
+ },
+ "https://floatnorthpdx.com/": {
+  "status": "live",
+  "http_status": 202,
+  "ms": 215
+ },
+ "https://lalumieremassage.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 150
  },
  "https://www.hohmassage.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.hohmassage.com/index.html",
-  "ms": 241
- },
- "https://www.touchwellnessmassage.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 69
- },
- "https://bodybalanceportland.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 159
- },
- "https://www.massagebook.com/Cottage_Grove~Massage~julia-serra": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 409
- },
- "https://www.orthopedicmedicalmassage.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 164
- },
- "https://www.earthandmuscle.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 237
- },
- "https://www.angrytoadsucks.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 132
- },
- "https://floatnorthpdx.com/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 148
- },
- "https://www.medicarelist.com/massage-therapist/sarah-miller-massagegarden-coquille-or/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 184
+  "ms": 638
  },
  "https://upshurtattoo.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 279
- },
- "https://nellyneedles.square.site/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 727
- },
- "https://www.oostattoo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 72
- },
- "http://greshammassage.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 880
- },
- "https://www.laserbabesportland.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 292
- },
- "https://wildrootsastoria.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 447
- },
- "https://fortunetreefootspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 521
- },
- "https://healinghandspdx.massagetherapy.com/": {
-  "status": "error",
-  "error": "TypeError",
-  "ms": 3060
- },
- "https://www.arrowspine.org/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 159
- },
- "http://pointofviewtattooschool.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.pointofviewtattooschool.com/",
-  "ms": 340
- },
- "http://linktr.ee/Betterfriendstattoo": {
-  "status": "error",
-  "http_status": 406,
-  "final_url": "https://linktr.ee/Betterfriendstattoo",
-  "ms": 391
- },
- "https://www.therubygore.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 64
- },
- "https://www.zamamassage.com/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 244
- },
- "https://www.ritualartspdx.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 155
- },
- "https://lalumieremassage.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1166
+  "ms": 213
  },
  "https://elementsmassage.com/west-linn": {
   "status": "live",
   "http_status": 200,
-  "ms": 81
+  "ms": 95
  },
- "https://thenowmassage.com/": {
+ "https://www.ritualartspdx.com/": {
   "status": "live",
   "http_status": 200,
-  "final_url": "https://www.thenowmassage.com/",
-  "ms": 134
+  "ms": 179
  },
- "https://www.ladylucktattoo.net/": {
+ "https://www.zamamassage.com/": {
   "status": "live",
-  "http_status": 200,
-  "final_url": "https://ladylucktattoo.net/",
-  "ms": 150
+  "http_status": 202,
+  "ms": 290
  },
  "https://om-massage.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 128
+  "ms": 109
+ },
+ "https://www.therubygore.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 467
+ },
+ "http://www.multnomahvillagemassage.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 182
  },
  "https://loyly.net/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.loyly.net/",
-  "ms": 344
+  "ms": 541
  },
  "https://elementsmassage.com/lake-oswego": {
   "status": "live",
   "http_status": 200,
-  "ms": 62
+  "ms": 85
  },
  "https://www.grizzlytattoo.com/": {
   "status": "error",
   "error": "CERT_HAS_EXPIRED",
-  "ms": 327
- },
- "http://www.multnomahvillagemassage.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 163
+  "ms": 508
  },
  "https://handandstone.com/locations/beaverton/": {
   "status": "live",
   "http_status": 200,
-  "ms": 64
- },
- "https://confluencebodywork.com/": {
-  "status": "error",
-  "error": "ERR_TLS_CERT_ALTNAME_INVALID",
-  "ms": 157
+  "ms": 111
  },
  "https://www.opticnervearts.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 243
+  "ms": 165
  },
- "https://elementsmassage.com/tanasbourne": {
+ "https://confluencebodywork.com/": {
+  "status": "error",
+  "error": "ERR_TLS_CERT_ALTNAME_INVALID",
+  "ms": 173
+ },
+ "https://adornbodyart.com/": {
+  "status": "live",
+  "http_status": 202,
+  "ms": 26
+ },
+ "https://biofootmassage.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 61
+  "ms": 689
+ },
+ "http://www.kiaoramassage.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 74
  },
  "https://locations.massageenvy.com/oregon/portland/6645-sw-macadam-avenue.html": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://locations.massageenvy.com/index.html",
-  "ms": 148
- },
- "https://locations.massageenvy.com/oregon/beaverton/2680-sw-cedar-hills-blvd.html": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 41
+  "ms": 146
  },
  "http://massageexcellence.biz/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://massageexcellence.biz/",
-  "ms": 117
+  "ms": 115
+ },
+ "https://elementsmassage.com/tanasbourne": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 192
  },
  "https://deadgodstattoo.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 126
- },
- "https://adornbodyart.com/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 193
+  "ms": 134
  },
  "https://bauhiniaspa102.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 33
- },
- "https://biofootmassage.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 709
+  "ms": 63
  },
  "https://elementsmassage.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 51
- },
- "https://www.tattoo34pdx.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 101
- },
- "https://reliquarytattoo.weebly.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 184
- },
- "https://anaarean.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1692
+  "ms": 77
  },
  "https://pussycattattoo.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 89
+  "ms": 143
+ },
+ "https://www.tattoo34pdx.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 257
+ },
+ "https://locations.massageenvy.com/oregon/beaverton/2680-sw-cedar-hills-blvd.html": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 330
  },
  "https://www.skincitytattoos.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 82
+  "ms": 219
+ },
+ "https://www.albatrosstattoo.com/": {
+  "status": "blocked",
+  "http_status": 403,
+  "final_url": "https://platformkenzo188.info/",
+  "ms": 310
+ },
+ "https://www.floatinglotustattoo.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 133
+ },
+ "http://violetpage.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 35
  },
  "https://blueoxtattoo.com/": {
   "status": "dead",
   "http_status": 404,
   "final_url": "https://www.blueoxtattoo.com/",
-  "ms": 249
+  "ms": 676
  },
- "http://violetpage.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 138
- },
- "https://www.floatinglotustattoo.com/": {
+ "https://www.thelittletattooshoppe.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 149
+  "ms": 187
  },
  "https://handandstone.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 54
+  "ms": 86
  },
- "https://bamboomassageor.com/": {
+ "http://newrosetattoo.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 249
+  "ms": 141
  },
  "https://www.sideshowalleytattoo.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 86
+  "ms": 72
  },
- "https://anatomytattoo.com/": {
+ "https://www.ladylucktattoo.net/": {
   "status": "live",
   "http_status": 200,
-  "ms": 2595
+  "final_url": "https://ladylucktattoo.net/",
+  "ms": 1802
  },
  "https://www.sovereign-tattoo.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://sovereign-tattoo.com/",
-  "ms": 207
+  "ms": 150
  },
  "http://www.mumstattoos.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://mumstattoo.com/",
-  "ms": 135
+  "ms": 342
  },
  "https://elementsmassage.com/south-hillsboro": {
   "status": "live",
   "http_status": 200,
-  "ms": 60
- },
- "https://www.thelittletattooshoppe.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://thelittletattooshoppe.com/",
-  "ms": 579
- },
- "https://octopusinktattoo.com/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 84
- },
- "http://bigfootfootspa.wixsite.com/mysite": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://bigfootfootspa.wixsite.com/mysite",
-  "ms": 127
- },
- "https://locations.massageenvy.com/oregon/sherwood/16078-sw-tualatin-sherwood-road.html": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 53
- },
- "http://www.massagesolutionsofbend.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 39
- },
- "https://www.whitelighttattoo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 94
- },
- "https://elizacrockett.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.elizacrockett.com/",
-  "ms": 5902
- },
- "http://connectionrioacademy.com/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 69
- },
- "https://www.solefootbar.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 127
- },
- "https://www.ironelephanttattoo.com/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 156
- },
- "https://www.oddballstudios.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 81
- },
- "https://tattoo-42.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 95
+  "ms": 90
  },
  "https://www.cecilportertattoos.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://musamani.com/",
-  "ms": 1219
+  "ms": 984
+ },
+ "http://bigfootfootspa.wixsite.com/mysite": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://bigfootfootspa.wixsite.com/mysite",
+  "ms": 87
+ },
+ "https://tattoosonwoodstock.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 404
+ },
+ "http://www.massagesolutionsofbend.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 25
+ },
+ "https://www.whitelighttattoo.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 106
+ },
+ "https://octopusinktattoo.com/": {
+  "status": "live",
+  "http_status": 202,
+  "ms": 262
+ },
+ "https://locations.massageenvy.com/oregon/sherwood/16078-sw-tualatin-sherwood-road.html": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 279
+ },
+ "http://connectionrioacademy.com/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 138
+ },
+ "https://www.solefootbar.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 180
+ },
+ "http://www.ironelephanttattoo.com/": {
+  "status": "dead",
+  "http_status": 404,
+  "final_url": "https://www.ironelephanttattoo.com/",
+  "ms": 375
+ },
+ "https://www.oddballstudios.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 130
+ },
+ "http://www.kilroystattoo.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 30
+ },
+ "https://tattoo-42.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 90
  },
  "https://www.sole2solereflexology.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 237
+  "ms": 230
  },
- "https://capitalgstattoo.com/": {
+ "https://freaksandgeekstattoo.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 176
- },
- "http://www.northtosouthwellness.com/": {
-  "status": "dead",
-  "error": "EAI_AGAIN",
-  "ms": 896
- },
- "http://www.getsomeinc.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://oblivionart.com/",
-  "ms": 280
+  "ms": 2280
  },
  "http://www.vertigogallerytattoo.com/": {
   "status": "blocked",
   "http_status": 403,
   "final_url": "https://expireddomains.com/domain/vertigogallerytattoo.com?utm_source=redi",
-  "ms": 322
+  "ms": 157
  },
- "http://newrosetattoo.com/": {
+ "https://blusteelstudio.com/": {
+  "status": "live",
+  "http_status": 202,
+  "ms": 254
+ },
+ "http://www.getsomeinc.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1619
+  "final_url": "https://oblivionart.com/",
+  "ms": 276
  },
  "https://washburnemassage.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 37
+  "ms": 26
  },
  "https://www.radianthealtheugene.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 107
- },
- "https://area-51tattoo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 122
+  "ms": 127
  },
  "https://regalfootspa.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 33
- },
- "https://blusteelstudio.com/": {
-  "status": "error",
-  "http_status": 520,
-  "ms": 295
- },
- "https://www.scapegoattattoo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://wilsonbrostattoo.com/",
-  "ms": 992
- },
- "https://www.indigoinkcosmetic.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 95
+  "ms": 21
  },
  "https://troncitytattoo.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.troncitytattoo.com/",
-  "ms": 383
- },
- "https://www.therapeuticmassagemedford.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 220
- },
- "https://www.offthegridtattoos.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 95
- },
- "https://www.massagemagicpdx.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 229
- },
- "https://dependabletattoo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://dependabletattoo.com/home.html",
-  "ms": 329
- },
- "https://islandmassage.square.site/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 954
+  "ms": 478
  },
  "https://martianartstattoo.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 3347
- },
- "https://blacksheepmassage.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1421
- },
- "https://freaksandgeekstattoo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 3377
- },
- "https://tattoosonwoodstock.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 4095
+  "ms": 4011
  },
  "https://www.trendkilloregon.com/": {
   "status": "live",
   "http_status": 200,
-  "final_url": "https://trendkilloregon.com/",
-  "ms": 3341
+  "ms": 244
+ },
+ "https://www.indigoinkcosmetic.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 161
+ },
+ "https://www.therapeuticmassagemedford.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 140
+ },
+ "https://islandmassage.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 543
+ },
+ "https://blacksheepmassage.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1412
+ },
+ "https://elizacrockett.com/": {
+  "status": "error",
+  "error": "UND_ERR_CONNECT_TIMEOUT",
+  "ms": 10273
+ },
+ "http://www.northtosouthwellness.com/": {
+  "status": "dead",
+  "error": "EAI_AGAIN",
+  "ms": 4961
+ },
+ "https://bodybalanceportland.com/": {
+  "status": "error",
+  "error": "UND_ERR_CONNECT_TIMEOUT",
+  "ms": 10401
+ },
+ "https://bamboomassageor.com/": {
+  "status": "error",
+  "error": "UND_ERR_CONNECT_TIMEOUT",
+  "ms": 10252
+ },
+ "https://www.scapegoattattoo.com/": {
+  "status": "error",
+  "error": "UND_ERR_CONNECT_TIMEOUT",
+  "ms": 10411
  }
 }

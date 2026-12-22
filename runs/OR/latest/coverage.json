@@ -1,18 +1,20 @@
 {
  "state": "OR",
  "census_places": 425,
- "places_covered": 50,
- "place_coverage_pct": 11.8,
+ "places_covered": 40,
+ "place_coverage_pct": 9.4,
  "census_counties": 36,
- "counties_covered": 20,
+ "counties_covered": 17,
  "counties_uncovered": [
   "Baker County",
+  "Coos County",
   "Crook County",
   "Curry County",
   "Gilliam County",
   "Grant County",
   "Harney County",
   "Jefferson County",
+  "Klamath County",
   "Lake County",
   "Malheur County",
   "Morrow County",
@@ -21,12 +23,13 @@
   "Umatilla County",
   "Union County",
   "Wallowa County",
-  "Wheeler County"
+  "Wheeler County",
+  "Yamhill County"
  ],
  "communities_outside_census_places": [
   {
    "city": "Clackamas",
-   "shops": 7
+   "shops": 5
   },
   {
    "city": "Pleasant Hill",
@@ -35,155 +38,111 @@
   {
    "city": "Gleneden Beach",
    "shops": 1
-  },
-  {
-   "city": "Lake Grove",
-   "shops": 1
   }
  ],
  "top_covered_places": [
   {
    "name": "Portland",
-   "shops": 251
+   "shops": 124
   },
   {
    "name": "Beaverton",
-   "shops": 44
+   "shops": 21
   },
   {
    "name": "Bend",
-   "shops": 37
-  },
-  {
-   "name": "Medford",
-   "shops": 30
+   "shops": 17
   },
   {
    "name": "Hillsboro",
-   "shops": 29
-  },
-  {
-   "name": "Lake Oswego",
-   "shops": 27
+   "shops": 16
   },
   {
    "name": "Tigard",
-   "shops": 26
+   "shops": 16
+  },
+  {
+   "name": "Lake Oswego",
+   "shops": 16
+  },
+  {
+   "name": "Medford",
+   "shops": 15
   },
   {
    "name": "Eugene",
-   "shops": 20
-  },
-  {
-   "name": "Salem",
-   "shops": 12
+   "shops": 11
   },
   {
    "name": "West Linn",
-   "shops": 12
+   "shops": 8
   },
   {
-   "name": "Happy Valley",
-   "shops": 10
-  },
-  {
-   "name": "Gresham",
-   "shops": 9
-  },
-  {
-   "name": "Corvallis",
-   "shops": 7
-  },
-  {
-   "name": "Sherwood",
+   "name": "Salem",
    "shops": 7
   },
   {
    "name": "Albany",
-   "shops": 7
-  },
-  {
-   "name": "Wilsonville",
    "shops": 6
   },
   {
-   "name": "Tualatin",
-   "shops": 6
-  },
-  {
-   "name": "Cottage Grove",
-   "shops": 6
-  },
-  {
-   "name": "Springfield",
+   "name": "Gresham",
    "shops": 5
   },
   {
-   "name": "Astoria",
+   "name": "Tualatin",
+   "shops": 4
+  },
+  {
+   "name": "Happy Valley",
+   "shops": 4
+  },
+  {
+   "name": "Cottage Grove",
    "shops": 4
   },
   {
    "name": "Ashland",
-   "shops": 4
+   "shops": 3
+  },
+  {
+   "name": "Springfield",
+   "shops": 3
+  },
+  {
+   "name": "Corvallis",
+   "shops": 3
+  },
+  {
+   "name": "Sherwood",
+   "shops": 3
+  },
+  {
+   "name": "Astoria",
+   "shops": 2
   },
   {
    "name": "Canby",
-   "shops": 3
-  },
-  {
-   "name": "Troutdale",
-   "shops": 3
-  },
-  {
-   "name": "St. Helens",
    "shops": 2
   },
   {
-   "name": "Oak Grove",
-   "shops": 2
-  },
-  {
-   "name": "Grants Pass",
-   "shops": 2
-  },
-  {
-   "name": "The Dalles",
-   "shops": 2
-  },
-  {
-   "name": "Wood Village",
-   "shops": 2
-  },
-  {
-   "name": "Oregon City",
-   "shops": 2
-  },
-  {
-   "name": "Roseburg",
+   "name": "Wilsonville",
    "shops": 2
   },
   {
    "name": "Keizer",
-   "shops": 2
-  },
-  {
-   "name": "Forest Grove",
    "shops": 1
   },
   {
-   "name": "McMinnville",
+   "name": "Roseburg",
    "shops": 1
   },
   {
-   "name": "Newberg",
+   "name": "Troutdale",
    "shops": 1
   },
   {
-   "name": "Klamath Falls",
-   "shops": 1
-  },
-  {
-   "name": "Phoenix",
+   "name": "The Dalles",
    "shops": 1
   },
   {
@@ -195,11 +154,51 @@
    "shops": 1
   },
   {
+   "name": "Wood Village",
+   "shops": 1
+  },
+  {
    "name": "Lincoln City",
    "shops": 1
   },
   {
    "name": "Florence",
+   "shops": 1
+  },
+  {
+   "name": "Scappoose",
+   "shops": 1
+  },
+  {
+   "name": "La Pine",
+   "shops": 1
+  },
+  {
+   "name": "Hood River",
+   "shops": 1
+  },
+  {
+   "name": "Grants Pass",
+   "shops": 1
+  },
+  {
+   "name": "Seaside",
+   "shops": 1
+  },
+  {
+   "name": "Eagle Point",
+   "shops": 1
+  },
+  {
+   "name": "White City",
+   "shops": 1
+  },
+  {
+   "name": "Redmond",
+   "shops": 1
+  },
+  {
+   "name": "Drain",
    "shops": 1
   }
  ],
@@ -207,87 +206,17 @@
   {
    "name": "Sisters",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 17
-  },
-  {
-   "name": "Gladstone",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 9
-  },
-  {
-   "name": "Milwaukie",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 9
+   "held_candidates": 10
   },
   {
    "name": "Creswell",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 7
-  },
-  {
-   "name": "Eagle Point",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 6
-  },
-  {
-   "name": "Brookings",
-   "type": "INCORPORATED PLACE",
    "held_candidates": 5
   },
   {
-   "name": "Central Point",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 5
-  },
-  {
-   "name": "Prineville",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 5
-  },
-  {
-   "name": "Woodburn",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 5
-  },
-  {
-   "name": "Banks",
+   "name": "Milwaukie",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
-  },
-  {
-   "name": "Four Corners",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "Jacksonville",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "Manzanita",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "Sandy",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "Warrenton",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "Dallas",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Junction City",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
   },
   {
    "name": "Baker City",
@@ -295,42 +224,17 @@
    "held_candidates": 2
   },
   {
-   "name": "Canyonville",
+   "name": "Newberg",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Damascus",
+   "name": "Oak Grove",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Dayton",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Lakeview",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Myrtle Point",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Ontario",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Silverton",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Tillamook",
+   "name": "Oregon City",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -340,33 +244,13 @@
    "held_candidates": 2
   },
   {
-   "name": "Aloha",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Altamont",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Arlington",
+   "name": "Banks",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Bandon",
+   "name": "Brookings",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Bay City",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Boring",
-   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
@@ -375,28 +259,13 @@
    "held_candidates": 1
   },
   {
-   "name": "Cascade Locks",
+   "name": "Central Point",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Chiloquin",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Clatskanie",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Coos Bay",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Cornelius",
-   "type": "INCORPORATED PLACE",
+   "name": "Damascus",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
@@ -405,122 +274,22 @@
    "held_candidates": 1
   },
   {
-   "name": "Dundee",
+   "name": "Klamath Falls",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Estacada",
+   "name": "Manzanita",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Garibaldi",
+   "name": "Phoenix",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Gearhart",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Gold Beach",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Gold Hill",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Harbor",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Harrisburg",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Hayesville",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Hermiston",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Hubbard",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "King City",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "La Grande",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Madras",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Monroe",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Mount Hood Villages",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Nehalem",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "North Bend",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "North Plains",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Philomath",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Rainier",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Rogue River",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Selma",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Shady Cove",
+   "name": "St. Helens",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -530,37 +299,17 @@
    "held_candidates": 1
   },
   {
-   "name": "Sunriver",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Sweet Home",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Talent",
+   "name": "Tillamook",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Tumalo",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Veneta",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "West Slope",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Winston",
+   "name": "Woodburn",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -570,6 +319,6 @@
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 302,
+ "uncovered_places_without_candidates": 362,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }

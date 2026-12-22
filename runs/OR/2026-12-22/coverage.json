@@ -1,0 +1,324 @@
+{
+ "state": "OR",
+ "census_places": 425,
+ "places_covered": 40,
+ "place_coverage_pct": 9.4,
+ "census_counties": 36,
+ "counties_covered": 17,
+ "counties_uncovered": [
+  "Baker County",
+  "Coos County",
+  "Crook County",
+  "Curry County",
+  "Gilliam County",
+  "Grant County",
+  "Harney County",
+  "Jefferson County",
+  "Klamath County",
+  "Lake County",
+  "Malheur County",
+  "Morrow County",
+  "Sherman County",
+  "Tillamook County",
+  "Umatilla County",
+  "Union County",
+  "Wallowa County",
+  "Wheeler County",
+  "Yamhill County"
+ ],
+ "communities_outside_census_places": [
+  {
+   "city": "Clackamas",
+   "shops": 5
+  },
+  {
+   "city": "Pleasant Hill",
+   "shops": 1
+  },
+  {
+   "city": "Gleneden Beach",
+   "shops": 1
+  }
+ ],
+ "top_covered_places": [
+  {
+   "name": "Portland",
+   "shops": 124
+  },
+  {
+   "name": "Beaverton",
+   "shops": 21
+  },
+  {
+   "name": "Bend",
+   "shops": 17
+  },
+  {
+   "name": "Hillsboro",
+   "shops": 16
+  },
+  {
+   "name": "Tigard",
+   "shops": 16
+  },
+  {
+   "name": "Lake Oswego",
+   "shops": 16
+  },
+  {
+   "name": "Medford",
+   "shops": 15
+  },
+  {
+   "name": "Eugene",
+   "shops": 11
+  },
+  {
+   "name": "West Linn",
+   "shops": 8
+  },
+  {
+   "name": "Salem",
+   "shops": 7
+  },
+  {
+   "name": "Albany",
+   "shops": 6
+  },
+  {
+   "name": "Gresham",
+   "shops": 5
+  },
+  {
+   "name": "Tualatin",
+   "shops": 4
+  },
+  {
+   "name": "Happy Valley",
+   "shops": 4
+  },
+  {
+   "name": "Cottage Grove",
+   "shops": 4
+  },
+  {
+   "name": "Ashland",
+   "shops": 3
+  },
+  {
+   "name": "Springfield",
+   "shops": 3
+  },
+  {
+   "name": "Corvallis",
+   "shops": 3
+  },
+  {
+   "name": "Sherwood",
+   "shops": 3
+  },
+  {
+   "name": "Astoria",
+   "shops": 2
+  },
+  {
+   "name": "Canby",
+   "shops": 2
+  },
+  {
+   "name": "Wilsonville",
+   "shops": 2
+  },
+  {
+   "name": "Keizer",
+   "shops": 1
+  },
+  {
+   "name": "Roseburg",
+   "shops": 1
+  },
+  {
+   "name": "Troutdale",
+   "shops": 1
+  },
+  {
+   "name": "The Dalles",
+   "shops": 1
+  },
+  {
+   "name": "Waldport",
+   "shops": 1
+  },
+  {
+   "name": "Newport",
+   "shops": 1
+  },
+  {
+   "name": "Wood Village",
+   "shops": 1
+  },
+  {
+   "name": "Lincoln City",
+   "shops": 1
+  },
+  {
+   "name": "Florence",
+   "shops": 1
+  },
+  {
+   "name": "Scappoose",
+   "shops": 1
+  },
+  {
+   "name": "La Pine",
+   "shops": 1
+  },
+  {
+   "name": "Hood River",
+   "shops": 1
+  },
+  {
+   "name": "Grants Pass",
+   "shops": 1
+  },
+  {
+   "name": "Seaside",
+   "shops": 1
+  },
+  {
+   "name": "Eagle Point",
+   "shops": 1
+  },
+  {
+   "name": "White City",
+   "shops": 1
+  },
+  {
+   "name": "Redmond",
+   "shops": 1
+  },
+  {
+   "name": "Drain",
+   "shops": 1
+  }
+ ],
+ "uncovered_places_with_held_candidates": [
+  {
+   "name": "Sisters",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 10
+  },
+  {
+   "name": "Creswell",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Milwaukie",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Baker City",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Newberg",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Oak Grove",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Oregon City",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Toledo",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Banks",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Brookings",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Cannon Beach",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Central Point",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Damascus",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Depoe Bay",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Klamath Falls",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Manzanita",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Phoenix",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "St. Helens",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Stayton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Sweet Home",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Tillamook",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Woodburn",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Yachats",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  }
+ ],
+ "uncovered_places_without_candidates": 362,
+ "source": "U.S. Census Bureau 2020 place-by-county and county code files"
+}
