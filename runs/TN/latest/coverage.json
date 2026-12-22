@@ -1,23 +1,24 @@
 {
  "state": "TN",
  "census_places": 501,
- "places_covered": 42,
- "place_coverage_pct": 8.4,
+ "places_covered": 27,
+ "place_coverage_pct": 5.4,
  "census_counties": 95,
- "counties_covered": 31,
+ "counties_covered": 27,
  "counties_uncovered": [
   "Bedford County",
   "Benton County",
   "Bledsoe County",
-  "Campbell County",
   "Cannon County",
   "Carroll County",
+  "Cheatham County",
   "Chester County",
   "Claiborne County",
   "Clay County",
   "Cocke County",
   "Crockett County",
   "Cumberland County",
+  "Davidson County",
   "DeKalb County",
   "Decatur County",
   "Dickson County",
@@ -27,6 +28,7 @@
   "Giles County",
   "Grainger County",
   "Grundy County",
+  "Hamblen County",
   "Hancock County",
   "Hardeman County",
   "Haywood County",
@@ -36,6 +38,7 @@
   "Houston County",
   "Humphreys County",
   "Jackson County",
+  "Jefferson County",
   "Johnson County",
   "Lake County",
   "Lauderdale County",
@@ -57,6 +60,7 @@
   "Pickett County",
   "Polk County",
   "Rhea County",
+  "Robertson County",
   "Scott County",
   "Sequatchie County",
   "Smith County",
@@ -74,68 +78,56 @@
  "communities_outside_census_places": [
   {
    "city": "Nashville",
-   "shops": 17
+   "shops": 9
   },
   {
    "city": "Nashville-Davidson Metropolitan Government (Balance)",
-   "shops": 3
-  },
-  {
-   "city": "Hixson",
-   "shops": 2
-  },
-  {
-   "city": "Antioch",
    "shops": 2
   },
   {
    "city": "Cordova",
-   "shops": 2
-  },
-  {
-   "city": "Piney Flats",
-   "shops": 1
-  },
-  {
-   "city": "Hermitage",
    "shops": 1
   },
   {
    "city": "Bellevue",
+   "shops": 1
+  },
+  {
+   "city": "Antioch",
+   "shops": 1
+  },
+  {
+   "city": "Hixson",
    "shops": 1
   }
  ],
  "top_covered_places": [
   {
    "name": "Knoxville",
-   "shops": 39
+   "shops": 22
   },
   {
    "name": "Chattanooga",
-   "shops": 20
-  },
-  {
-   "name": "Johnson City",
-   "shops": 10
-  },
-  {
-   "name": "Oak Ridge",
-   "shops": 8
+   "shops": 9
   },
   {
    "name": "Clarksville",
    "shops": 7
   },
   {
-   "name": "Cleveland",
+   "name": "Johnson City",
    "shops": 6
   },
   {
-   "name": "Cookeville",
+   "name": "Alcoa",
    "shops": 5
   },
   {
-   "name": "Memphis",
+   "name": "Oak Ridge",
+   "shops": 5
+  },
+  {
+   "name": "Kingsport",
    "shops": 5
   },
   {
@@ -143,43 +135,19 @@
    "shops": 4
   },
   {
+   "name": "Maryville",
+   "shops": 4
+  },
+  {
    "name": "Bristol",
    "shops": 3
   },
   {
-   "name": "Elizabethton",
+   "name": "Cookeville",
    "shops": 3
   },
   {
-   "name": "Gallatin",
-   "shops": 3
-  },
-  {
-   "name": "Murfreesboro",
-   "shops": 3
-  },
-  {
-   "name": "Mount Juliet",
-   "shops": 3
-  },
-  {
-   "name": "Alcoa",
-   "shops": 3
-  },
-  {
-   "name": "Clinton",
-   "shops": 2
-  },
-  {
-   "name": "Tullahoma",
-   "shops": 2
-  },
-  {
-   "name": "Athens",
-   "shops": 2
-  },
-  {
-   "name": "Hendersonville",
+   "name": "Memphis",
    "shops": 2
   },
   {
@@ -187,55 +155,31 @@
    "shops": 2
   },
   {
-   "name": "Maryville",
-   "shops": 2
-  },
-  {
-   "name": "Kingsport",
-   "shops": 2
-  },
-  {
    "name": "Savannah",
    "shops": 2
   },
   {
-   "name": "Springfield",
+   "name": "Hendersonville",
+   "shops": 2
+  },
+  {
+   "name": "Jacksboro",
    "shops": 1
   },
   {
-   "name": "Red Bank",
-   "shops": 1
-  },
-  {
-   "name": "Arlington",
-   "shops": 1
-  },
-  {
-   "name": "Ooltewah",
-   "shops": 1
-  },
-  {
-   "name": "Germantown",
-   "shops": 1
-  },
-  {
-   "name": "Nolensville",
-   "shops": 1
-  },
-  {
-   "name": "Powell",
-   "shops": 1
-  },
-  {
-   "name": "Ashland City",
-   "shops": 1
-  },
-  {
-   "name": "Brentwood",
+   "name": "Mount Juliet",
    "shops": 1
   },
   {
    "name": "Rogersville",
+   "shops": 1
+  },
+  {
+   "name": "Murfreesboro",
+   "shops": 1
+  },
+  {
+   "name": "Tullahoma",
    "shops": 1
   },
   {
@@ -247,49 +191,34 @@
    "shops": 1
   },
   {
-   "name": "Collegedale",
+   "name": "Athens",
    "shops": 1
   },
   {
-   "name": "Bartlett",
+   "name": "Smyrna",
    "shops": 1
   },
   {
-   "name": "Goodlettsville",
+   "name": "Dyersburg",
    "shops": 1
   },
   {
-   "name": "Lawrenceburg",
+   "name": "Cleveland",
    "shops": 1
   },
   {
-   "name": "Morristown",
+   "name": "Ethridge",
    "shops": 1
   }
  ],
  "uncovered_places_with_held_candidates": [
   {
-   "name": "Halls",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 7
-  },
-  {
-   "name": "Oakland",
+   "name": "Clinton",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 6
+   "held_candidates": 9
   },
   {
-   "name": "Carthage",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 5
-  },
-  {
-   "name": "East Ridge",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 5
-  },
-  {
-   "name": "Martin",
+   "name": "Gatlinburg",
    "type": "INCORPORATED PLACE",
    "held_candidates": 5
   },
@@ -299,27 +228,17 @@
    "held_candidates": 4
   },
   {
-   "name": "Gatlinburg",
+   "name": "East Ridge",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
   {
-   "name": "New Tazewell",
+   "name": "Pigeon Forge",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
   {
-   "name": "Shelbyville",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "Union City",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "Covington",
+   "name": "Brentwood",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
@@ -329,32 +248,22 @@
    "held_candidates": 3
   },
   {
-   "name": "Farragut",
+   "name": "Elizabethton",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "Jellico",
+   "name": "Martin",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "La Follette",
+   "name": "Oakland",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "McKenzie",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "South Fulton",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Watertown",
+   "name": "Union City",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
@@ -364,62 +273,32 @@
    "held_candidates": 2
   },
   {
-   "name": "Alamo",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Collinwood",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
    "name": "Columbia",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Crossville",
+   "name": "Covington",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Dyer",
+   "name": "Farragut",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Fayetteville",
+   "name": "Red Bank",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Henderson",
+   "name": "Rockwood",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Jacksboro",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Loudon",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "McMinnville",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Millington",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Signal Mountain",
+   "name": "Shelbyville",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -434,37 +313,22 @@
    "held_candidates": 2
   },
   {
-   "name": "Unionville",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Baxter",
+   "name": "Ashland City",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Bolivar",
+   "name": "Carthage",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Burns",
+   "name": "Crossville",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Dover",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Dunlap",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Erin",
+   "name": "Decherd",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -474,13 +338,13 @@
    "held_candidates": 1
   },
   {
-   "name": "Grand Junction",
+   "name": "Fayetteville",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Harriman",
-   "type": "INCORPORATED PLACE",
+   "name": "Halls",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
@@ -489,7 +353,7 @@
    "held_candidates": 1
   },
   {
-   "name": "Jasper",
+   "name": "Jellico",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -499,47 +363,52 @@
    "held_candidates": 1
   },
   {
+   "name": "Kingston",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "La Follette",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Lawrenceburg",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Lebanon",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Lenoir City",
+   "name": "Lookout Mountain",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Lexington",
+   "name": "Loudon",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Mountain City",
+   "name": "Millington",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Newbern",
+   "name": "Morristown",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Obion",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Ocoee",
+   "name": "Ooltewah",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
    "name": "Paris",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Pigeon Forge",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -554,22 +423,7 @@
    "held_candidates": 1
   },
   {
-   "name": "Red Boiling Springs",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Ripley",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Roan Mountain",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Rockwood",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -584,22 +438,7 @@
    "held_candidates": 1
   },
   {
-   "name": "Rutherford",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Soddy-Daisy",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Somerville",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Spring City",
+   "name": "Signal Mountain",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -609,21 +448,11 @@
    "held_candidates": 1
   },
   {
-   "name": "Trezevant",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Troy",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "White House",
+   "name": "Trenton",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 388,
+ "uncovered_places_without_candidates": 426,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
