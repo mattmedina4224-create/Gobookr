@@ -83,12 +83,24 @@
   });
   // Tap the dark area to close; swipe left/right to move, down to close.
   dialog.addEventListener('click', (event) => { if (event.target === dialog || event.target.classList.contains('pp-lb-stage')) close(); });
+  // Touch events, not pointer events: phones cancel a pointer as soon as the finger pans, so a pointer-based swipe
+  // never finishes on iPhone Safari or Android Chrome. touchend always arrives. Two-finger pinch is left to the browser.
   let startX = 0; let startY = 0; let tracking = false;
-  dialog.addEventListener('pointerdown', (event) => { if (event.pointerType === 'mouse') return; tracking = true; startX = event.clientX; startY = event.clientY; });
-  dialog.addEventListener('pointerup', (event) => {
-    if (!tracking) return; tracking = false;
-    const dx = event.clientX - startX; const dy = event.clientY - startY;
-    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) show(index + (dx < 0 ? 1 : -1));
+  const swipe = (dx, dy) => {
+    if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.2) show(index + (dx < 0 ? 1 : -1));
     else if (dy > 90 && Math.abs(dy) > Math.abs(dx)) close();
-  });
+  };
+  dialog.addEventListener('touchstart', (event) => {
+    tracking = event.touches.length === 1 && (!window.visualViewport || window.visualViewport.scale <= 1.01);
+    if (tracking) { startX = event.touches[0].clientX; startY = event.touches[0].clientY; }
+  }, { passive: true });
+  dialog.addEventListener('touchmove', (event) => { if (event.touches.length > 1) tracking = false; }, { passive: true });
+  dialog.addEventListener('touchend', (event) => {
+    if (!tracking) return; tracking = false;
+    const t = event.changedTouches[0]; swipe(t.clientX - startX, t.clientY - startY);
+  }, { passive: true });
+  dialog.addEventListener('touchcancel', () => { tracking = false; }, { passive: true });
+  // Pen and other non-touch pointers.
+  dialog.addEventListener('pointerdown', (event) => { if (event.pointerType !== 'pen') return; tracking = true; startX = event.clientX; startY = event.clientY; });
+  dialog.addEventListener('pointerup', (event) => { if (event.pointerType !== 'pen' || !tracking) return; tracking = false; swipe(event.clientX - startX, event.clientY - startY); });
 })();

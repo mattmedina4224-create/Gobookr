@@ -1400,7 +1400,8 @@ body.tv-loading .pro-grid { opacity: .5; transition: opacity .15s var(--gb-ease)
   .gb-collage.tv-wall { gap: 8px; aspect-ratio: 1 / 1; }
   .gb-collage.tv-wall .tv-wall-photo { margin-bottom: 8px; border-radius: 14px; }
   .tv-wall-col { border-radius: 16px; }
-=======
+}
+
 /* ===== 2026-12 customer search upgrade ===================================================================
    Search box with grouped suggestions, filter chips (menus become bottom sheets on phones), result tabs with
    counts, sectioned "All" view, loading skeletons and calmer notes. Tokens only; white, ink and a little peach. */
@@ -1525,7 +1526,6 @@ body.tv-loading .pro-grid { opacity: .5; transition: opacity .15s var(--gb-ease)
   .tv-compact:not(.tv-refine-open) #tv-refine { display: none; }
   .tv-compact.tv-refine-open .tv-search-summary { display: none; }
 }
-=======
 /* ===== 2026-12 premium professional profile (/pro/:id) =================================================
    Editorial, white, ink type, peach only as a fill. Sections exist only when they have real content. */
 .pp { --pp-gap: clamp(28px, 3vw, 40px); background: var(--gb-white); padding-bottom: 40px; }
@@ -1767,3 +1767,33 @@ html.pp-lb-open { overflow: hidden; }
 .pp-sr { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
 .pp-opening p { margin: 8px 0 0; font-size: var(--gb-text-xs); color: var(--gb-ink-3); }
 .pp-actions-inline .pp-follow { margin-top: 10px; }
+
+/* ===== 2026-12 release candidate: touch and mobile comfort ===============================================
+   On touch screens every control gets at least a 44px tap area (Apple HIG; Android's 48dp is met by the
+   padding around these rows). Visual size barely changes: the extra height is padding, not chrome. */
+@media (pointer: coarse) {
+  .site-header[data-nav-ready] .mobile-menu-toggle, .gb-header-search-mobile { width: 44px !important; height: 44px !important; }
+  .brand { min-height: 44px; display: inline-flex; align-items: center; }
+  .favorite-control { min-width: 44px; min-height: 44px; box-sizing: border-box; }
+  .tv-chip, .tv-tab, .pp-chip, .bp-chip, .gb-chips a, .category-pills a, .bp-chips-scroll a, .tv-filter-chip { min-height: 44px; box-sizing: border-box; }
+  .pp-mini-book, .bp-mini-book { min-height: 40px; min-width: 56px; justify-content: center; }
+  .tv-locate-btn { min-width: 44px; min-height: 44px; }
+  .tv-gallery-toggle { min-height: 44px; }
+  .pp-text-btn, .bp-textlink, .bp-textbtn, .gb-link, .pp-where a, .pp-card-claim a, .pp-related-list a { min-height: 44px; display: inline-flex; align-items: center; }
+  .bp-member-actions .bp-textlink { padding: 0 6px; }
+  .auth-card a, .auth-links a, .pp-report a, .bp-report a, .bp-provenance a { display: inline-block; padding: 10px 0; }
+  .bp-map-credit { padding: 8px 10px; }
+}
+/* Horizontal rows of chips scroll with momentum and snap; they never push the page sideways. */
+.gb-svc-row, .bp-tabs .bp-wrap, .bp-chips-scroll, .tv-chip-row, .pp-chips { -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; }
+.gb-svc-row > *, .bp-tabs a, .bp-chips-scroll a { scroll-snap-align: start; }
+.gb-svc-row, .bp-chips-scroll { scroll-snap-type: x proximity; }
+/* Full-screen photo viewers: swipes never scroll the page behind, and pinch-zoom stays available. */
+.pp-lightbox, .bp-lightbox { overscroll-behavior: contain; touch-action: pan-x pan-y pinch-zoom; }
+/* Tap feedback without the grey iOS flash. */
+a, button, summary, [role="button"], [role="switch"] { -webkit-tap-highlight-color: transparent; }
+@media (hover: none) { .btn:active, .tv-chip:active, .favorite-control:active, .pp-icon-btn:active, .bp-icon-btn:active { transform: scale(.98); } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; }
+  .btn:active, .tv-chip:active, .favorite-control:active { transform: none !important; }
+}
