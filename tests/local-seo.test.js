@@ -52,6 +52,8 @@ const canonical = (html) => tag(html, /<link rel="canonical" href="([^"]+)"/);
 const jsonLd = (html) => JSON.parse(tag(html, /<script type="application\/ld\+json">(.*?)<\/script>/s));
 
 test.before(() => {
+  delete process.env.BUSINESS_TEAMS_ENABLED; // team-sponsored visibility has its own suite
+  delete process.env.PUBLIC_SITE_ORIGIN;
   db = database(); db.exec(SCHEMA);
   db.exec([
     pros(40, 'Denver', 'CO', 'barber'), pros(6, 'Denver', 'CO', 'barber', { bio: 'Skin fade and beard work', first: 41 }), pros(4, 'Denver', 'CO', 'massage_therapist'),
