@@ -1,0 +1,435 @@
+{
+ "state": "IA",
+ "census_places": 1028,
+ "places_covered": 33,
+ "place_coverage_pct": 3.2,
+ "census_counties": 99,
+ "counties_covered": 23,
+ "counties_uncovered": [
+  "Adair County",
+  "Adams County",
+  "Appanoose County",
+  "Audubon County",
+  "Benton County",
+  "Boone County",
+  "Bremer County",
+  "Butler County",
+  "Calhoun County",
+  "Cedar County",
+  "Cerro Gordo County",
+  "Cherokee County",
+  "Chickasaw County",
+  "Clarke County",
+  "Clay County",
+  "Clinton County",
+  "Davis County",
+  "Decatur County",
+  "Delaware County",
+  "Des Moines County",
+  "Emmet County",
+  "Fayette County",
+  "Floyd County",
+  "Fremont County",
+  "Greene County",
+  "Grundy County",
+  "Guthrie County",
+  "Hamilton County",
+  "Hancock County",
+  "Hardin County",
+  "Harrison County",
+  "Henry County",
+  "Howard County",
+  "Humboldt County",
+  "Ida County",
+  "Iowa County",
+  "Jackson County",
+  "Jasper County",
+  "Jones County",
+  "Keokuk County",
+  "Kossuth County",
+  "Lee County",
+  "Louisa County",
+  "Lucas County",
+  "Lyon County",
+  "Mahaska County",
+  "Marion County",
+  "Mills County",
+  "Mitchell County",
+  "Monona County",
+  "Monroe County",
+  "Montgomery County",
+  "Muscatine County",
+  "O'Brien County",
+  "Osceola County",
+  "Page County",
+  "Palo Alto County",
+  "Plymouth County",
+  "Pocahontas County",
+  "Poweshiek County",
+  "Ringgold County",
+  "Sac County",
+  "Sioux County",
+  "Tama County",
+  "Taylor County",
+  "Union County",
+  "Van Buren County",
+  "Wapello County",
+  "Washington County",
+  "Wayne County",
+  "Webster County",
+  "Winnebago County",
+  "Winneshiek County",
+  "Woodbury County",
+  "Worth County",
+  "Wright County"
+ ],
+ "communities_outside_census_places": [
+  {
+   "city": "Clintion",
+   "shops": 1
+  }
+ ],
+ "top_covered_places": [
+  {
+   "name": "Cedar Rapids",
+   "shops": 14
+  },
+  {
+   "name": "Des Moines",
+   "shops": 9
+  },
+  {
+   "name": "Marion",
+   "shops": 7
+  },
+  {
+   "name": "West Des Moines",
+   "shops": 5
+  },
+  {
+   "name": "Ankeny",
+   "shops": 5
+  },
+  {
+   "name": "Coralville",
+   "shops": 4
+  },
+  {
+   "name": "Davenport",
+   "shops": 3
+  },
+  {
+   "name": "Dubuque",
+   "shops": 2
+  },
+  {
+   "name": "Clive",
+   "shops": 2
+  },
+  {
+   "name": "Urbandale",
+   "shops": 2
+  },
+  {
+   "name": "Ames",
+   "shops": 2
+  },
+  {
+   "name": "Council Bluffs",
+   "shops": 1
+  },
+  {
+   "name": "Cedar Falls",
+   "shops": 1
+  },
+  {
+   "name": "Johnston",
+   "shops": 1
+  },
+  {
+   "name": "Carroll",
+   "shops": 1
+  },
+  {
+   "name": "Storm Lake",
+   "shops": 1
+  },
+  {
+   "name": "Griswold",
+   "shops": 1
+  },
+  {
+   "name": "Harlan",
+   "shops": 1
+  },
+  {
+   "name": "Spirit Lake",
+   "shops": 1
+  },
+  {
+   "name": "Le Claire",
+   "shops": 1
+  },
+  {
+   "name": "Waterloo",
+   "shops": 1
+  },
+  {
+   "name": "Mount Vernon",
+   "shops": 1
+  },
+  {
+   "name": "Bettendorf",
+   "shops": 1
+  },
+  {
+   "name": "Carlisle",
+   "shops": 1
+  },
+  {
+   "name": "Lansing",
+   "shops": 1
+  },
+  {
+   "name": "Denison",
+   "shops": 1
+  },
+  {
+   "name": "Fairfield",
+   "shops": 1
+  },
+  {
+   "name": "North Liberty",
+   "shops": 1
+  },
+  {
+   "name": "Milford",
+   "shops": 1
+  },
+  {
+   "name": "Independence",
+   "shops": 1
+  },
+  {
+   "name": "Volga",
+   "shops": 1
+  },
+  {
+   "name": "Marshalltown",
+   "shops": 1
+  },
+  {
+   "name": "Hampton",
+   "shops": 1
+  }
+ ],
+ "uncovered_places_with_held_candidates": [
+  {
+   "name": "Iowa City",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 14
+  },
+  {
+   "name": "Altoona",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Creston",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Waverly",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Hiawatha",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Keokuk",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Clarinda",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Grimes",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Grinnell",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Ottumwa",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Sheldon",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Sioux City",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Bellevue",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Burlington",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "DeWitt",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Malvern",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Newton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Orange City",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Osceola",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Perry",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Windsor Heights",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Algona",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Arnolds Park",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Center Point",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Central City",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Cherokee",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Clear Lake",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Epworth",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Greenfield",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Indianola",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Knoxville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Manchester",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Mason City",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Mount Pleasant",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Nevada",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Peosta",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Polk City",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Sioux Center",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Waukee",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Webster City",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Winterset",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  }
+ ],
+ "uncovered_places_without_candidates": 954,
+ "source": "U.S. Census Bureau 2020 place-by-county and county code files"
+}

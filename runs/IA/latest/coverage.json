@@ -1,10 +1,10 @@
 {
  "state": "IA",
  "census_places": 1028,
- "places_covered": 36,
- "place_coverage_pct": 3.5,
+ "places_covered": 33,
+ "place_coverage_pct": 3.2,
  "census_counties": 99,
- "counties_covered": 27,
+ "counties_covered": 23,
  "counties_uncovered": [
   "Adair County",
   "Adams County",
@@ -20,6 +20,7 @@
   "Cherokee County",
   "Chickasaw County",
   "Clarke County",
+  "Clay County",
   "Clinton County",
   "Davis County",
   "Decatur County",
@@ -62,6 +63,7 @@
   "Osceola County",
   "Page County",
   "Palo Alto County",
+  "Plymouth County",
   "Pocahontas County",
   "Poweshiek County",
   "Ringgold County",
@@ -76,6 +78,8 @@
   "Wayne County",
   "Webster County",
   "Winnebago County",
+  "Winneshiek County",
+  "Woodbury County",
   "Worth County",
   "Wright County"
  ],
@@ -88,7 +92,7 @@
  "top_covered_places": [
   {
    "name": "Cedar Rapids",
-   "shops": 15
+   "shops": 14
   },
   {
    "name": "Des Moines",
@@ -107,16 +111,16 @@
    "shops": 5
   },
   {
-   "name": "Dubuque",
-   "shops": 3
+   "name": "Coralville",
+   "shops": 4
   },
   {
    "name": "Davenport",
    "shops": 3
   },
   {
-   "name": "Coralville",
-   "shops": 3
+   "name": "Dubuque",
+   "shops": 2
   },
   {
    "name": "Clive",
@@ -127,19 +131,15 @@
    "shops": 2
   },
   {
-   "name": "Cedar Falls",
-   "shops": 2
-  },
-  {
    "name": "Ames",
    "shops": 2
   },
   {
-   "name": "Spencer",
+   "name": "Council Bluffs",
    "shops": 1
   },
   {
-   "name": "Council Bluffs",
+   "name": "Cedar Falls",
    "shops": 1
   },
   {
@@ -167,19 +167,11 @@
    "shops": 1
   },
   {
-   "name": "Sioux City",
-   "shops": 1
-  },
-  {
    "name": "Le Claire",
    "shops": 1
   },
   {
    "name": "Waterloo",
-   "shops": 1
-  },
-  {
-   "name": "Decorah",
    "shops": 1
   },
   {
@@ -238,11 +230,6 @@
    "held_candidates": 14
   },
   {
-   "name": "Grinnell",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 9
-  },
-  {
    "name": "Altoona",
    "type": "INCORPORATED PLACE",
    "held_candidates": 5
@@ -278,12 +265,22 @@
    "held_candidates": 3
   },
   {
+   "name": "Grinnell",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
    "name": "Ottumwa",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
   {
    "name": "Sheldon",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Sioux City",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
@@ -368,11 +365,6 @@
    "held_candidates": 1
   },
   {
-   "name": "Exira",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Greenfield",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
@@ -389,11 +381,6 @@
   },
   {
    "name": "Manchester",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Maquoketa",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -428,6 +415,11 @@
    "held_candidates": 1
   },
   {
+   "name": "Waukee",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Webster City",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
@@ -438,6 +430,6 @@
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 951,
+ "uncovered_places_without_candidates": 954,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
