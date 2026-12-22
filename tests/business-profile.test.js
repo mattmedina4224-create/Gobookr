@@ -643,7 +643,8 @@ test('business page helpers: open now, safe images, review names, favorite redir
   assert.equal(P.openState(hours, new Date('2026-12-21T18:00:00Z')).known, false, 'a day the owner did not enter says nothing');
   assert.equal(P.openState({}), null);
   assert.deepEqual(plain(P.hoursRows(hours).map((r) => r.day)), ['tue', 'sun']);
-  assert.equal(P.imageUrl('/qa-samples/business/sample-business-1.webp'), '/qa-samples/business/sample-business-1.webp');
+  assert.equal(P.imageUrl('/qa-samples/business/sample-business-1.webp'), '', 'preview sample paths are not part of the release');
+  assert.equal(P.imageUrl('https://cdn.example/photo.webp'), 'https://cdn.example/photo.webp');
   assert.equal(P.imageUrl('/uploads/../../etc/passwd'), '');
   assert.equal(P.imageUrl('/qa-samples/../secret'), '');
   assert.equal(P.imageUrl('javascript:alert(1)'), '');
