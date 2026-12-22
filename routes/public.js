@@ -17,6 +17,9 @@ const { suggestPlaces } = require('../lib/geo-search');
 const searchPage = require('../lib/search-page');
 const searchSuggest = require('../lib/search-suggest');
 const { PROFESSIONAL_CATEGORIES, PROFESSIONAL_CATEGORY_VALUES } = require('../lib/pro-categories');
+const { siteUrl } = require('../lib/site-url');
+const seo = require('../lib/seo-local');
+const { localLinks, breadcrumbData } = require('./local');
 const { shopCategoryLabel } = require('../lib/shop-categories');
 
 const CATEGORIES = [{ value: '', label: 'All services' }, ...PROFESSIONAL_CATEGORIES.map((item) => ({ value: item.value, label: item.plural }))];
@@ -83,7 +86,7 @@ function proCard(pro, ctx, savedIds) {
   const ownPhoto = pro.profile_photo_url || (pro.coverPhoto && pro.coverPhoto.image_url) || '';
   // Only the professional's own photo is ever shown; no photo means a clean name-first card.
   const photoHtml = ownPhoto ? `<div class="market-cover"><img class="market-cover-img" src="${escapeHtml(ownPhoto)}" alt="${escapeHtml(pro.business_name)}" loading="lazy" decoding="async" onerror="this.closest('.favorite-card').classList.add('no-photo');this.parentNode.remove()" /></div>` : '';
-  const claimAction = pro.claim_status === 'unclaimed' ? `<a class="market-claim-link" href="/pro/${pro.id}/claim">Is this you? Claim profile</a>` : '';
+  const claimAction = pro.claim_status === 'unclaimed' ? `<a class="market-claim-link" href="/pro/${pro.id}/claim" rel="nofollow">Is this you? Claim profile</a>` : '';
   const place = pro.city ? `<span class="market-place">${CARD_ICONS.pin}${escapeHtml(pro.city)}, ${escapeHtml(pro.state)}</span>` : '';
   const canBook = Boolean(directBookingUrl(pro.booking_url));
   const actions = `<div class="tv-card-actions">${canBook ? `<a class="btn tv-card-book" href="/book/${pro.id}?source=search" target="_blank" rel="noopener" aria-label="Book ${escapeHtml(pro.business_name)} (opens their booking site)">Book <span aria-hidden="true">↗</span></a>` : ''}<a class="btn secondary tv-card-view" href="/pro/${pro.id}">View profile</a></div>`;
@@ -130,7 +133,7 @@ module.exports = function (router) {
     const catalog = require('../lib/service-catalog');
     const groups = PROFESSIONAL_CATEGORIES.map(category => `<section class="panel"><h2>${escapeHtml(category.plural)}</h2><div class="category-pills">${catalog.entries.filter(entry => entry.category === category.value).map(entry => `<a href="/search?type=professionals&q=${encodeURIComponent(entry.label)}">${escapeHtml(entry.label)}</a>`).join('')}</div></section>`).join('');
     const body = `<section class="section container"><h1>Explore services &amp; specialties</h1><p>${catalog.entries.length} profession-specific entries. This growing discovery catalog includes services, techniques, and styles—not a promise that any particular pro offers them. Search results are based on each pro’s actual profile.</p><p>Don’t see your specialty? <a href="/#find">Search any term</a>—we also check bios and About Me text.</p>${groups}<section class="panel"><h2>Catalog notes</h2><p>Curated starter vocabulary, not an exhaustive inventory. Researched October 13, 2026 using public service menus and style guides, with editorial additions and search aliases. Confirm services and any required credentials directly with the professional.</p><a href="/service-catalog.json">Download catalog JSON</a></section></section>`;
-    send(ctx.res, layout({title:'Explore services & specialties',currentUser:ctx.currentUser,session:ctx.session,body}));
+    send(ctx.res, layout({title:'Explore services & specialties',description:'Browse every service and specialty on Tovara, from skin fades and balayage to lash extensions, facials and massage, then find a local professional.',canonical:siteUrl('/specialties'),currentUser:ctx.currentUser,session:ctx.session,body}));
   });
   router.get('/', async (ctx) => {
     const featured = hydratePros(db.prepare('SELECT * FROM pro_profiles ORDER BY id DESC LIMIT 20').all()).sort((a, b) => (b.rating || 0) - (a.rating || 0)).slice(0, 6);
@@ -139,19 +142,8 @@ module.exports = function (router) {
     send(ctx.res, layout({ title: 'Find trusted local pros', currentUser: ctx.currentUser, session: ctx.session, flash: flashFromQuery(ctx.query), body }));
   });
 
-  router.get('/discover/:city/:category', async (ctx) => {
-    const citySlug = queryText(ctx.params.city, 80).toLowerCase(); const category = queryText(ctx.params.category, 40);
-    if (!/^[a-z0-9-]+$/.test(citySlug)) return sendNotFound(ctx);
-    if (!CATEGORY_VALUES.has(category) || !category) return sendNotFound(ctx);
-    const cityName = citySlug.split('-').filter(Boolean).map((part)=>part.charAt(0).toUpperCase()+part.slice(1)).join(' ');
-    if (!cityName) return sendNotFound(ctx);
-    const rows = db.prepare("SELECT * FROM pro_profiles WHERE LOWER(city) = LOWER(?) AND EXISTS (SELECT 1 FROM pro_categories pc WHERE pc.pro_id = pro_profiles.id AND pc.category = ?) ORDER BY id DESC LIMIT 100").all(cityName, category);
-    const results = hydratePros(rows); const savedIds = favoriteIds(ctx, results); const categoryLabel = slugCategory(category); const canonical = 'https://gobookr.com/discover/' + encodeURIComponent(citySlug) + '/' + encodeURIComponent(category);
-    const relatedCategories = new Set(db.prepare("SELECT DISTINCT pc.category FROM pro_profiles p JOIN pro_categories pc ON pc.pro_id=p.id WHERE LOWER(p.city)=LOWER(?)").all(cityName).map((row)=>row.category));
-    const related = CATEGORIES.filter((item)=>item.value && item.value!==category && relatedCategories.has(item.value)).slice(0,8).map((item)=>`<a href="/discover/${encodeURIComponent(citySlug)}/${item.value}">${item.label} in ${escapeHtml(cityName)}</a>`).join('');
-    const body = `<section class="section container search-results-page"><div class="results-toolbar"><div><a class="back-search" href="/search">‹ Browse all</a><h1>${escapeHtml(categoryLabel)} in ${escapeHtml(cityName)}</h1><p>${results.length ? `${results.length} local ${results.length === 1 ? 'professional' : 'professionals'} · ` : ''}Compare portfolios, reviews, services, and booking options.</p></div></div><div class="pro-grid">${results.map(pro=>proCard(pro,ctx,savedIds)).join('') || `<div class="empty-state"><h3>More professionals coming soon</h3><p>Try another service or browse all professionals near ${escapeHtml(cityName)}.</p><a class="btn secondary" href="/search?city=${encodeURIComponent(cityName)}">Browse ${escapeHtml(cityName)}</a></div>`}</div>${related ? `<nav class="seo-related" aria-label="Related local services"><h2>More professionals in ${escapeHtml(cityName)}</h2><div class="category-pills">${related}</div></nav>` : ''}</section>`;
-    send(ctx.res, layout({ title:`${categoryLabel} in ${cityName}`, description:`Find ${categoryLabel.toLowerCase()} in ${cityName}. Compare local professionals, portfolios, reviews, services, and booking options on Tovara.`, canonical, robots:results.length ? 'index,follow' : 'noindex,follow', currentUser:ctx.currentUser, session:ctx.session, body }));
-  });
+  // City, state, profession and specialty landing pages.
+  require('./local')(router, { proCard, businessCard });
 
   router.get('/openings', async (ctx) => {
     const city = queryText(ctx.query.city, 100);
@@ -182,7 +174,7 @@ module.exports = function (router) {
     const summary = visible.length ? `${visible.length} professional${visible.length === 1 ? '' : 's'} with openings today` : 'No matching openings posted yet today';
     const openingCount = visible.reduce((total, pro) => total + (Array.isArray(pro.available_slots) ? pro.available_slots.filter(Boolean).length : 0), 0);
     const body = `<section class="section container"><div class="results-toolbar"><div><span class="badge category">Openings Today</span><h1>Appointments you can grab today</h1><p>These times were posted by local professionals today. Availability can change, so confirm the time on the professional's booking page.</p></div><a class="btn secondary" href="/search">Browse all professionals</a></div>${filter}<p class="openings-summary" aria-live="polite">${escapeHtml(summary)}${openingCount ? ` · ${openingCount} posted ${openingCount === 1 ? 'time' : 'times'}` : ''}</p><div class="openings-grid">${cards || '<div class="empty-state"><h3>No openings match that search yet</h3><p>Try another service or location, browse professionals nearby, or check back as pros post last-minute availability.</p><a class="btn" href="/search">Find a professional</a></div>'}</div></section>`;
-    send(ctx.res, layout({ title: 'Openings Today', description: 'Find same-day appointments posted by local personal-service professionals on Tovara.', canonical: 'https://gobookr.com/openings', robots: city || category || !visible.length ? 'noindex,follow' : 'index,follow', currentUser: ctx.currentUser, session: ctx.session, body }));
+    send(ctx.res, layout({ title: 'Openings Today', description: 'Find same-day appointments posted by local personal-service professionals on Tovara.', canonical: siteUrl('/openings'), robots: city || category || !visible.length ? 'noindex,follow' : 'index,follow', currentUser: ctx.currentUser, session: ctx.session, body }));
   });
 
   router.get('/pro/:id/opening', async (ctx) => {
@@ -195,7 +187,7 @@ module.exports = function (router) {
     if (!opening) return redirect(ctx.res, '/pro/' + id);
     const slots = Array.isArray(opening.available_slots) ? opening.available_slots.filter(Boolean).slice(0, 8) : [];
     const bookingHref = '/book/' + id + '?source=openings-today';
-    const shareUrl = 'https://gobookr.com/pro/' + id + '/opening';
+    const shareUrl = siteUrl('/pro/' + id + '/opening');
     const shareText = pro.business_name + ' has openings today on Tovara.';
     const body = `<section class="section container narrow"><a class="back-link" href="/openings">← Openings Today</a><div class="opening-detail"><span class="badge category">Available today</span><h1>${escapeHtml(pro.business_name)}</h1>${pro.city ? `<p class="muted">${escapeHtml(pro.city)}, ${escapeHtml(pro.state)}</p>` : ''}<p>${escapeHtml(opening.copy || 'I have openings today.')}</p><div class="opening-times opening-times-large">${slots.map((slot) => `<span>${escapeHtml(slot)}</span>`).join('')}</div>${directBookingUrl(pro.booking_url) ? `<a class="btn block" href="${bookingHref}">Check availability &amp; book</a>` : '<a class="btn block" href="/pro/' + id + '">View professional profile</a>'}<p class="helptext">Times are posted by the professional and can change. Confirm the appointment time on their booking page before making plans.</p><div class="opening-detail-actions"><button class="btn secondary block opening-share" type="button" data-share-url="${escapeHtml(shareUrl)}" data-share-text="${escapeHtml(shareText)}">Share these openings</button><a class="btn ghost block" href="/pro/${id}">See full profile &amp; work</a></div></div></section><script>(()=>{const b=document.querySelector('.opening-share');if(!b)return;b.addEventListener('click',async()=>{const data={title:'Openings Today · Tovara',text:b.dataset.shareText,url:b.dataset.shareUrl};try{if(navigator.share){await navigator.share(data);return;}await navigator.clipboard.writeText(data.url);b.textContent='Link copied';setTimeout(()=>b.textContent='Share these openings',1800);}catch(e){if(e&&e.name!=='AbortError')b.textContent='Copy the page link to share';}});})();</script>`;
     send(ctx.res, layout({ title: `Today's openings · ${pro.business_name}`, description: `See today's appointment openings posted by ${pro.business_name} on Tovara.`, canonical: shareUrl, shareImage: pro.profile_photo_url || pro.image_url || '', robots: 'noindex,follow', currentUser: ctx.currentUser, session: ctx.session, body }));
@@ -207,9 +199,9 @@ module.exports = function (router) {
     recordSearch({ req: ctx.req, category: understood.category, place: where.center ? where.center.label : (params.hasGps ? 'Current location' : where.label), hasQuery: Boolean(params.q), resultCount: total, page: params.page });
     const category = understood.category; const placeName = where.short === 'you' ? '' : where.short;
     const searchTitle = category ? `${slugCategory(category)} near ${placeName || 'you'}` : `Personal-service professionals${placeName ? ' near ' + placeName : ''}`;
-    // Only plain category/location browse pages are worth indexing; filtered, paged and text searches are not.
-    const indexable = !params.q && !params.hasGps && params.page === 1 && !Object.values(params.filters).some(Boolean) && params.type === 'all' && total > 0;
-    send(ctx.res, layout({ title: searchTitle, description: `Find ${category ? slugCategory(category).toLowerCase() : 'personal-service professionals'}${placeName ? ' in ' + placeName : ''}. Compare profiles, work, reviews, and booking options on Tovara.`, canonical: 'https://gobookr.com/search' + (category ? '?category=' + encodeURIComponent(category) : ''), robots: indexable ? 'index,follow' : 'noindex,follow', currentUser: ctx.currentUser, session: ctx.session, body: page.body }));
+    // Only the plain browse page per service is indexed. City searches are noindex: /discover pages cover them.
+    const indexable = !ctx.query.city && !params.q && !params.hasGps && params.page === 1 && !Object.values(params.filters).some(Boolean) && params.type === 'all' && total > 0;
+    send(ctx.res, layout({ title: searchTitle, description: `Find ${category ? slugCategory(category).toLowerCase() : 'personal-service professionals'}${placeName ? ' in ' + placeName : ''}. Compare profiles, work, reviews, and booking options on Tovara.`, canonical: siteUrl('/search' + (category ? '?category=' + encodeURIComponent(category) : '')), robots: indexable ? 'index,follow' : 'noindex,follow', currentUser: ctx.currentUser, session: ctx.session, body: page.body }));
   });
 
   // Autocomplete for the What box: trades and services from the catalog (no database), then matching
@@ -265,10 +257,26 @@ module.exports = function (router) {
     const absoluteImage = (src) => { const v = String(src || ''); if (v.startsWith('https://')) return v; if (v.startsWith('/')) return profilePage.siteOrigin(ctx) + v; return ''; };
     const { portfolio, reviews, categories } = page.data;
     const rating = avgRating(reviews);
-    const profileUrl = 'https://gobookr.com/pro/' + pro.id;
-    const structuredData = { '@context': 'https://schema.org', '@type': 'Person', name: pro.business_name, url: profileUrl, description: pro.bio || undefined, image: absoluteImage(page.headshot) || absoluteImage((page.featured || portfolio[0] || {}).src) || undefined, jobTitle: (categories.length ? categories : [pro.category]).map(slugCategory).join(', '), address: (pro.city || pro.state) ? { '@type': 'PostalAddress', addressLocality: pro.city || undefined, addressRegion: pro.state || undefined } : undefined, worksFor: pro.workplace_name ? { '@type': 'Organization', name: pro.workplace_name } : undefined };
-    if (rating != null && reviews.length) structuredData.aggregateRating = { '@type': 'AggregateRating', ratingValue: rating, reviewCount: reviews.length };
-    const trade = (categories.length ? categories : [pro.category]).map(slugCategory).join(', ');
-    send(ctx.res, layout({ title: `${pro.business_name} · ${trade ? trade + ' in ' : ''}${pro.city}, ${pro.state}`, description: `${pro.business_name}${trade ? ', ' + trade.toLowerCase() : ''}${pro.city ? ' in ' + pro.city + ', ' + pro.state : ''}. See work, services, prices and book on Tovara.`, canonical: profileUrl, robots: isOwnProfile && !pro.onboarding_completed ? 'noindex, nofollow' : '', structuredData, shareImage: absoluteImage(page.featured && page.featured.src) || absoluteImage(page.headshot) || absoluteImage(portfolio[0] && portfolio[0].src), currentUser: ctx.currentUser, session: ctx.session, flash: flashFromQuery(ctx.query), body: page.body }));
+    const profileUrl = siteUrl('/pro/' + pro.id);
+    const trades = (categories.length ? categories : [pro.category]).map(slugCategory);
+    const trade = trades.join(', ');
+    const local = localLinks({ state: pro.state, city: pro.city, categories });
+    const sameAs = [pro.website_url, pro.instagram_url, pro.tiktok_url, pro.facebook_url].map(safeExternalUrl).filter(Boolean);
+    const workplace = pro.workplace_name && pro.workplace_name !== pro.business_name ? pro.workplace_name : '';
+    const locality = pro.city || pro.state ? { '@type': 'PostalAddress', addressLocality: pro.city || undefined, addressRegion: pro.state || undefined, addressCountry: 'US' } : undefined;
+    const person = { '@type': 'Person', '@id': profileUrl + '#person', name: pro.business_name, url: profileUrl, description: pro.bio || undefined, image: absoluteImage(page.headshot) || absoluteImage((page.featured || portfolio[0] || {}).src) || undefined, jobTitle: trade || undefined, address: locality, sameAs: sameAs.length ? sameAs : undefined,
+      worksFor: workplace ? { '@type': 'HealthAndBeautyBusiness', name: workplace, address: { ...locality, streetAddress: [pro.street_address, pro.suite].filter(Boolean).join(', ') || undefined, postalCode: pro.zip_code || undefined } } : undefined };
+    const graph = [person];
+    // Ratings belong to the service a customer reviewed; schema.org has no rating property on a Person.
+    if (page.data.services.length || rating != null) graph.push({ '@type': 'Service', '@id': profileUrl + '#services', name: `${trade || 'Beauty services'} by ${pro.business_name}`, serviceType: trade || undefined, provider: { '@id': profileUrl + '#person' }, areaServed: pro.city ? { '@type': 'City', name: `${pro.city}, ${pro.state}` } : undefined,
+      offers: page.data.services.length ? page.data.services.slice(0, 50).map((s) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: s.name }, ...(Number(s.price) > 0 ? { price: Number(s.price).toFixed(2), priceCurrency: 'USD' } : {}) })) : undefined,
+      aggregateRating: rating != null && reviews.length ? { '@type': 'AggregateRating', ratingValue: rating, reviewCount: reviews.length } : undefined });
+    if (local.crumbs.length) graph.push(breadcrumbData([...local.crumbs, { name: pro.business_name, path: '/pro/' + pro.id }]));
+    const structuredData = JSON.parse(JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }));
+    const robots = isOwnProfile && !pro.onboarding_completed ? 'noindex, nofollow' : seo.proIsIndexable(pro) ? '' : 'noindex,follow';
+    const canBook = Boolean(page.bookingUrl); const at = workplace ? ` at ${workplace}` : '';
+    const offers = [portfolio.length ? 'photos of their work' : '', page.data.services.length ? 'services and prices' : '', 'location'].filter(Boolean).join(', ');
+    const description = `${pro.business_name}${trade ? ' – ' + trade.toLowerCase() : ''}${at}${pro.city ? ' in ' + pro.city + ', ' + pro.state : ''}. See ${offers}${canBook ? ' and book online' : ''} on Tovara.`;
+    send(ctx.res, layout({ title: `${pro.business_name} · ${trades[0] ? trades[0] + (at || '') + ' in ' : ''}${pro.city}, ${pro.state}`, description, canonical: profileUrl, robots, structuredData, shareImage: absoluteImage(page.featured && page.featured.src) || absoluteImage(page.headshot) || absoluteImage(portfolio[0] && portfolio[0].src), currentUser: ctx.currentUser, session: ctx.session, flash: flashFromQuery(ctx.query), body: page.body + (isOwnProfile ? '' : local.html) }));
   });
 };

@@ -30,7 +30,7 @@ module.exports = function (router) {
       ['Make it yours', 'Add photos, services and prices. Your 30-day Tovara Professional trial starts after approval, then $20/month.'],
     ];
     const body = `<section class="section container tv-claim-page"><div class="tv-claim-layout"><div class="card tv-claim-main"><span class="badge category">Unclaimed profile</span><h1>Claim ${escapeHtml(pro.business_name)}</h1><p class="lede">If this is you, claim the profile to manage your information, photos, services and booking link on Tovara.</p><div class="tv-claim-listing"><strong>${escapeHtml(pro.business_name)}</strong>${pro.workplace_name ? `<span>${escapeHtml(pro.workplace_name)}</span>` : ''}<span class="muted">${escapeHtml(pro.city)}, ${escapeHtml(pro.state)}</span><a href="/pro/${pro.id}">View public profile</a></div>${actionHtml}</div><aside class="tv-claim-steps" aria-label="How claiming works"><h2>How claiming works</h2><ol>${steps.map(([t, d]) => `<li><strong>${t}</strong><span>${d}</span></li>`).join('')}</ol><p>Your profile stays public while we review. Nothing changes until ownership is confirmed.</p></aside></div></section>`;
-    send(ctx.res, layout({ title: `Claim ${pro.business_name}`, currentUser: ctx.currentUser, session: ctx.session, flash: flashFromQuery(ctx.query), body }));
+    send(ctx.res, layout({ title: `Claim ${pro.business_name}`, robots: 'noindex,follow', currentUser: ctx.currentUser, session: ctx.session, flash: flashFromQuery(ctx.query), body }));
   });
 
   router.post('/pro/:id/claim', async (ctx) => {

@@ -99,12 +99,11 @@ test('multi-specialty discovery remains readable on mobile', () => {
   assert.match(src, /@media\(max-width:640px\)[\s\S]*\.home-pro-specialties\{white-space:normal;overflow-wrap:anywhere\}/);
 });
 
-test('local SEO discovery is category-driven so secondary specialties get their own pages', () => {
-  const publicSrc = read('routes/public.js');
-  const serverSrc = read('server.js');
-  assert.match(publicSrc, /EXISTS \(SELECT 1 FROM pro_categories pc WHERE pc\.pro_id = pro_profiles\.id AND pc\.category = \?\)/);
-  assert.match(serverSrc, /JOIN pro_categories pc ON pc\.pro_id=p\.id/);
-  assert.match(serverSrc, /pc\.category/);
+test('local SEO discovery covers every category in the shared catalog', () => {
+  const { PROFESSIONAL_CATEGORIES } = require('../lib/pro-categories');
+  const trades = [...read('lib/seo-local.js').matchAll(/\{ value: '(\w+)', slug: '([a-z-]+)'/g)];
+  assert.deepEqual(trades.map((t) => t[1]).sort(), PROFESSIONAL_CATEGORIES.map((c) => c.value).sort());
+  assert.equal(new Set(trades.map((t) => t[2])).size, trades.length);
 });
 
 
@@ -144,15 +143,6 @@ test('homepage introduction names makeup and wedding discovery', () => {
 });
 
 
-test('sitemap does not advertise incomplete owned professional profiles', () => {
-  const src = read('server.js');
-  assert.match(src, /SELECT p\.id FROM pro_profiles p LEFT JOIN subscriptions s ON s\.pro_id=p\.id/);
-  assert.match(src, /p\.onboarding_completed = 1/);
-  assert.match(src, /s\.status='active'/);
-  assert.match(src, /s\.status='trialing'/);
-});
-
-
 test('legacy category formatter delegates to the canonical catalog', () => {
   const src = read('lib/util.js');
   assert.match(src, /require\('\.\/pro-categories'\)\.categoryLabel\(cat\)/);
@@ -181,14 +171,3 @@ test('global shell has keyboard navigation landmarks', () => {
   assert.match(css, /:focus-visible/);
 });
 
-test('local discovery pages give useful result and empty-state context', () => {
-  const src = read('routes/public.js');
-  assert.match(src, /local \$\{results\.length === 1 \? 'professional' : 'professionals'\}/);
-  assert.match(src, /Browse \$\{escapeHtml\(cityName\)\}/);
-});
-
-
-test('local discovery routes reject malformed city slugs before querying', () => {
-  const src = read('routes/public.js');
-  assert.match(src, /!\/\^\[a-z0-9-\]\+\$\/\.test\(citySlug\)/);
-});

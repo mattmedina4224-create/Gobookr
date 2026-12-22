@@ -55,6 +55,6 @@ module.exports = function (router) {
           <a class="btn secondary" href="/login" style="min-width:180px;">Log in</a>
         </div>
       </section>`;
-    send(ctx.res, layout({ title: 'Join as a professional', currentUser: ctx.currentUser, session: ctx.session, body }));
+    send(ctx.res, layout({ title: 'Join as a professional', description: 'List your barbershop, salon or independent beauty business on Tovara. Business pages are free; professionals get a 30-day free trial.', canonical: require('../lib/site-url').siteUrl('/join'), currentUser: ctx.currentUser, session: ctx.session, body }));
   });
 };

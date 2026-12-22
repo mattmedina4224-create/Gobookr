@@ -12,5 +12,5 @@ test('business pages publish local business SEO data', () => {
   assert.match(view, /telephone: shop\.phone/);
   assert.match(view, /OpeningHoursSpecification/);
   assert.match(route, /canonical: shopUrl/);
-  assert.match(route, /structuredData: structuredData\(shop, profile, full\)/);
+  assert.match(route, /structuredData\(shop, profile, full, shopUrl\)/);
 });

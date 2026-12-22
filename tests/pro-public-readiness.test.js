@@ -23,21 +23,13 @@ test('imported listings require core identity and provenance before discovery', 
 });
 
 
-test('sitemap only advertises structurally ready imported profiles', () => {
-  const server = fs.readFileSync(path.join(__dirname, '..', 'server.js'), 'utf8');
-  assert.match(server, /p\.claim_status IN \('unclaimed','claim_pending'\)/);
-  assert.match(server, /COALESCE\(p\.business_name,''\) <> ''/);
-  assert.match(server, /COALESCE\(p\.source_url,''\) <> ''/);
-  assert.match(server, /COALESCE\(p\.source_name,''\) <> ''/);
-});
-
-
-test('sitemap filters shops and discovery pages to public-ready inventory', () => {
-  const server = fs.readFileSync(path.join(__dirname, '..', 'server.js'), 'utf8');
-  assert.match(server, /owner_user_id IS NULL AND claim_status IN \('unclaimed','pending'\)/);
-  assert.match(server, /owner_user_id IS NOT NULL AND claim_status='claimed'/);
-  assert.match(server, /SELECT DISTINCT LOWER\(REPLACE\(p\.city/);
-  assert.match(server, /LEFT JOIN subscriptions s ON s\.pro_id=p\.id/);
+test('sitemaps and landing pages use the same public-ready rule as profiles (behaviour: local-seo.test.js)', () => {
+  const profile = fs.readFileSync(path.join(__dirname, '..', 'lib', 'profile-page.js'), 'utf8');
+  const seo = fs.readFileSync(path.join(__dirname, '..', 'lib', 'seo-local.js'), 'utf8');
+  assert.match(profile, /claim_status IN \('unclaimed','claim_pending'\)/);
+  assert.match(profile, /source_url,''\) <> ''/);
+  assert.match(profile, /onboarding_completed=1/);
+  assert.match(seo, /visibleSql\('p'\)/);
 });
 
 

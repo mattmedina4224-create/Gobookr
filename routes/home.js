@@ -6,6 +6,8 @@ const { layout } = require('../lib/layout');
 const { send, flashFromQuery } = require('../lib/http');
 const { escapeHtml, slugCategory } = require('../lib/util');
 const { hydratePros } = require('../lib/pro-listing-data');
+const { siteUrl } = require('../lib/site-url');
+const seo = require('../lib/seo-local');
 const { PROFESSIONAL_CATEGORIES } = require('../lib/pro-categories');
 
 const ICON = {
@@ -127,7 +129,8 @@ module.exports = function (router) {
       const cats = safeAll(`SELECT shop_id, category FROM shop_categories WHERE shop_id IN (${businesses.map(() => '?').join(',')})`, ...businesses.map((shop) => shop.id));
       for (const shop of businesses) shop.categories = cats.filter((row) => Number(row.shop_id) === Number(shop.id)).map((row) => row.category);
     }
-    const cities = safeAll("SELECT city, state, COUNT(*) AS total FROM pro_profiles WHERE city <> '' GROUP BY city, state ORDER BY total DESC, city ASC LIMIT 10");
+    // Colorado leads while it is the launch market; the largest cities elsewhere follow.
+    const cities = safeAll("SELECT city, state, total FROM (SELECT city, state, COUNT(*) AS total, ROW_NUMBER() OVER (PARTITION BY state = 'CO' ORDER BY COUNT(*) DESC, city ASC) AS place FROM pro_profiles WHERE city <> '' GROUP BY city, state) ranked WHERE place <= CASE WHEN state = 'CO' THEN 6 ELSE 4 END ORDER BY (state = 'CO') DESC, total DESC, city ASC");
 
     // Only point to same-day openings when professionals have actually posted some today.
     const openingsToday = Number((safeAll("SELECT COUNT(*) AS n FROM marketing_campaigns WHERE status = 'published' AND campaign_type IN ('openings-today','last-minute') AND created_at >= CURRENT_DATE")[0] || {}).n) || 0;
@@ -231,7 +234,8 @@ module.exports = function (router) {
       </div>
       ${cities.length ? `<div>
         <h2>Explore by city</h2>
-        <ul class="gb-city-list">${cities.map((row) => `<li><a href="/search?city=${encodeURIComponent(row.city)}">${escapeHtml(row.city)}, ${escapeHtml(row.state)}<span>${Number(row.total)} ${Number(row.total) === 1 ? 'pro' : 'pros'}</span></a></li>`).join('')}</ul>
+        <ul class="gb-city-list">${cities.map((row) => `<li><a href="${Number(row.total) >= seo.MIN_LISTINGS && seo.STATES[row.state] && seo.isCityName(row.city) ? '/discover/' + row.state.toLowerCase() + '/' + seo.slugify(row.city) : '/search?city=' + encodeURIComponent(row.city + ', ' + row.state)}">${escapeHtml(row.city)}, ${escapeHtml(row.state)}<span>${Number(row.total)} ${Number(row.total) === 1 ? 'pro' : 'pros'}</span></a></li>`).join('')}</ul>
+        <p><a class="gb-link" href="/discover">See all cities ${ICON.arrow}</a></p>
       </div>` : ''}
     </div>
   </section>
@@ -261,6 +265,7 @@ module.exports = function (router) {
 </div>
 `;
 
-    send(ctx.res, layout({ title: 'Find trusted local pros', canonical: 'https://gobookr.com/', currentUser: ctx.currentUser, session: ctx.session, flash: flashFromQuery(ctx.query), body }));
+    send(ctx.res, layout({ title: 'Find and book local barbers, stylists and beauty pros', description: 'Find local barbers, hairstylists, nail techs, lash and brow artists, estheticians and more. Compare real professionals and book directly on their own scheduling page.', canonical: siteUrl('/'),
+      structuredData: { '@context': 'https://schema.org', '@graph': [{ '@type': 'Organization', '@id': siteUrl('/#organization'), name: 'Tovara', url: siteUrl('/'), logo: siteUrl('/tovara-mark.svg') }, { '@type': 'WebSite', '@id': siteUrl('/#website'), name: 'Tovara', url: siteUrl('/'), publisher: { '@id': siteUrl('/#organization') } }] }, currentUser: ctx.currentUser, session: ctx.session, flash: flashFromQuery(ctx.query), body }));
   });
 };

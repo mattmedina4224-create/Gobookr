@@ -36,11 +36,11 @@ test('not-found pages are branded and lead back to search', () => {
 });
 
 test('sitemap is an index of bounded child sitemaps', () => {
-  const server = fs.readFileSync(path.join(root, 'server.js'), 'utf8');
-  assert.match(server, /sitemap\(\?:-\(core\|pros\|shops\)-\(\\d\+\)\)\?\\\.xml/);
-  assert.match(server, /<sitemapindex/);
-  assert.match(server, /ORDER BY p\.id LIMIT 5000 OFFSET/);
-  assert.match(server, /ORDER BY id LIMIT 5000 OFFSET/);
+  const sitemaps = fs.readFileSync(path.join(root, 'lib', 'sitemaps.js'), 'utf8');
+  assert.match(sitemaps, /const PAGE = 5000;/);
+  assert.match(sitemaps, /<sitemapindex/);
+  assert.match(sitemaps, /ORDER BY p\.id LIMIT \$\{PAGE\} OFFSET/);
+  assert.match(sitemaps, /ORDER BY s\.id LIMIT \$\{PAGE\} OFFSET/);
   assert.equal(fs.existsSync(path.join(root, 'public', 'sitemap.xml')), false);
 });
 

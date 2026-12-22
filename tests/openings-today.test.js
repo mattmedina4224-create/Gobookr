@@ -44,9 +44,9 @@ test('homepage gives same-day intent a direct path into openings', () => {
 });
 
 
-test('Openings Today is part of the public SEO surface', () => {
-  const server = read('server.js');
-  assert.match(server, /https:\/\/gobookr\.com\/openings/);
+test('Openings Today is indexed only on days with openings', () => {
+  const src = read('routes/public.js');
+  assert.match(src, /canonical: siteUrl\('\/openings'\), robots: city \|\| category \|\| !visible\.length \? 'noindex,follow' : 'index,follow'/);
 });
 
 

@@ -478,7 +478,7 @@ test('public page: unclaimed, unpublished, preview and published rendering', asy
     assert.match(live.body, /2 Main|1 Main St/); assert.doesNotMatch(live.body, /Not listed/);
     assert.match(live.body, /openstreetmap\.org\/export\/embed\.html/);
     const ld = JSON.parse(live.body.match(/<ld>(.*?)<\/ld>/)[1]);
-    assert.equal(ld['@type'], 'BarberShop'); assert.equal(ld.address.postalCode, '80209'); assert.equal(ld.makesOffer[0].itemOffered.name, 'Haircut');
+    assert.equal(ld['@type'], 'HairSalon'); assert.equal(ld.address.postalCode, '80209'); assert.equal(ld.makesOffer[0].itemOffered.name, 'Haircut');
     assert.doesNotMatch(live.body, /\$20\/month|subscription/i);
     await h.request('POST', '/dashboard/shop/unpublish', 1, { shop: '10' });
     assert.doesNotMatch((await h.request('GET', '/shop/10', null)).body, /Haircut/);
