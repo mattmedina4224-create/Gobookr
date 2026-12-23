@@ -20,7 +20,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const { classifyShop, CRAWLER_KIND_TO_CATEGORY } = require('../lib/shop-categories');
 const { LICENSE_SOURCES } = require('../lib/shop-states');
-const { officialWebsite } = require('../lib/shop-websites');
+const { officialWebsite, websiteAfterRedirect } = require('../lib/shop-websites');
 
 const LEGAL_SUFFIX = /[,\s]+(l\.?\s?l\.?\s?c\.?|p\.?l\.?l\.?c\.?|inc\.?|incorporated|corp\.?|corporation|co\.?|company|ltd\.?|llp)$/i;
 function repairText(raw) {
@@ -56,7 +56,7 @@ function normalizeCandidate(c, state) {
 }
 
 function plan(candidates, { state, existing = [], checks = {}, checkedAt }) {
-  const live = (url) => { const c = url && officialWebsite(url) && checks[url]; return c && c.status === 'live' ? officialWebsite(c.final_url || url) : ''; };
+  const live = (url) => { const c = url && officialWebsite(url) && checks[url]; return c && c.status === 'live' ? websiteAfterRedirect(url, c.final_url) : ''; };
   const existingByLicense = new Map(existing.filter((s) => s.license_number).map((s) => [String(s.license_number), s]));
   const existingByExternal = new Map(existing.filter((s) => s.source_external_id).map((s) => [String(s.source_external_id), s]));
   const existingByNameCity = new Map();

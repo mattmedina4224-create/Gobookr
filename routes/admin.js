@@ -62,12 +62,28 @@ module.exports = function (router) {
   router.post('/admin/shop-claims/:id/approve', async (ctx) => {
     if (!requireAdmin(ctx)) return;
     const id=Number(ctx.params.id); if(!Number.isInteger(id)||id<=0) return redirect(ctx.res,'/admin/shop-claims');
-    const claim=db.prepare("SELECT * FROM shop_claims WHERE id=? AND status='pending'").get(id); if(!claim) return redirect(ctx.res,'/admin/shop-claims');
-    const existing=db.prepare("SELECT id FROM shops WHERE owner_user_id=? AND claim_status='claimed' AND id != ? LIMIT 1").get(claim.claimant_user_id,claim.shop_id);
-    if(existing) return redirect(ctx.res,'/admin/shop-claims?error='+encodeURIComponent('That account already owns a claimed business.'));
-    db.prepare("UPDATE shop_claims SET status='approved', reviewed_at=CURRENT_TIMESTAMP WHERE id=? AND status='pending'").run(id);
-    db.prepare("UPDATE shops SET owner_user_id=?, claim_status='claimed', updated_at=CURRENT_TIMESTAMP WHERE id=?").run(claim.claimant_user_id,claim.shop_id);
-    db.prepare("UPDATE shop_claims SET status='rejected', reviewed_at=CURRENT_TIMESTAMP WHERE shop_id=? AND id != ? AND status='pending'").run(claim.shop_id,id);
+    // Same safeguards as professional claims: lock the rows, transfer only a page nobody owns, and change everything or nothing.
+    try {
+      db.exec('BEGIN');
+      const claim=db.prepare(`WITH locked_claim AS (
+        SELECT sc.id, sc.shop_id, sc.claimant_user_id FROM shop_claims sc JOIN shops s ON s.id=sc.shop_id JOIN users u ON u.id=sc.claimant_user_id
+        WHERE sc.id=? AND sc.status='pending' FOR UPDATE OF s, u, sc
+      ) SELECT * FROM locked_claim`).get(id);
+      if(!claim) { db.exec('ROLLBACK'); return redirect(ctx.res,'/admin/shop-claims'); }
+      const existing=db.prepare("WITH owned AS (SELECT id FROM shops WHERE owner_user_id=? AND claim_status='claimed' AND id != ? LIMIT 1) SELECT id FROM owned").get(claim.claimant_user_id,claim.shop_id);
+      if(existing) { db.exec('ROLLBACK'); return redirect(ctx.res,'/admin/shop-claims?error='+encodeURIComponent('That account already owns a claimed business.')); }
+      const attached=db.prepare("UPDATE shops SET owner_user_id=?, claim_status='claimed', updated_at=CURRENT_TIMESTAMP WHERE id=? AND owner_user_id IS NULL AND claim_status IN ('unclaimed','pending')").run(claim.claimant_user_id,claim.shop_id);
+      if(!attached.changes) { db.exec('ROLLBACK'); return redirect(ctx.res,'/admin/shop-claims?error='+encodeURIComponent('That business already has an owner. No ownership change was made.')); }
+      db.prepare("UPDATE shop_claims SET status='approved', reviewed_at=CURRENT_TIMESTAMP WHERE id=? AND status='pending'").run(id);
+      // Older duplicate decisions by the same person are left as they are, so one of them cannot block this approval.
+      db.prepare(`UPDATE shop_claims c SET status='rejected', reviewed_at=CURRENT_TIMESTAMP WHERE c.shop_id=? AND c.id != ? AND c.status='pending'
+        AND NOT EXISTS (SELECT 1 FROM shop_claims r WHERE r.shop_id=c.shop_id AND r.claimant_user_id=c.claimant_user_id AND r.status='rejected')`).run(claim.shop_id,id);
+      db.exec('COMMIT');
+    } catch(err) {
+      try { db.exec('ROLLBACK'); } catch(_) {}
+      console.error('Business claim approval failed',err);
+      return redirect(ctx.res,'/admin/shop-claims?error='+encodeURIComponent('Could not approve that claim. No ownership change was completed.'));
+    }
     redirect(ctx.res,'/admin/shop-claims');
   });
 

@@ -115,7 +115,8 @@ const server = http.createServer(async (req, res) => {
   if (req.method === 'HEAD' && HEAD_OK.test(req.url.split('?')[0])) req.method = 'GET';
   if (req.method === 'GET' && /^\/(?:robots\.txt|sitemap)/.test(req.url) && require('./lib/sitemaps').handle(req, res, req.url.split('?')[0])) return;
   try {
-    const parsedUrl = new URL(req.url, `http://${req.headers.host || 'localhost'}`); const pathname = decodeURIComponent(parsedUrl.pathname);
+    const parsedUrl = new URL(req.url, `http://${req.headers.host || 'localhost'}`); let pathname;
+    try { pathname = decodeURIComponent(parsedUrl.pathname); } catch (_) { res.writeHead(400, { 'Content-Type': 'text/html; charset=utf-8' }); res.end('<h1>400 — that address is not valid</h1><p><a href="/">Back to Tovara</a></p>'); return; }
     if (req.method === 'GET' && serveStatic(req, res, pathname)) return;
     const rate = checkAuthRateLimit(req, pathname);
     if (!rate.allowed) { res.writeHead(429, { 'Content-Type': 'text/html; charset=utf-8', 'Retry-After': String(rate.retryAfter) }); res.end('<h1>Too many attempts</h1><p>Please wait a few minutes and try again.</p>'); return; }
