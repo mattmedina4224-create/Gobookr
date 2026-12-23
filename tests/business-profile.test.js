@@ -2,6 +2,7 @@
 // Business profiles: validation, owner permissions, editing, uploads, services, gallery, free team invitations,
 // public rendering (unclaimed / unpublished / published / preview), mobile markup and search SQL.
 // Database tests run on PGlite (CI) or on a real Postgres when TEST_PG_URL is set.
+process.env.APP_URL = 'https://gobookr.test'; // invitation links are built from configuration, never the Host header
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');

@@ -50,7 +50,7 @@ function normalize(shop) {
 const back = (ctx, shop, where, message, type = 'success') =>
   redirect(ctx.res, `/dashboard/shop?shop=${Number(shop.id)}&${where}&${type}=${encodeURIComponent(message)}`);
 const where = (ctx, fallback) => (/^\/dashboard\/shop\?shop=\d+&(step=[1-6]|tab=[a-z]+)$/.test(String(ctx.body?.next || '')) ? String(ctx.body.next).split('&').slice(1).join('&') : fallback);
-const origin = (ctx) => process.env.APP_URL || (ctx.req?.headers?.host ? `https://${ctx.req.headers.host}` : 'https://gobookr.com');
+const origin = () => require('../lib/site-url').appOrigin();
 
 function dashboardData(ctx, shop, extra = {}) {
   const profile = P.loadProfile(shop.id, { fresh: true, includeHidden: true });

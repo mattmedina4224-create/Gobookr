@@ -49,6 +49,7 @@ function app() {
     '../lib/subscription': { isProPubliclyVisible: id => id === 42 },
   });
   const dependencies = {
+    './lib/site-url': require('../lib/site-url'),
     './lib/router': load('lib/router.js', { '../routes/home': () => {} }),
     './lib/layout': {}, './lib/auth': { getSessionUser(req) {
       const role = req.headers.cookie;

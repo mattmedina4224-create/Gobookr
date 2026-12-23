@@ -45,6 +45,7 @@ require('./routes/business-account')(router);
 require('./routes/business-team')(router);
 const PORT = process.env.PORT || 3000;
 const PUBLIC_DIR = path.join(__dirname, 'public');
+const { aliasRedirect } = require('./lib/site-url');
 const HEAD_OK = /^\/(?:$|discover(?:\/|$)|(?:pro|shop)\/[^/]+$|(?:search|specialties|openings|join|terms|privacy|robots\.txt)$|sitemap[a-z0-9-]*\.xml$)/;
 const CSRF_EXEMPT_POST_PATHS = new Set(['/login', '/signup', '/forgot-password', '/reset-password']);
 
@@ -107,6 +108,8 @@ function parseMultipart(rawBuffer, contentType) {
 }
 
 const server = http.createServer(async (req, res) => {
+  const moved = aliasRedirect(req);
+  if (moved) { res.writeHead(301, { Location: moved, 'Cache-Control': 'public, max-age=3600' }); res.end(); return; }
   // Crawlers and link checkers ask for headers first. Node drops the body for HEAD, so public pages can answer like GET;
   // links that act when opened (booking, sign-in, email confirmation) are deliberately left out.
   if (req.method === 'HEAD' && HEAD_OK.test(req.url.split('?')[0])) req.method = 'GET';

@@ -8,7 +8,7 @@ const ShopProfile = require('../lib/shop-profile');
 const { shopCategoryLabel } = require('../lib/shop-categories');
 const { renderProfile, structuredData, metaDescription } = require('../lib/shop-profile-view');
 const ShopAnalytics = require('../lib/shop-analytics');
-const { siteUrl } = require('../lib/site-url');
+const { siteUrl, appOrigin } = require('../lib/site-url');
 const seo = require('../lib/seo-local');
 const { localLinks, breadcrumbData } = require('./local');
 const { shopFavoriteControl } = require('../lib/favorites');
@@ -17,7 +17,6 @@ const { shopFavoriteControl } = require('../lib/favorites');
 const PUBLIC_COLUMNS = `id, owner_user_id, name, description, city, state, street_address, suite, zip_code, phone, website_url, booking_url, logo_url, cover_url,
   claim_status, source_name, source_checked_at, latitude, longitude, operational_status, tagline, neighborhood, cover_position, hours, social_links,
   specialties, amenities, profile_published_at`;
-const siteOrigin = (ctx) => String(process.env.APP_URL || (ctx.req?.headers?.host ? `https://${ctx.req.headers.host}` : 'https://gobookr.com')).replace(/\/$/, '');
 const parseJson = (v, d) => { if (v == null) return d; if (typeof v === 'string') { try { return JSON.parse(v); } catch { return d; } } return v; };
 
 function shopForClaim(id) { return db.prepare('SELECT * FROM shops WHERE id = ?').get(id); }
@@ -61,7 +60,7 @@ module.exports = function (router) {
     const relationship = claimed && ctx.currentUser?.role === 'pro' ? ShopProfile.teamRelationship(ctx.currentUser, shop.id) : null;
     if (mode !== 'preview') ShopAnalytics.record(shop.id, 'profile_view', { req: ctx.req, isOwner });
     const saved = ctx.currentUser?.role === 'customer' ? ShopProfile.shopSaved(ctx.currentUser.id, shop.id) : false;
-    const origin = siteOrigin(ctx);
+    const origin = appOrigin();
     const body = renderProfile({ shop, profile, listedPros, mode, canEdit: isOwner, relationship, csrf: ctx.session?.csrf_token || '', reviews,
       saveControl: shopFavoriteControl(shop, ctx, saved), saveControlCompact: shopFavoriteControl(shop, ctx, saved), shareUrl: `${origin}/shop/${Number(shop.id)}` });
     const shopUrl = siteUrl('/shop/' + shop.id);

@@ -391,7 +391,7 @@ module.exports = function (router) {
     ];
     const selected = campaigns.find(([key]) => key === ctx.query.campaign) || campaigns[0];
     const source = 'marketing-' + selected[0];
-    const baseUrl = String(process.env.APP_URL || 'https://gobookr.com').replace(/\/$/, '');
+    const baseUrl = require('../lib/site-url').appOrigin();
     const trackedUrl = baseUrl + '/pro/' + profile.id + '?source=' + encodeURIComponent(source);
     const copy = clampText(ctx.query.copy || selected[2], 500);
     const storyStyle = ['classic', 'clean', 'bold'].includes(String(ctx.query.style || '')) ? String(ctx.query.style) : 'classic';
