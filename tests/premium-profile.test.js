@@ -104,7 +104,7 @@ test('a complete profile shows every section with escaped content, safe images a
     assert.match(body, /Lovely &lt;b&gt;colour&lt;\/b&gt;/);
     assert.match(body, /&lt;script&gt;alert\(1\)&lt;\/script&gt;/);
     assert.match(body, /href="\/book\/3\?source=igstory"/);
-    assert.match(body, /data-share-url="https:\/\/gettovara\.com\/pro\/3-avery-lane"/);
+    assert.match(body, /data-share-url="https:\/\/gobookr\.com\/pro\/3-avery-lane"/);
     assert.match(body, /You’ll book on Vagaro\./);
     assert.doesNotMatch(body, /Is this your profile\?/);
     const gallery = JSON.parse(body.match(/<script type="application\/json" id="pp-gallery-data">([\s\S]*?)<\/script>/)[1]);
