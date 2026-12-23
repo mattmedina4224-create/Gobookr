@@ -41,4 +41,5 @@ New states and cities need no code: pages appear when imported listings cross th
 ## Settings
 
 - `PUBLIC_SITE_ORIGIN`: the address used in canonicals, sitemaps and structured data. Default `https://gobookr.com`.
+- `APP_URL`: only Stripe's return pages read this in production. Share, invite and email links use the public address.
 - `GOOGLE_SITE_VERIFICATION`: Search Console HTML-tag token.

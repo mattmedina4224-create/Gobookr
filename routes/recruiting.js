@@ -8,7 +8,7 @@ const { layout } = require('../lib/layout');
 const R = require('../lib/recruiting');
 const V = require('../lib/recruiting-view');
 
-const origin = (ctx) => process.env.APP_URL || (ctx.req?.headers?.host ? `https://${ctx.req.headers.host}` : 'https://gobookr.com');
+const origin = () => require('../lib/site-url').appOrigin();
 const csrf = (ctx) => ctx.session?.csrf_token || '';
 const proNav = (active) => { try { const { dashboardNav, PRO_NAV_ITEMS } = require('../lib/pro-dashboard-view'); return dashboardNav(active, PRO_NAV_ITEMS); } catch (_) { return ''; } };
 const page = (ctx, title, body, { status = 200, robots = 'noindex,nofollow', description = '' } = {}) =>
