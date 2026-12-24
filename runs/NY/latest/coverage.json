@@ -1,19 +1,19 @@
 {
  "state": "NY",
  "census_places": 1285,
- "places_covered": 737,
- "place_coverage_pct": 57.4,
+ "places_covered": 736,
+ "place_coverage_pct": 57.3,
  "census_counties": 62,
  "counties_covered": 62,
  "counties_uncovered": [],
  "communities_outside_census_places": [
   {
    "city": "Brooklyn",
-   "shops": 1925
+   "shops": 1924
   },
   {
    "city": "Bronx",
-   "shops": 1013
+   "shops": 1012
   },
   {
    "city": "Staten Island",
@@ -72,12 +72,12 @@
    "shops": 56
   },
   {
-   "city": "South Richmond Hill",
+   "city": "Whitestone",
    "shops": 50
   },
   {
-   "city": "Whitestone",
-   "shops": 50
+   "city": "South Richmond Hill",
+   "shops": 49
   },
   {
    "city": "Ozone Park",
@@ -92,11 +92,11 @@
    "shops": 34
   },
   {
-   "city": "Maspeth",
+   "city": "Richmond Hill",
    "shops": 33
   },
   {
-   "city": "Richmond Hill",
+   "city": "Maspeth",
    "shops": 33
   },
   {
@@ -109,7 +109,7 @@
   },
   {
    "city": "Cicero",
-   "shops": 30
+   "shops": 29
   },
   {
    "city": "Queensbury",
@@ -120,7 +120,7 @@
    "shops": 28
   },
   {
-   "city": "Glendale",
+   "city": "Halfmoon",
    "shops": 28
   },
   {
@@ -128,15 +128,15 @@
    "shops": 28
   },
   {
-   "city": "Halfmoon",
+   "city": "Glendale",
    "shops": 28
   },
   {
-   "city": "Howard Beach",
+   "city": "Fresh Meadows",
    "shops": 25
   },
   {
-   "city": "Fresh Meadows",
+   "city": "Howard Beach",
    "shops": 25
   },
   {
@@ -157,7 +157,7 @@
   },
   {
    "city": "Far Rockaway",
-   "shops": 20
+   "shops": 21
   },
   {
    "city": "Little Neck",
@@ -180,11 +180,11 @@
    "shops": 16
   },
   {
-   "city": "Rockaway Park",
+   "city": "Rosedale",
    "shops": 16
   },
   {
-   "city": "Rosedale",
+   "city": "Rockaway Park",
    "shops": 16
   },
   {
@@ -196,11 +196,11 @@
    "shops": 13
   },
   {
-   "city": "Malta",
+   "city": "Hollis",
    "shops": 13
   },
   {
-   "city": "Hollis",
+   "city": "Malta",
    "shops": 13
   },
   {
@@ -256,11 +256,11 @@
    "shops": 7
   },
   {
-   "city": "Derby",
+   "city": "Jackson Hts",
    "shops": 7
   },
   {
-   "city": "Jackson Hts",
+   "city": "Derby",
    "shops": 7
   },
   {
@@ -292,15 +292,15 @@
    "shops": 5
   },
   {
-   "city": "Pound Ridge",
-   "shops": 5
-  },
-  {
    "city": "Huntingtn Sta",
    "shops": 5
   },
   {
    "city": "Guilderland",
+   "shops": 5
+  },
+  {
+   "city": "Pound Ridge",
    "shops": 5
   },
   {
@@ -316,15 +316,7 @@
    "shops": 5
   },
   {
-   "city": "S Ozone Park",
-   "shops": 4
-  },
-  {
    "city": "Varysburg",
-   "shops": 4
-  },
-  {
-   "city": "Conklin",
    "shops": 4
   },
   {
@@ -332,15 +324,19 @@
    "shops": 4
   },
   {
-   "city": "Port Jefferson Sta",
-   "shops": 4
-  },
-  {
    "city": "North Chili",
    "shops": 4
   },
   {
-   "city": "Mendon",
+   "city": "Conklin",
+   "shops": 4
+  },
+  {
+   "city": "S Ozone Park",
+   "shops": 4
+  },
+  {
+   "city": "Port Jefferson Sta",
    "shops": 4
   },
   {
@@ -348,11 +344,7 @@
    "shops": 4
   },
   {
-   "city": "Franklin Sq",
-   "shops": 4
-  },
-  {
-   "city": "Tallman",
+   "city": "Mendon",
    "shops": 4
   },
   {
@@ -361,6 +353,14 @@
   },
   {
    "city": "Putnam Valley",
+   "shops": 4
+  },
+  {
+   "city": "Franklin Sq",
+   "shops": 4
+  },
+  {
+   "city": "Tallman",
    "shops": 4
   },
   {
@@ -380,11 +380,7 @@
    "shops": 3
   },
   {
-   "city": "Jefferson Valley",
-   "shops": 3
-  },
-  {
-   "city": "Mooers Forks",
+   "city": "Circleville",
    "shops": 3
   },
   {
@@ -392,11 +388,11 @@
    "shops": 3
   },
   {
-   "city": "Circleville",
+   "city": "Saratoga Spgs",
    "shops": 3
   },
   {
-   "city": "Saratoga Spgs",
+   "city": "Jefferson Valley",
    "shops": 3
   },
   {
@@ -404,7 +400,15 @@
    "shops": 3
   },
   {
+   "city": "Mooers Forks",
+   "shops": 3
+  },
+  {
    "city": "Cropseyville",
+   "shops": 3
+  },
+  {
+   "city": "Ellenburg Depot",
    "shops": 3
   },
   {
@@ -412,7 +416,11 @@
    "shops": 3
   },
   {
-   "city": "Ellenburg Depot",
+   "city": "Poughquag",
+   "shops": 3
+  },
+  {
+   "city": "Glen Oaks",
    "shops": 3
   },
   {
@@ -424,23 +432,11 @@
    "shops": 3
   },
   {
-   "city": "Poughquag",
-   "shops": 3
-  },
-  {
-   "city": "Ny",
-   "shops": 3
-  },
-  {
-   "city": "Glen Oaks",
+   "city": "Manhattan",
    "shops": 3
   },
   {
    "city": "Highland Mills",
-   "shops": 3
-  },
-  {
-   "city": "Manhattan",
    "shops": 3
   },
   {
@@ -456,11 +452,11 @@
    "shops": 2
   },
   {
-   "city": "Bullville",
+   "city": "Huntington Sta",
    "shops": 2
   },
   {
-   "city": "Huntington Sta",
+   "city": "Bullville",
    "shops": 2
   },
   {
@@ -468,23 +464,11 @@
    "shops": 2
   },
   {
-   "city": "Selkirk",
-   "shops": 2
-  },
-  {
    "city": "Cambria Hts",
    "shops": 2
   },
   {
-   "city": "Queens Vlg",
-   "shops": 2
-  },
-  {
    "city": "Henrietta",
-   "shops": 2
-  },
-  {
-   "city": "South Salem",
    "shops": 2
   },
   {
@@ -496,7 +480,11 @@
    "shops": 2
   },
   {
-   "city": "Hillsdale",
+   "city": "Queens Vlg",
+   "shops": 2
+  },
+  {
+   "city": "South Salem",
    "shops": 2
   },
   {
@@ -504,11 +492,23 @@
    "shops": 2
   },
   {
-   "city": "Bellerose Village",
+   "city": "Selkirk",
    "shops": 2
   },
   {
    "city": "Byron",
+   "shops": 2
+  },
+  {
+   "city": "Hillsdale",
+   "shops": 2
+  },
+  {
+   "city": "Bellerose Village",
+   "shops": 2
+  },
+  {
+   "city": "Ny",
    "shops": 2
   },
   {
@@ -520,14 +520,6 @@
    "shops": 2
   },
   {
-   "city": "Boston",
-   "shops": 2
-  },
-  {
-   "city": "Mumford",
-   "shops": 2
-  },
-  {
    "city": "Williston Pk",
    "shops": 2
   },
@@ -536,7 +528,15 @@
    "shops": 2
   },
   {
+   "city": "Boston",
+   "shops": 2
+  },
+  {
    "city": "Rush",
+   "shops": 2
+  },
+  {
+   "city": "Mumford",
    "shops": 2
   },
   {
@@ -564,15 +564,15 @@
    "shops": 2
   },
   {
+   "city": "S Richmond Hl",
+   "shops": 2
+  },
+  {
    "city": "Springfield Gardens",
    "shops": 2
   },
   {
    "city": "West Henrietta",
-   "shops": 2
-  },
-  {
-   "city": "S Richmond Hl",
    "shops": 2
   },
   {
@@ -584,7 +584,7 @@
    "shops": 1
   },
   {
-   "city": "Arverne",
+   "city": "Re Hood",
    "shops": 1
   },
   {
@@ -592,35 +592,7 @@
    "shops": 1
   },
   {
-   "city": "Claryville",
-   "shops": 1
-  },
-  {
-   "city": "Re Hood",
-   "shops": 1
-  },
-  {
    "city": "Fort Hunter",
-   "shops": 1
-  },
-  {
-   "city": "Mount Marion",
-   "shops": 1
-  },
-  {
-   "city": "De;Mar",
-   "shops": 1
-  },
-  {
-   "city": "Lee Center",
-   "shops": 1
-  },
-  {
-   "city": "Port Crame",
-   "shops": 1
-  },
-  {
-   "city": "South Wales",
    "shops": 1
   },
   {
@@ -628,11 +600,19 @@
    "shops": 1
   },
   {
+   "city": "South Wales",
+   "shops": 1
+  },
+  {
    "city": "Southfields",
    "shops": 1
   },
   {
-   "city": "Grand Gorge",
+   "city": "Arverne",
+   "shops": 1
+  },
+  {
+   "city": "Claryville",
    "shops": 1
   },
   {
@@ -644,11 +624,11 @@
    "shops": 1
   },
   {
-   "city": "Willet",
+   "city": "Mount Marion",
    "shops": 1
   },
   {
-   "city": "Ellenburg",
+   "city": "Willet",
    "shops": 1
   },
   {
@@ -656,15 +636,23 @@
    "shops": 1
   },
   {
+   "city": "De;Mar",
+   "shops": 1
+  },
+  {
+   "city": "Lee Center",
+   "shops": 1
+  },
+  {
    "city": "Golden Bridge",
    "shops": 1
   },
   {
-   "city": "Brainardsville",
+   "city": "Port Crame",
    "shops": 1
   },
   {
-   "city": "Harrisville",
+   "city": "Ellenburg",
    "shops": 1
   },
   {
@@ -672,27 +660,7 @@
    "shops": 1
   },
   {
-   "city": "S Richmond Hill",
-   "shops": 1
-  },
-  {
-   "city": "Wallkill, New York",
-   "shops": 1
-  },
-  {
-   "city": "Breezy Point",
-   "shops": 1
-  },
-  {
-   "city": "Eaglebridge",
-   "shops": 1
-  },
-  {
-   "city": "Suffolk",
-   "shops": 1
-  },
-  {
-   "city": "Yorktown",
+   "city": "Harrisville",
    "shops": 1
   },
   {
@@ -708,11 +676,27 @@
    "shops": 1
   },
   {
+   "city": "Grand Gorge",
+   "shops": 1
+  },
+  {
+   "city": "Eaglebridge",
+   "shops": 1
+  },
+  {
+   "city": "Yorktown",
+   "shops": 1
+  },
+  {
    "city": "North Woodmere",
    "shops": 1
   },
   {
-   "city": "Clarksville",
+   "city": "S Richmond Hill",
+   "shops": 1
+  },
+  {
+   "city": "Wallkill, New York",
    "shops": 1
   },
   {
@@ -724,11 +708,23 @@
    "shops": 1
   },
   {
+   "city": "Suffolk",
+   "shops": 1
+  },
+  {
+   "city": "Brainardsville",
+   "shops": 1
+  },
+  {
    "city": "Chase Mills",
    "shops": 1
   },
   {
-   "city": "Rosyln",
+   "city": "Breezy Point",
+   "shops": 1
+  },
+  {
+   "city": "Clarksville",
    "shops": 1
   },
   {
@@ -736,23 +732,7 @@
    "shops": 1
   },
   {
-   "city": "Moriah",
-   "shops": 1
-  },
-  {
-   "city": "Brooklyn Heights",
-   "shops": 1
-  },
-  {
    "city": "Olivebridge",
-   "shops": 1
-  },
-  {
-   "city": "E Rochester",
-   "shops": 1
-  },
-  {
-   "city": "Briarcliff",
    "shops": 1
   },
   {
@@ -764,11 +744,39 @@
    "shops": 1
   },
   {
-   "city": "Westtown",
+   "city": "Rosyln",
+   "shops": 1
+  },
+  {
+   "city": "Brooklyn Heights",
    "shops": 1
   },
   {
    "city": "Shushan",
+   "shops": 1
+  },
+  {
+   "city": "Moriah",
+   "shops": 1
+  },
+  {
+   "city": "E Rochester",
+   "shops": 1
+  },
+  {
+   "city": "Briarcliff",
+   "shops": 1
+  },
+  {
+   "city": "Forest",
+   "shops": 1
+  },
+  {
+   "city": "Port Wasshington",
+   "shops": 1
+  },
+  {
+   "city": "Westtown",
    "shops": 1
   },
   {
@@ -780,7 +788,7 @@
    "shops": 1
   },
   {
-   "city": "Forest",
+   "city": "St.James",
    "shops": 1
   },
   {
@@ -788,23 +796,11 @@
    "shops": 1
   },
   {
-   "city": "Jasper",
-   "shops": 1
-  },
-  {
    "city": "Ssaugerties",
    "shops": 1
   },
   {
-   "city": "St.James",
-   "shops": 1
-  },
-  {
-   "city": "Port Wasshington",
-   "shops": 1
-  },
-  {
-   "city": "Taberg",
+   "city": "Jasper",
    "shops": 1
   },
   {
@@ -824,15 +820,23 @@
    "shops": 1
   },
   {
-   "city": "Ellenburg Center",
-   "shops": 1
-  },
-  {
    "city": "Campbell Hall",
    "shops": 1
   },
   {
    "city": "Williamsvile",
+   "shops": 1
+  },
+  {
+   "city": "Taberg",
+   "shops": 1
+  },
+  {
+   "city": "Appleton",
+   "shops": 1
+  },
+  {
+   "city": "Ellenburg Center",
    "shops": 1
   },
   {
@@ -844,23 +848,7 @@
    "shops": 1
   },
   {
-   "city": "Hastings Of Hudson",
-   "shops": 1
-  },
-  {
-   "city": "Appleton",
-   "shops": 1
-  },
-  {
-   "city": "Poughkeespie",
-   "shops": 1
-  },
-  {
-   "city": "Clymer",
-   "shops": 1
-  },
-  {
-   "city": "Poughkeepise",
+   "city": "Ferndale",
    "shops": 1
   },
   {
@@ -868,11 +856,7 @@
    "shops": 1
   },
   {
-   "city": "Ricmond Hill",
-   "shops": 1
-  },
-  {
-   "city": "Garden City S",
+   "city": "Hastings Of Hudson",
    "shops": 1
   },
   {
@@ -880,35 +864,15 @@
    "shops": 1
   },
   {
-   "city": "Garden City, Ny",
+   "city": "Clymer",
    "shops": 1
   },
   {
-   "city": "N Syracuse",
+   "city": "Poughkeespie",
    "shops": 1
   },
   {
-   "city": "Patchougue",
-   "shops": 1
-  },
-  {
-   "city": "Ferndale",
-   "shops": 1
-  },
-  {
-   "city": "Westdale",
-   "shops": 1
-  },
-  {
-   "city": "Jamaica Estates",
-   "shops": 1
-  },
-  {
-   "city": "Inlet",
-   "shops": 1
-  },
-  {
-   "city": "Middle Vlg",
+   "city": "Poughkeepise",
    "shops": 1
   },
   {
@@ -916,11 +880,31 @@
    "shops": 1
   },
   {
-   "city": "E Patchogue",
+   "city": "Middle Vlg",
+   "shops": 1
+  },
+  {
+   "city": "Inlet",
+   "shops": 1
+  },
+  {
+   "city": "Ricmond Hill",
    "shops": 1
   },
   {
    "city": "Leonardsville",
+   "shops": 1
+  },
+  {
+   "city": "Garden City, Ny",
+   "shops": 1
+  },
+  {
+   "city": "Garden City S",
+   "shops": 1
+  },
+  {
+   "city": "Westdale",
    "shops": 1
   },
   {
@@ -932,7 +916,15 @@
    "shops": 1
   },
   {
-   "city": "Rochdale",
+   "city": "N Syracuse",
+   "shops": 1
+  },
+  {
+   "city": "Patchougue",
+   "shops": 1
+  },
+  {
+   "city": "Jamaica Estates",
    "shops": 1
   },
   {
@@ -944,15 +936,23 @@
    "shops": 1
   },
   {
+   "city": "Rochdale",
+   "shops": 1
+  },
+  {
    "city": "East Berne",
    "shops": 1
   },
   {
-   "city": "Lake Peekskill",
+   "city": "E Patchogue",
    "shops": 1
   },
   {
    "city": "Bellemore",
+   "shops": 1
+  },
+  {
+   "city": "Lake Peekskill",
    "shops": 1
   },
   {
@@ -976,19 +976,7 @@
    "shops": 1
   },
   {
-   "city": "Warners",
-   "shops": 1
-  },
-  {
-   "city": "Lk Ronkonkoma",
-   "shops": 1
-  },
-  {
    "city": "Constable",
-   "shops": 1
-  },
-  {
-   "city": "Colden",
    "shops": 1
   },
   {
@@ -997,6 +985,14 @@
   },
   {
    "city": "New Hampton",
+   "shops": 1
+  },
+  {
+   "city": "Warners",
+   "shops": 1
+  },
+  {
+   "city": "Lk Ronkonkoma",
    "shops": 1
   },
   {
@@ -1012,11 +1008,11 @@
    "shops": 1
   },
   {
-   "city": "The Bronx",
+   "city": "Colden",
    "shops": 1
   },
   {
-   "city": "N Merrick",
+   "city": "The Bronx",
    "shops": 1
   },
   {
@@ -1032,19 +1028,19 @@
    "shops": 1
   },
   {
+   "city": "Wawarsing",
+   "shops": 1
+  },
+  {
+   "city": "N Merrick",
+   "shops": 1
+  },
+  {
    "city": "Tonawada",
    "shops": 1
   },
   {
    "city": "North Lawrence",
-   "shops": 1
-  },
-  {
-   "city": "South New Berlin",
-   "shops": 1
-  },
-  {
-   "city": "Wawarsing",
    "shops": 1
   },
   {
@@ -1068,15 +1064,19 @@
    "shops": 1
   },
   {
-   "city": "Canadaigua",
-   "shops": 1
-  },
-  {
    "city": "Hopewell Jct",
    "shops": 1
   },
   {
+   "city": "Canadaigua",
+   "shops": 1
+  },
+  {
    "city": "Crown Point",
+   "shops": 1
+  },
+  {
+   "city": "South New Berlin",
    "shops": 1
   },
   {
@@ -1088,11 +1088,11 @@
    "shops": 1
   },
   {
-   "city": "West Oneonta",
+   "city": "Youngsville",
    "shops": 1
   },
   {
-   "city": "Youngsville",
+   "city": "West Oneonta",
    "shops": 1
   },
   {
@@ -1104,11 +1104,11 @@
    "shops": 1
   },
   {
-   "city": "Buskirk",
+   "city": "Odgensburg",
    "shops": 1
   },
   {
-   "city": "Odgensburg",
+   "city": "Buskirk",
    "shops": 1
   },
   {
@@ -1131,7 +1131,7 @@
  "top_covered_places": [
   {
    "name": "New York",
-   "shops": 2302
+   "shops": 2285
   },
   {
    "name": "Rochester",
@@ -1139,7 +1139,7 @@
   },
   {
    "name": "Buffalo",
-   "shops": 271
+   "shops": 272
   },
   {
    "name": "Albany",
@@ -1147,7 +1147,7 @@
   },
   {
    "name": "Syracuse",
-   "shops": 170
+   "shops": 169
   },
   {
    "name": "White Plains",
@@ -1162,23 +1162,23 @@
    "shops": 118
   },
   {
-   "name": "Williamsville",
+   "name": "Schenectady",
    "shops": 115
   },
   {
-   "name": "Schenectady",
-   "shops": 115
+   "name": "Williamsville",
+   "shops": 114
   },
   {
    "name": "Middletown",
    "shops": 103
   },
   {
-   "name": "Saratoga Springs",
-   "shops": 86
+   "name": "Latham",
+   "shops": 85
   },
   {
-   "name": "Latham",
+   "name": "Saratoga Springs",
    "shops": 85
   },
   {
@@ -1186,12 +1186,12 @@
    "shops": 79
   },
   {
-   "name": "Liverpool",
+   "name": "Huntington",
    "shops": 78
   },
   {
-   "name": "Huntington",
-   "shops": 78
+   "name": "Liverpool",
+   "shops": 77
   },
   {
    "name": "Webster",
@@ -1206,11 +1206,11 @@
    "shops": 69
   },
   {
-   "name": "New Rochelle",
-   "shops": 67
+   "name": "Smithtown",
+   "shops": 68
   },
   {
-   "name": "Smithtown",
+   "name": "New Rochelle",
    "shops": 67
   },
   {
@@ -1238,12 +1238,12 @@
    "shops": 58
   },
   {
-   "name": "West Seneca",
+   "name": "Tonawanda",
    "shops": 57
   },
   {
-   "name": "Tonawanda",
-   "shops": 57
+   "name": "West Seneca",
+   "shops": 56
   },
   {
    "name": "Westbury",
@@ -1278,15 +1278,15 @@
    "shops": 50
   },
   {
-   "name": "Kingston",
-   "shops": 50
-  },
-  {
-   "name": "New Hartford",
+   "name": "Port Jefferson Station",
    "shops": 49
   },
   {
-   "name": "Port Jefferson Station",
+   "name": "Centereach",
+   "shops": 49
+  },
+  {
+   "name": "Kingston",
    "shops": 49
   }
  ],
@@ -1797,6 +1797,6 @@
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 447,
+ "uncovered_places_without_candidates": 448,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }

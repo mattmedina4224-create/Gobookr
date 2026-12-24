@@ -2,23 +2,22 @@
  "state": "NY",
  "state_name": "New York",
  "wave": 2,
- "created_at": "2026-12-22T17:38:31.562Z",
+ "created_at": "2026-12-24T15:09:55.757Z",
  "staging_only": true,
  "sources": [
   {
    "name": "New York DOS Appearance Enhancement & Barber Business License",
    "url": "https://data.ny.gov/d/y3u4-jbgh",
    "status": "processed",
-   "records": 27613
+   "records": 27619
   },
   {
    "name": "OpenStreetMap (Overpass)",
    "url": "https://overpass-api.de/api/interpreter",
-   "status": "partial",
-   "records": 6867,
-   "parts_ok": 3,
-   "parts_total": 4,
-   "error": "https://overpass-api.de/api/interpreter [nwr[\"shop\"=\"hairdresser\"](area.a);nwr[\"c]: HTTP 502 https://overpass-api.de/api/interpreter | https://overpass.private.coffee/api/interpreter [nwr[\"shop\"=\"hairdresser\"](area.a);nwr[\"c]: Unexpected token '<', \"<?xml vers\"... is not valid JSON | https://overpass.kumi.systems/api/interpreter [nwr[\"shop\"=\"hairdresser\"](area.a);nwr[\"c]: Unexpected token '<', \"<?xml vers\"... is not valid JSON | https://overpass-api.de/api/interpreter [nwr[\"beauty\"~\"^(nails|tanning|eyelash|ey]: HTTP 502 https://overpass-api.de/api/interpreter | https://overpass.private.coffee/api/interpreter [nwr[\"beauty\"~\"^(nails|tanning|eyelash|ey]: Unexpected token '<', \"<?xml vers\"... is not valid JSON | https://overpass.kumi.systems/api/interpreter [nwr[\"beauty\"~\"^(nails|tanning|eyelash|ey]: Unexpected token '<', \"<?xml vers\"... is not valid JSON | https://overpass-api.de/api/interpreter [nwr[\"beauty\"~\"^(nails|tanning|eyelash|ey]: HTTP 502 https://overpass-api.de/api/interpreter | https://overpass.private.coffee/api/interpreter [nwr[\"beauty\"~\"^(nails|tanning|eyelash|ey]: Unexpected token '<', \"<?xml vers\"... is not valid JSON | https://overpass.kumi.systems/api/interpreter [nwr[\"beauty\"~\"^(nails|tanning|eyelash|ey]: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+   "status": "processed",
+   "records": 6873,
+   "parts_ok": 4,
+   "parts_total": 4
   },
   {
    "name": "U.S. Census Geocoder (place containing map point)",
@@ -27,8 +26,8 @@
    "records": 3842
   }
  ],
- "license_records_scanned": 27630,
- "licensed_active_candidates": 27613,
+ "license_records_scanned": 27636,
+ "licensed_active_candidates": 27619,
  "license_dropped": {
   "inactive": 0,
   "expired": 0,
@@ -55,11 +54,11 @@
  "license_type_counts": [
   {
    "license_type": "DOSAEBUSINESS",
-   "n": "23219"
+   "n": "23220"
   },
   {
    "license_type": "DOSBARSHOPOWNER",
-   "n": "4411"
+   "n": "4416"
   }
  ],
  "license_type_lookup": [],
@@ -68,37 +67,27 @@
   "filled": 3842,
   "failed": 0
  },
- "mapped_beauty_places": 6867,
+ "mapped_beauty_places": 6873,
  "overpass_endpoint": "https://overpass-api.de/api/interpreter",
- "total_candidates": 33126,
- "with_websites": 1426,
+ "total_candidates": 33136,
+ "with_websites": 1427,
  "category_counts": {
-  "hair": 10923,
-  "brows": 343,
-  "nails": 6280,
-  "skincare": 740,
-  "shop_category_review": 8991,
-  "lashes": 511,
-  "barber": 3706,
+  "nails": 6285,
+  "hair": 10922,
+  "barber": 3707,
+  "shop_category_review": 8997,
   "waxing": 455,
+  "brows": 343,
+  "lashes": 511,
   "massage": 467,
+  "skincare": 739,
   "spray_tanning": 95,
-  "makeup": 270,
   "salon_suites": 38,
-  "tattoo": 301,
-  "permanent_makeup": 6
+  "makeup": 270,
+  "permanent_makeup": 6,
+  "tattoo": 301
  },
- "errors": [
-  "osm: https://overpass-api.de/api/interpreter [nwr[\"shop\"=\"hairdresser\"](area.a);nwr[\"c]: HTTP 502 https://overpass-api.de/api/interpreter",
-  "osm: https://overpass.private.coffee/api/interpreter [nwr[\"shop\"=\"hairdresser\"](area.a);nwr[\"c]: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-  "osm: https://overpass.kumi.systems/api/interpreter [nwr[\"shop\"=\"hairdresser\"](area.a);nwr[\"c]: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-  "osm: https://overpass-api.de/api/interpreter [nwr[\"beauty\"~\"^(nails|tanning|eyelash|ey]: HTTP 502 https://overpass-api.de/api/interpreter",
-  "osm: https://overpass.private.coffee/api/interpreter [nwr[\"beauty\"~\"^(nails|tanning|eyelash|ey]: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-  "osm: https://overpass.kumi.systems/api/interpreter [nwr[\"beauty\"~\"^(nails|tanning|eyelash|ey]: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-  "osm: https://overpass-api.de/api/interpreter [nwr[\"beauty\"~\"^(nails|tanning|eyelash|ey]: HTTP 502 https://overpass-api.de/api/interpreter",
-  "osm: https://overpass.private.coffee/api/interpreter [nwr[\"beauty\"~\"^(nails|tanning|eyelash|ey]: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-  "osm: https://overpass.kumi.systems/api/interpreter [nwr[\"beauty\"~\"^(nails|tanning|eyelash|ey]: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
- ],
+ "errors": [],
  "note": "A license record or map listing alone does not prove a business is open. The importer publishes only rows that meet its rules; the rest are held.",
  "attribution": "OpenStreetMap data © OpenStreetMap contributors (ODbL, https://www.openstreetmap.org/copyright). Licensing data from the listed state open-data portals."
 }
