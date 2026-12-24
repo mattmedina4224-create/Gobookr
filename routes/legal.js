@@ -18,14 +18,14 @@ function page(ctx, title, content) {
 module.exports = function (router) {
   router.get('/terms', async (ctx) => page(ctx, 'Terms of Service', `
     <h1>Terms of Service</h1>
-    <p class="muted">Last updated: September 10, 2026</p>
+    <p class="muted">Last updated: December 24, 2026</p>
     <p>Welcome to Tovara. These Terms of Service govern your use of Tovara and its services. By creating an account or using Tovara, you agree to these Terms.</p>
     <h2>1. What Tovara Does</h2>
     <p>Tovara is a discovery marketplace that helps customers find personal-service professionals and connect to their booking options. Tovara does not perform the services listed by professionals and is not a party to appointments or transactions completed through an external scheduling provider.</p>
     <h2>2. Accounts and Professional Listings</h2>
     <p>You must provide accurate, current information and keep your account secure. Professionals are responsible for their profile information, qualifications, licenses, pricing, services, availability, external booking links, and compliance with applicable laws and professional requirements.</p>
     <h2>3. Professional Membership, Trial, and Renewal</h2>
-    <p>Eligible professional accounts receive a 30-day free trial. Paid membership is $15 per month. A professional must complete Tovara's billing setup before paid renewal can occur. If billing is activated, the membership renews automatically each month using the payment method managed through Tovara's payment processor unless canceled. If the trial ends before billing is activated, the professional listing may be hidden until billing is completed. Applicable taxes may be added where required. Tovara will disclose material pricing changes before they take effect.</p>
+    <p>Eligible professional accounts receive a 30-day free trial. Paid membership is $20 per month, plus applicable taxes. A professional must complete Tovara's billing setup before paid renewal can occur. If billing is activated, the membership renews automatically each month using the payment method managed through Tovara's payment processor unless canceled. If the trial ends before billing is activated, the professional listing may be hidden until billing is completed. Tovara will disclose material pricing changes before they take effect.</p>
     <h2>4. Cancellation</h2>
     <p>Professionals may cancel their subscription through the subscription-management tools provided by Tovara. Unless otherwise stated during cancellation, cancellation takes effect at the end of the current paid billing period. Canceling prevents future renewal charges but does not ordinarily create a refund for time already paid.</p>
     <h2>5. Failed Payments</h2>

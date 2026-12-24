@@ -9,6 +9,20 @@ const { requireAdmin } = require('../lib/admin');
 const { adminLayout } = require('../lib/admin-shell');
 const ui = require('../lib/admin-ui');
 
+// Facts that help an administrator judge who is asking. None of them decides anything on its own.
+const FREE_MAIL = /^(gmail|yahoo|hotmail|outlook|live|msn|icloud|me|mac|aol|proton|protonmail|gmx|comcast)\./;
+function claimSignals(x) {
+  const domain = String(x.claimant_email || '').split('@')[1] || '';
+  let host = ''; try { host = new URL(/^https?:/i.test(x.website_url || '') ? x.website_url : 'https://' + (x.website_url || '')).hostname.replace(/^www\./, ''); } catch (_) {}
+  const days = Math.floor((Date.now() - new Date(x.claimant_since).getTime()) / 86400000);
+  const notes = [];
+  if (domain && host && !FREE_MAIL.test(domain) && (host === domain || host.endsWith('.' + domain))) notes.push(ui.badge('Email matches website', 'good'));
+  if (Number(x.rivals) > 0) notes.push(ui.badge(`${Number(x.rivals)} other claim${Number(x.rivals) === 1 ? '' : 's'} for this page`, 'warn'));
+  if (Number(x.waiting) > 1) notes.push(ui.badge(`${Number(x.waiting)} claims waiting from this account`, 'warn'));
+  if (Number.isFinite(days) && days >= 0) notes.push(`<span class="ta-sub">Account ${days < 1 ? 'created today' : days + ' day' + (days === 1 ? '' : 's') + ' old'}</span>`);
+  return notes.join(' ');
+}
+
 module.exports = function (router) {
   router.get('/admin/licenses', async (ctx) => {
     if (!requireAdmin(ctx)) return;
@@ -44,13 +58,15 @@ module.exports = function (router) {
   router.get('/admin/shop-claims', async (ctx) => {
     if (!requireAdmin(ctx)) return;
     const claims = db.prepare(`SELECT sc.id, sc.shop_id, sc.claimant_user_id, sc.status, sc.requested_at, sc.verification_note,
-      s.name AS shop_name, s.city, s.state, u.name AS claimant_name, u.email AS claimant_email
+      s.name AS shop_name, s.city, s.state, s.website_url, u.name AS claimant_name, u.email AS claimant_email, u.created_at AS claimant_since,
+      (SELECT COUNT(*) FROM shop_claims o WHERE o.shop_id=sc.shop_id AND o.id<>sc.id AND o.status='pending') AS rivals,
+      (SELECT COUNT(*) FROM shop_claims o WHERE o.claimant_user_id=sc.claimant_user_id AND o.status='pending') AS waiting
       FROM shop_claims sc JOIN shops s ON s.id=sc.shop_id JOIN users u ON u.id=sc.claimant_user_id
       WHERE sc.status='pending' ORDER BY sc.requested_at ASC LIMIT 200`).all();
     const csrf = ui.csrfField(ctx.session);
     const rows = claims.map((x) => [
       `<a href="/shop/${x.shop_id}" target="_blank" rel="noopener">${escapeHtml(x.shop_name)}</a><span class="ta-sub">${escapeHtml(x.city)}, ${escapeHtml(x.state)}</span>`,
-      `${escapeHtml(x.claimant_name || '')}<span class="ta-sub">${escapeHtml(x.claimant_email || '')}</span>`,
+      `${escapeHtml(x.claimant_name || '')}<span class="ta-sub">${escapeHtml(x.claimant_email || '')}</span>${claimSignals(x)}`,
       x.verification_note ? `<span class="ta-evidence">${escapeHtml(x.verification_note)}</span>` : '<span class="ta-sub">No note</span>',
       `${escapeHtml(ui.date(x.requested_at, true))}<span class="ta-sub">${escapeHtml(ui.ago(x.requested_at))}</span>`,
       `<form method="POST" action="/admin/shop-claims/${x.id}/approve">${csrf}<button class="ta-btn ta-btn-sm" type="submit">Approve</button></form> <form method="POST" action="/admin/shop-claims/${x.id}/reject">${csrf}<button class="ta-btn ta-btn-sm ta-btn-danger" type="submit">Reject</button></form>`,
@@ -101,14 +117,16 @@ module.exports = function (router) {
     if (!requireAdmin(ctx)) return;
     const claims = db.prepare(`SELECT pc.id, pc.pro_id, pc.claimant_user_id, pc.status, pc.verification_method,
       pc.verification_evidence, pc.requested_at, p.business_name, p.workplace_name, p.city, p.state,
-      u.name AS claimant_name, u.email AS claimant_email
+      p.booking_url AS website_url, u.name AS claimant_name, u.email AS claimant_email, u.created_at AS claimant_since,
+      (SELECT COUNT(*) FROM profile_claims o WHERE o.pro_id=pc.pro_id AND o.id<>pc.id AND o.status='pending') AS rivals,
+      (SELECT COUNT(*) FROM profile_claims o WHERE o.claimant_user_id=pc.claimant_user_id AND o.status='pending') AS waiting
       FROM profile_claims pc JOIN pro_profiles p ON p.id=pc.pro_id JOIN users u ON u.id=pc.claimant_user_id
       WHERE pc.status='pending' ORDER BY pc.requested_at ASC LIMIT 200`).all();
     const csrf = ui.csrfField(ctx.session);
     const METHOD = { booking_profile: 'Booking profile or website', social_account: 'Professional social account', business_contact: 'Business contact', license: 'License', other: 'Other' };
     const rows = claims.map((x) => [
       `<a href="/pro/${x.pro_id}" target="_blank" rel="noopener">${escapeHtml(x.business_name)}</a>${x.workplace_name ? `<span class="ta-sub">${escapeHtml(x.workplace_name)}</span>` : ''}<span class="ta-sub">${escapeHtml(x.city || '')}${x.state ? ', ' + escapeHtml(x.state) : ''}</span>`,
-      `${escapeHtml(x.claimant_name || '')}<span class="ta-sub">${escapeHtml(x.claimant_email || '')}</span>`,
+      `${escapeHtml(x.claimant_name || '')}<span class="ta-sub">${escapeHtml(x.claimant_email || '')}</span>${claimSignals(x)}`,
       `<strong>${escapeHtml(METHOD[x.verification_method] || x.verification_method || '')}</strong><span class="ta-sub ta-evidence">${escapeHtml(x.verification_evidence || '')}</span>`,
       `${escapeHtml(ui.date(x.requested_at, true))}<span class="ta-sub">${escapeHtml(ui.ago(x.requested_at))}</span>`,
       `<form method="POST" action="/admin/profile-claims/${x.id}/approve">${csrf}<button class="ta-btn ta-btn-sm" type="submit">Approve</button></form> <form method="POST" action="/admin/profile-claims/${x.id}/reject">${csrf}<button class="ta-btn ta-btn-sm ta-btn-danger" type="submit">Reject</button></form>`,

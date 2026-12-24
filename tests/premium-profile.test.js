@@ -33,7 +33,7 @@ CREATE TABLE pro_profiles (id INTEGER PRIMARY KEY, user_id INTEGER, business_nam
  workplace_name TEXT DEFAULT '', street_address TEXT DEFAULT '', suite TEXT DEFAULT '', zip_code TEXT DEFAULT '', license_verified INTEGER DEFAULT 0, license_number TEXT, license_state TEXT,
  latitude DOUBLE PRECISION, longitude DOUBLE PRECISION, instagram_url TEXT DEFAULT '', tiktok_url TEXT DEFAULT '', facebook_url TEXT DEFAULT '', website_url TEXT DEFAULT '', booking_url TEXT DEFAULT '',
  onboarding_completed INTEGER DEFAULT 0, price_min INTEGER DEFAULT 0, price_max INTEGER DEFAULT 0, years_experience INTEGER DEFAULT 0, claim_status TEXT DEFAULT 'unclaimed',
- source_name TEXT DEFAULT 'Booksy', source_url TEXT DEFAULT 'https://booksy.com/x', profile_photo_url TEXT DEFAULT '', professional_handle TEXT DEFAULT '');
+ source_name TEXT DEFAULT 'Booksy', source_url TEXT DEFAULT 'https://booksy.com/x', profile_photo_url TEXT DEFAULT '', professional_handle TEXT DEFAULT ''); ALTER TABLE pro_profiles ADD COLUMN IF NOT EXISTS claimed_at TIMESTAMPTZ, ADD COLUMN IF NOT EXISTS source_url TEXT, ADD COLUMN IF NOT EXISTS city TEXT, ADD COLUMN IF NOT EXISTS state TEXT;
 CREATE TABLE pro_categories (pro_id INTEGER, category TEXT);
 CREATE TABLE subscriptions (pro_id INTEGER, status TEXT, trial_ends_at TIMESTAMPTZ, past_due_since TIMESTAMPTZ);
 CREATE TABLE services (id INTEGER, pro_id INTEGER, name TEXT, price INTEGER, duration_minutes INTEGER);
