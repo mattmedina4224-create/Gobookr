@@ -85,7 +85,7 @@ module.exports = function (router) {
             <div>
               <p class="muted" style="margin:0 0 5px;">Tovara Professional</p>
               <h1 style="margin:0;">Set up secure payment</h1>
-              <p class="muted" style="margin:8px 0 0;">${subscription.status === 'trialing' && daysRemaining(subscription.trial_ends_at) > 0 ? 'Your remaining trial stays free, then $20/month.' : '$20/month, billed when you confirm checkout.'} Stripe securely handles your payment details.</p>
+              <p class="muted" style="margin:8px 0 0;">${subscription.status === 'trialing' && daysRemaining(subscription.trial_ends_at) > 0 ? 'Your remaining trial stays free, then $20/month plus applicable taxes.' : '$20/month plus applicable taxes, billed when you confirm checkout.'} Stripe securely handles your payment details.</p>
             </div>
             <a class="btn secondary" href="/dashboard/pro/billing">Back to billing</a>
           </div>

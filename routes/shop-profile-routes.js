@@ -21,6 +21,7 @@ function sponsorshipFor(pro) {
 }
 const OWNER_SCOPE = "id = ? AND owner_user_id = ? AND claim_status = 'claimed'";
 
+const approval = require('../lib/shop-approval');
 function sendJson(res, status, body) { res.writeHead(status, { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' }); res.end(JSON.stringify(body)); }
 function owner(ctx, { json = false } = {}) {
   if (!ctx.currentUser) {
@@ -42,6 +43,13 @@ function owner(ctx, { json = false } = {}) {
     return null;
   }
   return { shop: normalize(shop), shops };
+}
+// Invitations and job posts put the business's name in front of other people, so they wait for approval too.
+function approvedOwner(ctx, tab) {
+  const o = owner(ctx); if (!o) return null;
+  if (approval.isApproved(o.shop)) return o;
+  back(ctx, o.shop, 'tab=' + tab, 'You can do this once Tovara approves your business page.', 'error');
+  return null;
 }
 function normalize(shop) {
   const j = (v, d) => { if (v == null) return d; if (typeof v === 'string') { try { return JSON.parse(v); } catch { return d; } } return v; };
@@ -422,19 +430,19 @@ module.exports = function (router) {
   // ---- Recruiting (owner side). owner(ctx) checks the business first; every query is scoped to it. ----
   const recBack = (ctx, shop, extra, message, type = 'success') => back(ctx, shop, 'tab=recruiting' + extra, message, type);
   router.post('/dashboard/shop/jobs', async (ctx) => {
-    const o = owner(ctx); if (!o) return;
+    const o = approvedOwner(ctx, 'recruiting'); if (!o) return;
     const R = require('../lib/recruiting');
     try { const row = R.createPost(o.shop.id, ctx.currentUser.id, ctx.body); recBack(ctx, o.shop, `&post=${Number(row.id)}`, ctx.body.status === 'draft' ? 'Draft saved.' : 'Opening posted. It’s now on the Tovara job board.'); }
     catch (err) { if (!(err instanceof R.InputError)) throw err; recBack(ctx, o.shop, '&new=1', err.message, 'error'); }
   });
   router.post('/dashboard/shop/jobs/:id', async (ctx) => {
-    const o = owner(ctx); if (!o) return;
+    const o = approvedOwner(ctx, 'recruiting'); if (!o) return;
     const R = require('../lib/recruiting');
     try { const row = R.updatePost(o.shop.id, Number(ctx.params.id), ctx.body); recBack(ctx, o.shop, '', row ? 'Opening updated.' : 'Opening not found.', row ? 'success' : 'error'); }
     catch (err) { if (!(err instanceof R.InputError)) throw err; recBack(ctx, o.shop, `&edit=${Number(ctx.params.id)}`, err.message, 'error'); }
   });
   router.post('/dashboard/shop/jobs/:id/status', async (ctx) => {
-    const o = owner(ctx); if (!o) return;
+    const o = approvedOwner(ctx, 'recruiting'); if (!o) return;
     const R = require('../lib/recruiting');
     try { const row = R.setPostStatus(o.shop.id, Number(ctx.params.id), String(ctx.body.status || '')); recBack(ctx, o.shop, '', row ? (ctx.body.status === 'closed' ? `Closed “${row.title}”. It no longer accepts applications.` : `“${row.title}” is open again.`) : 'Opening not found.', row ? 'success' : 'error'); }
     catch (err) { if (!(err instanceof R.InputError)) throw err; recBack(ctx, o.shop, '', err.message, 'error'); }
@@ -460,7 +468,7 @@ module.exports = function (router) {
 
   // Free team invitations.
   router.post('/dashboard/shop/invites', async (ctx) => {
-    const o = owner(ctx); if (!o) return;
+    const o = approvedOwner(ctx, 'team'); if (!o) return;
     const step = /step=5/.test(String(ctx.req?.headers?.referer || '')) ? 5 : null;
     try {
       const { valid, invalid } = P.parseEmails(ctx.body.emails);
@@ -482,7 +490,7 @@ module.exports = function (router) {
     }
   });
   router.post('/dashboard/shop/invites/:id/resend', async (ctx) => {
-    const o = owner(ctx); if (!o) return;
+    const o = approvedOwner(ctx, 'team'); if (!o) return;
     try {
       const { email, token, name } = P.refreshInvite(o.shop.id, Number(ctx.params.id));
       const link = `${origin(ctx)}/team/invite/${token}`;
@@ -504,7 +512,7 @@ module.exports = function (router) {
     render(ctx, o.shop, o.shops, { tab: 'team', extra: { proSearch: { q, rows } } });
   });
   router.post('/dashboard/shop/team/invite-pro', async (ctx) => {
-    const o = owner(ctx); if (!o) return;
+    const o = approvedOwner(ctx, 'team'); if (!o) return;
     try {
       const r = P.inviteExistingPro(o.shop.id, Number(ctx.body.pro_id), ctx.currentUser.id);
       const why = { already_member: 'is already on your team', already_invited: 'already has an invitation from you', request_approved: 'had asked to join, so they are now on your team', declines_invitations: 'has chosen not to receive invitations from your business', team_full: 'can’t be added: your team is full' };
@@ -552,7 +560,17 @@ module.exports = function (router) {
   router.post('/dashboard/shop/publish', async (ctx) => {
     const o = owner(ctx); if (!o) return;
     db.prepare(`UPDATE shops SET profile_published_at = COALESCE(profile_published_at, CURRENT_TIMESTAMP), profile_updated_at = CURRENT_TIMESTAMP WHERE ${OWNER_SCOPE}`).run(o.shop.id, ctx.currentUser.id);
+    if (!approval.isApproved(o.shop)) return back(ctx, o.shop, 'tab=settings', 'Your page is ready. It goes live when Tovara approves it.');
     redirect(ctx.res, `/shop/${Number(o.shop.id)}?success=${encodeURIComponent('Your page is published.')}`);
+  });
+  // The owner sends new details after a page was not approved (or adds proof while it waits).
+  router.post('/dashboard/shop/approval', async (ctx) => {
+    const o = owner(ctx); if (!o) return;
+    if (approval.isApproved(o.shop)) return back(ctx, o.shop, 'tab=overview', 'Your business is already approved.');
+    const proof = approval.readProof(ctx.body);
+    if (!proof) return back(ctx, o.shop, 'tab=overview', 'Choose how we can verify you and add the details.', 'error');
+    const row = approval.resubmit(o.shop.id, ctx.currentUser.id, proof);
+    back(ctx, o.shop, 'tab=overview', row ? 'Sent for review. We’ll email you when it’s decided.' : 'That could not be sent. Refresh and try again.', row ? 'success' : 'error');
   });
   router.post('/dashboard/shop/unpublish', async (ctx) => {
     const o = owner(ctx); if (!o) return;

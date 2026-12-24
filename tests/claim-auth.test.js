@@ -96,7 +96,7 @@ function app(options = {}) {
   const admin = load('lib/admin.js', { '../db': db, './http': httpHelpers });
   const landing = load('lib/landing.js', { '../db': db });
   const layout = load('lib/layout.js', { '../db': db, './util': require('../lib/util'), './admin': admin, './landing': landing });
-  const common = { '../db': db, '../lib/http': httpHelpers, '../lib/util': require('../lib/util'), '../lib/layout': layout, '../lib/pro-categories': require('../lib/pro-categories'), '../lib/landing': landing };
+  const common = { '../db': db, '../lib/shop-approval': { MAX_PENDING_CLAIMS: 3, proofFields: () => '', readProof: (body) => body.verification_evidence || '', supported: () => true, findMatches: () => [], isApproved: () => true }, '../lib/http': httpHelpers, '../lib/util': require('../lib/util'), '../lib/layout': layout, '../lib/pro-categories': require('../lib/pro-categories'), '../lib/landing': landing };
   common['../lib/claims'] = load('lib/claims.js', { '../db': db, './http': httpHelpers });
   const authRoute = load('routes/auth.js', { ...common, '../lib/password-reset': require('../lib/password-reset'), '../lib/rate-limit': require('../lib/rate-limit'), '../lib/auth': auth, './onboarding': () => {}, './pro-entry': load('routes/pro-entry.js', common) }, {
     process: {env: {BUSINESS_TEAMS_ENABLED:options.businessTeams?'1':''}},
@@ -108,7 +108,7 @@ function app(options = {}) {
     process: { env: { GOOGLE_CLIENT_ID: 'test-client' } },
     fetch: async () => ({ ok: true, json: async () => ({ aud: 'test-client', email_verified: true, exp: Math.floor(Date.now() / 1000) + 300, email: 'existing0@example.test', sub: 'google-owner' }) }),
   });
-  const dependencies = { './lib/site-url': require('../lib/site-url'), './routes/admin': adminRoute, './routes/google': googleRoute, './routes/auth': authRoute, './routes/claim': claimRoute, './lib/auth': auth, './lib/layout': common['../lib/layout'],
+  const dependencies = { './lib/site-url': require('../lib/site-url'), './routes/admin': adminRoute, './routes/admin-approvals': () => {}, './routes/google': googleRoute, './routes/auth': authRoute, './routes/claim': claimRoute, './lib/auth': auth, './lib/layout': common['../lib/layout'],
     './lib/pro-billing-banner': { installBillingBanner() {} }, './lib/square-dashboard-card': { installSquareDashboardCard() {} }, './lib/rate-limit': { checkAuthRateLimit: () => ({ allowed: true }) } };
   for (const file of ['pro-email-confirmation', 'meta-connect', 'public', 'become-pro', 'pro', 'onboarding', 'customer', 'following', 'legal', 'embedded-billing', 'billing', 'square', 'shops', 'shop-dashboard', 'shop-billing', 'business-account', 'business-team', 'admin-expansion', 'shop-profile-routes', 'admin-access', 'marketplace-admin', 'admin-console', 'recruiting']) dependencies[`./routes/${file}`] = () => {};
   dependencies['./lib/router'] = load('lib/router.js', { '../routes/home': () => {} });
@@ -321,8 +321,9 @@ test('already claimed profiles fail closed on the claim page', () => {
 
 test('business signup accepts real ZIP codes, normalizes city, and starts guided setup',async()=>{
  const a=app({businessTeams:true});
- const form={name:'Test owner',email:'business@example.test',password:'password123',legal_agreement:'1',role:'storefront',shop_name:'Test business',street_address:'123 Test Street',city:'littleton',state:'co',zip_code:'80120'};
- const res=await a.request('POST','/signup',form);assert.equal(res.headers.Location,'/dashboard/shop?setup=basics');assert.equal(a.state.shops.length,1);assert.equal(a.state.shops[0][2],'Littleton');assert.equal(a.state.shops[0][6],'80120');
+ const form={name:'Test owner',email:'business@example.test',password:'password123',legal_agreement:'1',role:'storefront',shop_name:'Test business',street_address:'123 Test Street',city:'littleton',state:'co',zip_code:'80120',verification_method:'license',verification_evidence:'CO 123'};
+ const res=await a.request('POST','/signup',form);assert.equal(res.headers.Location,'/dashboard/shop?setup=basics');assert.equal(a.state.shops.length,1);assert.equal(a.state.shops[0][2],'Littleton');assert.equal(a.state.shops[0][6],'80120');assert.equal(a.state.shops[0][8],'CO 123');
+ const noProof=app({businessTeams:true});await noProof.request('POST','/signup',{...form,verification_evidence:''});assert.equal(noProof.state.shops.length,0);assert.equal(noProof.state.users.length,0);
  const invalid=app({businessTeams:true});await invalid.request('POST','/signup',{...form,zip_code:'bad'});assert.equal(invalid.state.shops.length,0);assert.equal(invalid.state.users.length,0);
 });
 
