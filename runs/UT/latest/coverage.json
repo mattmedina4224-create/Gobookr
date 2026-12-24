@@ -1,10 +1,10 @@
 {
  "state": "UT",
  "census_places": 332,
- "places_covered": 39,
- "place_coverage_pct": 11.7,
+ "places_covered": 44,
+ "place_coverage_pct": 13.3,
  "census_counties": 29,
- "counties_covered": 11,
+ "counties_covered": 13,
  "counties_uncovered": [
   "Beaver County",
   "Box Elder County",
@@ -13,8 +13,6 @@
   "Duchesne County",
   "Emery County",
   "Garfield County",
-  "Grand County",
-  "Iron County",
   "Juab County",
   "Kane County",
   "Millard County",
@@ -27,69 +25,97 @@
  ],
  "communities_outside_census_places": [
   {
-   "city": "Kearns",
-   "shops": 2
+   "city": "Saratoga Spring",
+   "shops": 5
   },
   {
-   "city": "Saratoga Spring",
+   "city": "Kearns",
    "shops": 2
   }
  ],
  "top_covered_places": [
   {
    "name": "Salt Lake City",
-   "shops": 35
+   "shops": 52
   },
   {
    "name": "American Fork",
-   "shops": 19
-  },
-  {
-   "name": "St. George",
-   "shops": 12
+   "shops": 23
   },
   {
    "name": "Pleasant Grove",
-   "shops": 10
+   "shops": 14
   },
   {
-   "name": "Orem",
-   "shops": 8
-  },
-  {
-   "name": "West Valley City",
-   "shops": 7
+   "name": "St. George",
+   "shops": 13
   },
   {
    "name": "Lehi",
-   "shops": 6
+   "shops": 9
+  },
+  {
+   "name": "Orem",
+   "shops": 9
+  },
+  {
+   "name": "West Valley City",
+   "shops": 9
+  },
+  {
+   "name": "Murray",
+   "shops": 8
+  },
+  {
+   "name": "Draper",
+   "shops": 7
+  },
+  {
+   "name": "Bountiful",
+   "shops": 7
+  },
+  {
+   "name": "Saratoga Springs",
+   "shops": 7
   },
   {
    "name": "Taylorsville",
    "shops": 6
   },
   {
-   "name": "Saratoga Springs",
+   "name": "Riverton",
    "shops": 6
+  },
+  {
+   "name": "Layton",
+   "shops": 5
   },
   {
    "name": "Logan",
    "shops": 5
   },
   {
-   "name": "Riverton",
+   "name": "South Jordan",
+   "shops": 5
+  },
+  {
+   "name": "Sandy",
    "shops": 4
   },
   {
-   "name": "Murray",
+   "name": "Midvale",
+   "shops": 4
+  },
+  {
+   "name": "West Jordan",
+   "shops": 4
+  },
+  {
+   "name": "Provo",
    "shops": 3
   },
   {
-   "name": "Draper",
-   "shops": 3
-  },
-  {
-   "name": "South Jordan",
+   "name": "Centerville",
    "shops": 3
   },
   {
@@ -97,39 +123,19 @@
    "shops": 3
   },
   {
-   "name": "West Jordan",
-   "shops": 3
-  },
-  {
-   "name": "Bountiful",
-   "shops": 3
-  },
-  {
    "name": "Ogden",
    "shops": 3
   },
   {
-   "name": "Provo",
+   "name": "Spanish Fork",
+   "shops": 3
+  },
+  {
+   "name": "Woods Cross",
    "shops": 2
   },
   {
-   "name": "Layton",
-   "shops": 2
-  },
-  {
-   "name": "Sandy",
-   "shops": 2
-  },
-  {
-   "name": "Centerville",
-   "shops": 2
-  },
-  {
-   "name": "Highland",
-   "shops": 2
-  },
-  {
-   "name": "Midvale",
+   "name": "Tooele",
    "shops": 2
   },
   {
@@ -141,16 +147,12 @@
    "shops": 2
   },
   {
+   "name": "Ivins",
+   "shops": 2
+  },
+  {
    "name": "Millcreek",
    "shops": 2
-  },
-  {
-   "name": "Spanish Fork",
-   "shops": 2
-  },
-  {
-   "name": "Woods Cross",
-   "shops": 1
   },
   {
    "name": "Heber",
@@ -161,11 +163,7 @@
    "shops": 1
   },
   {
-   "name": "Tooele",
-   "shops": 1
-  },
-  {
-   "name": "Ivins",
+   "name": "Highland",
    "shops": 1
   },
   {
@@ -181,6 +179,10 @@
    "shops": 1
   },
   {
+   "name": "Midway",
+   "shops": 1
+  },
+  {
    "name": "Vineyard",
    "shops": 1
   },
@@ -189,7 +191,7 @@
    "shops": 1
   },
   {
-   "name": "Farmington",
+   "name": "North Logan",
    "shops": 1
   }
  ],
@@ -197,35 +199,55 @@
   {
    "name": "Roy",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 10
+   "held_candidates": 17
   },
   {
    "name": "Holladay",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 8
+   "held_candidates": 15
   },
   {
    "name": "South Salt Lake",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 8
+   "held_candidates": 14
   },
   {
-   "name": "Cedar City",
+   "name": "Park City",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 7
+   "held_candidates": 11
   },
   {
    "name": "Washington",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 5
+   "held_candidates": 9
+  },
+  {
+   "name": "Price",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "South Ogden",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
   },
   {
    "name": "Payson",
    "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "West Haven",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Richfield",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
   {
-   "name": "South Ogden",
+   "name": "Syracuse",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
@@ -240,22 +262,12 @@
    "held_candidates": 3
   },
   {
-   "name": "Moab",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
    "name": "North Ogden",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "Price",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Richfield",
+   "name": "Perry",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
@@ -265,17 +277,7 @@
    "held_candidates": 3
   },
   {
-   "name": "Syracuse",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
    "name": "Tremonton",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "West Haven",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
@@ -290,12 +292,7 @@
    "held_candidates": 2
   },
   {
-   "name": "Park City",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Perry",
+   "name": "Milford",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -315,11 +312,6 @@
    "held_candidates": 1
   },
   {
-   "name": "Eden",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Gunnison",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
@@ -331,16 +323,6 @@
   },
   {
    "name": "Manti",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Midway",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Milford",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -360,12 +342,17 @@
    "held_candidates": 1
   },
   {
-   "name": "North Logan",
+   "name": "Panguitch",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
    "name": "Parowan",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Providence",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -378,8 +365,13 @@
    "name": "Wendover",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
+  },
+  {
+   "name": "West Bountiful",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 256,
+ "uncovered_places_without_candidates": 253,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }

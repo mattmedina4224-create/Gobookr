@@ -1,0 +1,57 @@
+{
+ "state": "UT",
+ "state_name": "Utah",
+ "wave": 1,
+ "created_at": "2026-12-24T15:01:17.801Z",
+ "staging_only": true,
+ "sources": [
+  {
+   "name": "OpenStreetMap (Overpass)",
+   "url": "https://overpass-api.de/api/interpreter",
+   "status": "processed",
+   "records": 1148,
+   "parts_ok": 4,
+   "parts_total": 4
+  },
+  {
+   "name": "U.S. Census Geocoder (place containing map point)",
+   "url": "https://geocoding.geo.census.gov/",
+   "status": "processed",
+   "records": 418
+  }
+ ],
+ "license_records_scanned": 0,
+ "licensed_active_candidates": 0,
+ "license_dropped": null,
+ "license_fields": null,
+ "license_shop_types": [],
+ "license_type_counts": [],
+ "license_type_lookup": [],
+ "census_city_lookup": {
+  "attempted": 418,
+  "filled": 418,
+  "failed": 0
+ },
+ "mapped_beauty_places": 1148,
+ "overpass_endpoint": "https://overpass-api.de/api/interpreter",
+ "total_candidates": 1070,
+ "with_websites": 323,
+ "category_counts": {
+  "hair": 448,
+  "nails": 224,
+  "barber": 113,
+  "brows": 13,
+  "salon_suites": 12,
+  "makeup": 32,
+  "lashes": 22,
+  "waxing": 16,
+  "spray_tanning": 29,
+  "skincare": 28,
+  "permanent_makeup": 1,
+  "tattoo": 62,
+  "massage": 70
+ },
+ "errors": [],
+ "note": "A license record or map listing alone does not prove a business is open. The importer publishes only rows that meet its rules; the rest are held.",
+ "attribution": "OpenStreetMap data © OpenStreetMap contributors (ODbL, https://www.openstreetmap.org/copyright). Licensing data from the listed state open-data portals."
+}
