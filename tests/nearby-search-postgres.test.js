@@ -45,7 +45,7 @@ CREATE TABLE pro_profiles (
  onboarding_completed INTEGER DEFAULT 0, professional_handle TEXT DEFAULT '', workplace_name TEXT DEFAULT '', bio TEXT DEFAULT '',
  category TEXT DEFAULT 'barber', accent TEXT DEFAULT 'slate', initials TEXT DEFAULT 'T', price_min INTEGER DEFAULT 0, price_max INTEGER DEFAULT 0,
  license_verified INTEGER DEFAULT 0, profile_photo_url TEXT DEFAULT '', booking_url TEXT DEFAULT ''
-);
+); ALTER TABLE pro_profiles ADD COLUMN IF NOT EXISTS claimed_at TIMESTAMPTZ, ADD COLUMN IF NOT EXISTS source_url TEXT, ADD COLUMN IF NOT EXISTS city TEXT, ADD COLUMN IF NOT EXISTS state TEXT;
 CREATE TABLE subscriptions (pro_id INTEGER, status TEXT, trial_ends_at TIMESTAMPTZ, past_due_since TIMESTAMPTZ);
 CREATE TABLE pro_categories (pro_id INTEGER, category TEXT);
 CREATE TABLE services (id INTEGER, pro_id INTEGER, name TEXT, price INTEGER);

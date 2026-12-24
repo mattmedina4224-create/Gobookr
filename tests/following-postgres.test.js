@@ -33,7 +33,7 @@ test('follow → publish → customer feed → hide/unfollow uses real Postgres 
   try {
     db.exec(`CREATE ROLE anon; CREATE ROLE authenticated;
       CREATE TABLE users(id BIGINT PRIMARY KEY, role TEXT, name TEXT);
-      CREATE TABLE pro_profiles(id BIGINT PRIMARY KEY,user_id BIGINT UNIQUE,business_name TEXT,city TEXT,state TEXT,category TEXT,claim_status TEXT,onboarding_completed INT);
+      CREATE TABLE pro_profiles(id BIGINT PRIMARY KEY,user_id BIGINT UNIQUE,business_name TEXT,city TEXT,state TEXT,category TEXT,claim_status TEXT,onboarding_completed INT); ALTER TABLE pro_profiles ADD COLUMN IF NOT EXISTS claimed_at TIMESTAMPTZ, ADD COLUMN IF NOT EXISTS source_url TEXT, ADD COLUMN IF NOT EXISTS city TEXT, ADD COLUMN IF NOT EXISTS state TEXT;
       CREATE TABLE portfolio_items(id BIGINT PRIMARY KEY,pro_id BIGINT REFERENCES pro_profiles(id),image_url TEXT,caption TEXT);
       CREATE TABLE subscriptions(pro_id BIGINT,status TEXT,trial_ends_at TIMESTAMPTZ,past_due_since TIMESTAMPTZ);
       CREATE TABLE reviews(pro_id BIGINT,rating INT);
