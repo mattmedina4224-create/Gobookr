@@ -110,7 +110,7 @@ function normalizeSql(input) {
 }
 
 function addReturningId(sql) {
-  if (!/^\s*INSERT\s+INTO\s+(users|pro_profiles|services|portfolio_items|reviews|booking_requests|subscriptions|password_reset_tokens)\b/i.test(sql)) return sql;
+  if (!/^\s*INSERT\s+INTO\s+(users|shops|pro_profiles|services|portfolio_items|reviews|booking_requests|subscriptions|password_reset_tokens)\b/i.test(sql)) return sql;
   if (/\bRETURNING\b/i.test(sql)) return sql;
   const hadSemicolon = /;\s*$/.test(sql);
   let text = sql.replace(/;\s*$/, '');
