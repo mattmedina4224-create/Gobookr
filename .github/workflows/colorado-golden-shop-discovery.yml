@@ -54,5 +54,5 @@ jobs:
             tmp/colorado-golden-shop-candidates.csv
             tmp/colorado-golden-shop-candidates.json
             tmp/colorado-golden-shop-report.json
-          retention-days: 30
+          retention-days: 7
           if-no-files-found: warn
