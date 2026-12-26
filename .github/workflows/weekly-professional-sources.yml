@@ -30,7 +30,7 @@ jobs:
           name: weekly-professional-source-scan
           path: tmp/weekly-source-scan.json
           if-no-files-found: warn
-          retention-days: 30
+          retention-days: 7
       - name: Update persistent weekly monitoring issue
         if: success()
         uses: actions/github-script@v7
