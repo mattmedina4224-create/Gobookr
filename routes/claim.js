@@ -5,6 +5,7 @@ const { layout } = require('../lib/layout');
 const { send, redirect, flashFromQuery } = require('../lib/http');
 const { escapeHtml } = require('../lib/util');
 const { requireClaimProfile } = require('../lib/claims');
+const { MAX_PENDING_CLAIMS } = require('../lib/shop-approval');
 
 function pendingClaim(proId, userId) {
   return db.prepare("SELECT id FROM profile_claims WHERE pro_id = ? AND claimant_user_id = ? AND status = 'pending' ORDER BY id DESC LIMIT 1").get(proId, userId);
@@ -27,7 +28,7 @@ module.exports = function (router) {
     const steps = [
       ['Sign in or create a free account', 'Use the email you want to manage this profile with.'],
       ['Show us it’s you', 'Share your booking page, a professional social account, your license or business contact. Tovara reviews every claim.'],
-      ['Make it yours', 'Add photos, services and prices. Your 30-day Tovara Professional trial starts after approval, then $20/month.'],
+      ['Make it yours', 'Add photos, services and prices. Your 30-day Tovara Professional trial starts after approval, then $20/month plus applicable taxes.'],
     ];
     const body = `<section class="section container tv-claim-page"><div class="tv-claim-layout"><div class="card tv-claim-main"><span class="badge category">Unclaimed profile</span><h1>Claim ${escapeHtml(pro.business_name)}</h1><p class="lede">If this is you, claim the profile to manage your information, photos, services and booking link on Tovara.</p><div class="tv-claim-listing"><strong>${escapeHtml(pro.business_name)}</strong>${pro.workplace_name ? `<span>${escapeHtml(pro.workplace_name)}</span>` : ''}<span class="muted">${escapeHtml(pro.city)}, ${escapeHtml(pro.state)}</span><a href="/pro/${pro.id}">View public profile</a></div>${actionHtml}</div><aside class="tv-claim-steps" aria-label="How claiming works"><h2>How claiming works</h2><ol>${steps.map(([t, d]) => `<li><strong>${t}</strong><span>${d}</span></li>`).join('')}</ol><p>Your profile stays public while we review. Nothing changes until ownership is confirmed.</p></aside></div></section>`;
     send(ctx.res, layout({ title: `Claim ${pro.business_name}`, robots: 'noindex,follow', currentUser: ctx.currentUser, session: ctx.session, flash: flashFromQuery(ctx.query), body }));
@@ -44,6 +45,10 @@ module.exports = function (router) {
     if (!allowedMethods.has(verificationMethod) || verificationEvidence.length < 3) {
       return redirect(ctx.res, `/pro/${pro.id}/claim?error=` + encodeURIComponent('Please choose a verification method and provide verification details.'));
     }
+
+    // One person rarely has more than a few profiles to claim; many at once is a sign of trouble.
+    const waiting = db.prepare("WITH fresh_read AS (SELECT 1) SELECT COUNT(*)::int AS n FROM profile_claims WHERE claimant_user_id = ? AND status = 'pending' AND pro_id <> ?").get(ctx.currentUser.id, pro.id);
+    if (Number(waiting && waiting.n) >= MAX_PENDING_CLAIMS) return redirect(ctx.res, `/pro/${pro.id}/claim?error=` + encodeURIComponent(`You already have ${MAX_PENDING_CLAIMS} claims waiting. We’ll review those first.`));
 
     // Check ownership in the write itself, not just the potentially cached lookup.
     // The single statement locks the listing and makes repeated requests idempotent.

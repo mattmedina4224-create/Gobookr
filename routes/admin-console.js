@@ -86,7 +86,7 @@ module.exports = function (router) {
     const table = ui.table([{ label: 'Business' }, { label: 'Location' }, { label: 'Ownership' }, { label: 'Team', className: 'ta-num' }, { label: 'Categories', className: 'ta-num' }, { label: 'Outreach' }, { label: 'Source' }], rows.map((r) => [
       `<a href="/shop/${Number(r.id)}" target="_blank" rel="noopener">${e(r.name || 'Unnamed')}</a><span class="ta-sub">#${Number(r.id)}</span>`,
       e([r.city, r.state].filter(Boolean).join(', ') || '—'),
-      claimBadge(r.claim_status) + (r.has_owner ? '<span class="ta-sub">Owner account linked</span>' : '') + (r.pending_claims ? `<span class="ta-sub"><a href="/admin/shop-claims">${fmt(r.pending_claims)} pending claim${r.pending_claims === 1 ? '' : 's'}</a></span>` : ''),
+      claimBadge(r.claim_status) + (r.approval_status === 'pending' ? ' ' + ui.badge('Waiting for approval', 'warn') : r.approval_status === 'rejected' ? ' ' + ui.badge('Not approved', 'bad') : '') + (r.has_owner ? '<span class="ta-sub">Owner account linked</span>' : '') + (r.pending_claims ? `<span class="ta-sub"><a href="/admin/shop-claims">${fmt(r.pending_claims)} pending claim${r.pending_claims === 1 ? '' : 's'}</a></span>` : ''),
       fmt(r.staff), fmt(r.categories),
       e(OUT[r.outreach_status] || r.outreach_status || '—'),
       e(r.source_name || 'Self-created'),

@@ -18,6 +18,7 @@ const { PROFESSIONAL_CATEGORIES: PRO_CATEGORIES } = require('../lib/pro-categori
 const { createPasswordReset } = require('../lib/password-reset');
 const { clientAddress } = require('../lib/rate-limit');
 const { homeFor, safeNext } = require('../lib/landing');
+const approval = require('../lib/shop-approval');
 
 async function geocodeBusinessAddress({ street, city, state, zip }) {
   const query = [street, city, state, zip, 'USA'].filter(Boolean).join(', ');
@@ -56,6 +57,23 @@ const passwordReset = createPasswordReset({ db, tokenHash: resetTokenHash });
 
 function validEmail(value) {
   return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(value || ''));
+}
+
+// Shown when the business someone is adding is already here: claim it, or say it is a different place. Private pages
+// (waiting or not approved) are mentioned without their details.
+function matchNotice(matches) {
+  if (!matches.length) return '';
+  const card = (m) => {
+    if (!approval.isApproved(m)) return '<li><strong>A business with these details is already under review.</strong></li>';
+    const place = [m.street_address, m.city, m.state].filter(Boolean).join(', ');
+    const action = m.claim_status === 'claimed' ? '<span class="muted">Already managed by its owner.</span>' : `<a class="btn small" style="margin-top:8px;" href="/signup?next=${encodeURIComponent(`/shop/${Number(m.id)}/claim`)}">Claim this business</a>`;
+    return `<li><a href="/shop/${Number(m.id)}"><strong>${escapeHtml(m.name)}</strong></a><br><span class="muted">${escapeHtml(place)}</span><br>${action}</li>`;
+  };
+  return `<div class="panel" role="alert" style="margin:20px 0;"><strong>Is this your business?</strong><p class="muted">It looks like it’s already on Tovara. Claim the existing page instead of making a second one.</p><ul style="display:grid;gap:16px;margin:14px 0 18px;padding:0;list-style:none;">${matches.map(card).join('')}</ul><label style="display:flex;align-items:flex-start;gap:9px;"><input type="checkbox" name="different_business" value="1" style="width:18px;height:18px;margin-top:2px;flex:0 0 auto;"/><span>No, mine is a different business or location.</span></label></div>`;
+}
+function businessFields(values, matches) {
+  const v = (name) => escapeHtml(String(values[name] || ''));
+  return matchNotice(matches) + `<div class="field"><label for="shop_name">Business name</label><input id="shop_name" name="shop_name" value="${v('shop_name')}" maxlength="160" required/></div><div class="field"><label for="street_address">Street address</label><input id="street_address" name="street_address" value="${v('street_address')}" maxlength="200" autocomplete="street-address" required/></div><div class="field"><label for="suite">Suite / Unit <span class="muted">(optional)</span></label><input id="suite" name="suite" value="${v('suite')}" maxlength="80"/></div><div class="field-row"><div class="field"><label for="city">City</label><input id="city" name="city" value="${v('city')}" maxlength="100" autocomplete="address-level2" required/></div><div class="field"><label for="state">State</label><input id="state" name="state" placeholder="State abbreviation" value="${v('state')}" maxlength="2" pattern="[A-Za-z]{2}" autocomplete="address-level1" required/></div></div><div class="field"><label for="zip_code">ZIP code</label><input id="zip_code" name="zip_code" value="${v('zip_code')}" maxlength="10" pattern="[0-9]{5}(-[0-9]{4})?" autocomplete="postal-code" required/></div><div class="field"><label for="phone">Business phone <span class="muted">(optional)</span></label><input id="phone" name="phone" value="${v('phone')}" maxlength="40" autocomplete="tel"/></div>${approval.proofFields(values)}<div class="panel" style="margin:20px 0;background:var(--paper-soft);"><strong>Business Account</strong><p class="muted" style="margin:5px 0 0;">Complimentary. We check every new business before its page goes public. Your business page is separate from individual professional profiles.</p></div>`;
 }
 
 module.exports = function (router) {
@@ -143,14 +161,17 @@ module.exports = function (router) {
     if (hasClaim && !claim) return;
     if (claim && ctx.currentUser) return redirect(ctx.res, `/pro/${claim.id}/claim`);
     if (ctx.currentUser) return redirect(ctx.res, safeNext(ctx.query.next) || (ctx.query.role === 'pro' ? '/join' : '/'));
-    const next = safeNext(ctx.query.next);
-    const role = claim ? 'customer' : ctx.query.role === 'pro' ? 'pro' : ctx.query.role === 'storefront' ? 'storefront' : 'customer';
-    const proFields = role === 'pro' ? '<div class="setup-notice"><strong>Your profile starts as a private draft.</strong><p>Next, we’ll walk through your business details, services, photos, and booking link. Your 30-day free trial starts when you create this account. Membership is $20/month afterward.</p></div><p>Already listed? <a href="/join/individual">Find and claim your profile</a>.</p>' : '';
-    const storefrontFields = role === 'storefront' ? `<div class="field"><label for="shop_name">Business name</label><input id="shop_name" name="shop_name" maxlength="160" required/></div><div class="field"><label for="street_address">Street address</label><input id="street_address" name="street_address" maxlength="200" autocomplete="street-address" required/></div><div class="field"><label for="suite">Suite / Unit <span class="muted">(optional)</span></label><input id="suite" name="suite" maxlength="80"/></div><div class="field-row"><div class="field"><label for="city">City</label><input id="city" name="city" maxlength="100" autocomplete="address-level2" required/></div><div class="field"><label for="state">State</label><input id="state" name="state" placeholder="State abbreviation" value="" maxlength="2" pattern="[A-Za-z]{2}" autocomplete="address-level1" required/></div></div><div class="field"><label for="zip_code">ZIP code</label><input id="zip_code" name="zip_code" maxlength="10" pattern="[0-9]{5}(-[0-9]{4})?" autocomplete="postal-code" required/></div><div class="field"><label for="phone">Business phone <span class="muted">(optional)</span></label><input id="phone" name="phone" maxlength="40" autocomplete="tel"/></div><div class="panel" style="margin:20px 0;background:var(--paper-soft);"><strong>Business Account</strong><p class="muted" style="margin:5px 0 0;">Complimentary. Your business page is separate from individual professional profiles.</p></div>` : '';
-    const legalAgreement = `<label style="display:flex;align-items:flex-start;gap:9px;margin:18px 0;font-size:14px;"><input type="checkbox" name="legal_agreement" value="1" required style="width:18px;height:18px;margin-top:2px;flex:0 0 auto;"/><span>I agree to the <a href="/terms" target="_blank" rel="noopener">Terms of Service</a> and <a href="/privacy" target="_blank" rel="noopener">Privacy Policy</a>.</span></label>`;
-    const body = `${role === 'pro' ? '<link rel="stylesheet" href="/pro-setup.css">' : ''}<section class="section container${role === 'pro' ? ' pro-setup' : ''}" style="max-width:620px;"><div class="panel"><h1>${claim ? 'Create an account to claim this profile' : role === 'pro' ? 'Join Tovara as a professional' : role === 'storefront' ? 'Create your business account' : 'Create your account'}</h1>${claim ? `<p>Continue claiming ${escapeHtml(claim.business_name)}. Ownership and your professional trial begin only after approval.</p>` : ''}<form method="POST" action="/signup">${claim ? `<input type="hidden" name="claim" value="${claim.id}"/>` : ''}<input type="hidden" name="role" value="${role}"/>${next ? `<input type="hidden" name="next" value="${escapeHtml(next)}"/>` : ''}<div class="field"><label for="signup_name">Your name</label><input id="signup_name" name="name" maxlength="120" autocomplete="name" required/></div><div class="field"><label for="account_email">Email</label><input id="account_email" type="email" name="email" autocomplete="email" required/></div>${passwordField({ minlength: 8 })}<div class="helptext" style="margin-top:-10px;margin-bottom:14px;">Use at least 8 characters.</div>${proFields}${storefrontFields}${legalAgreement}<button class="btn block" type="submit">${claim ? 'Create account and continue claim' : role === 'pro' ? 'Create account &amp; continue' : role === 'storefront' ? 'Create business account' : 'Create account'}</button></form>${role === 'pro' ? '<p>Already have an account? <a href="/login?next=%2Fjoin">Sign in and continue</a></p>' : ''}${claim ? `<p>Already have an account? <a href="/login?claim=${claim.id}">Log in to continue your claim</a></p>` : next && role === 'customer' ? `<p>Already have an account? <a href="/login?next=${encodeURIComponent(next)}">Log in</a></p>` : ''}</div></section>`;
-    send(ctx.res, layout({ title: 'Sign up', robots: 'noindex,follow', currentUser: null, session: null, flash: flashFromQuery(ctx.query), body }));
+    sendSignup(ctx, { claim, next: safeNext(ctx.query.next), role: claim ? 'customer' : ctx.query.role === 'pro' ? 'pro' : ctx.query.role === 'storefront' ? 'storefront' : 'customer' });
   });
+
+  function sendSignup(ctx, { claim = null, next = '', role, values = {}, matches = [], status = 200 }) {
+    const proFields = role === 'pro' ? '<div class="setup-notice"><strong>Your profile starts as a private draft.</strong><p>Next, we’ll walk through your business details, services, photos, and booking link. Your 30-day free trial starts when you create this account. Membership is $20/month afterward, plus applicable taxes.</p></div><p>Already listed? <a href="/join/individual">Find and claim your profile</a>.</p>' : '';
+    const storefrontFields = role === 'storefront' ? businessFields(values, matches) : '';
+    const legalAgreement = `<label style="display:flex;align-items:flex-start;gap:9px;margin:18px 0;font-size:14px;"><input type="checkbox" name="legal_agreement" value="1" required style="width:18px;height:18px;margin-top:2px;flex:0 0 auto;"/><span>I agree to the <a href="/terms" target="_blank" rel="noopener">Terms of Service</a> and <a href="/privacy" target="_blank" rel="noopener">Privacy Policy</a>.</span></label>`;
+    const body = `${role === 'pro' ? '<link rel="stylesheet" href="/pro-setup.css">' : ''}<section class="section container${role === 'pro' ? ' pro-setup' : ''}" style="max-width:620px;"><div class="panel"><h1>${claim ? 'Create an account to claim this profile' : role === 'pro' ? 'Join Tovara as a professional' : role === 'storefront' ? 'Create your business account' : 'Create your account'}</h1>${claim ? `<p>Continue claiming ${escapeHtml(claim.business_name)}. Ownership and your professional trial begin only after approval.</p>` : ''}<form method="POST" action="/signup">${claim ? `<input type="hidden" name="claim" value="${claim.id}"/>` : ''}<input type="hidden" name="role" value="${role}"/>${next ? `<input type="hidden" name="next" value="${escapeHtml(next)}"/>` : ''}<div class="field"><label for="signup_name">Your name</label><input id="signup_name" name="name" value="${escapeHtml(String(values.name || ''))}" maxlength="120" autocomplete="name" required/></div><div class="field"><label for="account_email">Email</label><input id="account_email" type="email" name="email" value="${escapeHtml(String(values.email || ''))}" autocomplete="email" required/></div>${passwordField({ minlength: 8 })}<div class="helptext" style="margin-top:-10px;margin-bottom:14px;">Use at least 8 characters.</div>${proFields}${storefrontFields}${legalAgreement}<button class="btn block" type="submit">${claim ? 'Create account and continue claim' : role === 'pro' ? 'Create account &amp; continue' : role === 'storefront' ? 'Create business account' : 'Create account'}</button></form>${role === 'pro' ? '<p>Already have an account? <a href="/login?next=%2Fjoin">Sign in and continue</a></p>' : ''}${claim ? `<p>Already have an account? <a href="/login?claim=${claim.id}">Log in to continue your claim</a></p>` : next && role === 'customer' ? `<p>Already have an account? <a href="/login?next=${encodeURIComponent(next)}">Log in</a></p>` : ''}</div></section>`;
+    const flash = matches.length ? { type: 'error', message: 'This business may already be on Tovara. Check below before you continue.' } : flashFromQuery(ctx.query);
+    send(ctx.res, layout({ title: 'Sign up', robots: 'noindex,follow', currentUser: null, session: null, flash, body }), status);
+  }
 
   router.post('/signup', async (ctx) => {
     const hasClaim = Object.hasOwn(ctx.body, 'claim');
@@ -181,6 +202,7 @@ module.exports = function (router) {
     let suite = '';
     let zip = '';
     let coordinates = null;
+    let proof = '';
 
     if (role === 'pro' && ctx.body.business_name) {
       businessName = String(ctx.body.business_name || '').trim();
@@ -205,6 +227,14 @@ module.exports = function (router) {
       suite = String(ctx.body.suite || '').trim();
       zip = String(ctx.body.zip_code || '').trim();
       if (!businessName || !street || !city || !/^[A-Z]{2}$/.test(state) || !/^\d{5}(?:-\d{4})?$/.test(zip)) return redirect(ctx.res, "/signup?role=storefront&error=" + encodeURIComponent("Please complete a valid storefront address."));
+      proof = approval.readProof(ctx.body);
+      if (!proof) return redirect(ctx.res, '/signup?role=storefront&error=' + encodeURIComponent('Please choose how we can verify you and add the details.'));
+      // A new page must be reviewable. If the review columns are missing, wait instead of publishing it unreviewed.
+      if (!approval.supported()) return redirect(ctx.res, '/signup?role=storefront&error=' + encodeURIComponent('New business pages are paused for a moment. Please try again soon.'));
+      if (String(ctx.body.different_business || '') !== '1') {
+        const matches = approval.findMatches({ name: businessName, street_address: street, city, state, zip_code: zip, phone: ctx.body.phone }).filter((m) => m.strong);
+        if (matches.length) return sendSignup(ctx, { role: 'storefront', next, values: ctx.body, matches, status: 409 });
+      }
     }
 
     let userId;
@@ -221,7 +251,7 @@ module.exports = function (router) {
         db.prepare(`INSERT OR IGNORE INTO subscriptions (pro_id, status, trial_started_at, trial_ends_at) VALUES (?, 'trialing', datetime('now'), datetime('now','+30 days'))`).run(proId);
       }
       if (signupType === 'storefront') {
-        const shopResult = db.prepare(`INSERT INTO shops (owner_user_id,name,city,state,street_address,suite,zip_code,phone,claim_status) VALUES (?,?,?,?,?,?,?,?, 'claimed')`).run(userId,businessName,city,state,street,suite,zip,String(ctx.body.phone || '').trim().slice(0,40));
+        const shopResult = db.prepare(`INSERT INTO shops (owner_user_id,name,city,state,street_address,suite,zip_code,phone,claim_status,approval_status,approval_evidence,approval_requested_at) VALUES (?,?,?,?,?,?,?,?, 'claimed', 'pending', ?, CURRENT_TIMESTAMP)`).run(userId,businessName,city,state,street,suite,zip,String(ctx.body.phone || '').trim().slice(0,40),proof);
         db.prepare(`INSERT INTO shop_subscriptions (shop_id,status,plan_code) VALUES (?, 'active', 'business_complimentary')`).run(shopResult.lastInsertRowid);
       }
       db.exec('COMMIT');
@@ -234,7 +264,7 @@ module.exports = function (router) {
 
     const token = createSession(userId);
     setSessionCookie(ctx.res, token);
-    redirect(ctx.res, claim ? `/pro/${claim.id}/claim` : role === 'pro' ? '/dashboard/pro/onboarding' : signupType === 'storefront' ? (process.env.BUSINESS_TEAMS_ENABLED==='1'?'/dashboard/shop?setup=basics':'/dashboard/shop/billing') : next || '/dashboard/customer');
+    redirect(ctx.res, claim ? `/pro/${claim.id}/claim` : role === 'pro' ? '/dashboard/pro/onboarding' : signupType === 'storefront' ? (process.env.BUSINESS_TEAMS_ENABLED==='1'?'/dashboard/shop?setup=basics':'/dashboard/shop?success='+encodeURIComponent('Your business account is ready. Your page goes public once Tovara approves it.')) : next || '/dashboard/customer');
   });
 
   router.post('/logout', async (ctx) => {

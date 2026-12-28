@@ -124,7 +124,7 @@ module.exports = function (router) {
     )
       .sort((a, b) => (b.rating || 0) - (a.rating || 0))
       .slice(0, 6);
-    const businesses = safeAll('SELECT id, name, city, state FROM shops ORDER BY id DESC LIMIT 4');
+    const businesses = safeAll(`SELECT id, name, city, state FROM shops WHERE ${require('../lib/shop-approval').publicSql('shops')} ORDER BY id DESC LIMIT 4`);
     if (businesses.length) {
       const cats = safeAll(`SELECT shop_id, category FROM shop_categories WHERE shop_id IN (${businesses.map(() => '?').join(',')})`, ...businesses.map((shop) => shop.id));
       for (const shop of businesses) shop.categories = cats.filter((row) => Number(row.shop_id) === Number(shop.id)).map((row) => row.category);

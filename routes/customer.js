@@ -76,7 +76,7 @@ module.exports = function (router) {
     const returnTo = shopFavoriteReturnPath(ctx.body.return_to, shopId);
     try {
       if (ctx.body.saved === '1') {
-        if (!db.prepare('SELECT id FROM shops WHERE id = ?').get(shopId)) return send(ctx.res, 'Business not found.', 404);
+        if (!db.prepare(`SELECT id FROM shops WHERE id = ? AND ${require('../lib/shop-approval').publicSql('shops')}`).get(shopId)) return send(ctx.res, 'Business not found.', 404);
         db.prepare('INSERT INTO customer_shop_favorites (customer_id, shop_id) VALUES (?, ?) ON CONFLICT (customer_id, shop_id) DO NOTHING').run(ctx.currentUser.id, shopId);
       } else {
         db.prepare('DELETE FROM customer_shop_favorites WHERE customer_id = ? AND shop_id = ?').run(ctx.currentUser.id, shopId);

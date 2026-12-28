@@ -46,7 +46,7 @@ CREATE TABLE shops (id BIGINT PRIMARY KEY, owner_user_id BIGINT, name TEXT, desc
   source_name TEXT, source_checked_at TIMESTAMPTZ, latitude DOUBLE PRECISION, longitude DOUBLE PRECISION, operational_status TEXT DEFAULT 'verified', updated_at TIMESTAMPTZ);
 CREATE TABLE shop_categories (shop_id BIGINT, category TEXT, source TEXT, PRIMARY KEY (shop_id, category));
 CREATE TABLE pro_profiles (id BIGINT PRIMARY KEY, user_id BIGINT, business_name TEXT, professional_handle TEXT, category TEXT, profile_photo_url TEXT, booking_url TEXT,
-  license_verified INTEGER DEFAULT 0, initials TEXT, city TEXT, state TEXT, workplace_name TEXT, street_address TEXT, claim_status TEXT);
+  license_verified INTEGER DEFAULT 0, initials TEXT, city TEXT, state TEXT, workplace_name TEXT, street_address TEXT, claim_status TEXT); ALTER TABLE pro_profiles ADD COLUMN IF NOT EXISTS claimed_at TIMESTAMPTZ, ADD COLUMN IF NOT EXISTS source_url TEXT, ADD COLUMN IF NOT EXISTS city TEXT, ADD COLUMN IF NOT EXISTS state TEXT;
 CREATE TABLE subscriptions (pro_id BIGINT PRIMARY KEY, status TEXT);
 INSERT INTO users VALUES (1, 'owner@example.com', 'customer', 'Owner'), (2, 'pro@example.com', 'pro', 'Pro'), (3, 'other@example.com', 'customer', 'Other'),
   (4, 'second@example.com', 'pro', 'Second'), (5, 'owner2@example.com', 'customer', 'Owner Two');

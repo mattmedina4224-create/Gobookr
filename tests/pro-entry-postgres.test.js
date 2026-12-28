@@ -24,7 +24,7 @@ test('professional entry searches only unclaimed sourced listings and creates on
   }) };
   try {
     db.exec(`CREATE TABLE users(id BIGINT PRIMARY KEY, role TEXT);
-      CREATE TABLE pro_profiles(id BIGSERIAL PRIMARY KEY,user_id BIGINT UNIQUE,business_name TEXT,category TEXT,city TEXT,state TEXT,workplace_name TEXT,claim_status TEXT DEFAULT 'claimed',onboarding_completed INTEGER DEFAULT 0,source_url TEXT,source_name TEXT);
+      CREATE TABLE pro_profiles(id BIGSERIAL PRIMARY KEY,user_id BIGINT UNIQUE,business_name TEXT,category TEXT,city TEXT,state TEXT,workplace_name TEXT,claim_status TEXT DEFAULT 'claimed',onboarding_completed INTEGER DEFAULT 0,source_url TEXT,source_name TEXT); ALTER TABLE pro_profiles ADD COLUMN IF NOT EXISTS claimed_at TIMESTAMPTZ, ADD COLUMN IF NOT EXISTS source_url TEXT, ADD COLUMN IF NOT EXISTS city TEXT, ADD COLUMN IF NOT EXISTS state TEXT;
       CREATE TABLE subscriptions(id BIGSERIAL PRIMARY KEY,pro_id BIGINT UNIQUE,status TEXT,trial_started_at TIMESTAMPTZ,trial_ends_at TIMESTAMPTZ);
       INSERT INTO users VALUES (1,'customer'),(2,'customer'),(3,'admin');
       INSERT INTO pro_profiles(business_name,city,state,claim_status,source_url,source_name) VALUES

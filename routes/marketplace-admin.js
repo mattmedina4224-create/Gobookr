@@ -13,6 +13,7 @@ const reports = require('../lib/listing-reports');
 
 const fmt = (n) => Number(n || 0).toLocaleString('en-US');
 
+const n = (v) => Number(v) || 0;
 module.exports = function (router) {
   router.get('/admin', async (ctx) => {
     if (!requireAdmin(ctx)) return;
@@ -28,14 +29,14 @@ module.exports = function (router) {
       const weeks = data.weekly(12);
       const label = (d) => new Date(d).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
       const since = o.search_since ? ui.date(o.search_since) : '';
-      const attention = counts.claims + counts.licenses;
+      const attention = counts.claims + counts.licenses + n(counts.approvals);
       const trials = data.trialsEndingSoon(14);
-      const actions = (attention ? `<a class="ta-btn ta-btn-accent" href="${counts.profileClaims || counts.shopClaims ? (counts.profileClaims ? '/admin/profile-claims' : '/admin/shop-claims') : counts.reports ? '/admin/reports' : '/admin/licenses'}">Review ${fmt(attention)} item${attention === 1 ? '' : 's'}</a>` : '') + '<a class="ta-btn ta-btn-ghost" href="/admin/analytics">View analytics</a>';
+      const actions = (attention ? `<a class="ta-btn ta-btn-accent" href="${counts.approvals ? '/admin/business-approvals' : counts.profileClaims || counts.shopClaims ? (counts.profileClaims ? '/admin/profile-claims' : '/admin/shop-claims') : counts.reports ? '/admin/reports' : '/admin/licenses'}">Review ${fmt(attention)} item${attention === 1 ? '' : 's'}</a>` : '') + '<a class="ta-btn ta-btn-ghost" href="/admin/analytics">View analytics</a>';
       const marketplace = `<div class="ta-kpis">${[
         ui.kpi({ label: 'Professional listings', value: fmt(o.pros), note: `${fmt(o.pros_claimed)} claimed · ${fmt(o.pros_new_30)} added in 30 days`, href: '/admin/professionals' }),
         ui.kpi({ label: 'Businesses', value: fmt(o.shops), note: `${fmt(o.shops_claimed)} claimed by their owners`, href: '/admin/businesses' }),
         ui.kpi({ label: 'Paying Pro subscribers', value: fmt(o.paid_active), note: `${fmt(o.trialing)} in a free trial`, href: '/admin/subscriptions' }),
-        ui.kpi({ label: 'Needs attention', value: fmt(attention), note: [[counts.profileClaims + counts.shopClaims, 'claim'], [counts.reports, 'report'], [counts.licenses, 'credential']].map(([n, w]) => `${fmt(n)} ${w}${Number(n) === 1 ? '' : 's'}`).join(' · '), href: counts.profileClaims ? '/admin/profile-claims' : counts.shopClaims ? '/admin/shop-claims' : counts.reports ? '/admin/reports' : counts.licenses ? '/admin/licenses' : '/admin/profile-claims' }),
+        ui.kpi({ label: 'Needs attention', value: fmt(attention), note: [[n(counts.approvals), 'new business', 'new businesses'], [counts.profileClaims + counts.shopClaims, 'claim'], [counts.reports, 'report'], [counts.licenses, 'credential']].map(([c, one, many]) => `${fmt(c)} ${Number(c) === 1 ? one : many || one + 's'}`).join(' · '), href: counts.profileClaims ? '/admin/profile-claims' : counts.shopClaims ? '/admin/shop-claims' : counts.reports ? '/admin/reports' : counts.licenses ? '/admin/licenses' : '/admin/profile-claims' }),
       ].join('')}</div>`;
       const engagement = `<div class="ta-kpis">${[
         ui.kpi({ label: 'Searches', value: fmt(o.searches_30), change: ui.delta(o.searches_30, o.searches_prev), note: since ? `Last 30 days · recorded since ${e(since)}` : 'Last 30 days', href: '/admin/analytics' }),
@@ -51,6 +52,7 @@ module.exports = function (router) {
         ], label: 'Profile views, booking-link clicks and searches per week' }) + '<p class="ta-footnote">Visits by owners and obvious crawlers are not counted. Views and clicks before Nov 30, 2026 were not crawler-filtered (spikes Nov 24–26).</p>' });
       const todo = [
         { n: counts.profileClaims, label: 'Professional claims to review', href: '/admin/profile-claims' },
+        { n: n(counts.approvals), label: 'New businesses to approve', href: '/admin/business-approvals' },
         { n: counts.shopClaims, label: 'Business claims to review', href: '/admin/shop-claims' },
         { n: counts.reports, label: 'Open listing reports', href: '/admin/reports' },
         { n: counts.licenses, label: 'Credentials to verify', href: '/admin/licenses' },

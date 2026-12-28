@@ -70,7 +70,7 @@ test('every My Business route checks ownership before anything else', () => {
   let n = 0;
   for (const [, , route, first] of src.matchAll(/router\.(get|post)\('(\/dashboard\/shop[^']*)', async \(ctx\) => \{\n\s*(.*)/g)) {
     n++;
-    assert.match(first, /owner\(ctx|sponsorshipEnabled\(\)/, route);
+    assert.match(first, /[oO]wner\(ctx|sponsorshipEnabled\(\)/, route);
   }
   assert.ok(n >= 18, `found ${n} owner routes`);
   // A shop id the account does not own is refused, never swapped for one it does own.
@@ -190,7 +190,7 @@ test('Recruiting: input rules, no ranking, and every query scoped to the busines
   for (const fn of ['postForShop', 'updatePost', 'setPostStatus', 'applicationForShop', 'setApplicationStatus']) assert.match(src.slice(src.indexOf(`function ${fn}`), src.indexOf(`function ${fn}`) + 700), /shop_id = \?/, fn);
   for (const fn of ['applicationForApplicant', 'withdraw']) assert.match(src.slice(src.indexOf(`function ${fn}`), src.indexOf(`function ${fn}`) + 700), /applicant_user_id = \?/, fn);
   const routes = read('routes/shop-profile-routes.js');
-  for (const [, route, first] of routes.matchAll(/router\.post\('(\/dashboard\/shop\/(?:jobs|applications)[^']*)', async \(ctx\) => \{\n\s*(.*)/g)) assert.match(first, /owner\(ctx\)/, route);
+  for (const [, route, first] of routes.matchAll(/router\.post\('(\/dashboard\/shop\/(?:jobs|applications)[^']*)', async \(ctx\) => \{\n\s*(.*)/g)) assert.match(first, /[oO]wner\(ctx/, route);
   const pro = read('routes/recruiting.js');
   for (const [, route, first] of pro.matchAll(/router\.(?:get|post)\('(\/(?:dashboard\/pro|jobs\/:id\/apply)[^']*)', async \(ctx\) => \{\n\s*(.*)/g)) assert.match(first, /proOnly\(ctx/, route);
   const notify = src.slice(src.indexOf('async function notify'), src.indexOf('module.exports'));

@@ -26,6 +26,7 @@ require('./routes/pro-email-confirmation')(router);
 require('./routes/customer')(router);
 require('./routes/following')(router);
 require('./routes/admin')(router);
+require('./routes/admin-approvals')(router);
 require('./routes/admin-expansion')(router);
 require('./routes/admin-access')(router);
 require('./routes/marketplace-admin')(router);

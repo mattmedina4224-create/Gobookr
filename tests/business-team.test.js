@@ -12,7 +12,7 @@ const schema=[
 "CREATE ROLE anon;CREATE ROLE authenticated;",
 "CREATE TABLE users(id BIGINT PRIMARY KEY,email TEXT,role TEXT,name TEXT);",
 "CREATE TABLE shops(id BIGINT PRIMARY KEY,owner_user_id BIGINT,name TEXT,claim_status TEXT);",
-"CREATE TABLE pro_profiles(id BIGINT PRIMARY KEY,user_id BIGINT,business_name TEXT,claim_status TEXT,onboarding_completed INTEGER,initials TEXT);",
+"CREATE TABLE pro_profiles(id BIGINT PRIMARY KEY,user_id BIGINT,business_name TEXT,claim_status TEXT,onboarding_completed INTEGER,initials TEXT); ALTER TABLE pro_profiles ADD COLUMN IF NOT EXISTS claimed_at TIMESTAMPTZ, ADD COLUMN IF NOT EXISTS source_url TEXT, ADD COLUMN IF NOT EXISTS city TEXT, ADD COLUMN IF NOT EXISTS state TEXT;",
 "CREATE TABLE subscriptions(id BIGSERIAL PRIMARY KEY,pro_id BIGINT UNIQUE,status TEXT,stripe_subscription_id TEXT,trial_ends_at TIMESTAMPTZ);",
 "INSERT INTO users VALUES(1,'owner@example.com','customer','Owner'),(2,'pro@example.com','pro','Pro'),(3,'other@example.com','pro','Other'),(4,'second@example.com','pro','Second');",
 "INSERT INTO shops VALUES(10,1,'Fixture Barbers','claimed'),(20,3,'Second Business','claimed');",

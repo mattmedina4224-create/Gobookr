@@ -46,7 +46,7 @@ test('the business claim survives sign-up and collects proof', () => {
   const shops = read('routes/shops.js');
   assert.doesNotMatch(shops, /claim_shop=/);
   assert.match(shops, /\/signup\?next=\$\{claimPath\}/);
-  assert.match(shops, /name="verification_evidence"/);
+  assert.match(shops, /approval\.proofFields\(\)/);
   assert.match(read('routes/auth.js'), /next \|\| '\/dashboard\/customer'/);
 });
 

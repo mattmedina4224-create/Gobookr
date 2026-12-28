@@ -20,7 +20,10 @@ const PUBLIC_COLUMNS = `id, owner_user_id, name, description, city, state, stree
   specialties, amenities, profile_published_at`;
 const parseJson = (v, d) => { if (v == null) return d; if (typeof v === 'string') { try { return JSON.parse(v); } catch { return d; } } return v; };
 
-const CLAIM_METHODS = { business_contact: 'Business email or phone', booking_profile: 'Business website or booking page', social_account: 'Business social account', license: 'Business license', other: 'Other proof' };
+const approval = require('../lib/shop-approval');
+const { hasAdminAccess } = require('../lib/admin');
+const notPublic = (shop) => !approval.isApproved(shop);
+const publicColumns = () => PUBLIC_COLUMNS + (approval.supported() ? ', approval_status' : '');
 function shopForClaim(id) { return db.prepare('SELECT * FROM shops WHERE id = ?').get(id); }
 function pendingShopClaim(shopId, userId) { return db.prepare("SELECT id FROM shop_claims WHERE shop_id = ? AND claimant_user_id = ? AND status = 'pending' ORDER BY id DESC LIMIT 1").get(shopId, userId); }
 
@@ -28,7 +31,7 @@ module.exports = function (router) {
   // Counts a "Book" click, then sends the visitor to the business's own booking page.
   router.get('/shop/:id/book', async (ctx) => {
     const id = Number(ctx.params.id);
-    const shop = Number.isInteger(id) && id > 0 ? db.prepare('SELECT id, owner_user_id, claim_status, booking_url FROM shops WHERE id = ?').get(id) : null;
+    const shop = Number.isInteger(id) && id > 0 ? db.prepare(`SELECT id, owner_user_id, claim_status, booking_url FROM shops WHERE id = ? AND ${approval.publicSql('shops')}`).get(id) : null;
     const booking = shop ? ShopProfile.publicUrl(shop.booking_url) : '';
     if (!shop || !booking || !/^https?:\/\//i.test(booking)) return send(ctx.res, layout({ title: 'Booking not available', robots: 'noindex,follow', currentUser: ctx.currentUser, session: ctx.session, body: '<section class="section container"><div class="panel"><h1>Online booking is not connected</h1><p>This business has not added a booking link yet.</p></div></section>' }), 404);
     const isOwner = Boolean(shop.claim_status === 'claimed' && ctx.currentUser && Number(shop.owner_user_id) === Number(ctx.currentUser.id));
@@ -39,16 +42,19 @@ module.exports = function (router) {
 
   router.get('/shop/:id', async (ctx) => {
     const id = Number(ctx.params.id);
-    const shop = Number.isInteger(id) && id > 0 ? db.prepare(`SELECT ${PUBLIC_COLUMNS} FROM shops WHERE id = ?`).get(id) : null;
+    const shop = Number.isInteger(id) && id > 0 ? db.prepare(`SELECT ${publicColumns()} FROM shops WHERE id = ?`).get(id) : null;
     if (!shop) return require('../lib/not-found').sendNotFound(ctx, 'shop');
     let claimed = shop.claim_status === 'claimed';
     const isOwner = Boolean(claimed && ctx.currentUser && Number(shop.owner_user_id) === Number(ctx.currentUser.id));
+    // A new business page is private until an administrator approves it: only its owner and administrators can open it.
+    const waiting = notPublic(shop);
+    if (waiting && !isOwner && !hasAdminAccess(ctx.currentUser, ctx.session)) return require('../lib/not-found').sendNotFound(ctx, 'shop');
     // Owners see their own saves immediately (bypasses the per-instance read cache).
-    if (isOwner) { Object.assign(shop, db.prepare(ShopProfile.FRESH + `SELECT ${PUBLIC_COLUMNS} FROM shops WHERE id = ?`).get(id)); claimed = shop.claim_status === 'claimed'; }
+    if (isOwner) { Object.assign(shop, db.prepare(ShopProfile.FRESH + `SELECT ${publicColumns()} FROM shops WHERE id = ?`).get(id)); claimed = shop.claim_status === 'claimed'; }
     Object.assign(shop, { hours: parseJson(shop.hours, {}), social_links: parseJson(shop.social_links, {}), specialties: parseJson(shop.specialties, []), amenities: parseJson(shop.amenities, []) });
     const indexable = seo.shopIsIndexable(shop); // same stored fields the sitemap uses
     if (!claimed) shop.website_url = websiteForListing(shop.name, shop.website_url); // hides expired, resold and unrelated addresses
-    const mode = isOwner && ctx.query?.preview === '1' ? 'preview' : (claimed && !shop.profile_published_at ? 'base' : 'public');
+    const mode = waiting || (isOwner && ctx.query?.preview === '1') ? 'preview' : (claimed && !shop.profile_published_at ? 'base' : 'public');
     const full = claimed && (mode === 'preview' || Boolean(shop.profile_published_at));
     // Unpublished and unclaimed pages show factual fields only, so they skip the gallery, services and team queries.
     const profile = full ? ShopProfile.loadProfile(shop.id, { fresh: isOwner })
@@ -85,12 +91,12 @@ module.exports = function (router) {
   });
   router.get('/shop/:id/claim', async (ctx) => {
     const id = Number(ctx.params.id); const shop = Number.isInteger(id) && id > 0 ? shopForClaim(id) : null;
-    if (!shop) return require('../lib/not-found').sendNotFound(ctx, 'shop');
+    if (!shop || notPublic(shop)) return require('../lib/not-found').sendNotFound(ctx, 'shop');
     if (shop.claim_status === 'claimed') return require('../lib/http').redirect(ctx.res, `/shop/${shop.id}?error=${encodeURIComponent('This business has already been claimed.')}`);
     const signedIn = Boolean(ctx.currentUser); const pending = signedIn ? Boolean(pendingShopClaim(shop.id, ctx.currentUser.id)) : false;
     const claimPath = encodeURIComponent(`/shop/${shop.id}/claim`);
     const action = pending ? '<div class="panel"><strong>Claim request pending</strong><p class="muted">Tovara will verify ownership before transferring control of this business page.</p></div>' :
-      signedIn ? `<form method="POST" action="/shop/${shop.id}/claim"><input type="hidden" name="_csrf" value="${escapeHtml(ctx.session?.csrf_token || '')}"><div class="field"><label for="verification_method">How can we verify you?</label><select id="verification_method" name="verification_method" required><option value="">Choose one</option>${Object.entries(CLAIM_METHODS).map(([value, label]) => `<option value="${value}">${label}</option>`).join('')}</select></div><div class="field"><label for="verification_evidence">Verification details</label><textarea id="verification_evidence" name="verification_evidence" rows="4" maxlength="1000" required placeholder="Paste a public link or explain how Tovara can verify that you own or manage this business."></textarea></div><button class="btn" type="submit">Request to claim this shop</button></form>` :
+      signedIn ? `<form method="POST" action="/shop/${shop.id}/claim"><input type="hidden" name="_csrf" value="${escapeHtml(ctx.session?.csrf_token || '')}">${approval.proofFields()}<button class="btn" type="submit">Request to claim this shop</button></form>` :
       `<a class="btn" href="/signup?next=${claimPath}">Create an account to claim</a> <a class="btn secondary" href="/login?next=${claimPath}">Log in</a>`;
     send(ctx.res, layout({ title:`Claim ${shop.name}`, robots:'noindex,follow', currentUser:ctx.currentUser, session:ctx.session, flash:flashFromQuery(ctx.query), body:`<section class="section container tv-claim-page"><div class="tv-claim-layout"><div class="card tv-claim-main"><span class="badge">Unclaimed business</span><h1>Claim ${escapeHtml(shop.name)}</h1><p class="lede">If you own or manage this business, request control of its Tovara business page.</p><div class="tv-claim-listing"><strong>${escapeHtml(shop.name)}</strong><span class="muted">${escapeHtml(shop.city)}, ${escapeHtml(shop.state)}</span><a href="/shop/${shop.id}">View business page</a></div>${action}</div><aside class="tv-claim-steps" aria-label="How claiming works"><h2>How claiming works</h2><ol><li><strong>Sign in or create a free account</strong><span>Use the email you manage the business with.</span></li><li><strong>Request the page</strong><span>Tovara verifies that you own or manage the business before handing over control.</span></li><li><strong>Build your free page</strong><span>Add photos, services, hours and your team. Business pages are free.</span></li></ol><p>The page stays public while we review.</p></aside></div></section>` }));
   });
@@ -99,12 +105,12 @@ module.exports = function (router) {
     const { redirect } = require('../lib/http');
     if (!ctx.currentUser) return redirect(ctx.res, `/login?next=${encodeURIComponent('/shop/' + String(ctx.params.id) + '/claim')}`);
     const id = Number(ctx.params.id); const shop = Number.isInteger(id) && id > 0 ? shopForClaim(id) : null;
-    if (!shop) return require('../lib/not-found').sendNotFound(ctx, 'shop');
+    if (!shop || notPublic(shop)) return require('../lib/not-found').sendNotFound(ctx, 'shop');
     if (shop.claim_status === 'claimed') return redirect(ctx.res, `/shop/${shop.id}`);
-    const method = String(ctx.body.verification_method || '').trim();
-    const evidence = String(ctx.body.verification_evidence || '').trim().slice(0, 1000);
-    if (!Object.hasOwn(CLAIM_METHODS, method) || evidence.length < 3) return redirect(ctx.res, `/shop/${shop.id}/claim?error=${encodeURIComponent('Please choose how we can verify you and add the details.')}`);
-    const note = `${CLAIM_METHODS[method]}: ${evidence}`;
+    const note = approval.readProof(ctx.body);
+    if (!note) return redirect(ctx.res, `/shop/${shop.id}/claim?error=${encodeURIComponent('Please choose how we can verify you and add the details.')}`);
+    const problem = approval.claimProblem(ctx.currentUser.id, shop.id);
+    if (problem) return redirect(ctx.res, `/shop/${shop.id}/claim?error=${encodeURIComponent(problem)}`);
     // One row per person and business: a new request after a decision reopens that person's earlier row, because the
     // table allows only one row per status and a second rejection would otherwise fail.
     if (!pendingShopClaim(shop.id, ctx.currentUser.id)) {
