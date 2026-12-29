@@ -1,15 +1,13 @@
 {
  "state": "WI",
  "census_places": 800,
- "places_covered": 50,
- "place_coverage_pct": 6.3,
+ "places_covered": 81,
+ "place_coverage_pct": 10.1,
  "census_counties": 72,
- "counties_covered": 30,
+ "counties_covered": 40,
  "counties_uncovered": [
   "Adams County",
   "Ashland County",
-  "Barron County",
-  "Bayfield County",
   "Buffalo County",
   "Burnett County",
   "Clark County",
@@ -24,18 +22,12 @@
   "Iowa County",
   "Iron County",
   "Jackson County",
-  "Jefferson County",
   "Juneau County",
-  "Kewaunee County",
   "Lafayette County",
   "Langlade County",
-  "Lincoln County",
   "Marquette County",
   "Menominee County",
   "Monroe County",
-  "Oconto County",
-  "Oneida County",
-  "Ozaukee County",
   "Pepin County",
   "Pierce County",
   "Price County",
@@ -44,12 +36,14 @@
   "Shawano County",
   "Taylor County",
   "Trempealeau County",
-  "Vernon County",
-  "Vilas County",
   "Waushara County",
   "Wood County"
  ],
  "communities_outside_census_places": [
+  {
+   "city": "Greenville",
+   "shops": 1
+  },
   {
    "city": "Salem",
    "shops": 1
@@ -58,22 +52,42 @@
  "top_covered_places": [
   {
    "name": "Milwaukee",
-   "shops": 41
+   "shops": 69
   },
   {
    "name": "Wauwatosa",
-   "shops": 14
-  },
-  {
-   "name": "Madison",
-   "shops": 6
+   "shops": 24
   },
   {
    "name": "Hudson",
-   "shops": 5
+   "shops": 15
+  },
+  {
+   "name": "Madison",
+   "shops": 15
   },
   {
    "name": "Green Bay",
+   "shops": 8
+  },
+  {
+   "name": "Greenfield",
+   "shops": 8
+  },
+  {
+   "name": "Eau Claire",
+   "shops": 6
+  },
+  {
+   "name": "Pleasant Prairie",
+   "shops": 6
+  },
+  {
+   "name": "Shorewood",
+   "shops": 5
+  },
+  {
+   "name": "New Berlin",
    "shops": 5
   },
   {
@@ -81,15 +95,15 @@
    "shops": 4
   },
   {
-   "name": "Shorewood",
+   "name": "Oconomowoc",
    "shops": 4
   },
   {
-   "name": "Pleasant Prairie",
+   "name": "Menomonie",
    "shops": 4
   },
   {
-   "name": "Greenfield",
+   "name": "Mosinee",
    "shops": 4
   },
   {
@@ -97,11 +111,7 @@
    "shops": 3
   },
   {
-   "name": "Oconomowoc",
-   "shops": 3
-  },
-  {
-   "name": "Menomonie",
+   "name": "West Milwaukee",
    "shops": 3
   },
   {
@@ -109,11 +119,31 @@
    "shops": 3
   },
   {
+   "name": "Wausau",
+   "shops": 3
+  },
+  {
+   "name": "East Troy",
+   "shops": 3
+  },
+  {
+   "name": "Manitowoc",
+   "shops": 3
+  },
+  {
+   "name": "Delavan",
+   "shops": 3
+  },
+  {
+   "name": "Glendale",
+   "shops": 3
+  },
+  {
    "name": "Marinette",
    "shops": 2
   },
   {
-   "name": "Eau Claire",
+   "name": "Stevens Point",
    "shops": 2
   },
   {
@@ -121,31 +151,27 @@
    "shops": 2
   },
   {
-   "name": "West Milwaukee",
-   "shops": 2
-  },
-  {
    "name": "Brookfield",
    "shops": 2
   },
   {
-   "name": "New Berlin",
+   "name": "West Allis",
    "shops": 2
   },
   {
-   "name": "Wausau",
+   "name": "Kenosha",
+   "shops": 2
+  },
+  {
+   "name": "Hayward",
+   "shops": 2
+  },
+  {
+   "name": "St. Croix Falls",
    "shops": 2
   },
   {
    "name": "Oshkosh",
-   "shops": 2
-  },
-  {
-   "name": "Mosinee",
-   "shops": 2
-  },
-  {
-   "name": "Manitowoc",
    "shops": 2
   },
   {
@@ -157,144 +183,127 @@
    "shops": 2
   },
   {
-   "name": "Delavan",
+   "name": "Fox Point",
    "shops": 2
   },
   {
-   "name": "Glendale",
+   "name": "Appleton",
    "shops": 2
   },
   {
-   "name": "East Troy",
+   "name": "West Bend",
+   "shops": 2
+  },
+  {
+   "name": "Verona",
+   "shops": 2
+  },
+  {
+   "name": "Racine",
+   "shops": 2
+  },
+  {
+   "name": "Tomahawk",
    "shops": 2
   },
   {
    "name": "Platteville",
    "shops": 1
-  },
-  {
-   "name": "Monroe",
-   "shops": 1
-  },
-  {
-   "name": "Stevens Point",
-   "shops": 1
-  },
-  {
-   "name": "Sheboygan Falls",
-   "shops": 1
-  },
-  {
-   "name": "Evansville",
-   "shops": 1
-  },
-  {
-   "name": "Waupaca",
-   "shops": 1
-  },
-  {
-   "name": "Stoughton",
-   "shops": 1
-  },
-  {
-   "name": "Hammond",
-   "shops": 1
-  },
-  {
-   "name": "Stone Lake",
-   "shops": 1
-  },
-  {
-   "name": "St. Croix Falls",
-   "shops": 1
-  },
-  {
-   "name": "Beaver Dam",
-   "shops": 1
-  },
-  {
-   "name": "Reedsburg",
-   "shops": 1
   }
  ],
  "uncovered_places_with_held_candidates": [
   {
-   "name": "Sun Prairie",
+   "name": "Ashwaubenon",
    "type": "INCORPORATED PLACE",
    "held_candidates": 17
   },
   {
-   "name": "Ashwaubenon",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 16
-  },
-  {
-   "name": "Racine",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 15
-  },
-  {
    "name": "Franklin",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 13
-  },
-  {
-   "name": "Oak Creek",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 11
-  },
-  {
-   "name": "West Allis",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 10
-  },
-  {
-   "name": "West Bend",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 9
+   "held_candidates": 17
   },
   {
    "name": "Wisconsin Rapids",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 8
+   "held_candidates": 10
   },
   {
-   "name": "Rice Lake",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 7
-  },
-  {
-   "name": "Hayward",
+   "name": "Ashland",
    "type": "INCORPORATED PLACE",
    "held_candidates": 6
   },
   {
    "name": "Beloit",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 5
+   "held_candidates": 6
   },
   {
    "name": "Burlington",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 5
+   "held_candidates": 6
   },
   {
    "name": "Richland Center",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 5
+   "held_candidates": 6
+  },
+  {
+   "name": "St. Francis",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Superior",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Union Grove",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Waunakee",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
   },
   {
    "name": "Wind Lake",
    "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Brillion",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 5
   },
   {
-   "name": "Ashland",
+   "name": "Marshfield",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Amery",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
   {
-   "name": "Brillion",
+   "name": "Clinton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Columbus",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Crivitz",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Delafield",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
@@ -304,32 +313,37 @@
    "held_candidates": 4
   },
   {
-   "name": "Marshfield",
+   "name": "Ripon",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
   {
-   "name": "St. Francis",
+   "name": "Slinger",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
   {
-   "name": "Union Grove",
+   "name": "South Milwaukee",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
   {
-   "name": "Walworth",
+   "name": "Wisconsin Dells",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
   {
-   "name": "Hartford",
+   "name": "Denmark",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "Kaukauna",
+   "name": "La Crosse",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "McFarland",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
@@ -339,7 +353,7 @@
    "held_candidates": 3
   },
   {
-   "name": "Ripon",
+   "name": "Plymouth",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
@@ -354,12 +368,7 @@
    "held_candidates": 3
   },
   {
-   "name": "Superior",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Tomahawk",
+   "name": "Somerset",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
@@ -369,17 +378,12 @@
    "held_candidates": 3
   },
   {
-   "name": "Allouez",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Amery",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
    "name": "Bangor",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Bayside",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -389,27 +393,22 @@
    "held_candidates": 2
   },
   {
+   "name": "Bristol",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
    "name": "Caledonia",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Columbus",
+   "name": "Holmen",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Crivitz",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "De Pere",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Denmark",
+   "name": "Horicon",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -419,17 +418,27 @@
    "held_candidates": 2
   },
   {
-   "name": "La Crosse",
+   "name": "Johnson Creek",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "McFarland",
+   "name": "Kimberly",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
    "name": "Mondovi",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Muskego",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "New Richmond",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -449,17 +458,12 @@
    "held_candidates": 2
   },
   {
-   "name": "Plymouth",
+   "name": "Rothschild",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Rhinelander",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "South Milwaukee",
+   "name": "Shorewood Hills",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -469,17 +473,7 @@
    "held_candidates": 2
   },
   {
-   "name": "Washburn",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Waunakee",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Wisconsin Dells",
+   "name": "Valders",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -489,17 +483,17 @@
    "held_candidates": 1
   },
   {
-   "name": "Baraboo",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Bayside",
+   "name": "Black River Falls",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
    "name": "Blanchardville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Brodhead",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -524,7 +518,7 @@
    "held_candidates": 1
   },
   {
-   "name": "Chippewa Falls",
+   "name": "Chilton",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -539,6 +533,11 @@
    "held_candidates": 1
   },
   {
+   "name": "Colfax",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Cudahy",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
@@ -549,7 +548,17 @@
    "held_candidates": 1
   },
   {
-   "name": "Delafield",
+   "name": "Dane",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Darlington",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Durand",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -559,12 +568,12 @@
    "held_candidates": 1
   },
   {
-   "name": "Eagle River",
+   "name": "Elkhorn",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Elkhorn",
+   "name": "Ellsworth",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -584,32 +593,17 @@
    "held_candidates": 1
   },
   {
-   "name": "Germantown",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Hales Corners",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Holmen",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Horicon",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Kimberly",
+   "name": "Kiel",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
    "name": "Knapp",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Kohler",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -644,7 +638,7 @@
    "held_candidates": 1
   },
   {
-   "name": "Mequon",
+   "name": "Milltown",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -674,17 +668,7 @@
    "held_candidates": 1
   },
   {
-   "name": "Muskego",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Nashotah",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "New Richmond",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -704,17 +688,22 @@
    "held_candidates": 1
   },
   {
+   "name": "Poynette",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Reedsville",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Rothschild",
-   "type": "INCORPORATED PLACE",
+   "name": "Rib Mountain",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Shorewood Hills",
+   "name": "Salem Lakes",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -724,12 +713,22 @@
    "held_candidates": 1
   },
   {
-   "name": "Somerset",
+   "name": "South Wayne",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
    "name": "Sparta",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Stanley",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Sturgeon Bay",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -749,17 +748,12 @@
    "held_candidates": 1
   },
   {
-   "name": "Valders",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Van Dyne",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Watertown",
+   "name": "Walworth",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -774,12 +768,27 @@
    "held_candidates": 1
   },
   {
+   "name": "Weston",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Whitefish Bay",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Whitelaw",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
    "name": "Whitewater",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Whiting",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -794,11 +803,16 @@
    "held_candidates": 1
   },
   {
+   "name": "Wrightstown",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Yorkville",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 634,
+ "uncovered_places_without_candidates": 599,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
