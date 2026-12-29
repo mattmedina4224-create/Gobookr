@@ -1,401 +1,699 @@
 {
+ "https://rawelementssalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 190
+ },
+ "https://legendsbarberstudiookc.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 241
+ },
+ "https://3130studios.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 286
+ },
+ "https://axlhair.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 313
+ },
+ "https://winner.salon/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 217
+ },
+ "https://www.backstagehairdesigntulsa.com/": {
+  "status": "error",
+  "error": "UND_ERR_SOCKET",
+  "ms": 503
+ },
+ "https://www.sportclipsinc.com/store/OK209": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 345
+ },
+ "https://riopremierwaxing.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 779
+ },
+ "https://app.greatclips.com/salon/9242/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 296
+ },
+ "https://salons.greatclips.com/us/ok/catoosa/19361-robson-rd": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 560
+ },
+ "https://app.greatclips.com/salon/2767/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 398
+ },
+ "https://rpscissor.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 178
+ },
+ "https://eitrlounge.com/locations/ok/tulsa-mens-haircuts/8931-s-yale/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 549
+ },
+ "https://carwinsshaveshopokc.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 96
+ },
+ "https://www.floydsbarbershop.com/locations/oklahoma/oklahoma-city": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 184
+ },
+ "https://www.supercuts.com/locations/nearme/haircut/OK/TULSA/3807-S-PEORIA-AVE-STE-E/82877": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 189
+ },
+ "https://www.supercuts.com/locations/nearme/haircut/ok/norman/1223-alameda-st-ste-h/8711": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 129
+ },
+ "https://salons.greatclips.com/us/ok/okmulgee/1827-s-wood-dr": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 46
+ },
+ "https://knockouts.com/locations/tulsa-riverside-south/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 82
+ },
+ "https://www.modishsalontulsa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 497
+ },
+ "http://www.thestarlitesalon.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 35
+ },
+ "http://yourhairrocks.net/index.html": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 56
+ },
+ "https://tonsorialtulsa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 117
+ },
+ "https://botoxbykristen.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 714
+ },
+ "https://salonelowyn.glossgenius.com/services": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 372
+ },
+ "http://gossipgirlssalonspa.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 42
+ },
+ "https://jael-105150.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 560
+ },
+ "https://app.greatclips.com/salon/8881/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 69
+ },
+ "https://ironrosesalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.ironrosesalon.com/",
+  "ms": 278
+ },
+ "https://lionsalon.com/locations/classen-curve/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://lionsalon.com/locations/nichols-hills/",
+  "ms": 980
+ },
+ "https://luxebeautyco.square.site/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 278
+ },
+ "https://salons.greatclips.com/us/ok/midwest-city/5904-se-15th-st": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 33
+ },
+ "https://salons.greatclips.com/us/ok/tulsa/1671-s-yale-ave": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 24
+ },
+ "https://www.tulsahairco.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 103
+ },
+ "https://www.supercuts.com/locations/nearme/haircut/OK/Tulsa/Centennial-Plaza/8966": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 20
+ },
+ "https://ladyjanes.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.ladyjanes.com/",
+  "ms": 1902
+ },
+ "https://www.blendsalonokc.com/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 119
+ },
  "https://www.taylorsherbs.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 155
+  "ms": 117
  },
- "https://browzshapebeautysalon.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 402
- },
- "https://www.glotanning.com/location/yukon-mustang": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 558
+ "https://placejuice.com/estetica-sinaloa-llc-4jvatgu": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 455
  },
  "https://www.anathallodayspa.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://anathallodayspa.com/",
-  "ms": 628
- },
- "https://www.skincareokc.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 626
- },
- "https://www.glotanning.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 99
- },
- "https://www.merlenormanstudio.com/mn-2342": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.merlenormanstudio.com/ok/edmond/mn-2342/",
-  "ms": 687
- },
- "https://www.merlenormanstudio.com/mn-3529": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.merlenormanstudio.com/ok/muskogee/mn-3529/",
-  "ms": 707
- },
- "https://thehairextraordinaire.com/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 208
- },
- "http://mystiquefragranceok.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://mystiquefragranceok.com/",
-  "ms": 762
- },
- "https://www.shangrilaok.com/wellness": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 590
- },
- "https://www.glotanning.com/location/south-okc/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 42
- },
- "https://www.3113.studio/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 568
- },
- "https://palmbeachtan.com/locations/OK/69th-May": {
-  "status": "dead",
-  "http_status": 404,
-  "final_url": "https://palmbeachtan.com/locations/ok/69th-may",
-  "ms": 587
+  "ms": 192
  },
  "https://zenaestheticsandwellness.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.zenaestheticsandwellness.com/",
-  "ms": 1361
+  "ms": 208
  },
- "https://www.ulta.com/stores/oklahoma-city-ok-1731": {
+ "https://wilsonarthair.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 603
+  "ms": 2218
  },
- "https://www.glotanning.com/location/tulsa/": {
+ "https://www.merlenormanstudio.com/mn-2342": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.merlenormanstudio.com/ok/edmond/mn-2342/",
+  "ms": 237
+ },
+ "https://www.skincareokc.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 254
+ },
+ "https://www.merlenormanstudio.com/mn-3529": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.merlenormanstudio.com/ok/muskogee/mn-3529/",
+  "ms": 359
+ },
+ "https://browzshapebeautysalon.com/": {
   "status": "dead",
-  "http_status": 404,
-  "ms": 71
+  "error": "ENOTFOUND",
+  "ms": 113
+ },
+ "https://goldensalontulsa.glossgenius.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 472
+ },
+ "https://www.glotanning.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 133
+ },
+ "http://mystiquefragranceok.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://mystiquefragranceok.com/",
+  "ms": 338
+ },
+ "https://francielundberg.glossgenius.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1570
+ },
+ "https://locations.waxcenter.com/ok/tulsa/tulsa-brookside-1233.html": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 212
+ },
+ "https://thehairextraordinaire.com/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 432
+ },
+ "https://www.3113.studio/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 361
+ },
+ "https://www.shangrilaok.com/wellness": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 676
+ },
+ "https://www.ulta.com/stores/tulsa-ok-1113": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 324
  },
  "https://archernailbartulsa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 219
+  "ms": 84
+ },
+ "https://www.ulta.com/stores/oklahoma-city-ok-1731": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 645
+ },
+ "https://palmbeachtan.com/locations/OK/69th-May": {
+  "status": "dead",
+  "http_status": 404,
+  "final_url": "https://palmbeachtan.com/locations/ok/69th-may",
+  "ms": 744
  },
  "https://totallytantulsa.com/": {
   "status": "error",
   "http_status": 526,
-  "ms": 201
+  "ms": 137
+ },
+ "https://www.glotanning.com/location/yukon-mustang": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 1142
+ },
+ "https://serenityjenks.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 83
  },
  "https://palmbeachtan.com/locations/OK/15th-Lewis": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://palmbeachtan.com/locations/ok/15th-lewis",
-  "ms": 1007
- },
- "https://serenityjenks.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 206
- },
- "https://palmbeachtan.com/locations/ok/jenks": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 354
- },
- "https://www.ulta.com/stores/tulsa-ok-1113": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 977
- },
- "https://www.ulta.com/stores/broken-arrow-ok-1251": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 592
- },
- "https://www.glotanning.com/location/norman-west": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 35
+  "ms": 1153
  },
  "https://www.ulta.com/stores/yukon-ok-1264": {
   "status": "live",
   "http_status": 200,
-  "ms": 515
+  "ms": 234
  },
- "https://arcnailstulsa.net/": {
+ "https://palmbeachtan.com/locations/ok/jenks": {
   "status": "live",
   "http_status": 200,
-  "ms": 436
+  "ms": 393
+ },
+ "https://www.glotanning.com/location/south-okc/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 853
+ },
+ "https://www.ulta.com/stores/broken-arrow-ok-1251": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 660
  },
  "https://www.ulta.com/stores/oklahoma-city-ok-280": {
   "status": "live",
   "http_status": 200,
-  "ms": 469
+  "ms": 227
  },
  "https://www.jaraherronsalon.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 558
+  "ms": 108
  },
- "https://aliveandwellok.com/": {
+ "https://arcnailstulsa.net/": {
   "status": "live",
   "http_status": 200,
-  "ms": 339
+  "ms": 198
  },
- "https://www.waxingthecity.com/locations/w291/us/ok/owasso/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 615
+ "https://www.glotanning.com/location/tulsa/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 726
+ },
+ "https://www.glotanning.com/location/norman-west": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 284
  },
  "https://www.ulta.com/stores/jenks-ok-1890": {
   "status": "live",
   "http_status": 200,
-  "ms": 593
+  "ms": 169
  },
- "https://go.bychronos.com/l/edmond-73013-tn-nail-studio-805484/a/services": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 153
+ "https://www.waxingthecity.com/locations/w291/us/ok/owasso/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 329
  },
  "https://figtulsa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1085
+  "ms": 539
+ },
+ "https://aliveandwellok.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 366
+ },
+ "https://go.bychronos.com/l/edmond-73013-tn-nail-studio-805484/a/services": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 85
  },
  "https://www.bellastradasalon.com/": {
   "status": "error",
   "error": "UND_ERR_SOCKET",
-  "ms": 132
- },
- "https://www.ibrowstudioedmond.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 558
+  "ms": 192
  },
  "https://www.revampedowasso.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 303
+  "ms": 133
  },
- "https://az-esthetics.square.site/": {
+ "https://www.ibrowstudioedmond.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 699
+  "ms": 541
  },
- "https://serenitynailscatoosa.com/": {
+ "https://odettenailtulsa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 2188
- },
- "https://conenaillounge.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1812
- },
- "https://www.glotanning.com/location/yukon-mustang/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 39
- },
- "https://www.harryandsophi.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 575
+  "ms": 187
  },
  "https://www.uniqnailbar.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://uniqnailbar.com/",
-  "ms": 979
+  "ms": 198
  },
- "https://www.glotanning.com/location/nichols-hills": {
+ "https://az-esthetics.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 689
+ },
+ "https://www.harryandsophi.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 97
+ },
+ "https://www.glotanning.com/location/yukon-mustang/": {
   "status": "dead",
   "http_status": 404,
-  "ms": 65
- },
- "https://www.ulta.com/stores/stillwater-ok-564": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 252
- },
- "https://sugaring-studio.square.site/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1092
+  "ms": 93
  },
  "https://www.tangles.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://tangles.com/",
-  "ms": 860
+  "ms": 303
  },
- "https://mariposaokc.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 310
- },
- "https://www.glotanning.com/location/edmond-uco": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 40
- },
- "http://www.glowsalonnorman.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 58
- },
- "https://www.sweetmianailspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1370
- },
- "https://www.ulta.com/stores/tulsa-ok-390": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 426
- },
- "https://www.ulta.com/stores/ardmore-ok-1141": {
+ "https://sugaring-studio.square.site/": {
   "status": "live",
   "http_status": 200,
   "ms": 425
  },
+ "https://serenitynailscatoosa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1763
+ },
+ "https://www.glotanning.com/location/nichols-hills": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 92
+ },
+ "https://www.bodynfacestudio.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1070
+ },
+ "https://mariposaokc.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 261
+ },
+ "https://www.ulta.com/stores/stillwater-ok-564": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 160
+ },
+ "http://www.glowsalonnorman.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 36
+ },
+ "https://www.glotanning.com/location/edmond-uco": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 73
+ },
+ "https://caesarstan.net/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 2846
+ },
+ "https://www.ulta.com/stores/ardmore-ok-1141": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 156
+ },
+ "https://conenaillounge.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1699
+ },
  "https://infinitynailstulsa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 464
- },
- "https://www.glotanning.com/location/ponca-city": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 66
- },
- "https://www.ulta.com/stores/moore-ok-1548": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 385
- },
- "https://www.ulta.com/stores/lawton-ok-678": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 341
+  "ms": 235
  },
  "https://thetanneryofcoweta.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 514
+  "ms": 62
  },
- "https://www.glotanning.com/location/norman-east": {
+ "https://www.glotanning.com/location/ponca-city": {
   "status": "dead",
   "http_status": 404,
-  "ms": 56
+  "ms": 74
  },
- "https://www.chealthandwellness.com/": {
+ "https://www.ulta.com/stores/tulsa-ok-390": {
   "status": "live",
   "http_status": 200,
-  "ms": 891
+  "ms": 410
  },
- "https://injectableaesthetics.com/": {
+ "https://www.ulta.com/stores/moore-ok-1548": {
   "status": "live",
   "http_status": 200,
-  "final_url": "https://www.injectableaesthetics.com/",
-  "ms": 1161
+  "ms": 168
+ },
+ "https://www.sweetmianailspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1441
  },
  "https://glowmedicaltulsa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 754
+  "ms": 81
+ },
+ "https://www.ulta.com/stores/lawton-ok-678": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 156
+ },
+ "https://www.glotanning.com/location/norman-east": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 104
  },
  "https://www.payless.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://payless.com/",
-  "ms": 1618
+  "ms": 714
  },
- "https://www.ulta.com/stores/midwest-city-ok-357": {
+ "https://injectableaesthetics.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 299
+  "final_url": "https://www.injectableaesthetics.com/",
+  "ms": 539
  },
  "https://www.ulta.com/stores/muskogee-ok-1109": {
   "status": "live",
   "http_status": 200,
-  "ms": 627
- },
- "https://www.ulta.com/stores/tulsa-ok-131": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 288
+  "ms": 173
  },
  "https://www.supernailsok.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 375
+  "ms": 91
+ },
+ "https://tranquilitynailsspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 109
  },
  "https://blankmedspa.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.blankmedspa.com/",
-  "ms": 972
+  "ms": 348
  },
- "https://tranquilitynailsspa.com/": {
+ "https://www.ulta.com/stores/tulsa-ok-131": {
   "status": "live",
   "http_status": 200,
-  "ms": 423
+  "ms": 239
+ },
+ "https://www.ulta.com/stores/midwest-city-ok-357": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 363
  },
  "https://www.ulta.com/stores/tulsa-ok-1403": {
   "status": "live",
   "http_status": 200,
-  "ms": 362
+  "ms": 222
  },
  "https://www.ulta.com/stores/owasso-ok-1438": {
   "status": "live",
   "http_status": 200,
-  "ms": 458
+  "ms": 182
+ },
+ "https://poshnailsspatulsa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 179
  },
  "https://monamiespa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 257
+  "ms": 235
  },
- "https://caesarstan.net/": {
+ "https://q1massagenorman.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 5410
+  "ms": 153
+ },
+ "http://impactinktattoostudio.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.facebook.com/ImpactInkTattooStudio",
+  "ms": 321
+ },
+ "https://nbgad2022.wixsite.com/oasis-spa-ok": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 65
  },
  "https://locations.waxcenter.com/ok/tulsa/tulsa-0320.html": {
   "status": "live",
   "http_status": 200,
-  "ms": 460
+  "ms": 571
+ },
+ "https://avenuetattoostudio.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 77
+ },
+ "https://www.massagebook.com/biz/mindbodyawakening": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.massagebook.com/mindbodyawakening?src=external",
+  "ms": 237
+ },
+ "https://cynthiasawesome.massagetherapy.com/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 392
  },
  "https://pronailsandspatulsa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1193
+  "ms": 996
+ },
+ "http://tomahawktattoo.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 100
+ },
+ "https://www.bamassagetherapy.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 161
  },
  "https://www.noheanailsandspa.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.lldtek.org/salon/appt/VDB0Zk1USXdOVFE9",
-  "ms": 1834
+  "ms": 1285
+ },
+ "https://www.anchorandrosetattoo.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 166
+ },
+ "https://spa211.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.spa211.com/",
+  "ms": 229
+ },
+ "https://219-s-perkins-rd.business.site/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 250
+ },
+ "https://relaxingspace.net/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.relaxingspace.net/",
+  "ms": 423
+ },
+ "https://poncacity.massagetherapy.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://poncacitymassage.glossgenius.com/",
+  "ms": 845
  },
  "http://www.blushnaturally.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "http://blushnaturally.com/",
-  "ms": 2604
+  "ms": 1909
+ },
+ "https://www.chealthandwellness.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 8094
  }
 }

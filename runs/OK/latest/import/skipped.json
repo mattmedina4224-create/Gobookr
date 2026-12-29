@@ -1,5 +1,31 @@
 [
  {
+  "name": "Supercuts",
+  "city": "Tulsa",
+  "state": "OK",
+  "street_address": "1931 South Yale Avenue East",
+  "zip_code": "",
+  "county": "Tulsa",
+  "categories": [
+   "stylist"
+  ],
+  "website_url": "https://www.supercuts.com/locations/nearme/haircut/OK/Tulsa/Centennial-Plaza/8966",
+  "phone": "(918) 747-0051",
+  "source_name": "OpenStreetMap contributors",
+  "source_url": "https://www.openstreetmap.org/relation/23168941",
+  "source_external_id": "osm:relation/23168941",
+  "license_number": null,
+  "latitude": 36.1350379,
+  "longitude": -95.9217982,
+  "operational_status": "verified",
+  "checked_at": "2026-12-29",
+  "raw_name": "Supercuts",
+  "website_candidate": "https://www.supercuts.com/locations/nearme/haircut/OK/Tulsa/Centennial-Plaza/8966",
+  "website_source_url": "",
+  "reason": "duplicate_candidate",
+  "duplicate_of": "osm:node/13805089793"
+ },
+ {
   "name": "Ulta Beauty",
   "city": "Tulsa",
   "state": "OK",
@@ -18,11 +44,37 @@
   "latitude": 36.0163098,
   "longitude": -95.8887699,
   "operational_status": "verified",
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-29",
   "raw_name": "Ulta Beauty",
   "website_candidate": "https://www.ulta.com/stores/tulsa-ok-1403",
   "website_source_url": "",
   "reason": "duplicate_candidate",
   "duplicate_of": "osm:node/11544244235"
+ },
+ {
+  "name": "European Wax Center",
+  "city": "Tulsa",
+  "state": "OK",
+  "street_address": "",
+  "zip_code": "",
+  "county": "Tulsa",
+  "categories": [
+   "waxing_specialist"
+  ],
+  "website_url": "https://locations.waxcenter.com/ok/tulsa/tulsa-0320.html",
+  "phone": "",
+  "source_name": "OpenStreetMap contributors",
+  "source_url": "https://www.openstreetmap.org/relation/20290274",
+  "source_external_id": "osm:relation/20290274",
+  "license_number": null,
+  "latitude": 36.0568492,
+  "longitude": -96.0014706,
+  "operational_status": "verified",
+  "checked_at": "2026-12-29",
+  "raw_name": "European Wax Center",
+  "website_candidate": "https://locations.waxcenter.com/ok/tulsa/tulsa-0320.html",
+  "website_source_url": "",
+  "reason": "duplicate_candidate",
+  "duplicate_of": "osm:node/11048566790"
  }
 ]
