@@ -2,14 +2,14 @@
  "state": "NV",
  "state_name": "Nevada",
  "wave": 1,
- "created_at": "2026-12-24T15:03:11.295Z",
+ "created_at": "2026-12-29T17:32:35.465Z",
  "staging_only": true,
  "sources": [
   {
    "name": "OpenStreetMap (Overpass)",
    "url": "https://overpass-api.de/api/interpreter",
    "status": "processed",
-   "records": 808,
+   "records": 811,
    "parts_ok": 4,
    "parts_total": 4
   },
@@ -17,7 +17,7 @@
    "name": "U.S. Census Geocoder (place containing map point)",
    "url": "https://geocoding.geo.census.gov/",
    "status": "processed",
-   "records": 298
+   "records": 301
   }
  ],
  "license_records_scanned": 0,
@@ -28,18 +28,18 @@
  "license_type_counts": [],
  "license_type_lookup": [],
  "census_city_lookup": {
-  "attempted": 298,
-  "filled": 298,
+  "attempted": 301,
+  "filled": 301,
   "failed": 0
  },
- "mapped_beauty_places": 808,
+ "mapped_beauty_places": 811,
  "overpass_endpoint": "https://overpass-api.de/api/interpreter",
- "total_candidates": 752,
+ "total_candidates": 755,
  "with_websites": 181,
  "category_counts": {
-  "hair": 290,
+  "hair": 291,
   "barber": 55,
-  "nails": 165,
+  "nails": 166,
   "salon_suites": 5,
   "waxing": 11,
   "lashes": 8,
@@ -47,7 +47,7 @@
   "spray_tanning": 20,
   "skincare": 27,
   "brows": 15,
-  "massage": 56,
+  "massage": 57,
   "permanent_makeup": 1,
   "tattoo": 54
  },
