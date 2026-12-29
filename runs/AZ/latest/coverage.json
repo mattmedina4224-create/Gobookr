@@ -1,8 +1,8 @@
 {
  "state": "AZ",
  "census_places": 464,
- "places_covered": 35,
- "place_coverage_pct": 7.5,
+ "places_covered": 34,
+ "place_coverage_pct": 7.3,
  "census_counties": 15,
  "counties_covered": 10,
  "counties_uncovered": [
@@ -21,11 +21,11 @@
  "top_covered_places": [
   {
    "name": "Phoenix",
-   "shops": 48
+   "shops": 47
   },
   {
    "name": "Tucson",
-   "shops": 40
+   "shops": 39
   },
   {
    "name": "Scottsdale",
@@ -33,11 +33,11 @@
   },
   {
    "name": "Mesa",
-   "shops": 17
+   "shops": 18
   },
   {
    "name": "Surprise",
-   "shops": 12
+   "shops": 11
   },
   {
    "name": "Tempe",
@@ -64,20 +64,20 @@
    "shops": 6
   },
   {
-   "name": "Peoria",
-   "shops": 6
-  },
-  {
-   "name": "Queen Creek",
+   "name": "Apache Junction",
    "shops": 5
   },
   {
-   "name": "Apache Junction",
+   "name": "Peoria",
    "shops": 5
   },
   {
    "name": "Flagstaff",
    "shops": 5
+  },
+  {
+   "name": "Queen Creek",
+   "shops": 4
   },
   {
    "name": "Avondale",
@@ -108,6 +108,10 @@
    "shops": 2
   },
   {
+   "name": "Sierra Vista",
+   "shops": 2
+  },
+  {
    "name": "Casa Grande",
    "shops": 2
   },
@@ -133,14 +137,6 @@
   },
   {
    "name": "Sun City",
-   "shops": 1
-  },
-  {
-   "name": "Sierra Vista",
-   "shops": 1
-  },
-  {
-   "name": "Litchfield Park",
    "shops": 1
   },
   {
@@ -203,6 +199,11 @@
   },
   {
    "name": "Kingman",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Litchfield Park",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },

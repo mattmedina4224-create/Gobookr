@@ -2,14 +2,14 @@
  "state": "AZ",
  "state_name": "Arizona",
  "wave": 1,
- "created_at": "2026-12-24T15:02:22.632Z",
+ "created_at": "2026-12-29T17:32:06.451Z",
  "staging_only": true,
  "sources": [
   {
    "name": "OpenStreetMap (Overpass)",
    "url": "https://overpass-api.de/api/interpreter",
    "status": "processed",
-   "records": 2767,
+   "records": 2812,
    "parts_ok": 4,
    "parts_total": 4
   },
@@ -17,7 +17,7 @@
    "name": "U.S. Census Geocoder (place containing map point)",
    "url": "https://geocoding.geo.census.gov/",
    "status": "processed",
-   "records": 1118
+   "records": 1158
   }
  ],
  "license_records_scanned": 0,
@@ -28,25 +28,25 @@
  "license_type_counts": [],
  "license_type_lookup": [],
  "census_city_lookup": {
-  "attempted": 1134,
-  "filled": 1118,
+  "attempted": 1174,
+  "filled": 1158,
   "failed": 0
  },
- "mapped_beauty_places": 2767,
+ "mapped_beauty_places": 2812,
  "overpass_endpoint": "https://overpass-api.de/api/interpreter",
- "total_candidates": 2589,
+ "total_candidates": 2631,
  "with_websites": 325,
  "category_counts": {
-  "hair": 933,
-  "barber": 310,
-  "nails": 573,
-  "salon_suites": 25,
+  "hair": 947,
+  "barber": 319,
+  "nails": 582,
+  "salon_suites": 26,
   "waxing": 23,
   "lashes": 27,
-  "brows": 25,
+  "brows": 27,
   "skincare": 62,
-  "spray_tanning": 36,
-  "massage": 367,
+  "spray_tanning": 37,
+  "massage": 373,
   "makeup": 66,
   "tattoo": 140,
   "permanent_makeup": 2
