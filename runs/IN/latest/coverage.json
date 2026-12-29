@@ -1,8 +1,8 @@
 {
  "state": "IN",
  "census_places": 695,
- "places_covered": 51,
- "place_coverage_pct": 7.3,
+ "places_covered": 57,
+ "place_coverage_pct": 8.2,
  "census_counties": 92,
  "counties_covered": 34,
  "counties_uncovered": [
@@ -24,12 +24,12 @@
   "Grant County",
   "Greene County",
   "Harrison County",
+  "Howard County",
   "Huntington County",
   "Jackson County",
   "Jasper County",
   "Jay County",
   "Jennings County",
-  "Kosciusko County",
   "LaGrange County",
   "Madison County",
   "Marshall County",
@@ -90,47 +90,47 @@
   },
   {
    "name": "Bloomington",
-   "shops": 8
+   "shops": 9
   },
   {
    "name": "Fort Wayne",
-   "shops": 8
+   "shops": 9
+  },
+  {
+   "name": "Evansville",
+   "shops": 9
   },
   {
    "name": "Noblesville",
    "shops": 8
   },
   {
-   "name": "Evansville",
-   "shops": 8
+   "name": "Valparaiso",
+   "shops": 6
   },
   {
    "name": "La Porte",
    "shops": 6
   },
   {
-   "name": "Valparaiso",
+   "name": "Winfield",
+   "shops": 5
+  },
+  {
+   "name": "New Albany",
+   "shops": 5
+  },
+  {
+   "name": "Fishers",
    "shops": 4
   },
   {
-   "name": "Winfield",
+   "name": "Terre Haute",
    "shops": 4
   },
   {
    "name": "Lafayette",
    "shops": 4
-  },
-  {
-   "name": "Fishers",
-   "shops": 3
-  },
-  {
-   "name": "Terre Haute",
-   "shops": 3
-  },
-  {
-   "name": "Goshen",
-   "shops": 3
   },
   {
    "name": "Bedford",
@@ -141,11 +141,15 @@
    "shops": 3
   },
   {
-   "name": "Schererville",
+   "name": "Brownsburg",
    "shops": 3
   },
   {
    "name": "Highland",
+   "shops": 3
+  },
+  {
+   "name": "Westfield",
    "shops": 3
   },
   {
@@ -161,6 +165,14 @@
    "shops": 2
   },
   {
+   "name": "Schererville",
+   "shops": 2
+  },
+  {
+   "name": "Goshen",
+   "shops": 2
+  },
+  {
    "name": "Jeffersonville",
    "shops": 2
   },
@@ -173,19 +185,19 @@
    "shops": 2
   },
   {
-   "name": "Westfield",
-   "shops": 2
-  },
-  {
-   "name": "Michigan City",
-   "shops": 2
-  },
-  {
    "name": "Huntingburg",
    "shops": 2
   },
   {
+   "name": "Avon",
+   "shops": 2
+  },
+  {
    "name": "Vincennes",
+   "shops": 2
+  },
+  {
+   "name": "West Lafayette",
    "shops": 2
   },
   {
@@ -194,6 +206,14 @@
   },
   {
    "name": "New Castle",
+   "shops": 2
+  },
+  {
+   "name": "Newburgh",
+   "shops": 2
+  },
+  {
+   "name": "Hammond",
    "shops": 2
   },
   {
@@ -217,60 +237,40 @@
    "shops": 1
   },
   {
-   "name": "Brownsburg",
-   "shops": 1
-  },
-  {
-   "name": "Kokomo",
-   "shops": 1
-  },
-  {
-   "name": "New Albany",
-   "shops": 1
-  },
-  {
    "name": "Chesterton",
-   "shops": 1
-  },
-  {
-   "name": "Marengo",
-   "shops": 1
-  },
-  {
-   "name": "Madison",
    "shops": 1
   }
  ],
  "uncovered_places_with_held_candidates": [
   {
-   "name": "Gary",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 34
-  },
-  {
    "name": "South Bend",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 30
+   "held_candidates": 35
   },
   {
    "name": "Muncie",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 22
+   "held_candidates": 26
   },
   {
    "name": "Columbus",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 16
+   "held_candidates": 18
   },
   {
    "name": "Mishawaka",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 12
+   "held_candidates": 14
+  },
+  {
+   "name": "Syracuse",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 10
   },
   {
    "name": "Zionsville",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 8
+   "held_candidates": 9
   },
   {
    "name": "Auburn",
@@ -278,12 +278,7 @@
    "held_candidates": 7
   },
   {
-   "name": "Syracuse",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 7
-  },
-  {
-   "name": "Warsaw",
+   "name": "Whiting",
    "type": "INCORPORATED PLACE",
    "held_candidates": 7
   },
@@ -298,9 +293,24 @@
    "held_candidates": 6
   },
   {
-   "name": "Whiting",
+   "name": "Decatur",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 6
+   "held_candidates": 5
+  },
+  {
+   "name": "Granger",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Griffith",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Seymour",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
   },
   {
    "name": "Wabash",
@@ -308,17 +318,7 @@
    "held_candidates": 5
   },
   {
-   "name": "Decatur",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "Granger",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "Griffith",
+   "name": "Greensburg",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
@@ -328,12 +328,12 @@
    "held_candidates": 4
   },
   {
-   "name": "North Manchester",
+   "name": "Kokomo",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
   {
-   "name": "Seymour",
+   "name": "North Manchester",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
@@ -348,12 +348,22 @@
    "held_candidates": 4
   },
   {
-   "name": "Greensburg",
+   "name": "Brazil",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "Orleans",
+   "name": "Brookville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Columbia City",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Portage",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
@@ -363,22 +373,7 @@
    "held_candidates": 2
   },
   {
-   "name": "Brazil",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Brookville",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
    "name": "Churubusco",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Columbia City",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -399,11 +394,6 @@
   },
   {
    "name": "Ossian",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Portage",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -448,6 +438,11 @@
    "held_candidates": 1
   },
   {
+   "name": "Corydon",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Dayton",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
@@ -464,11 +459,6 @@
   },
   {
    "name": "Goodland",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Hammond",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -514,6 +504,11 @@
   },
   {
    "name": "Nappanee",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "North Vernon",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -593,6 +588,6 @@
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 574,
+ "uncovered_places_without_candidates": 569,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
