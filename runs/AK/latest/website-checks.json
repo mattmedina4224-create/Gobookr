@@ -1,50 +1,54 @@
 {
+ "https://akladybarber.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 147
+ },
  "https://thebarbershopsitka.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 152
+  "ms": 261
  },
  "https://www.teamcutters.com/": {
   "status": "error",
   "error": "ECONNRESET",
-  "ms": 311
+  "ms": 354
  },
  "https://barbistry-barbershop.square.site/": {
   "status": "dead",
   "http_status": 404,
-  "ms": 346
+  "ms": 441
  },
  "https://www.suncitytans.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 304
- },
- "https://akladybarber.com/": {
-  "status": "dead",
-  "http_status": 404,
-  "final_url": "https://www.akladybarber.com/",
-  "ms": 493
+  "ms": 537
  },
  "https://akrelaxzen.com/": {
   "status": "error",
   "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
-  "ms": 511
+  "ms": 407
  },
- "https://mikes-spartan-bodywork.square.site/": {
+ "https://faceforwardbooking.square.site/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1004
+  "ms": 840
  },
  "https://uaf.edu/barbershop/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.uaf.edu/barbershop/",
-  "ms": 1509
+  "ms": 987
+ },
+ "https://mikes-spartan-bodywork.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 905
  },
  "http://www.vivid907.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.vagaro.com/vivid/about",
-  "ms": 1604
+  "ms": 1387
  }
 }
