@@ -1,10 +1,10 @@
 {
  "state": "MT",
  "census_places": 496,
- "places_covered": 8,
- "place_coverage_pct": 1.6,
+ "places_covered": 9,
+ "place_coverage_pct": 1.8,
  "census_counties": 56,
- "counties_covered": 7,
+ "counties_covered": 8,
  "counties_uncovered": [
   "Beaverhead County",
   "Big Horn County",
@@ -17,7 +17,6 @@
   "Dawson County",
   "Deer Lodge County",
   "Fallon County",
-  "Fergus County",
   "Garfield County",
   "Glacier County",
   "Golden Valley County",
@@ -92,6 +91,10 @@
    "shops": 1
   },
   {
+   "name": "Lewistown",
+   "shops": 1
+  },
+  {
    "name": "Whitefish",
    "shops": 1
   }
@@ -121,11 +124,6 @@
    "name": "Libby",
    "type": "INCORPORATED PLACE",
    "held_candidates": 5
-  },
-  {
-   "name": "Lewistown",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 4
   },
   {
    "name": "Livingston",
