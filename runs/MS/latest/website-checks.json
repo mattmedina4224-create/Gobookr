@@ -1,108 +1,169 @@
 {
+ "https://haircutmenoxfordms.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 73
+ },
+ "https://studioeleven-hairsalon.business.site/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 166
+ },
+ "https://www.noblebarber.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://noblebarber.com/",
+  "ms": 274
+ },
  "https://tansunsations.com/": {
   "status": "error",
   "error": "ECONNRESET",
-  "ms": 106
+  "ms": 111
  },
  "http://mysticnailssalon.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 88
+  "ms": 58
+ },
+ "https://alexs-barbering-llc.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 348
+ },
+ "https://linktr.ee/TheHeavenlyCutz": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 388
  },
  "http://theparlorofoxfordsalon.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 120
+  "ms": 47
  },
- "https://southernsuntanningsalon.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 171
+ "https://www.bathandbodyworks.com/": {
+  "status": "error",
+  "http_status": 307,
+  "ms": 100
  },
  "https://www.ulta.com/stores/hattiesburg-ms-1252": {
   "status": "live",
   "http_status": 200,
-  "ms": 274
- },
- "https://www.ulta.com/stores/meridian-ms-1612": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 357
+  "ms": 226
  },
  "https://www.ulta.com/stores/oxford-ms-1020": {
   "status": "live",
   "http_status": 200,
-  "ms": 366
+  "ms": 200
  },
- "https://villanailbarandspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 261
- },
- "https://www.bathandbodyworks.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 415
+ "https://southernsuntanningsalon.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 56
  },
  "https://www.ulta.com/stores/madison-ms-477": {
   "status": "live",
   "http_status": 200,
-  "ms": 424
+  "ms": 394
  },
- "https://thefacialbee.com/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 166
+ "https://www.ulta.com/stores/meridian-ms-1612": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 213
+ },
+ "https://villanailbarandspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 184
  },
  "https://www.ulta.com/stores/starkville-ms-1698": {
   "status": "live",
   "http_status": 200,
-  "ms": 355
+  "ms": 274
  },
- "https://niasalon.com/appt-service-first/152358": {
+ "https://thefacialbee.com/": {
+  "status": "error",
+  "error": "UND_ERR_SOCKET",
+  "ms": 178
+ },
+ "https://app.acuityscheduling.com/schedule/f643ac17": {
   "status": "live",
   "http_status": 200,
-  "ms": 194
+  "ms": 886
  },
- "https://www.ulta.com/stores/southaven-ms-670": {
+ "https://booksy.com/en-us/61767_court-side-barber-shop_barber-shop_25869_starkville": {
   "status": "live",
   "http_status": 200,
-  "ms": 160
+  "ms": 842
+ },
+ "https://jess-beauty-corner.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 926
  },
  "https://www.therapeuticrelief.net/": {
   "status": "live",
   "http_status": 200,
-  "ms": 282
+  "ms": 82
+ },
+ "https://niasalon.com/appt-service-first/152358": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 216
  },
  "https://msbellaaesthetics.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 243
+  "ms": 188
  },
  "http://iconluxurydayspa.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 133
+  "ms": 74
+ },
+ "https://locations.waxcenter.com/ms/diberville/diberville-0787.html": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 221
+ },
+ "https://xclusiveinktattoocompany.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 161
+ },
+ "https://barbershoptherapyllc.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1241
+ },
+ "https://www.ulta.com/stores/southaven-ms-670": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 282
  },
  "https://www.thelalacollection.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://thelalacollection.com/",
-  "ms": 653
+  "ms": 446
+ },
+ "https://www.elitepiercings.tattoo/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 478
  },
  "https://loved-and-pampered-nail-studio.square.site/": {
   "status": "live",
   "http_status": 200,
-  "ms": 795
- },
- "https://locations.waxcenter.com/ms/diberville/diberville-0787.html": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 908
+  "ms": 750
  },
  "https://garraspams.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1238
+  "ms": 1114
+ },
+ "https://www.bodyodybar.org/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 745
  }
 }

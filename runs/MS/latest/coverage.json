@@ -1,10 +1,10 @@
 {
  "state": "MS",
  "census_places": 427,
- "places_covered": 11,
- "place_coverage_pct": 2.6,
+ "places_covered": 16,
+ "place_coverage_pct": 3.7,
  "census_counties": 82,
- "counties_covered": 12,
+ "counties_covered": 13,
  "counties_uncovered": [
   "Adams County",
   "Alcorn County",
@@ -54,7 +54,6 @@
   "Pontotoc County",
   "Prentiss County",
   "Quitman County",
-  "Rankin County",
   "Scott County",
   "Sharkey County",
   "Simpson County",
@@ -81,22 +80,42 @@
  "top_covered_places": [
   {
    "name": "Hattiesburg",
-   "shops": 2
-  },
-  {
-   "name": "Oxford",
-   "shops": 2
+   "shops": 4
   },
   {
    "name": "Starkville",
-   "shops": 2
+   "shops": 4
   },
   {
    "name": "West Point",
    "shops": 2
   },
   {
+   "name": "Jackson",
+   "shops": 2
+  },
+  {
+   "name": "Ridgeland",
+   "shops": 1
+  },
+  {
+   "name": "Horn Lake",
+   "shops": 1
+  },
+  {
+   "name": "Clinton",
+   "shops": 1
+  },
+  {
+   "name": "Biloxi",
+   "shops": 1
+  },
+  {
    "name": "Madison",
+   "shops": 1
+  },
+  {
+   "name": "Oxford",
    "shops": 1
   },
   {
@@ -126,6 +145,11 @@
  ],
  "uncovered_places_with_held_candidates": [
   {
+   "name": "Flowood",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 21
+  },
+  {
    "name": "Pontotoc",
    "type": "INCORPORATED PLACE",
    "held_candidates": 17
@@ -136,14 +160,14 @@
    "held_candidates": 13
   },
   {
-   "name": "Flowood",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 12
-  },
-  {
    "name": "Ripley",
    "type": "INCORPORATED PLACE",
    "held_candidates": 10
+  },
+  {
+   "name": "Cleveland",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 9
   },
   {
    "name": "Houston",
@@ -151,24 +175,49 @@
    "held_candidates": 9
   },
   {
-   "name": "Ridgeland",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 7
-  },
-  {
    "name": "Calhoun City",
    "type": "INCORPORATED PLACE",
    "held_candidates": 6
   },
   {
-   "name": "Cleveland",
+   "name": "Florence",
    "type": "INCORPORATED PLACE",
    "held_candidates": 6
   },
   {
-   "name": "Jackson",
+   "name": "Richland",
    "type": "INCORPORATED PLACE",
    "held_candidates": 6
+  },
+  {
+   "name": "Brookhaven",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Gulfport",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Monticello",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Pascagoula",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Picayune",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Wiggins",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
   },
   {
    "name": "Batesville",
@@ -176,12 +225,12 @@
    "held_candidates": 4
   },
   {
-   "name": "Brookhaven",
+   "name": "Greenwood",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
   {
-   "name": "Pascagoula",
+   "name": "Pearl",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
@@ -191,7 +240,17 @@
    "held_candidates": 4
   },
   {
+   "name": "Brandon",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
    "name": "Bruce",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Byram",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
@@ -201,22 +260,17 @@
    "held_candidates": 3
   },
   {
-   "name": "Gulfport",
+   "name": "Ellisville",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "Monticello",
+   "name": "Vicksburg",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "Richland",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Byram",
+   "name": "Amory",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -226,17 +280,17 @@
    "held_candidates": 2
   },
   {
-   "name": "Clinton",
+   "name": "Edwards",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Florence",
+   "name": "Laurel",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Pearl",
+   "name": "Sumrall",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -251,22 +305,12 @@
    "held_candidates": 2
   },
   {
-   "name": "Vicksburg",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
    "name": "Wesson",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Wiggins",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Amory",
+   "name": "Belmont",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -276,12 +320,12 @@
    "held_candidates": 1
   },
   {
-   "name": "Brandon",
+   "name": "Clarksdale",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Clarksdale",
+   "name": "Collins",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -296,7 +340,12 @@
    "held_candidates": 1
   },
   {
-   "name": "Greenwood",
+   "name": "Forest",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Greenville",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -306,13 +355,23 @@
    "held_candidates": 1
   },
   {
-   "name": "Laurel",
+   "name": "Heidelberg",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Louisville",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
    "name": "McComb",
    "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Mississippi State",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
@@ -323,6 +382,11 @@
   {
    "name": "New Hamilton",
    "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "New Hebron",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
@@ -341,7 +405,7 @@
    "held_candidates": 1
   },
   {
-   "name": "Picayune",
+   "name": "Philadelphia",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -356,12 +420,27 @@
    "held_candidates": 1
   },
   {
+   "name": "Senatobia",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Shelby",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Sherman",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Sumrall",
+   "name": "St. Martin",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Winona",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -371,6 +450,6 @@
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 367,
+ "uncovered_places_without_candidates": 350,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
