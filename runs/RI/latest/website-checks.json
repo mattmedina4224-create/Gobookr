@@ -2,181 +2,235 @@
  "http://lecreatifsalon.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 51
+  "ms": 90
  },
  "https://www.jaclynnkatehairextensionsri.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 111
- },
- "https://www.vintagebarberri.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 258
+  "ms": 239
  },
  "https://www.hairloomcoiffure.com/": {
   "status": "error",
   "error": "ECONNREFUSED",
-  "ms": 308
+  "ms": 288
+ },
+ "https://www.vintagebarberri.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 416
  },
  "https://www.supercuts.com/locations/ri/cranston/garden-city-center-haircuts-83050.html": {
   "status": "live",
   "http_status": 200,
-  "final_url": "https://www.supercuts.com/locations/nearme/haircut/ri/cranston/garden/83050",
-  "ms": 348
+  "ms": 445
  },
  "https://www.supercuts.com/locations/nearme/haircut/RI/WAKEFIELD/160-OLD-TOWER-HILL-RD./83044": {
   "status": "live",
   "http_status": 200,
-  "ms": 103
+  "ms": 185
  },
- "https://audaciaconsultatio.wixstudio.com/my-site-1": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 68
+ "https://strandssalonri.com/": {
+  "status": "error",
+  "error": "UND_ERR_SOCKET",
+  "ms": 433
  },
  "https://thedapperbarbershop.squarespace.com/": {
   "status": "dead",
   "http_status": 404,
-  "ms": 391
- },
- "https://fivestarsbarbershop.net/": {
-  "status": "live",
-  "http_status": 202,
-  "ms": 296
- },
- "https://strandssalonri.com/": {
-  "status": "live",
-  "http_status": 202,
-  "ms": 411
- },
- "https://highlightssalonri.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 469
- },
- "https://www.caitlinjdoris.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 259
- },
- "https://heirbahn.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.heirbahn.com/",
-  "ms": 298
+  "ms": 493
  },
  "https://www.kennethcote.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://gaspol88asli.com/",
-  "ms": 740
+  "ms": 543
  },
- "https://www.1010studiospvd.com/": {
+ "https://audaciaconsultatio.wixstudio.com/my-site-1": {
   "status": "live",
   "http_status": 200,
-  "ms": 279
+  "ms": 168
  },
- "https://www.perfectlynailedri.com/": {
+ "https://fivestarsbarbershop.net/": {
+  "status": "error",
+  "error": "UND_ERR_SOCKET",
+  "ms": 354
+ },
+ "https://highlightssalonri.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 126
+  "ms": 620
  },
- "https://www.chartreusestudiori.com/": {
+ "https://www.caitlinjdoris.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 340
+  "ms": 377
  },
  "https://www.salonsena.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 460
- },
- "https://www.naturallynailseg.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 91
- },
- "https://www.superiortanningkingston.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 140
- },
- "https://locations.waxcenter.com/ri/eastgreenwich/east-greenwich-0677.html": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 99
- },
- "https://leesnailsalon.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 24
- },
- "https://barbershop.blismo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 589
+  "ms": 471
  },
  "https://atomicsalon401.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 658
+  "ms": 497
  },
- "https://laboutiquenails.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 108
- },
- "http://www.stupathreading.com/": {
+ "https://www.perfectlynailedri.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 77
+  "ms": 388
+ },
+ "https://www.chartreusestudiori.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 434
+ },
+ "https://barbershop.blismo.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 496
+ },
+ "https://heirbahn.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.heirbahn.com/",
+  "ms": 611
+ },
+ "https://www.1010studiospvd.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 588
+ },
+ "https://www.naturallynailseg.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 312
+ },
+ "https://www.superiortanningkingston.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 326
+ },
+ "https://www.nailzonesalonspa.com/": {
+  "status": "error",
+  "error": "DEPTH_ZERO_SELF_SIGNED_CERT",
+  "ms": 472
+ },
+ "https://leesnailsalon.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 387
  },
  "https://seafoamtradingco.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 272
+  "ms": 598
  },
  "https://www.spacitron.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 124
+  "ms": 334
  },
  "https://alluramedesthetics.com/": {
-  "status": "live",
-  "http_status": 202,
-  "ms": 266
- },
- "https://www.nailzonesalonspa.com/": {
-  "status": "blocked",
-  "http_status": 401,
-  "final_url": "http://ww547.nailzonesalonspa.com/?tkn=19vnMT3S",
-  "ms": 612
- },
- "https://locations.waxcenter.com/ri/cranston/cranston-0300.html": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 648
- },
- "https://roseperfectnailsandspa.net/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 326
+  "status": "error",
+  "error": "UND_ERR_SOCKET",
+  "ms": 531
  },
  "https://www.ulta.com/stores/smithfield-ri-724": {
   "status": "live",
   "http_status": 200,
-  "ms": 723
+  "ms": 1027
+ },
+ "https://locations.waxcenter.com/ri/cranston/cranston-0300.html": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1040
+ },
+ "http://www.stupathreading.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 325
+ },
+ "https://locations.waxcenter.com/ri/eastgreenwich/east-greenwich-0677.html": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1050
+ },
+ "http://caseytattoori.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 189
+ },
+ "https://roseperfectnailsandspa.net/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 266
  },
  "https://www.ulta.com/stores/middletown-ri-1359": {
   "status": "live",
   "http_status": 200,
-  "ms": 377
+  "ms": 394
  },
  "http://shimmersalonanddayspa.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://shimmersalonanddayspa.com/Default.asp",
-  "ms": 946
+  "ms": 1621
+ },
+ "https://locations.massageenvy.com/rhode-island/east-greenwich/1000-division-st.html": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 701
+ },
+ "https://www.sundanceri.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 702
+ },
+ "https://providencetattoo.com/home.html": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 916
+ },
+ "https://www.ironliontattoo.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 857
+ },
+ "https://genaobeautystudio.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 922
+ },
+ "https://www.angelscollectiveri.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 996
+ },
+ "https://www.bellevuebodywork.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 976
+ },
+ "https://www.hotelviking.com/spa": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 717
+ },
+ "https://laboutiquenails.com/": {
+  "status": "dead",
+  "error": "EAI_AGAIN",
+  "ms": 2246
+ },
+ "https://shrinetattoos.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 851
+ },
+ "https://wellnessrisingllc.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://drcelestend.com/",
+  "ms": 1155
  }
 }
