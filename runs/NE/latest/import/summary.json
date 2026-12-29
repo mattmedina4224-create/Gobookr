@@ -1,41 +1,40 @@
 {
  "state": "NE",
- "checked_at": "2026-12-16",
+ "checked_at": "2026-12-29",
  "candidates": 324,
  "existing_compared": 0,
- "publish": 63,
- "review": 260,
+ "publish": 62,
+ "review": 261,
  "skipped": 1,
  "enrich_existing": 0,
- "publish_with_website": 63,
- "publish_with_street": 57,
- "publish_with_phone": 54,
+ "publish_with_website": 62,
+ "publish_with_street": 56,
+ "publish_with_phone": 53,
  "review_reasons": {
   "map_only_without_website": 246,
-  "map_website_not_confirmed_live": 13,
+  "map_website_not_confirmed_live": 14,
   "school_or_training_facility": 1
  },
  "skipped_reasons": {
   "duplicate_candidate": 1
  },
  "publish_categories": {
-  "stylist": 32,
-  "barber": 8,
-  "makeup_artist": 3,
+  "stylist": 31,
+  "barber": 9,
   "spray_tan_specialist": 6,
   "nail_technician": 6,
+  "makeup_artist": 2,
   "esthetician": 1,
   "massage_therapist": 2,
   "tattoo_artist": 5
  },
  "publish_sources": {
-  "OpenStreetMap contributors": 63
+  "OpenStreetMap contributors": 62
  },
  "publish_cities": {
   "Lincoln": 35,
   "Omaha": 19,
   "Bellevue": 2,
-  "Plattsmouth": 1,
   "Columbus": 1,
   "Hastings": 1,
   "Grand Island": 1,
@@ -61,6 +60,7 @@
   "Wisner": 3,
   "Ashland": 3,
   "Nebraska City": 2,
+  "Plattsmouth": 2,
   "Wood River": 2,
   "Gretna": 2,
   "Papillon": 2,
@@ -73,7 +73,6 @@
   "Bennet": 1,
   "Holdrege": 1,
   "Beemer": 1,
-  "Plattsmouth": 1,
   "Fremont": 1,
   "Offutt Afb": 1,
   "Emerson": 1,
