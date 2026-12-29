@@ -1,10 +1,10 @@
 {
  "state": "IL",
  "census_places": 1460,
- "places_covered": 97,
- "place_coverage_pct": 6.6,
+ "places_covered": 120,
+ "place_coverage_pct": 8.2,
  "census_counties": 102,
- "counties_covered": 24,
+ "counties_covered": 29,
  "counties_uncovered": [
   "Adams County",
   "Alexander County",
@@ -39,15 +39,11 @@
   "Jasper County",
   "Jefferson County",
   "Jersey County",
-  "Jo Daviess County",
   "Johnson County",
-  "Kankakee County",
   "Knox County",
   "LaSalle County",
-  "Lawrence County",
   "Livingston County",
   "Logan County",
-  "Macon County",
   "Macoupin County",
   "Marion County",
   "Marshall County",
@@ -73,7 +69,6 @@
   "Shelby County",
   "Stark County",
   "Stephenson County",
-  "Tazewell County",
   "Union County",
   "Vermilion County",
   "Wabash County",
@@ -89,38 +84,50 @@
  "top_covered_places": [
   {
    "name": "Chicago",
-   "shops": 82
-  },
-  {
-   "name": "Naperville",
-   "shops": 36
+   "shops": 148
   },
   {
    "name": "Champaign",
-   "shops": 27
+   "shops": 61
   },
   {
-   "name": "Springfield",
-   "shops": 12
+   "name": "Naperville",
+   "shops": 50
   },
   {
    "name": "Evanston",
-   "shops": 11
+   "shops": 17
   },
   {
-   "name": "Arlington Heights",
-   "shops": 7
-  },
-  {
-   "name": "Berwyn",
-   "shops": 7
-  },
-  {
-   "name": "New Lenox",
-   "shops": 6
+   "name": "Springfield",
+   "shops": 17
   },
   {
    "name": "Peoria",
+   "shops": 12
+  },
+  {
+   "name": "Berwyn",
+   "shops": 10
+  },
+  {
+   "name": "Bloomington",
+   "shops": 9
+  },
+  {
+   "name": "Arlington Heights",
+   "shops": 8
+  },
+  {
+   "name": "Rockford",
+   "shops": 7
+  },
+  {
+   "name": "Urbana",
+   "shops": 6
+  },
+  {
+   "name": "Lombard",
    "shops": 6
   },
   {
@@ -128,7 +135,27 @@
    "shops": 5
   },
   {
-   "name": "Bloomington",
+   "name": "Niles",
+   "shops": 5
+  },
+  {
+   "name": "New Lenox",
+   "shops": 5
+  },
+  {
+   "name": "Brookfield",
+   "shops": 5
+  },
+  {
+   "name": "Oswego",
+   "shops": 5
+  },
+  {
+   "name": "Glen Carbon",
+   "shops": 5
+  },
+  {
+   "name": "Savoy",
    "shops": 5
   },
   {
@@ -136,15 +163,7 @@
    "shops": 5
   },
   {
-   "name": "Urbana",
-   "shops": 4
-  },
-  {
-   "name": "Brookfield",
-   "shops": 4
-  },
-  {
-   "name": "Oswego",
+   "name": "Yorkville",
    "shops": 4
   },
   {
@@ -152,11 +171,19 @@
    "shops": 4
   },
   {
-   "name": "Rockford",
+   "name": "Buffalo Grove",
+   "shops": 4
+  },
+  {
+   "name": "Cicero",
+   "shops": 4
+  },
+  {
+   "name": "Mahomet",
    "shops": 3
   },
   {
-   "name": "Niles",
+   "name": "Mount Prospect",
    "shops": 3
   },
   {
@@ -164,19 +191,15 @@
    "shops": 3
   },
   {
-   "name": "Yorkville",
-   "shops": 3
-  },
-  {
-   "name": "Glen Carbon",
-   "shops": 3
-  },
-  {
-   "name": "Lombard",
+   "name": "Wheaton",
    "shops": 3
   },
   {
    "name": "Park Ridge",
+   "shops": 3
+  },
+  {
+   "name": "Norridge",
    "shops": 3
   },
   {
@@ -188,63 +211,35 @@
    "shops": 3
   },
   {
-   "name": "Mahomet",
-   "shops": 2
+   "name": "Lake Zurich",
+   "shops": 3
   },
   {
-   "name": "Mount Prospect",
-   "shops": 2
+   "name": "DeKalb",
+   "shops": 3
   },
   {
-   "name": "Belvidere",
-   "shops": 2
+   "name": "Skokie",
+   "shops": 3
+  },
+  {
+   "name": "Aurora",
+   "shops": 3
   },
   {
    "name": "Homer Glen",
    "shops": 2
   },
   {
+   "name": "Glenview",
+   "shops": 2
+  },
+  {
+   "name": "Lake Forest",
+   "shops": 2
+  },
+  {
    "name": "Merrionette Park",
-   "shops": 2
-  },
-  {
-   "name": "Wauconda",
-   "shops": 2
-  },
-  {
-   "name": "Western Springs",
-   "shops": 2
-  },
-  {
-   "name": "Lisle",
-   "shops": 2
-  },
-  {
-   "name": "Wheaton",
-   "shops": 2
-  },
-  {
-   "name": "Buffalo Grove",
-   "shops": 2
-  },
-  {
-   "name": "Elgin",
-   "shops": 2
-  },
-  {
-   "name": "Savoy",
-   "shops": 2
-  },
-  {
-   "name": "Cicero",
-   "shops": 2
-  },
-  {
-   "name": "Lake Zurich",
-   "shops": 2
-  },
-  {
-   "name": "DeKalb",
    "shops": 2
   }
  ],
@@ -252,97 +247,97 @@
   {
    "name": "Pekin",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 25
+   "held_candidates": 44
   },
   {
    "name": "Des Plaines",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 14
+   "held_candidates": 16
   },
   {
    "name": "Countryside",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 13
-  },
-  {
-   "name": "Bolingbrook",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 10
-  },
-  {
-   "name": "Downers Grove",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 10
-  },
-  {
-   "name": "Normal",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 10
+   "held_candidates": 15
   },
   {
    "name": "Grayslake",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 9
+   "held_candidates": 12
+  },
+  {
+   "name": "Bolingbrook",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 11
   },
   {
    "name": "Loves Park",
    "type": "INCORPORATED PLACE",
+   "held_candidates": 11
+  },
+  {
+   "name": "Carbondale",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 9
-  },
-  {
-   "name": "Forest Park",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 8
-  },
-  {
-   "name": "Geneva",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 8
   },
   {
    "name": "Orland Hills",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 8
-  },
-  {
-   "name": "Morton",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 7
-  },
-  {
-   "name": "Roscoe",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 7
-  },
-  {
-   "name": "Waukegan",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 7
+   "held_candidates": 9
   },
   {
    "name": "Elk Grove Village",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 6
+   "held_candidates": 8
+  },
+  {
+   "name": "Waukegan",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 8
+  },
+  {
+   "name": "Woodridge",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 8
   },
   {
    "name": "Mascoutah",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 6
-  },
-  {
-   "name": "Oak Lawn",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 6
-  },
-  {
-   "name": "Oak Park",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 6
+   "held_candidates": 7
   },
   {
    "name": "Troy",
    "type": "INCORPORATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Westmont",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Galesburg",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 6
+  },
+  {
+   "name": "LaSalle",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Plano",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Alton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Bethalto",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
   },
   {
    "name": "Byron",
@@ -350,14 +345,39 @@
    "held_candidates": 5
   },
   {
-   "name": "Carbondale",
+   "name": "Carol Stream",
    "type": "INCORPORATED PLACE",
    "held_candidates": 5
   },
   {
-   "name": "Batavia",
+   "name": "Casey",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 4
+   "held_candidates": 5
+  },
+  {
+   "name": "North Riverside",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Ottawa",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Rolling Meadows",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Rosemont",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Willow Springs",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
   },
   {
    "name": "Bradley",
@@ -365,7 +385,17 @@
    "held_candidates": 4
   },
   {
-   "name": "Clarendon Hills",
+   "name": "Centreville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Flossmoor",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Frankfort",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
@@ -380,7 +410,7 @@
    "held_candidates": 4
   },
   {
-   "name": "LaSalle",
+   "name": "Lincolnwood",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
@@ -395,42 +425,32 @@
    "held_candidates": 4
   },
   {
-   "name": "Ottawa",
+   "name": "Morton Grove",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
   {
-   "name": "Palatine",
+   "name": "Rockton",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
   {
-   "name": "Plano",
+   "name": "Romeoville",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
   {
-   "name": "Rolling Meadows",
+   "name": "Round Lake Beach",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
   {
-   "name": "St. Charles",
+   "name": "Wheeling",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
   {
-   "name": "Streamwood",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "Woodridge",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "Bethalto",
+   "name": "Antioch",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
@@ -440,17 +460,22 @@
    "held_candidates": 3
   },
   {
-   "name": "Flossmoor",
+   "name": "Deer Park",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "Fox Lake",
+   "name": "Elmhurst",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "Galesburg",
+   "name": "Forsyth",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Freeport",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
@@ -465,12 +490,17 @@
    "held_candidates": 3
   },
   {
-   "name": "Indian Head Park",
+   "name": "Lake Villa",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "Joliet",
+   "name": "Lemont",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Lincolnshire",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
@@ -480,7 +510,17 @@
    "held_candidates": 3
   },
   {
-   "name": "North Riverside",
+   "name": "Marengo",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Minooka",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Peoria Heights",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
@@ -490,7 +530,22 @@
    "held_candidates": 3
   },
   {
-   "name": "Round Lake Beach",
+   "name": "Rock Island",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "South Barrington",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "South Elgin",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Sycamore",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
@@ -500,32 +555,17 @@
    "held_candidates": 3
   },
   {
-   "name": "Westmont",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Wheeling",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
    "name": "Addison",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Alton",
+   "name": "Alto Pass",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Bloomingdale",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Casey",
+   "name": "Carpentersville",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -540,7 +580,7 @@
    "held_candidates": 2
   },
   {
-   "name": "Decatur",
+   "name": "Chenoa",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -575,32 +615,22 @@
    "held_candidates": 2
   },
   {
-   "name": "Freeport",
+   "name": "Lake in the Hills",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Hinsdale",
+   "name": "Libertyville",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Lake Villa",
+   "name": "Long Grove",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Lemont",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Lincolnwood",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Marengo",
+   "name": "Macomb",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -615,17 +645,22 @@
    "held_candidates": 2
   },
   {
-   "name": "Minooka",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
    "name": "Montgomery",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Morton Grove",
+   "name": "Morrisonville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "O'Fallon",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Oak Forest",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -635,7 +670,12 @@
    "held_candidates": 2
   },
   {
-   "name": "Peoria Heights",
+   "name": "Peru",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Pontiac",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -645,27 +685,17 @@
    "held_candidates": 2
   },
   {
+   "name": "Riverside",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
    "name": "Riverton",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Rock Island",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Rockton",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Romeoville",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Rosemont",
+   "name": "Sandwich",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -690,17 +720,7 @@
    "held_candidates": 2
   },
   {
-   "name": "South Barrington",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
    "name": "South Beloit",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "South Elgin",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -710,12 +730,22 @@
    "held_candidates": 2
   },
   {
+   "name": "Tuscola",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
    "name": "Warrenville",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Willow Springs",
+   "name": "West Peoria",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Winnebago",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -725,17 +755,12 @@
    "held_candidates": 1
   },
   {
-   "name": "Alto Pass",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Antioch",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Bartlett",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Bartonville",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -750,7 +775,22 @@
    "held_candidates": 1
   },
   {
+   "name": "Benton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Berkeley",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Braidwood",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Bridgeview",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -760,17 +800,22 @@
    "held_candidates": 1
   },
   {
+   "name": "Brooklyn",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Cairo",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Carol Stream",
+   "name": "Calumet City",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Carpentersville",
+   "name": "Carmi",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -780,7 +825,7 @@
    "held_candidates": 1
   },
   {
-   "name": "Chenoa",
+   "name": "Chatham",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -820,7 +865,7 @@
    "held_candidates": 1
   },
   {
-   "name": "Elmhurst",
+   "name": "Fairmont City",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -835,12 +880,17 @@
    "held_candidates": 1
   },
   {
-   "name": "Forsyth",
+   "name": "Franklin Park",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
    "name": "Galatia",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Galena",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -875,7 +925,17 @@
    "held_candidates": 1
   },
   {
+   "name": "Homewood",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Island Lake",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Itasca",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -890,27 +950,17 @@
    "held_candidates": 1
   },
   {
-   "name": "Libertyville",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Lincolnshire",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Lockport",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Long Grove",
+   "name": "Manito",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Macomb",
+   "name": "Markham",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -930,22 +980,22 @@
    "held_candidates": 1
   },
   {
+   "name": "Monticello",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Morris",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Morrisonville",
+   "name": "Northfield",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "O'Fallon",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Oakbrook Terrace",
+   "name": "Oak Brook",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -955,12 +1005,7 @@
    "held_candidates": 1
   },
   {
-   "name": "Peru",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Pontiac",
+   "name": "Pleasant Hill",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -970,12 +1015,12 @@
    "held_candidates": 1
   },
   {
-   "name": "Red Bud",
+   "name": "Princeton",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Riverside",
+   "name": "Red Bud",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -991,11 +1036,6 @@
   },
   {
    "name": "Round Lake Park",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Sandwich",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -1025,7 +1065,7 @@
    "held_candidates": 1
   },
   {
-   "name": "Sycamore",
+   "name": "Taylorville",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -1036,11 +1076,6 @@
   },
   {
    "name": "Tremont",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Tuscola",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -1080,6 +1115,6 @@
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 1197,
+ "uncovered_places_without_candidates": 1166,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
