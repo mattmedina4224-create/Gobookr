@@ -1,0 +1,186 @@
+{
+ "state": "ID",
+ "census_places": 237,
+ "places_covered": 16,
+ "place_coverage_pct": 6.8,
+ "census_counties": 44,
+ "counties_covered": 13,
+ "counties_uncovered": [
+  "Adams County",
+  "Bear Lake County",
+  "Benewah County",
+  "Bingham County",
+  "Boise County",
+  "Boundary County",
+  "Butte County",
+  "Camas County",
+  "Caribou County",
+  "Cassia County",
+  "Clark County",
+  "Clearwater County",
+  "Custer County",
+  "Elmore County",
+  "Franklin County",
+  "Fremont County",
+  "Gem County",
+  "Gooding County",
+  "Idaho County",
+  "Jefferson County",
+  "Lemhi County",
+  "Lewis County",
+  "Lincoln County",
+  "Madison County",
+  "Minidoka County",
+  "Oneida County",
+  "Owyhee County",
+  "Payette County",
+  "Teton County",
+  "Valley County",
+  "Washington County"
+ ],
+ "communities_outside_census_places": [
+  {
+   "city": "Boise",
+   "shops": 19
+  },
+  {
+   "city": "Ppocatello",
+   "shops": 1
+  }
+ ],
+ "top_covered_places": [
+  {
+   "name": "Meridian",
+   "shops": 14
+  },
+  {
+   "name": "Coeur d'Alene",
+   "shops": 12
+  },
+  {
+   "name": "Nampa",
+   "shops": 6
+  },
+  {
+   "name": "Lewiston",
+   "shops": 3
+  },
+  {
+   "name": "Pocatello",
+   "shops": 1
+  },
+  {
+   "name": "Star",
+   "shops": 1
+  },
+  {
+   "name": "Idaho Falls",
+   "shops": 1
+  },
+  {
+   "name": "Jerome",
+   "shops": 1
+  },
+  {
+   "name": "Post Falls",
+   "shops": 1
+  },
+  {
+   "name": "Twin Falls",
+   "shops": 1
+  },
+  {
+   "name": "Ammon",
+   "shops": 1
+  },
+  {
+   "name": "Moscow",
+   "shops": 1
+  },
+  {
+   "name": "Sandpoint",
+   "shops": 1
+  },
+  {
+   "name": "Ketchum",
+   "shops": 1
+  },
+  {
+   "name": "Priest River",
+   "shops": 1
+  },
+  {
+   "name": "Kellogg",
+   "shops": 1
+  }
+ ],
+ "uncovered_places_with_held_candidates": [
+  {
+   "name": "Eagle",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 10
+  },
+  {
+   "name": "Kuna",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Middleton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Montpelier",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Caldwell",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Hayden",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "American Falls",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Garden City",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "McCall",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Parker",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Rathdrum",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Rigby",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Wallace",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  }
+ ],
+ "uncovered_places_without_candidates": 208,
+ "source": "U.S. Census Bureau 2020 place-by-county and county code files"
+}
