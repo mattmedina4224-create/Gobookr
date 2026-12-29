@@ -1,8 +1,8 @@
 {
  "state": "HI",
  "census_places": 161,
- "places_covered": 14,
- "place_coverage_pct": 8.7,
+ "places_covered": 19,
+ "place_coverage_pct": 11.8,
  "census_counties": 5,
  "counties_covered": 4,
  "counties_uncovered": [
@@ -11,37 +11,53 @@
  "communities_outside_census_places": [
   {
    "city": "Honolulu",
-   "shops": 3
+   "shops": 15
   },
   {
    "city": "Mililani",
    "shops": 2
+  },
+  {
+   "city": "Kailua-Kona",
+   "shops": 1
+  },
+  {
+   "city": "Kamuela",
+   "shops": 1
   }
  ],
  "top_covered_places": [
   {
-   "name": "Pearl City",
-   "shops": 3
-  },
-  {
    "name": "Aiea",
-   "shops": 3
-  },
-  {
-   "name": "Laie",
-   "shops": 1
+   "shops": 10
   },
   {
    "name": "Hilo",
-   "shops": 1
+   "shops": 9
+  },
+  {
+   "name": "Pearl City",
+   "shops": 5
+  },
+  {
+   "name": "Lahaina",
+   "shops": 4
+  },
+  {
+   "name": "Laie",
+   "shops": 2
   },
   {
    "name": "Waipahu",
-   "shops": 1
+   "shops": 2
   },
   {
    "name": "Makawao",
-   "shops": 1
+   "shops": 2
+  },
+  {
+   "name": "Kapolei",
+   "shops": 2
   },
   {
    "name": "Lihue",
@@ -52,15 +68,23 @@
    "shops": 1
   },
   {
-   "name": "Ko Olina",
+   "name": "Waianae",
    "shops": 1
   },
   {
-   "name": "Kapolei",
+   "name": "Ewa Beach",
    "shops": 1
   },
   {
-   "name": "Urban Honolulu",
+   "name": "Pukalani",
+   "shops": 1
+  },
+  {
+   "name": "Kailua",
+   "shops": 1
+  },
+  {
+   "name": "Wahiawa",
    "shops": 1
   },
   {
@@ -68,37 +92,61 @@
    "shops": 1
   },
   {
+   "name": "Urban Honolulu",
+   "shops": 1
+  },
+  {
    "name": "Hawi",
    "shops": 1
   },
   {
-   "name": "Lahaina",
+   "name": "Waialua",
    "shops": 1
   }
  ],
  "uncovered_places_with_held_candidates": [
   {
-   "name": "Wahiawa",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 14
-  },
-  {
    "name": "East Honolulu",
    "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "Kailua",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 4
+   "held_candidates": 6
   },
   {
    "name": "Kaneohe",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Haleiwa",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Paia",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Waimea",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Kapaa",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Koloa",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 3
   },
   {
    "name": "Halawa",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Kapalua",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 2
   },
@@ -109,11 +157,6 @@
   },
   {
    "name": "Captain Cook",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Haleiwa",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
@@ -133,17 +176,17 @@
    "held_candidates": 1
   },
   {
-   "name": "Kapaa",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Kapalua",
+   "name": "Kalaheo",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
    "name": "Kealakekua",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Ko Olina",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
@@ -158,12 +201,17 @@
    "held_candidates": 1
   },
   {
+   "name": "Napili-Honokowai",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Olinda",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Paia",
+   "name": "Poipu",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
@@ -178,6 +226,6 @@
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 127,
+ "uncovered_places_without_candidates": 118,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
