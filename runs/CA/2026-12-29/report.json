@@ -1,0 +1,57 @@
+{
+ "state": "CA",
+ "state_name": "California",
+ "wave": 2,
+ "created_at": "2026-12-29T17:39:57.587Z",
+ "staging_only": true,
+ "sources": [
+  {
+   "name": "OpenStreetMap (Overpass)",
+   "url": "https://overpass-api.de/api/interpreter",
+   "status": "processed",
+   "records": 11908,
+   "parts_ok": 4,
+   "parts_total": 4
+  },
+  {
+   "name": "U.S. Census Geocoder (place containing map point)",
+   "url": "https://geocoding.geo.census.gov/",
+   "status": "processed",
+   "records": 3968
+  }
+ ],
+ "license_records_scanned": 0,
+ "licensed_active_candidates": 0,
+ "license_dropped": null,
+ "license_fields": null,
+ "license_shop_types": [],
+ "license_type_counts": [],
+ "license_type_lookup": [],
+ "census_city_lookup": {
+  "attempted": 4000,
+  "filled": 3968,
+  "failed": 0
+ },
+ "mapped_beauty_places": 11908,
+ "overpass_endpoint": "https://overpass-api.de/api/interpreter",
+ "total_candidates": 11111,
+ "with_websites": 2543,
+ "category_counts": {
+  "hair": 5277,
+  "barber": 999,
+  "nails": 2285,
+  "waxing": 187,
+  "skincare": 277,
+  "salon_suites": 42,
+  "brows": 121,
+  "makeup": 306,
+  "lashes": 162,
+  "spray_tanning": 87,
+  "massage": 954,
+  "permanent_makeup": 5,
+  "tattoo": 409
+ },
+ "errors": [],
+ "note": "A license record or map listing alone does not prove a business is open. The importer publishes only rows that meet its rules; the rest are held.",
+ "attribution": "OpenStreetMap data © OpenStreetMap contributors (ODbL, https://www.openstreetmap.org/copyright). Licensing data from the listed state open-data portals."
+}
