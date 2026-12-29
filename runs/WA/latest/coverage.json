@@ -39,15 +39,19 @@
  "top_covered_places": [
   {
    "name": "Seattle",
-   "shops": 375
+   "shops": 396
   },
   {
    "name": "Vancouver",
-   "shops": 59
+   "shops": 58
   },
   {
    "name": "Bellingham",
    "shops": 34
+  },
+  {
+   "name": "Bremerton",
+   "shops": 26
   },
   {
    "name": "Bellevue",
@@ -58,39 +62,35 @@
    "shops": 23
   },
   {
-   "name": "Bremerton",
-   "shops": 23
-  },
-  {
    "name": "Redmond",
-   "shops": 14
-  },
-  {
-   "name": "Lynnwood",
-   "shops": 10
+   "shops": 13
   },
   {
    "name": "Everett",
    "shops": 10
   },
   {
-   "name": "Renton",
-   "shops": 9
-  },
-  {
    "name": "Tacoma",
    "shops": 9
-  },
-  {
-   "name": "Camas",
-   "shops": 8
   },
   {
    "name": "Mount Vernon",
    "shops": 8
   },
   {
-   "name": "Issaquah",
+   "name": "Spokane",
+   "shops": 8
+  },
+  {
+   "name": "Renton",
+   "shops": 8
+  },
+  {
+   "name": "Camas",
+   "shops": 7
+  },
+  {
+   "name": "Lynnwood",
    "shops": 7
   },
   {
@@ -102,11 +102,15 @@
    "shops": 7
   },
   {
+   "name": "Issaquah",
+   "shops": 6
+  },
+  {
    "name": "Woodinville",
    "shops": 6
   },
   {
-   "name": "Spokane",
+   "name": "Spokane Valley",
    "shops": 6
   },
   {
@@ -114,20 +118,8 @@
    "shops": 5
   },
   {
-   "name": "South Hill",
+   "name": "Kent",
    "shops": 5
-  },
-  {
-   "name": "Spokane Valley",
-   "shops": 5
-  },
-  {
-   "name": "Tukwila",
-   "shops": 4
-  },
-  {
-   "name": "Burien",
-   "shops": 4
   },
   {
    "name": "Olympia",
@@ -138,11 +130,7 @@
    "shops": 4
   },
   {
-   "name": "Shoreline",
-   "shops": 4
-  },
-  {
-   "name": "Kent",
+   "name": "Kennewick",
    "shops": 4
   },
   {
@@ -150,11 +138,19 @@
    "shops": 4
   },
   {
-   "name": "Lacey",
+   "name": "South Hill",
    "shops": 4
   },
   {
    "name": "Pullman",
+   "shops": 3
+  },
+  {
+   "name": "Tukwila",
+   "shops": 3
+  },
+  {
+   "name": "Burien",
    "shops": 3
   },
   {
@@ -171,6 +167,14 @@
   },
   {
    "name": "Anacortes",
+   "shops": 3
+  },
+  {
+   "name": "Shoreline",
+   "shops": 3
+  },
+  {
+   "name": "Lacey",
    "shops": 3
   },
   {
@@ -191,10 +195,6 @@
   },
   {
    "name": "Lakewood",
-   "shops": 2
-  },
-  {
-   "name": "Ridgefield",
    "shops": 2
   }
  ],
@@ -260,6 +260,11 @@
    "held_candidates": 11
   },
   {
+   "name": "Fairwood",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 10
+  },
+  {
    "name": "SeaTac",
    "type": "INCORPORATED PLACE",
    "held_candidates": 10
@@ -267,11 +272,6 @@
   {
    "name": "Centralia",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 9
-  },
-  {
-   "name": "Fairwood",
-   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 9
   },
   {
@@ -283,6 +283,16 @@
    "name": "Port Townsend",
    "type": "INCORPORATED PLACE",
    "held_candidates": 9
+  },
+  {
+   "name": "Chelan",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 8
+  },
+  {
+   "name": "Colville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 8
   },
   {
    "name": "East Wenatchee",
@@ -335,17 +345,17 @@
    "held_candidates": 7
   },
   {
-   "name": "Chelan",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 6
-  },
-  {
-   "name": "Colville",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 6
+   "name": "Vashon",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 7
   },
   {
    "name": "Forks",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Kelso",
    "type": "INCORPORATED PLACE",
    "held_candidates": 6
   },
@@ -370,17 +380,22 @@
    "held_candidates": 5
   },
   {
+   "name": "Chewelah",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Country Homes",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 5
+  },
+  {
    "name": "Elma",
    "type": "INCORPORATED PLACE",
    "held_candidates": 5
   },
   {
    "name": "Fife",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 5
-  },
-  {
-   "name": "Kelso",
    "type": "INCORPORATED PLACE",
    "held_candidates": 5
   },
@@ -400,12 +415,22 @@
    "held_candidates": 5
   },
   {
+   "name": "Airway Heights",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
    "name": "Blaine",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
   {
    "name": "Buckley",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "College Place",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
   },
@@ -417,11 +442,6 @@
   {
    "name": "Edgewood",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "Five Corners",
-   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 4
   },
   {
@@ -445,14 +465,19 @@
    "held_candidates": 4
   },
   {
+   "name": "Tonasket",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
    "name": "Town and Country",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 4
   },
   {
-   "name": "Airway Heights",
+   "name": "West Richland",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 3
+   "held_candidates": 4
   },
   {
    "name": "Alderwood Manor",
@@ -462,21 +487,6 @@
   {
    "name": "Cashmere",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Chewelah",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "College Place",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Country Homes",
-   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 3
   },
   {
@@ -500,6 +510,11 @@
    "held_candidates": 3
   },
   {
+   "name": "Ritzville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
    "name": "Rochester",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 3
@@ -510,18 +525,8 @@
    "held_candidates": 3
   },
   {
-   "name": "Tonasket",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
    "name": "Union Hill-Novelty Hill",
    "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "West Richland",
-   "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
   {
@@ -595,6 +600,11 @@
    "held_candidates": 2
   },
   {
+   "name": "Leavenworth",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
    "name": "McCleary",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
@@ -621,11 +631,6 @@
   },
   {
    "name": "Rainier",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Ritzville",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -741,11 +746,6 @@
   },
   {
    "name": "Kettle Falls",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Leavenworth",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -885,6 +885,11 @@
    "held_candidates": 1
   },
   {
+   "name": "Twisp",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Vader",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
@@ -925,6 +930,6 @@
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 403,
+ "uncovered_places_without_candidates": 402,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
