@@ -1,10 +1,10 @@
 {
  "state": "WY",
  "census_places": 204,
- "places_covered": 5,
- "place_coverage_pct": 2.5,
+ "places_covered": 9,
+ "place_coverage_pct": 4.4,
  "census_counties": 23,
- "counties_covered": 5,
+ "counties_covered": 8,
  "counties_uncovered": [
   "Albany County",
   "Big Horn County",
@@ -14,13 +14,10 @@
   "Goshen County",
   "Hot Springs County",
   "Johnson County",
-  "Lincoln County",
   "Niobrara County",
-  "Park County",
   "Platte County",
   "Sheridan County",
   "Sweetwater County",
-  "Teton County",
   "Uinta County",
   "Washakie County",
   "Weston County"
@@ -29,22 +26,38 @@
  "top_covered_places": [
   {
    "name": "Gillette",
-   "shops": 5
+   "shops": 7
   },
   {
    "name": "Cheyenne",
-   "shops": 4
+   "shops": 5
+  },
+  {
+   "name": "Afton",
+   "shops": 2
+  },
+  {
+   "name": "Jackson",
+   "shops": 2
   },
   {
    "name": "Casper",
    "shops": 2
   },
   {
-   "name": "Pinedale",
+   "name": "Cody",
+   "shops": 1
+  },
+  {
+   "name": "Wilson",
    "shops": 1
   },
   {
    "name": "Riverton",
+   "shops": 1
+  },
+  {
+   "name": "Pinedale",
    "shops": 1
   }
  ],
@@ -52,22 +65,22 @@
   {
    "name": "Laramie",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 8
-  },
-  {
-   "name": "Afton",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "Jackson",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 4
+   "held_candidates": 15
   },
   {
    "name": "Thayne",
    "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Rock Springs",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 3
+  },
+  {
+   "name": "Kemmerer",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
   },
   {
    "name": "Lander",
@@ -76,11 +89,6 @@
   },
   {
    "name": "Lusk",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Rock Springs",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -95,12 +103,17 @@
    "held_candidates": 1
   },
   {
-   "name": "Cody",
+   "name": "Dayton",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Kemmerer",
+   "name": "Moose Wilson Road",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Saratoga",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -110,6 +123,6 @@
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 187,
+ "uncovered_places_without_candidates": 183,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
