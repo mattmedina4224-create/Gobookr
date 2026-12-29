@@ -2,7 +2,7 @@
  "state": "TX",
  "state_name": "Texas",
  "wave": 2,
- "created_at": "2026-12-24T15:10:38.205Z",
+ "created_at": "2026-12-29T17:40:51.381Z",
  "staging_only": true,
  "sources": [
   {
@@ -15,7 +15,7 @@
    "name": "OpenStreetMap (Overpass)",
    "url": "https://overpass-api.de/api/interpreter",
    "status": "processed",
-   "records": 6151,
+   "records": 6180,
    "parts_ok": 4,
    "parts_total": 4
   },
@@ -23,7 +23,7 @@
    "name": "U.S. Census Geocoder (place containing map point)",
    "url": "https://geocoding.geo.census.gov/",
    "status": "processed",
-   "records": 2307
+   "records": 2314
   }
  ],
  "license_records_scanned": 58163,
@@ -73,28 +73,28 @@
  ],
  "license_type_lookup": [],
  "census_city_lookup": {
-  "attempted": 2421,
-  "filled": 2307,
+  "attempted": 2428,
+  "filled": 2314,
   "failed": 0
  },
- "mapped_beauty_places": 6151,
+ "mapped_beauty_places": 6180,
  "overpass_endpoint": "https://overpass-api.de/api/interpreter",
- "total_candidates": 62009,
- "with_websites": 1440,
+ "total_candidates": 62032,
+ "with_websites": 1446,
  "category_counts": {
   "shop_category_review": 18923,
-  "hair": 25498,
-  "nails": 4138,
-  "skincare": 1434,
+  "hair": 25506,
+  "nails": 4142,
+  "skincare": 1435,
   "salon_suites": 612,
-  "brows": 455,
+  "brows": 456,
   "lashes": 1556,
   "waxing": 756,
-  "massage": 577,
+  "massage": 581,
   "permanent_makeup": 24,
   "makeup": 418,
-  "barber": 7271,
-  "tattoo": 245,
+  "barber": 7274,
+  "tattoo": 247,
   "spray_tanning": 102
  },
  "errors": [],
