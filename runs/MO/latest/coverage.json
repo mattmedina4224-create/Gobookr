@@ -1,10 +1,10 @@
 {
  "state": "MO",
  "census_places": 1081,
- "places_covered": 39,
- "place_coverage_pct": 3.6,
+ "places_covered": 51,
+ "place_coverage_pct": 4.7,
  "census_counties": 115,
- "counties_covered": 30,
+ "counties_covered": 34,
  "counties_uncovered": [
   "Adair County",
   "Andrew County",
@@ -41,7 +41,6 @@
   "Howard County",
   "Howell County",
   "Iron County",
-  "Johnson County",
   "Knox County",
   "Laclede County",
   "Lawrence County",
@@ -57,17 +56,14 @@
   "Moniteau County",
   "Monroe County",
   "Montgomery County",
-  "Morgan County",
   "New Madrid County",
   "Oregon County",
   "Osage County",
   "Ozark County",
   "Pemiscot County",
   "Perry County",
-  "Pettis County",
   "Pike County",
   "Polk County",
-  "Pulaski County",
   "Putnam County",
   "Randolph County",
   "Ray County",
@@ -92,30 +88,51 @@
   "Worth County",
   "Wright County"
  ],
- "communities_outside_census_places": [],
+ "communities_outside_census_places": [
+  {
+   "city": "Ridgedale",
+   "shops": 1
+  }
+ ],
  "top_covered_places": [
   {
    "name": "Kansas City",
-   "shops": 36
+   "shops": 48
   },
   {
    "name": "St. Louis",
-   "shops": 5
-  },
-  {
-   "name": "Springfield",
-   "shops": 4
-  },
-  {
-   "name": "St. Peters",
-   "shops": 4
+   "shops": 18
   },
   {
    "name": "Columbia",
-   "shops": 4
+   "shops": 12
+  },
+  {
+   "name": "Springfield",
+   "shops": 10
+  },
+  {
+   "name": "St. Peters",
+   "shops": 9
+  },
+  {
+   "name": "Wentzville",
+   "shops": 6
+  },
+  {
+   "name": "O'Fallon",
+   "shops": 5
+  },
+  {
+   "name": "Arnold",
+   "shops": 5
   },
   {
    "name": "Blue Springs",
+   "shops": 5
+  },
+  {
+   "name": "Creve Coeur",
    "shops": 4
   },
   {
@@ -123,7 +140,7 @@
    "shops": 3
   },
   {
-   "name": "Creve Coeur",
+   "name": "Washington",
    "shops": 3
   },
   {
@@ -143,19 +160,23 @@
    "shops": 3
   },
   {
-   "name": "Washington",
+   "name": "Florissant",
+   "shops": 3
+  },
+  {
+   "name": "Chesterfield",
+   "shops": 3
+  },
+  {
+   "name": "Jefferson City",
    "shops": 2
   },
   {
-   "name": "O'Fallon",
+   "name": "Branson",
    "shops": 2
   },
   {
-   "name": "Wentzville",
-   "shops": 2
-  },
-  {
-   "name": "Arnold",
+   "name": "Independence",
    "shops": 2
   },
   {
@@ -163,31 +184,27 @@
    "shops": 2
   },
   {
-   "name": "Jefferson City",
-   "shops": 1
+   "name": "Liberty",
+   "shops": 2
   },
   {
-   "name": "Branson",
-   "shops": 1
+   "name": "Sedalia",
+   "shops": 2
+  },
+  {
+   "name": "Riverside",
+   "shops": 2
   },
   {
    "name": "Clayton",
    "shops": 1
   },
   {
-   "name": "Florissant",
+   "name": "Twin Oaks",
    "shops": 1
   },
   {
    "name": "Osage Beach",
-   "shops": 1
-  },
-  {
-   "name": "Ozark",
-   "shops": 1
-  },
-  {
-   "name": "Independence",
    "shops": 1
   },
   {
@@ -231,23 +248,11 @@
    "shops": 1
   },
   {
-   "name": "Rolla",
+   "name": "Bridgeton",
    "shops": 1
   },
   {
-   "name": "Grain Valley",
-   "shops": 1
-  },
-  {
-   "name": "Liberty",
-   "shops": 1
-  },
-  {
-   "name": "Maryville",
-   "shops": 1
-  },
-  {
-   "name": "Riverside",
+   "name": "Grandview",
    "shops": 1
   }
  ],
@@ -255,41 +260,81 @@
   {
    "name": "Overland",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 14
+   "held_candidates": 17
   },
   {
    "name": "Kearney",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 12
+   "held_candidates": 13
+  },
+  {
+   "name": "Excelsior Springs",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 11
   },
   {
    "name": "Gladstone",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 8
+   "held_candidates": 10
   },
   {
    "name": "St. Ann",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 8
+   "held_candidates": 10
+  },
+  {
+   "name": "Kirksville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 9
   },
   {
    "name": "West Plains",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 7
+   "held_candidates": 9
   },
   {
    "name": "Boonville",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 5
+   "held_candidates": 8
   },
   {
    "name": "Brookfield",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 4
+   "held_candidates": 7
   },
   {
-   "name": "Carthage",
+   "name": "Olivette",
    "type": "INCORPORATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "University City",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Ellisville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Maplewood",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "North Kansas City",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Oakville",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Affton",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 4
   },
   {
@@ -298,32 +343,42 @@
    "held_candidates": 4
   },
   {
-   "name": "Maplewood",
+   "name": "Ballwin",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 4
+   "held_candidates": 3
   },
   {
-   "name": "North Kansas City",
+   "name": "Bellefontaine Neighbors",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 4
+   "held_candidates": 3
   },
   {
-   "name": "Olivette",
+   "name": "Carthage",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 4
+   "held_candidates": 3
   },
   {
-   "name": "Union",
+   "name": "Chillicothe",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 4
+   "held_candidates": 3
   },
   {
-   "name": "University City",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 4
+   "name": "Concord",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 3
   },
   {
-   "name": "Kirksville",
+   "name": "High Ridge",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Kirkwood",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Louisiana",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
@@ -338,9 +393,14 @@
    "held_candidates": 3
   },
   {
-   "name": "Bellefontaine Neighbors",
+   "name": "Poplar Bluff",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 2
+   "held_candidates": 3
+  },
+  {
+   "name": "Winfield",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
   },
   {
    "name": "Breckenridge Hills",
@@ -348,12 +408,47 @@
    "held_candidates": 2
   },
   {
-   "name": "Chillicothe",
+   "name": "Buffalo",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Ellisville",
+   "name": "Camdenton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Caruthersville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Crystal City",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Elsberry",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Eureka",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Fredericktown",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Fulton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Hallsville",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -373,17 +468,12 @@
    "held_candidates": 2
   },
   {
-   "name": "Louisiana",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
    "name": "Maitland",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Manchester",
+   "name": "Maryland Heights",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -393,12 +483,17 @@
    "held_candidates": 2
   },
   {
+   "name": "Nixa",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
    "name": "Peculiar",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Poplar Bluff",
+   "name": "Raytown",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -408,22 +503,37 @@
    "held_candidates": 2
   },
   {
-   "name": "Winfield",
+   "name": "St. Clair",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Ballwin",
+   "name": "St. James",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Warrenton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Wildwood",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Willow Springs",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Buckner",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
    "name": "Butler",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Camdenton",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -438,12 +548,7 @@
    "held_candidates": 1
   },
   {
-   "name": "Concord",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Crystal City",
+   "name": "De Soto",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -458,22 +563,12 @@
    "held_candidates": 1
   },
   {
-   "name": "Elsberry",
+   "name": "Ferguson",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Eureka",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Fulton",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Grandview",
+   "name": "Festus",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -484,11 +579,6 @@
   },
   {
    "name": "Greenfield",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Hallsville",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -508,12 +598,12 @@
    "held_candidates": 1
   },
   {
-   "name": "High Ridge",
-   "type": "CENSUS DESIGNATED PLACE",
+   "name": "Humansville",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Humansville",
+   "name": "Knob Noster",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -529,6 +619,11 @@
   },
   {
    "name": "Marlborough",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Marshall",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -553,18 +648,18 @@
    "held_candidates": 1
   },
   {
-   "name": "Nixa",
+   "name": "Monett",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Oakville",
-   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
    "name": "Old Jamestown",
    "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Ozark",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
@@ -574,11 +669,6 @@
   },
   {
    "name": "Raymore",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Raytown",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -598,8 +688,18 @@
    "held_candidates": 1
   },
   {
+   "name": "Rogersville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Salem",
    "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Sappington",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
@@ -613,7 +713,12 @@
    "held_candidates": 1
   },
   {
-   "name": "St. James",
+   "name": "Shell Knob",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Shrewsbury",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -623,12 +728,17 @@
    "held_candidates": 1
   },
   {
-   "name": "Troy",
+   "name": "Town and Country",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Twin Oaks",
+   "name": "Trenton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Troy",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -638,22 +748,7 @@
    "held_candidates": 1
   },
   {
-   "name": "Warrensburg",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Warrenton",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Wildwood",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Willow Springs",
+   "name": "Webster Groves",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -663,6 +758,6 @@
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 960,
+ "uncovered_places_without_candidates": 930,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
