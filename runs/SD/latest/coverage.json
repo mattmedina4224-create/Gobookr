@@ -1,16 +1,15 @@
 {
  "state": "SD",
  "census_places": 484,
- "places_covered": 10,
- "place_coverage_pct": 2.1,
+ "places_covered": 14,
+ "place_coverage_pct": 2.9,
  "census_counties": 66,
- "counties_covered": 11,
+ "counties_covered": 13,
  "counties_uncovered": [
   "Aurora County",
   "Beadle County",
   "Bennett County",
   "Bon Homme County",
-  "Brown County",
   "Brule County",
   "Buffalo County",
   "Butte County",
@@ -20,7 +19,6 @@
   "Clay County",
   "Corson County",
   "Custer County",
-  "Davison County",
   "Day County",
   "Dewey County",
   "Douglas County",
@@ -65,16 +63,32 @@
  "communities_outside_census_places": [],
  "top_covered_places": [
   {
-   "name": "Sioux Falls",
-   "shops": 7
+   "name": "Rapid City",
+   "shops": 12
   },
   {
-   "name": "Rapid City",
-   "shops": 6
+   "name": "Sioux Falls",
+   "shops": 10
   },
   {
    "name": "Brookings",
+   "shops": 3
+  },
+  {
+   "name": "Mitchell",
    "shops": 2
+  },
+  {
+   "name": "Aberdeen",
+   "shops": 1
+  },
+  {
+   "name": "Baltic",
+   "shops": 1
+  },
+  {
+   "name": "Brandon",
+   "shops": 1
   },
   {
    "name": "Parkston",
@@ -107,9 +121,39 @@
  ],
  "uncovered_places_with_held_candidates": [
   {
-   "name": "Aberdeen",
+   "name": "Milbank",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 8
+  },
+  {
+   "name": "Vermillion",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 8
+  },
+  {
+   "name": "Belle Fourche",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Spearfish",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Groton",
    "type": "INCORPORATED PLACE",
    "held_candidates": 4
+  },
+  {
+   "name": "Yankton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Madison",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
   },
   {
    "name": "Pierre",
@@ -117,22 +161,17 @@
    "held_candidates": 3
   },
   {
-   "name": "Vermillion",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Spearfish",
+   "name": "Chamberlain",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Belle Fourche",
+   "name": "Garretson",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 1
+   "held_candidates": 2
   },
   {
-   "name": "Garretson",
+   "name": "Alcester",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -142,12 +181,22 @@
    "held_candidates": 1
   },
   {
-   "name": "Madison",
+   "name": "Lake Norden",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Mitchell",
+   "name": "Lake Preston",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Lemmon",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Miller",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -155,13 +204,8 @@
    "name": "Warner",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
-  },
-  {
-   "name": "Yankton",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 463,
+ "uncovered_places_without_candidates": 453,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
