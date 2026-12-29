@@ -1,100 +1,152 @@
 {
+ "https://familycutswv.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 55
+ },
+ "https://nikkivisions.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 158
+ },
+ "https://hairworks.biz/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 202
+ },
+ "https://www.fresha.com/a/jacquis-parkersburg-1707-saint-marys-avenue-dmkdpbuh": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.fresha.com/",
+  "ms": 306
+ },
+ "https://salty-cuts--erobertandrews2.replit.app/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 401
+ },
+ "https://cristalloblusalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 443
+ },
+ "https://danyalebrooke.setmore.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 477
+ },
  "https://www.euforiawv.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 90
+  "ms": 177
+ },
+ "https://www.tommysbarbershop.com/haircut-services": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 464
  },
  "http://www.mackadoos.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 268
+  "ms": 382
  },
- "https://lavishsalonwv.com/": {
+ "https://groomtherapyrio.square.site/": {
   "status": "live",
   "http_status": 200,
-  "ms": 274
+  "ms": 579
  },
  "https://www.ulta.com/stores/bridgeport-wv-1179": {
   "status": "live",
   "http_status": 200,
-  "ms": 311
+  "ms": 472
  },
  "https://www.ulta.com/stores/charleston-wv-561": {
   "status": "live",
   "http_status": 200,
-  "ms": 312
+  "ms": 323
  },
- "https://www.ulta.com/stores/vienna-wv-1321": {
+ "https://lavishsalonwv.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 456
- },
- "https://locations.waxcenter.com/wv/morgantown/morgantown-0589.html": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 383
- },
- "https://www.theglowroom.vip/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 541
- },
- "https://boomtowntattoowv.business.site/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 236
+  "ms": 332
  },
  "https://wvcsbc.net/": {
   "status": "live",
   "http_status": 200,
-  "ms": 558
+  "ms": 413
+ },
+ "https://www.ulta.com/stores/vienna-wv-1321": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 378
+ },
+ "https://www.ulta.com/stores/beckley-wv-749": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 442
+ },
+ "https://imaginemedispas.com/": {
+  "status": "error",
+  "error": "UND_ERR_SOCKET",
+  "ms": 306
+ },
+ "https://boomtowntattoowv.business.site/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 354
  },
  "https://www.ulta.com/stores/martinsburg-wv-633": {
   "status": "live",
   "http_status": 200,
-  "ms": 297
+  "ms": 506
+ },
+ "https://locations.waxcenter.com/wv/morgantown/morgantown-0589.html": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 651
  },
  "https://drawinattention.com/": {
   "status": "blocked",
   "http_status": 403,
   "final_url": "https://www.hugedomains.com/domain_profile.cfm?d=drawinattention.com",
-  "ms": 123
+  "ms": 420
  },
  "https://wildzerostudios.com/home.html": {
   "status": "live",
   "http_status": 200,
-  "ms": 118
- },
- "https://www.ulta.com/stores/beckley-wv-749": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 365
- },
- "https://imaginemedispas.com/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 323
+  "ms": 428
  },
  "https://www.chasehyson.com/the-mindbody-center": {
   "status": "dead",
   "http_status": 404,
-  "ms": 140
+  "ms": 454
+ },
+ "https://www.theglowroom.vip/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1021
+ },
+ "https://www.routinekneads.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 362
  },
  "http://bodylogicclinic.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "http://www.bodylogicclinic.com/",
-  "ms": 213
+  "ms": 382
  },
- "https://www.routinekneads.com/": {
+ "http://pattysartspot.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 225
+  "final_url": "https://pattysartspot.com/",
+  "ms": 536
  },
  "https://goodbyehorsesmorgantown.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://infolunastop1.com/",
-  "ms": 566
+  "ms": 770
  }
 }
