@@ -1,39 +1,39 @@
 {
  "state": "VT",
- "checked_at": "2026-12-22",
+ "checked_at": "2026-12-29",
  "candidates": 169,
  "existing_compared": 0,
- "publish": 43,
- "review": 126,
+ "publish": 40,
+ "review": 129,
  "skipped": 0,
  "enrich_existing": 0,
- "publish_with_website": 43,
- "publish_with_street": 40,
- "publish_with_phone": 32,
+ "publish_with_website": 40,
+ "publish_with_street": 37,
+ "publish_with_phone": 30,
  "review_reasons": {
   "map_only_without_website": 109,
-  "map_website_not_confirmed_live": 12,
+  "map_website_not_confirmed_live": 15,
   "missing_city": 5
  },
  "skipped_reasons": {},
  "publish_categories": {
-  "stylist": 28,
+  "stylist": 27,
   "barber": 2,
-  "massage_therapist": 5,
+  "massage_therapist": 4,
   "eyelash_technician": 1,
   "nail_technician": 1,
   "makeup_artist": 1,
-  "tattoo_artist": 5
+  "tattoo_artist": 4
  },
  "publish_sources": {
-  "OpenStreetMap contributors": 43
+  "OpenStreetMap contributors": 40
  },
  "publish_cities": {
   "Burlington": 9,
-  "White River Junction": 8,
+  "White River Junction": 7,
   "South Burlington": 5,
-  "Montpelier": 3,
   "Essex Junction": 3,
+  "Montpelier": 2,
   "Middlebury": 2,
   "Quechee": 2,
   "Manchester Center": 2,
@@ -43,14 +43,13 @@
   "Colchester": 1,
   "Windsor": 1,
   "Hardwick": 1,
-  "Milton": 1,
-  "Essex": 1
+  "Milton": 1
  },
  "review_cities": {
   "Burlington": 23,
   "South Burlington": 15,
   "Barre": 12,
-  "Montpelier": 8,
+  "Montpelier": 9,
   "Essex Junction": 7,
   "Middlebury": 5,
   "(no city)": 5,
@@ -65,6 +64,7 @@
   "Rutland": 2,
   "Waterbury": 2,
   "Norwich": 2,
+  "White River Junction": 2,
   "Quechee": 2,
   "Milton": 2,
   "Vergennes": 2,
@@ -72,11 +72,11 @@
   "Derby Line": 1,
   "Windsor": 1,
   "Hartland": 1,
-  "White River Junction": 1,
   "Northfield": 1,
   "North Clarendon": 1,
   "Proctorsville": 1,
   "Shelburne": 1,
+  "Essex": 1,
   "Montgomery Center": 1,
   "Woodstock": 1
  },
