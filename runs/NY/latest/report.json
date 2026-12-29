@@ -2,20 +2,20 @@
  "state": "NY",
  "state_name": "New York",
  "wave": 2,
- "created_at": "2026-12-24T15:09:55.757Z",
+ "created_at": "2026-12-29T17:54:06.793Z",
  "staging_only": true,
  "sources": [
   {
    "name": "New York DOS Appearance Enhancement & Barber Business License",
    "url": "https://data.ny.gov/d/y3u4-jbgh",
    "status": "processed",
-   "records": 27619
+   "records": 27618
   },
   {
    "name": "OpenStreetMap (Overpass)",
-   "url": "https://overpass-api.de/api/interpreter",
+   "url": "https://overpass.kumi.systems/api/interpreter",
    "status": "processed",
-   "records": 6873,
+   "records": 6877,
    "parts_ok": 4,
    "parts_total": 4
   },
@@ -26,8 +26,8 @@
    "records": 3842
   }
  ],
- "license_records_scanned": 27636,
- "licensed_active_candidates": 27619,
+ "license_records_scanned": 27635,
+ "licensed_active_candidates": 27618,
  "license_dropped": {
   "inactive": 0,
   "expired": 0,
@@ -54,11 +54,11 @@
  "license_type_counts": [
   {
    "license_type": "DOSAEBUSINESS",
-   "n": "23220"
+   "n": "23222"
   },
   {
    "license_type": "DOSBARSHOPOWNER",
-   "n": "4416"
+   "n": "4413"
   }
  ],
  "license_type_lookup": [],
@@ -67,23 +67,23 @@
   "filled": 3842,
   "failed": 0
  },
- "mapped_beauty_places": 6873,
- "overpass_endpoint": "https://overpass-api.de/api/interpreter",
- "total_candidates": 33136,
+ "mapped_beauty_places": 6877,
+ "overpass_endpoint": "https://overpass.kumi.systems/api/interpreter",
+ "total_candidates": 33137,
  "with_websites": 1427,
  "category_counts": {
-  "nails": 6285,
+  "shop_category_review": 9001,
+  "barber": 3702,
+  "lashes": 512,
   "hair": 10922,
-  "barber": 3707,
-  "shop_category_review": 8997,
-  "waxing": 455,
+  "nails": 6285,
   "brows": 343,
-  "lashes": 511,
+  "skincare": 741,
+  "waxing": 454,
   "massage": 467,
-  "skincare": 739,
   "spray_tanning": 95,
-  "salon_suites": 38,
   "makeup": 270,
+  "salon_suites": 38,
   "permanent_makeup": 6,
   "tattoo": 301
  },
