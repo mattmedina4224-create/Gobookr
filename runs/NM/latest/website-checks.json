@@ -2,461 +2,461 @@
  "http://ampmsalon.net/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 77
- },
- "https://anchorandframe.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 245
+  "ms": 83
  },
  "https://www.cilasalon.com/": {
   "status": "dead",
   "http_status": 404,
-  "ms": 261
+  "ms": 297
+ },
+ "https://anchorandframe.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 317
  },
  "https://www.mastersofhairdesign.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 283
+  "ms": 359
  },
  "https://www.robertossalon.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 420
+  "ms": 476
  },
  "https://fringehairstudioabq.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 399
+  "ms": 457
+ },
+ "http://sanmarlesalon.net/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 2348
  },
  "https://rootsabq.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.rootsabq.com/",
-  "ms": 695
- },
- "https://salons.greatclips.com/us": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 180
- },
- "https://moxievo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 979
- },
- "http://sanmarlesalon.net/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 2439
- },
- "https://christopherjamessalon.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 2454
+  "ms": 2857
  },
  "https://www.greatclips.com/salons/7741": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://salons.greatclips.com/us/nm/albuquerque/3715-las-estancias-way",
-  "ms": 3060
+  "ms": 2905
  },
- "https://inforahairstudio.org/": {
-  "status": "error",
-  "error": "ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE",
-  "ms": 179
+ "https://salons.greatclips.com/us": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 136
+ },
+ "https://markpardo.com/locations/paseo-del-norte/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 6313
  },
  "https://www.markpardo.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://markpardo.com/",
-  "ms": 3093
- },
- "https://milosbarbershop.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 2228
- },
- "https://www.evohairdesign.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 48
- },
- "https://www.staytraditionalbarbershop.com/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 247
- },
- "https://www.jaclynsatthepromenade.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 99
- },
- "https://www.bbeautifulsf.com/": {
-  "status": "error",
-  "error": "CERT_HAS_EXPIRED",
-  "ms": 142
+  "ms": 7306
  },
  "https://salons.greatclips.com/us/nm/rio-rancho/7820-enchanted-hills-blvd-ne": {
   "status": "live",
   "http_status": 200,
-  "ms": 2035
+  "ms": 4421
  },
- "https://abqwigs.com/": {
+ "https://milosbarbershop.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 179
+  "ms": 4582
+ },
+ "https://www.staytraditionalbarbershop.com/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 4492
+ },
+ "https://inforahairstudio.org/": {
+  "status": "error",
+  "error": "ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE",
+  "ms": 905
  },
  "https://shearmadnesskids.com/albuquerque-new-mexico/": {
   "status": "dead",
   "http_status": 404,
   "final_url": "https://franchise.shearmadnesskids.com/albuquerque-new-mexico/",
-  "ms": 3024
+  "ms": 7311
+ },
+ "https://christopherjamessalon.com/": {
+  "status": "error",
+  "error": "UND_ERR_CONNECT_TIMEOUT",
+  "ms": 10488
+ },
+ "https://www.evohairdesign.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 4614
+ },
+ "https://moxievo.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 12724
+ },
+ "https://abqwigs.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 6431
+ },
+ "https://www.jaclynsatthepromenade.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 6341
+ },
+ "https://www.bbeautifulsf.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 6479
  },
  "https://salon.black/": {
   "status": "live",
   "http_status": 200,
-  "ms": 205
+  "ms": 3182
  },
  "https://www.theindustrystudio.net/": {
   "status": "live",
   "http_status": 200,
-  "ms": 410
+  "ms": 1546
  },
  "https://shearaestheticssalon.square.site/": {
   "status": "live",
   "http_status": 200,
-  "ms": 669
+  "ms": 2688
  },
  "https://gc-parlor.square.site/": {
   "status": "live",
   "http_status": 200,
-  "ms": 776
- },
- "https://www.tijerashairco.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 97
+  "ms": 956
  },
  "https://square.site/book/FESARSTXKVRG5/fringebycherylrenee-albuquerque-nm": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://fringebycherylrenee.square.site/",
-  "ms": 1139
+  "ms": 7510
  },
- "https://www.signaturestyle.com/locations/nm/albuquerque/style-america-checker-auto-plaza-haircuts-6747.html": {
-  "status": "dead",
-  "http_status": 404,
-  "final_url": "https://www.signaturestyle.com/locations/nm/albuquerque/style-america-checker-auto-plaza-haircuts-6747",
-  "ms": 374
+ "https://www.tijerashairco.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 415
  },
  "https://booksy.com/en-us/842771_barber-teclo_barber-shop_28894_albuquerque": {
   "status": "live",
   "http_status": 200,
-  "ms": 1066
- },
- "https://v2.waitwhile.com/welcome/mvcuts": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://waitwhile.com/locations/mvcuts",
-  "ms": 557
- },
- "https://www.massageenvy.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 348
- },
- "http://www.essentialslc.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 42
+  "ms": 1240
  },
  "https://www.salondelmarsf.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 453
- },
- "https://holidaysalonsf.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 51
+  "ms": 358
  },
  "https://phoenixbeautyloungenm.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.phoenixbeautyloungenm.com/",
-  "ms": 1130
+  "ms": 1254
  },
- "http://beautyinwellness.com/": {
-  "status": "error",
-  "error": "ECONNRESET",
-  "ms": 76
+ "https://www.signaturestyle.com/locations/nm/albuquerque/style-america-checker-auto-plaza-haircuts-6747.html": {
+  "status": "dead",
+  "http_status": 404,
+  "final_url": "https://www.signaturestyle.com/locations/nm/albuquerque/style-america-checker-auto-plaza-haircuts-6747",
+  "ms": 896
  },
- "https://markpardo.com/": {
+ "https://www.massageenvy.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 21
+  "ms": 405
  },
- "https://www.ulta.com/stores/albuquerque-nm-707": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 204
+ "http://www.essentialslc.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 178
  },
- "https://www.ulta.com/stores/santa-fe-nm-664": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 249
- },
- "https://www.placitasdelsalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://placitasdelsalon.com/",
-  "ms": 114
+ "https://holidaysalonsf.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 169
  },
  "https://booksy.com/en-us/1861207_elite-cuts_barber-shop_28894_albuquerque": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://booksy.com/en-us/s/barber-shop/28894_albuquerque?do=showBusinessDeletedModal",
-  "ms": 1619
+  "ms": 1961
  },
  "https://blessedbladesbarbershop.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.restoringlightcc.com/",
-  "ms": 1925
+  "ms": 8233
  },
- "https://www.swanksalonabq.com/": {
+ "https://www.ulta.com/stores/santa-fe-nm-664": {
   "status": "live",
   "http_status": 200,
-  "ms": 121
+  "ms": 618
  },
- "https://utopiasantafesalon.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 215
- },
- "https://gopronails.com/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 284
- },
- "https://sherrysugar.com/": {
+ "https://v2.waitwhile.com/welcome/mvcuts": {
   "status": "live",
   "http_status": 200,
-  "final_url": "https://www.sherrysugar.com/",
-  "ms": 409
+  "final_url": "https://waitwhile.com/locations/mvcuts",
+  "ms": 1325
  },
- "http://luxurynailsnm.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 283
- },
- "http://luckynailsnm.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 190
+ "https://www.ulta.com/stores/albuquerque-nm-707": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 653
  },
  "https://www.cosbar.com/santa-fe": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://cosbar.com/",
-  "ms": 727
+  "ms": 777
+ },
+ "https://nuveabq.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 2230
+ },
+ "https://www.swanksalonabq.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1914
+ },
+ "https://utopiasantafesalon.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 1882
+ },
+ "https://gopronails.com/": {
+  "status": "error",
+  "error": "UND_ERR_SOCKET",
+  "ms": 1193
+ },
+ "https://www.placitasdelsalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://placitasdelsalon.com/",
+  "ms": 2443
+ },
+ "https://sherrysugar.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.sherrysugar.com/",
+  "ms": 2300
+ },
+ "http://luxurynailsnm.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 391
+ },
+ "http://luckynailsnm.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 421
  },
  "http://happynailsalbuquerque.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 151
+  "ms": 385
  },
  "https://magicnailslascruces.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 127
+  "ms": 380
  },
  "https://idealeyebrow.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 251
- },
- "https://www.suncareabq.com/montgomery-ne/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 420
- },
- "https://galaxy-nail-spa.business.site/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 384
+  "ms": 423
  },
  "https://www.kendraspsc.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 392
+  "ms": 326
  },
- "https://flushdetoxspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 109
+ "https://www.suncareabq.com/montgomery-ne/": {
+  "status": "error",
+  "error": "UND_ERR_SOCKET",
+  "ms": 559
  },
- "https://www.ulta.com/stores/albuquerque-nm-1558": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 210
+ "https://galaxy-nail-spa.business.site/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 475
  },
  "https://glamournailspa505.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.glamournailspa505.com/",
-  "ms": 1023
+  "ms": 2892
  },
- "https://www.agelesssantafe.com/": {
+ "https://flushdetoxspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 165
+  "ms": 270
+ },
+ "https://www.ulta.com/stores/albuquerque-nm-1558": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 304
  },
  "https://nailspaloslunas.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 278
+  "ms": 442
+ },
+ "https://www.agelesssantafe.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 401
  },
  "https://www.bodiesbysandy.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 272
- },
- "https://nuveabq.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 2130
+  "ms": 459
  },
  "http://serenetouchsalon.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 312
- },
- "https://markpardo.com/locations/paseo-del-norte/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 6367
+  "ms": 347
  },
  "https://www.theglow-standard.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://theglow-standard.com/",
-  "ms": 717
- },
- "http://taosmountaininn.com/blog/?page_id=13": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 264
- },
- "https://beewaxedskincare.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 633
- },
- "https://5800.state-rda.com/": {
-  "status": "blocked",
-  "http_status": 403,
-  "final_url": "https://www.saloncentric.com/",
-  "ms": 537
+  "ms": 636
  },
  "https://fenomenaillounge.as.me/schedule/36585a44": {
   "status": "live",
   "http_status": 200,
-  "ms": 986
- },
- "https://www.treeoflifemassage.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 132
- },
- "https://www.slt-massage.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 58
- },
- "https://www.allisonetattoo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 193
- },
- "https://riograndebodyworks.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 52
- },
- "https://www.sacredjourneyswellness.com/indexr.html": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 67
+  "ms": 928
  },
  "https://daretobarewaxden.com/about-us": {
   "status": "dead",
   "http_status": 404,
   "final_url": "https://www.daretobarewaxden.com/about-us",
-  "ms": 794
+  "ms": 745
+ },
+ "http://taosmountaininn.com/blog/?page_id=13": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 286
+ },
+ "https://beewaxedskincare.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 714
+ },
+ "https://5800.state-rda.com/": {
+  "status": "blocked",
+  "http_status": 403,
+  "final_url": "https://www.saloncentric.com/",
+  "ms": 482
+ },
+ "https://www.allisonetattoo.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 191
+ },
+ "https://www.treeoflifemassage.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 245
+ },
+ "https://www.slt-massage.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 197
+ },
+ "https://riograndebodyworks.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 449
+ },
+ "https://www.sacredjourneyswellness.com/indexr.html": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 405
  },
  "https://serenity-body-spa-chinese-massage.business.site/": {
   "status": "dead",
   "http_status": 404,
-  "ms": 194
+  "ms": 470
  },
  "https://www.loveshealingtouch.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 216
+  "ms": 81
  },
  "https://luckyneedle.carrd.co/": {
   "status": "live",
   "http_status": 200,
-  "ms": 261
+  "ms": 224
  },
  "https://lucky-massage-spa-massage-spa.business.site/": {
   "status": "dead",
   "http_status": 404,
-  "ms": 278
+  "ms": 272
  },
  "https://www.goodmedicinetattooabq.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 106
+  "ms": 191
  },
  "https://thebackporchdayspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 62
- },
- "https://blushabq.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 105
+  "ms": 65
  },
  "https://albuquerquemassagetherapies.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 438
- },
- "https://ohsmassage.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.ohsmassage.com/",
-  "ms": 180
+  "ms": 799
  },
  "https://eastwestayurveda.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://sites.google.com/site/ewayurveda2/",
-  "ms": 451
+  "ms": 334
+ },
+ "https://ohsmassage.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.ohsmassage.com/",
+  "ms": 318
+ },
+ "https://blushabq.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 171
+ },
+ "https://markpardo.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 5863
  },
  "https://www.thelashlounge.com/nm-albuquerque-ne/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.thelashlounge.com/locations/nm/albuquerque/north-town-plaza-ne/",
-  "ms": 2959
+  "ms": 3236
+ },
+ "http://beautyinwellness.com/": {
+  "status": "error",
+  "error": "TypeError",
+  "ms": 6834
  },
  "https://www.dripdriveiv.com/": {
   "status": "error",
   "error": "UND_ERR_CONNECT_TIMEOUT",
-  "ms": 10457
+  "ms": 10239
  }
 }

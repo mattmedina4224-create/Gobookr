@@ -1,25 +1,25 @@
 {
  "state": "NM",
- "checked_at": "2026-12-24",
+ "checked_at": "2026-12-29",
  "candidates": 548,
  "existing_compared": 0,
- "publish": 52,
- "review": 496,
+ "publish": 53,
+ "review": 495,
  "skipped": 0,
  "enrich_existing": 0,
- "publish_with_website": 52,
- "publish_with_street": 52,
- "publish_with_phone": 45,
+ "publish_with_website": 53,
+ "publish_with_street": 53,
+ "publish_with_phone": 46,
  "review_reasons": {
   "map_only_without_website": 454,
-  "map_website_not_confirmed_live": 35,
+  "map_website_not_confirmed_live": 34,
   "missing_name": 1,
   "missing_city": 3,
   "school_or_training_facility": 3
  },
  "skipped_reasons": {},
  "publish_categories": {
-  "stylist": 28,
+  "stylist": 29,
   "barber": 3,
   "esthetician": 6,
   "massage_therapist": 6,
@@ -30,11 +30,11 @@
   "tattoo_artist": 3
  },
  "publish_sources": {
-  "OpenStreetMap contributors": 52
+  "OpenStreetMap contributors": 53
  },
  "publish_cities": {
   "Albuquerque": 34,
-  "Santa Fe": 8,
+  "Santa Fe": 9,
   "Las Cruces": 5,
   "Rio Rancho": 2,
   "Lovington": 1,
@@ -43,7 +43,7 @@
  },
  "review_cities": {
   "Albuquerque": 205,
-  "Santa Fe": 101,
+  "Santa Fe": 100,
   "Las Cruces": 23,
   "Los Alamos": 19,
   "Taos": 14,
