@@ -1,10 +1,10 @@
 {
  "state": "GA",
  "census_places": 672,
- "places_covered": 52,
- "place_coverage_pct": 7.7,
+ "places_covered": 73,
+ "place_coverage_pct": 10.9,
  "census_counties": 159,
- "counties_covered": 27,
+ "counties_covered": 37,
  "counties_uncovered": [
   "Appling County",
   "Atkinson County",
@@ -18,22 +18,18 @@
   "Bleckley County",
   "Brantley County",
   "Brooks County",
-  "Bryan County",
   "Burke County",
   "Butts County",
   "Calhoun County",
   "Candler County",
   "Carroll County",
-  "Catoosa County",
   "Charlton County",
   "Chattahoochee County",
   "Chattooga County",
   "Clarke County",
   "Clay County",
-  "Clayton County",
   "Clinch County",
   "Coffee County",
-  "Colquitt County",
   "Cook County",
   "Coweta County",
   "Crawford County",
@@ -51,7 +47,6 @@
   "Evans County",
   "Fannin County",
   "Franklin County",
-  "Gilmer County",
   "Glascock County",
   "Gordon County",
   "Grady County",
@@ -93,8 +88,6 @@
   "Oglethorpe County",
   "Paulding County",
   "Peach County",
-  "Pickens County",
-  "Pierce County",
   "Pike County",
   "Polk County",
   "Pulaski County",
@@ -102,7 +95,6 @@
   "Quitman County",
   "Rabun County",
   "Randolph County",
-  "Richmond County",
   "Rockdale County",
   "Schley County",
   "Screven County",
@@ -127,7 +119,6 @@
   "Union County",
   "Upson County",
   "Walker County",
-  "Ware County",
   "Warren County",
   "Washington County",
   "Wayne County",
@@ -136,50 +127,113 @@
   "White County",
   "Wilcox County",
   "Wilkes County",
-  "Wilkinson County",
-  "Worth County"
+  "Wilkinson County"
  ],
  "communities_outside_census_places": [
   {
    "city": "Athens",
-   "shops": 2
+   "shops": 8
+  },
+  {
+   "city": "Augusta",
+   "shops": 3
   },
   {
    "city": "Macon",
    "shops": 1
   },
   {
-   "city": "Augusta",
+   "city": "Athens-Clarke County Unified Government (Balance)",
+   "shops": 1
+  },
+  {
+   "city": "Cummin",
    "shops": 1
   }
  ],
  "top_covered_places": [
   {
    "name": "Atlanta",
-   "shops": 41
+   "shops": 82
   },
   {
    "name": "Marietta",
-   "shops": 33
+   "shops": 67
   },
   {
    "name": "Kennesaw",
-   "shops": 8
-  },
-  {
-   "name": "Woodstock",
-   "shops": 8
+   "shops": 23
   },
   {
    "name": "Savannah",
-   "shops": 7
+   "shops": 16
+  },
+  {
+   "name": "Woodstock",
+   "shops": 15
   },
   {
    "name": "Alpharetta",
-   "shops": 7
+   "shops": 10
   },
   {
    "name": "Smyrna",
+   "shops": 8
+  },
+  {
+   "name": "Evans",
+   "shops": 7
+  },
+  {
+   "name": "Valdosta",
+   "shops": 7
+  },
+  {
+   "name": "Pooler",
+   "shops": 7
+  },
+  {
+   "name": "Decatur",
+   "shops": 6
+  },
+  {
+   "name": "Columbus",
+   "shops": 5
+  },
+  {
+   "name": "Braselton",
+   "shops": 5
+  },
+  {
+   "name": "Snellville",
+   "shops": 5
+  },
+  {
+   "name": "Canton",
+   "shops": 5
+  },
+  {
+   "name": "Cumming",
+   "shops": 5
+  },
+  {
+   "name": "Buford",
+   "shops": 5
+  },
+  {
+   "name": "Vinings",
+   "shops": 4
+  },
+  {
+   "name": "Roswell",
+   "shops": 4
+  },
+  {
+   "name": "Sandy Springs",
+   "shops": 4
+  },
+  {
+   "name": "Avondale Estates",
    "shops": 4
   },
   {
@@ -187,51 +241,47 @@
    "shops": 4
   },
   {
-   "name": "Snellville",
-   "shops": 4
-  },
-  {
-   "name": "Buford",
-   "shops": 4
-  },
-  {
-   "name": "Valdosta",
-   "shops": 4
-  },
-  {
-   "name": "Pooler",
-   "shops": 3
-  },
-  {
-   "name": "Cumming",
-   "shops": 3
-  },
-  {
-   "name": "Canton",
-   "shops": 3
-  },
-  {
-   "name": "Peachtree City",
-   "shops": 3
-  },
-  {
    "name": "Duluth",
+   "shops": 4
+  },
+  {
+   "name": "Dunwoody",
    "shops": 3
   },
   {
-   "name": "Roswell",
+   "name": "Peachtree Corners",
    "shops": 3
   },
   {
-   "name": "Evans",
+   "name": "Grovetown",
    "shops": 3
   },
   {
-   "name": "Decatur",
-   "shops": 3
+   "name": "Cartersville",
+   "shops": 2
   },
   {
-   "name": "Sandy Springs",
+   "name": "McDonough",
+   "shops": 2
+  },
+  {
+   "name": "Lawrenceville",
+   "shops": 2
+  },
+  {
+   "name": "Gainesville",
+   "shops": 2
+  },
+  {
+   "name": "Remerton",
+   "shops": 2
+  },
+  {
+   "name": "Norcross",
+   "shops": 2
+  },
+  {
+   "name": "Acworth",
    "shops": 2
   },
   {
@@ -239,11 +289,7 @@
    "shops": 2
   },
   {
-   "name": "Grovetown",
-   "shops": 2
-  },
-  {
-   "name": "Columbus",
+   "name": "Peachtree City",
    "shops": 2
   },
   {
@@ -251,67 +297,19 @@
    "shops": 2
   },
   {
-   "name": "Dunwoody",
+   "name": "Loganville",
    "shops": 2
   },
   {
-   "name": "Avondale Estates",
+   "name": "Dalton",
    "shops": 2
   },
   {
-   "name": "Berkeley Lake",
+   "name": "North Druid Hills",
    "shops": 1
   },
   {
-   "name": "Acworth",
-   "shops": 1
-  },
-  {
-   "name": "Vinings",
-   "shops": 1
-  },
-  {
-   "name": "Monroe",
-   "shops": 1
-  },
-  {
-   "name": "Hinesville",
-   "shops": 1
-  },
-  {
-   "name": "Douglasville",
-   "shops": 1
-  },
-  {
-   "name": "Albany",
-   "shops": 1
-  },
-  {
-   "name": "Rome",
-   "shops": 1
-  },
-  {
-   "name": "Cartersville",
-   "shops": 1
-  },
-  {
-   "name": "McDonough",
-   "shops": 1
-  },
-  {
-   "name": "Suwanee",
-   "shops": 1
-  },
-  {
-   "name": "Remerton",
-   "shops": 1
-  },
-  {
-   "name": "Thomasville",
-   "shops": 1
-  },
-  {
-   "name": "Peachtree Corners",
+   "name": "Morrow",
    "shops": 1
   }
  ],
@@ -319,41 +317,101 @@
   {
    "name": "Fort Oglethorpe",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 12
-  },
-  {
-   "name": "Martinez",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 11
-  },
-  {
-   "name": "Milledgeville",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 10
-  },
-  {
-   "name": "Morrow",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 9
-  },
-  {
-   "name": "Johns Creek",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 8
-  },
-  {
-   "name": "Carrollton",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 7
+   "held_candidates": 18
   },
   {
    "name": "Calhoun",
    "type": "INCORPORATED PLACE",
+   "held_candidates": 16
+  },
+  {
+   "name": "Milledgeville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 16
+  },
+  {
+   "name": "Carrollton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 15
+  },
+  {
+   "name": "Forest Park",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 10
+  },
+  {
+   "name": "Lovejoy",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 10
+  },
+  {
+   "name": "Royston",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 10
+  },
+  {
+   "name": "Macon-Bibb County",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 9
+  },
+  {
+   "name": "Austell",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 8
+  },
+  {
+   "name": "Mountain Park",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 8
+  },
+  {
+   "name": "South Fulton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 8
+  },
+  {
+   "name": "Winder",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 7
+  },
+  {
+   "name": "Griffin",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 6
+  },
+  {
+   "name": "Jonesboro",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 6
+  },
+  {
+   "name": "Fayetteville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Folkston",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Gray",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
+  },
+  {
+   "name": "Statham",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
   },
   {
    "name": "Bainbridge",
    "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Bonanza",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 4
   },
   {
@@ -362,47 +420,57 @@
    "held_candidates": 4
   },
   {
-   "name": "Lovejoy",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "Macon-Bibb County",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "Ringgold",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 4
-  },
-  {
-   "name": "Bonanza",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Brookhaven",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
-   "name": "Doraville",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 3
-  },
-  {
    "name": "Eatonton",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 3
+   "held_candidates": 4
   },
   {
    "name": "Fort Valley",
    "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Hoschton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Villa Rica",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 4
+  },
+  {
+   "name": "Barnesville",
+   "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "Griffin",
+   "name": "Clarkston",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Conyers",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Danielsville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Dawsonville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Donalsonville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Hiawassee",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
@@ -412,47 +480,72 @@
    "held_candidates": 3
   },
   {
-   "name": "Jasper",
+   "name": "Jackson",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "Lilburn",
+   "name": "Jefferson",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "Moultrie",
+   "name": "LaFayette",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "Mountain Park",
+   "name": "Lake Park",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "North Druid Hills",
+   "name": "Lavonia",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Lithia Springs",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "South Fulton",
+   "name": "Milton",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "Sugar Hill",
+   "name": "Monticello",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "Winder",
+   "name": "Pine Mountain",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
   {
-   "name": "Austell",
+   "name": "Tifton",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Union City",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Cedartown",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Centerville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Chamblee",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -462,52 +555,42 @@
    "held_candidates": 2
   },
   {
-   "name": "Dawsonville",
+   "name": "Dacula",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Ellijay",
+   "name": "Dahlonega",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Forest Park",
+   "name": "Dallas",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Gray",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Jackson",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Jefferson",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Lake Park",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Lithia Springs",
+   "name": "Druid Hills",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Locust Grove",
+   "name": "East Ellijay",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Milton",
+   "name": "Harlem",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "LaGrange",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Lake City",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -522,7 +605,7 @@
    "held_candidates": 2
   },
   {
-   "name": "Statham",
+   "name": "Temple",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -532,12 +615,42 @@
    "held_candidates": 2
   },
   {
-   "name": "Villa Rica",
+   "name": "Twin City",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
   {
-   "name": "Auburn",
+   "name": "Watkinsville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 2
+  },
+  {
+   "name": "Arcade",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Ball Ground",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Blairsville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Blue Ridge",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Bogart",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Bremen",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -547,12 +660,22 @@
    "held_candidates": 1
   },
   {
-   "name": "Cedartown",
+   "name": "Chatsworth",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Conyers",
+   "name": "Cobbtown",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Cochran",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Colbert",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -562,22 +685,17 @@
    "held_candidates": 1
   },
   {
-   "name": "Dallas",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Dock Junction",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "East Ellijay",
+   "name": "Dublin",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Folkston",
+   "name": "Eton",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -587,22 +705,32 @@
    "held_candidates": 1
   },
   {
+   "name": "Garden City",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Georgetown",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Harlem",
+   "name": "Greensboro",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Hephzibah",
+   "name": "Hahira",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Hiawassee",
+   "name": "Hapeville",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Ila",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -617,22 +745,22 @@
    "held_candidates": 1
   },
   {
-   "name": "Jonesboro",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
    "name": "Kingsland",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "LaGrange",
+   "name": "Ludowici",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Lake City",
+   "name": "Madison",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "McCaysville",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -642,27 +770,17 @@
    "held_candidates": 1
   },
   {
-   "name": "Monticello",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "North Decatur",
-   "type": "CENSUS DESIGNATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Pine Mountain",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 1
-  },
-  {
-   "name": "Royston",
+   "name": "Norman Park",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
    "name": "Sautee-Nacoochee",
+   "type": "CENSUS DESIGNATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Scottdale",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
@@ -687,7 +805,7 @@
    "held_candidates": 1
   },
   {
-   "name": "Temple",
+   "name": "Thomaston",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -697,12 +815,12 @@
    "held_candidates": 1
   },
   {
-   "name": "Tifton",
+   "name": "Unadilla",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
   {
-   "name": "Twin City",
+   "name": "Vidalia",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
   },
@@ -717,11 +835,21 @@
    "held_candidates": 1
   },
   {
+   "name": "Waynesboro",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Wilmington Island",
    "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
+  },
+  {
+   "name": "Wrens",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 539,
+ "uncovered_places_without_candidates": 492,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }

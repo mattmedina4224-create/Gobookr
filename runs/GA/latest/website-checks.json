@@ -1,1613 +1,3189 @@
 {
+ "http://www.bellehairsalon.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 175
+ },
+ "https://americanhaircuts.com/kennesaw": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 187
+ },
+ "https://westbarbershop.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 224
+ },
+ "https://www.terracebarbershopmariettaga.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 570
+ },
+ "https://elitecuts.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 568
+ },
+ "http://www.jwsalonandspa.com/": {
+  "status": "error",
+  "error": "ERR_TLS_CERT_ALTNAME_INVALID",
+  "ms": 850
+ },
+ "https://ginosclassicbarbers.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.ginosclassicbarbers.com/",
+  "ms": 897
+ },
+ "https://salonred.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 977
+ },
+ "http://delilasdominicanhair.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 235
+ },
+ "http://hairfitnessga.net/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 266
+ },
+ "http://www.signaturesalonmacon.com/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 384
+ },
+ "https://www.creativecutsga.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 408
+ },
+ "https://www.lennyshairsalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 653
+ },
+ "https://www.cranesbarbershop.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 340
+ },
+ "http://douglasandcostudio.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 343
+ },
+ "https://americanhaircuts.com/midtown": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 335
+ },
+ "https://salondecoatlanta.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 498
+ },
+ "https://www.ohmynappyhair.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.luckyrestaurant.online/",
+  "ms": 2136
+ },
+ "https://thecollectiveasalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.thecollectiveasalon.com/",
+  "ms": 648
+ },
+ "https://www.greatclips.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 428
+ },
+ "https://salon124.com/locations/monroe/": {
+  "status": "error",
+  "error": "UND_ERR_SOCKET",
+  "ms": 370
+ },
+ "https://www.supercuts.com/locations/ga/cartersville/main-street-commons-haircuts-80849.html": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 277
+ },
+ "https://sportclips.com/us-ga-atlanta-ga143": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 667
+ },
+ "https://esbarbershop.com/woodstock/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 556
+ },
+ "https://salons.greatclips.com/us/ga/atlanta/2980-cobb-pkwy": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1241
+ },
+ "https://www.theyizclusiveexperience.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 70
+ },
+ "https://tococlassicbarbers.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 3866
+ },
+ "https://www.pageboy.co/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 236
+ },
+ "https://boardroomsalon.com/locations/atlanta-vinings-jubilee/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.boardroomsalon.com/locations/atlanta-vinings-jubilee",
+  "ms": 2558
+ },
+ "https://www.oldschool-barbershop.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 851
+ },
+ "https://sportclips.com/us-ga-kennesaw-ga149": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 286
+ },
+ "https://www.buckhead.com/tommys-barbershop/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 317
+ },
+ "https://www.sorensalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 434
+ },
+ "https://salons.greatclips.com/us/ga/waycross/2489-memorial-dr": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 489
+ },
+ "https://square.site/book/7QGB9C8RE9C1P/hairlarious-haircuts-salon-atlanta-ga": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://hairlarious-haircuts-salon.square.site/",
+  "ms": 1757
+ },
+ "https://www.boardroomstylinglounge.com/locations/madison-yards-reynoldstown": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.boardroomsalon.com/locations/madison-yards-reynoldstown",
+  "ms": 1100
+ },
+ "https://ernieshotlatherbarbershop.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://tokyo88mj.com/",
+  "ms": 5927
+ },
+ "https://justforhimbarbershop.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 702
+ },
+ "https://lalashairbraiding.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 3506
+ },
+ "http://www.megbwhite.com/": {
+  "status": "error",
+  "error": "UND_ERR_CONNECT_TIMEOUT",
+  "ms": 10052
+ },
+ "https://www.advancedcolorationsalon.com/": {
+  "status": "dead",
+  "error": "EAI_AGAIN",
+  "ms": 4619
+ },
+ "http://republicsalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "http://republicsalon.com/cms/",
+  "ms": 6301
+ },
+ "https://www.jackandsonsbarbershop.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 430
+ },
+ "https://imasdominicanhairsalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.imasdominicanhairsalon.com/",
+  "ms": 1826
+ },
+ "https://hairloftjasperga.com/": {
+  "status": "error",
+  "error": "UND_ERR_CONNECT_TIMEOUT",
+  "ms": 10328
+ },
+ "https://profreshionalcuts.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 11811
+ },
+ "https://www.roswellbarbershops.com/": {
+  "status": "dead",
+  "error": "EAI_AGAIN",
+  "ms": 2085
+ },
+ "https://baxter-barber-and-beauty.business.site/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 2110
+ },
+ "https://salons.greatclips.com/us/ga/savannah/4679-us-hwy-80-e": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 2052
+ },
+ "https://salondm3.com/": {
+  "status": "error",
+  "error": "UND_ERR_SOCKET",
+  "ms": 2657
+ },
+ "https://www.barbersclubs.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 225
+ },
+ "https://auburnhairco.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 997
+ },
+ "https://www.refugiobarberstudio.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 284
+ },
+ "http://wildmoonathens.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 2843
+ },
+ "https://www.micks-barbershop.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 487
+ },
+ "https://glitterandgeeks.glossgenius.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 454
+ },
+ "https://patriciaesumei.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 184
+ },
+ "https://ultimatehaircoloristatlanta.com/": {
+  "status": "dead",
+  "error": "EAI_AGAIN",
+  "ms": 10025
+ },
+ "https://www.mercedesdominicanhairsalon.net/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://mercedesdominicanhairsalon.net/",
+  "ms": 575
+ },
+ "https://three-13.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.three-13.com/",
+  "ms": 973
+ },
+ "https://helenbraidingsalon.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 47
+ },
+ "https://www.crazydaveshairstudio.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 330
+ },
+ "https://salonzhairstudio.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 348
+ },
+ "https://www.loveisinthehairatl.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 126
+ },
+ "https://barbeariainc.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 372
+ },
+ "https://uniquecreationswellnessspaandsalon.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 111
+ },
+ "https://cumminggabarbershop.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 187
+ },
+ "https://www.kinkologyhaircare.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 174
+ },
+ "https://cuttersloungesalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 240
+ },
+ "https://sportclips.com/us-ga-woodstock-ga105": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 134
+ },
+ "https://haircaregwinnett.com/": {
+  "status": "error",
+  "error": "UND_ERR_SOCKET",
+  "ms": 337
+ },
+ "https://salons.greatclips.com/us/ga/columbus/6901-ray-wright-way": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 515
+ },
+ "https://salonlofts.com/salons/kennesaw": {
+  "status": "live",
+  "http_status": 202,
+  "ms": 173
+ },
+ "https://caviarhairstudio.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 253
+ },
+ "http://hairsalon1050.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 711
+ },
+ "https://milandayspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 378
+ },
+ "https://www.sleekchichairsalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 371
+ },
+ "https://www.vividsalonsuites.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 222
+ },
+ "http://hairartisans.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 725
+ },
+ "https://jtfadez.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.jtfadez.com/",
+  "ms": 1381
+ },
+ "https://www.nadiajavan.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 268
+ },
+ "https://cutcreatersalonsuites.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://cutcreatersalonsuites.com/contact-us.html",
+  "ms": 550
+ },
+ "https://www.picktime.com/home/braidingatl": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.picktime.com/braidingatl",
+  "ms": 715
+ },
+ "https://anazaosalon.com/locations/athens/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://anazaosalon.com/locations/snellville/",
+  "ms": 12157
+ },
+ "https://www.snoblife.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 388
+ },
+ "https://www.pommesalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://pommesalon.com/",
+  "ms": 739
+ },
+ "https://salonvirago.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 522
+ },
+ "https://headsuphairdesignkennesaw.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 373
+ },
+ "https://goodlookbarber.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 216
+ },
+ "https://stylistix.biz/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 3475
+ },
+ "https://www.vagaro.com/barbernationbarbershop": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1582
+ },
+ "https://www.reeshabarbers.com/woodstock-barber-shop#": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.reeshabarbers.com/woodstock-barber-shop",
+  "ms": 793
+ },
+ "https://www.justbhairsalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 809
+ },
+ "https://www.clarkeshavecompany.com/barber-spa": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 912
+ },
+ "https://schedulicity.com/scheduling/FBSVRM": {
+  "status": "error",
+  "http_status": 503,
+  "ms": 854
+ },
+ "https://salons.greatclips.com/us/ga/columbus/8132-veterans-pkwy": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 443
+ },
+ "https://www.erinwinterhairstudio.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 420
+ },
+ "https://www.petaljoliesalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 438
+ },
+ "https://variations.mysalononline.com/": {
+  "status": "error",
+  "error": "TimeoutError",
+  "ms": 15000
+ },
+ "https://www.mykidskuts.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 318
+ },
+ "https://salons.greatclips.com/us/ga/kennesaw/1635-old-highway-41": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 793
+ },
+ "https://barker-jackson.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 648
+ },
+ "https://www.reeshabarbers.com/barber-shop-marietta-ga": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 71
+ },
+ "https://salons.greatclips.com/us/ga/marietta/2960-shallowford-rd-ne": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 194
+ },
+ "https://sportclips.com/us-ga-marietta-ga154": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 273
+ },
+ "https://royasalon.beauty/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 471
+ },
+ "https://www.kashashairsalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 622
+ },
+ "https://margiehairsalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.margiehairsalon.com/",
+  "ms": 1136
+ },
+ "https://www.bloomsalonroswell.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 913
+ },
+ "https://www.medalyn.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 163
+ },
+ "https://www.bobsteele.com/eastcobbstylists": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.bobsteele.com/east-cobb-team/",
+  "ms": 1184
+ },
+ "https://salonclk.com/": {
+  "status": "error",
+  "http_status": 526,
+  "ms": 723
+ },
+ "https://salons.greatclips.com/us/ga/roswell/4651-woodstock-rd": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1324
+ },
+ "https://salons.greatclips.com/us/ga/roswell/4401-shallowford-rd-ne": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1176
+ },
+ "https://www.hairimages.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://hairimages.com/",
+  "ms": 3432
+ },
+ "http://phenixsalonsuitesgeorgia.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1791
+ },
+ "https://www.eclecticbarbershop.us/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 664
+ },
+ "https://avenueeastcobb.com/directory/van-michael-salon/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 726
+ },
+ "https://merchantsbarbers.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 628
+ },
+ "https://salondekko.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 462
+ },
+ "https://www.halosalonexperience.com/": {
+  "status": "error",
+  "error": "UND_ERR_SOCKET",
+  "ms": 416
+ },
+ "https://blomedry.com/east-cobb-marietta-ga/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 450
+ },
+ "https://coryrxservices.booksy.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://lhkw.app.link/EOMq6Mf01Zb?_p=c21429c49c1c65f0e5038ff8e9",
+  "ms": 1345
+ },
+ "https://www.ginosclassicbarbers.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 443
+ },
+ "https://avenueeastcobb.com/directory/drybar-salon-blowouts-avenue-east-cobb-marietta-georgia/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1202
+ },
+ "https://www.kbbsalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 589
+ },
+ "https://www.sharkeyscutsforkidsmarietta.com/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 607
+ },
+ "https://salons.greatclips.com/us/ga/kennesaw/4430-wade-green-rd-nw": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 22
+ },
+ "https://www.empirebarbershopga.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 470
+ },
+ "https://sportclips.com/us-ga-kennesaw-ga138": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 289
+ },
+ "https://www.reeshabarbers.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 90
+ },
+ "https://na01.envisiongo.com/a/zebahairsalonoriginal/index.aspx": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 552
+ },
+ "https://www.upscalesalonandweavecenter.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 494
+ },
+ "https://studio286barbers.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 675
+ },
+ "https://www.emoryhaircutters.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 555
+ },
+ "http://www.toogroovysalon.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 543
+ },
+ "https://www.salonnext.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 228
+ },
+ "https://www.drybarshops.com/service/locator/detail/?slug=midtown-atlanta": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 487
+ },
+ "https://www.detroit2atlantafbntattz.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 410
+ },
+ "https://elevenhairsalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 343
+ },
+ "https://salons.greatclips.com/us/ga/lawrenceville/1475-georgia-hwy-20": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 316
+ },
+ "http://nstylebarbershop.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://nstylebarbershop.com/",
+  "ms": 1637
+ },
+ "https://sportclips.com/us-ga-atlanta-ga129": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 74
+ },
+ "https://www.michaelchristiansalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 8418
+ },
+ "https://www.helmethairworx.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 666
+ },
+ "https://bucksbarbershop.com/": {
+  "status": "error",
+  "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+  "ms": 347
+ },
+ "https://hammerandnailsgrooming.com/location/midtown-atlanta-ga/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://hammerandnailsgrooming.com/location/midtown-atlanta-ga-hammer-nails/",
+  "ms": 1074
+ },
+ "https://hairsalonkennesaw.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 427
+ },
+ "https://axiomhaircuts.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1109
+ },
+ "https://www.aposeyplacehairsalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 439
+ },
+ "https://salons.greatclips.com/us/ga/marietta/2100-roswell-rd": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 276
+ },
+ "https://the-secret-place-beauty-salon.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 896
+ },
+ "https://www.thespectrumsalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 801
+ },
+ "https://therootedsalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 594
+ },
+ "https://www.haircut999.net/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://haircut999.com/",
+  "ms": 1448
+ },
+ "https://www.officialsamsalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 653
+ },
+ "https://nagebeautysalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 726
+ },
+ "https://americanhaircuts.com/ansley": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 797
+ },
+ "http://www.threadzweavesalon.com/index.html": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.threadzweavesalon.com/index.html",
+  "ms": 1655
+ },
+ "https://www.vanmichael.com/locations/avalon/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://vanmichael.com/locations/avalon",
+  "ms": 4270
+ },
+ "https://www.reallifebarbering.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 904
+ },
+ "https://www.thegoddez1.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 821
+ },
+ "https://www.area4hairsalon.net/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://area4hairsalon.com/",
+  "ms": 1628
+ },
+ "https://www.sanctuaryatl.studio/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1379
+ },
+ "https://www.abovethebarbarbershop.com/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 771
+ },
+ "https://salonwparkside.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 602
+ },
+ "https://www.esbarberlounge.net/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 403
+ },
+ "https://square.site/book/B1VC9J1YR39YR/house-of-fades-hair-salon-and-barbershop-moultrie-ga": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 877
+ },
+ "https://tbsfh.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 685
+ },
+ "https://vonkutz.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1323
+ },
+ "https://www.mslockeslocs.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 556
+ },
+ "https://www.makashairstudio.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 753
+ },
+ "https://www.styleseat.com/m/v/WEWANTIVY": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 748
+ },
+ "https://ambrosia-hair-salon.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1005
+ },
+ "https://santangilo-howard.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1156
+ },
+ "http://www.shadessalonmarietta.com/": {
+  "status": "error",
+  "error": "UND_ERR_RES_CONTENT_LENGTH_MISMATCH",
+  "ms": 949
+ },
+ "https://www.marioshairdesigners.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 837
+ },
+ "https://niurka-dominican-hair-salon.webnode.page/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1087
+ },
+ "https://www.transformationhair.co/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 796
+ },
+ "https://audrahillhair.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 698
+ },
+ "https://www.roostersmgc.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 572
+ },
+ "https://www.sawyerbaileysalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 409
+ },
+ "https://prettytwistedlocs.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 625
+ },
+ "https://www.salonmacclesh.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 238
+ },
+ "https://www.portfolio-salon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 329
+ },
+ "https://fayeslocshop.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1472
+ },
+ "http://cumminggabarbershop.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://cumminggabarbershop.com/",
+  "ms": 138
+ },
+ "https://www.hopp.bio/htsalon": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 124
+ },
+ "https://www.cutsandglorybarberco.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 615
+ },
+ "https://www.reunionsalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 253
+ },
+ "https://barbers4days.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.barbers4days.com/",
+  "ms": 940
+ },
+ "https://prowessbarber.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 153
+ },
+ "https://cut-of-cuts-barber-shop-a.hub.biz/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 162
+ },
+ "http://barker-jackson.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://barker-jackson.com/",
+  "ms": 371
+ },
+ "https://relishsalonatlanta.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://relishsalonatlanta.com/Error/CookiesDisabled",
+  "ms": 1822
+ },
+ "https://ramblersbarber.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 218
+ },
+ "https://www.thejessicaheathexperience.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 741
+ },
+ "https://www.maxim-barbers.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 252
+ },
+ "https://salonlofts.com/sandra_haynes": {
+  "status": "live",
+  "http_status": 202,
+  "ms": 99
+ },
+ "https://salons.greatclips.com/us/ga/braselton/1070-braselton-village-pkwy": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 487
+ },
+ "https://phdhairsolutions.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 609
+ },
+ "https://hammerandnailsgrooming.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 193
+ },
+ "https://masterkutz.net/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://masterkutz.com/",
+  "ms": 1506
+ },
+ "https://www.vagaro.com/classichair": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 2755
+ },
+ "https://www.salonposta.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 155
+ },
+ "http://intriguesalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://intriguesalon.com/",
+  "ms": 470
+ },
+ "http://savannahtraditionalbarbers.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.savannahtraditionalbarbers.com/",
+  "ms": 667
+ },
+ "https://www.piedmontbarbers.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://piedmontbarbers.com/",
+  "ms": 485
+ },
+ "https://www.itspressureworld.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 704
+ },
+ "https://retreatspaandsalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 2672
+ },
+ "https://salons.greatclips.com/us/ga/atlanta/530-17th-st-nw": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 214
+ },
+ "https://elonsalon.com/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 305
+ },
+ "https://healthandstyle.edu/salon-services/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 291
+ },
+ "https://cutzandstyleslounge.business.site/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 244
+ },
+ "https://www.studio68salon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://studio68salon.com/",
+  "ms": 479
+ },
+ "https://lauragoddardstyle.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.lauragoddardstyle.com/",
+  "ms": 786
+ },
  "https://thesoaperyusa.com/about": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 89
+  "ms": 25
  },
- "http://www.taj-perfumes.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 142
+ "https://caballerosbarberia.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1558
  },
  "https://www.bestievibe.shop/": {
   "status": "live",
   "http_status": 200,
-  "ms": 180
+  "ms": 145
  },
- "https://indigowellnessatl.com/": {
-  "status": "error",
-  "http_status": 502,
-  "ms": 240
- },
- "https://ultranailsmarietta.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 116
- },
- "http://www.salonmariettaga.com/": {
+ "http://www.taj-perfumes.com/": {
   "status": "dead",
-  "http_status": 404,
-  "ms": 226
+  "error": "ENOTFOUND",
+  "ms": 102
  },
- "https://essencesoap.com/": {
+ "https://www.vagaro.com/texturehairsalon1": {
   "status": "live",
   "http_status": 200,
-  "ms": 315
+  "ms": 1259
  },
  "https://nourishsavannah.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 507
+  "ms": 665
+ },
+ "https://landingstripstudio.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 688
+ },
+ "https://indigowellnessatl.com/": {
+  "status": "error",
+  "http_status": 502,
+  "ms": 251
  },
  "https://allurenailatlanta.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 426
+  "ms": 278
+ },
+ "http://www.salonmariettaga.com/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 267
+ },
+ "https://essencesoap.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 286
  },
  "https://lumivita.com/location/midtown": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://lumivita.com/",
-  "ms": 607
- },
- "https://www.gabibrows.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 287
- },
- "http://ebonybeautyatlantaga.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 67
- },
- "https://www.riofeverbeauty.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 188
- },
- "http://princessnailsga.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 63
- },
- "https://monalisasalon.net/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 269
+  "ms": 885
  },
  "https://aquanailsspamarietta.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 911
+  "ms": 683
+ },
+ "https://www.gabibrows.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 285
+ },
+ "https://www.riofeverbeauty.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 126
+ },
+ "https://ultranailsmarietta.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 324
+ },
+ "http://ebonybeautyatlantaga.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 167
+ },
+ "https://www.brunosbarbershopevans.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://brunosbarbershopevans.com/",
+  "ms": 2356
+ },
+ "https://radiancetherapytanning.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 245
+ },
+ "https://monalisasalon.net/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 477
+ },
+ "http://princessnailsga.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 162
+ },
+ "https://www.hairsalonincummingga.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1968
+ },
+ "https://www.angelnailsga.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://angelnailsga.com/",
+  "ms": 549
+ },
+ "https://romienailsmarietta.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 199
  },
  "https://www.ulta.com/stores/peachtree-corners-ga-528": {
   "status": "live",
   "http_status": 200,
-  "ms": 445
+  "ms": 649
  },
- "https://www.ulta.com/stores/macon-ga-350": {
+ "https://riobodywax.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 443
- },
- "https://www.ulta.com/stores/canton-ga-285": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 400
- },
- "http://naildynasty.net/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 29
- },
- "https://radiancetherapytanning.com/": {
-  "status": "error",
-  "error": "ETIMEDOUT",
-  "ms": 707
- },
- "http://www.qnailspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 59
+  "ms": 220
  },
  "https://palmbeachtan.com/locations/GA/Pooler-Pooler-Parkway": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://palmbeachtan.com/locations/ga/pooler-pooler-parkway",
-  "ms": 1051
+  "ms": 893
  },
- "https://romienailsmarietta.com/": {
-  "status": "error",
-  "error": "ETIMEDOUT",
-  "ms": 682
+ "http://naildynasty.net/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 138
+ },
+ "https://www.ulta.com/stores/macon-ga-350": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 307
+ },
+ "https://doctoroffadesclassicbarbershop.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 10837
+ },
+ "http://www.qnailspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 245
  },
  "https://www.livingwaterwellnesscenter.net/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 48
+  "ms": 199
+ },
+ "https://www.ulta.com/stores/canton-ga-285": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 466
  },
  "https://www.classicnailandspa.net/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 46
+  "ms": 230
  },
  "http://permanentmakeupnewnan.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 44
+  "ms": 258
  },
  "http://tipsandtoesmarietta.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 61
+  "ms": 302
  },
  "https://www.brazilianbeautyspa.co/": {
   "status": "blocked",
   "http_status": 403,
-  "ms": 111
+  "ms": 548
+ },
+ "https://hairspainfo.com/": {
+  "status": "error",
+  "error": "UND_ERR_SOCKET",
+  "ms": 867
  },
  "http://synergyspa.net/": {
   "status": "live",
   "http_status": 200,
   "final_url": "http://www.synergyspa.net/",
-  "ms": 193
- },
- "https://riobodywax.com/": {
-  "status": "error",
-  "error": "ETIMEDOUT",
-  "ms": 573
- },
- "https://hairspainfo.com/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 76
- },
- "https://www.sanctuarysalonatlanta.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 567
- },
- "https://www.elitebeautyatl.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 271
- },
- "https://www.pinkmeupbraziliannailsalon.com/": {
-  "status": "error",
-  "error": "ETIMEDOUT",
-  "ms": 327
- },
- "https://www.atlbeautydepot.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 50
+  "ms": 1162
  },
  "http://bisiafricanhairbraiding.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 269
- },
- "https://www.curliegirlzrock.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 120
- },
- "https://luxornailsspa.business.site/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 206
+  "ms": 622
  },
  "https://www.ulta.com/stores/kennesaw-ga-25": {
   "status": "live",
   "http_status": 200,
-  "ms": 328
- },
- "https://www.sugarcoatbeauty.com/vinings/": {
-  "status": "dead",
-  "http_status": 404,
-  "final_url": "https://www.sugarcoatbeauty.com/vinings",
-  "ms": 185
+  "ms": 214
  },
  "https://deborakbrazilianaesthetic.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://dkaestheticmedspa.com/",
-  "ms": 794
+  "ms": 1198
  },
- "https://www.beautybarmedspa.com/": {
+ "https://www.atlbeautydepot.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 220
+ },
+ "https://www.elitebeautyatl.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 85
+  "ms": 1266
+ },
+ "https://luxornailsspa.business.site/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 251
+ },
+ "https://www.curliegirlzrock.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 212
  },
  "https://www.ulta.com/stores/woodstock-ga-105": {
   "status": "live",
   "http_status": 200,
-  "ms": 310
+  "ms": 271
+ },
+ "https://www.sanctuarysalonatlanta.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 2300
+ },
+ "https://www.sugarcoatbeauty.com/vinings/": {
+  "status": "dead",
+  "http_status": 404,
+  "final_url": "https://www.sugarcoatbeauty.com/vinings",
+  "ms": 834
+ },
+ "https://www.beautybarmedspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 445
  },
  "https://thesoapboxcovington.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 323
- },
- "http://www.atlantahairreplacement.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://atlantahairreplacement.com/",
-  "ms": 223
- },
- "https://www.relaxandwax.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 70
- },
- "https://locations.waxcenter.com/ga/atlanta/atlanta-akers-mill-square-0752.html": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 273
- },
- "http://lehua-spa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://lehua-spa.com/",
-  "ms": 198
- },
- "https://www.nailfeveratlanta.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 66
- },
- "https://www.shopwaitingonmartha.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.waitingonmarthahome.com/",
-  "ms": 675
- },
- "https://dekalash.com/find-a-studio/georgia/cumberland/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 210
- },
- "https://www.beautymaster.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 192
- },
- "https://www.charm-lash.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 187
- },
- "http://www.nancyssaloneastcobb.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 93
+  "ms": 869
  },
  "https://www.rinsesoap.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://rinsesoap.com/",
-  "ms": 902
+  "ms": 1417
  },
- "https://www.maccosmetics.com/": {
+ "https://locations.waxcenter.com/ga/atlanta/atlanta-akers-mill-square-0752.html": {
   "status": "live",
   "http_status": 200,
+  "ms": 788
+ },
+ "https://www.nailfeveratlanta.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
   "ms": 421
+ },
+ "https://www.relaxandwax.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1015
+ },
+ "https://dekalash.com/find-a-studio/georgia/cumberland/": {
+  "status": "error",
+  "error": "UND_ERR_SOCKET",
+  "ms": 721
+ },
+ "http://lehua-spa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://lehua-spa.com/",
+  "ms": 1629
+ },
+ "http://www.atlantahairreplacement.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://atlantahairreplacement.com/",
+  "ms": 2231
+ },
+ "https://www.beautymaster.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 842
+ },
+ "https://www.charm-lash.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 630
+ },
+ "https://www.shopwaitingonmartha.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.waitingonmarthahome.com/",
+  "ms": 3037
+ },
+ "https://www.pinkmeupbraziliannailsalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://pinkmeupbraziliannailsalon.com/",
+  "ms": 4259
+ },
+ "http://www.nancyssaloneastcobb.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 159
  },
  "http://www.begumssalon.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 247
+  "ms": 672
  },
  "https://www.ivynailbar.net/": {
   "status": "live",
   "http_status": 200,
-  "ms": 260
- },
- "https://www.meganailsroswell.com/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 158
+  "ms": 266
  },
  "https://www.beauty-bott.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 39
+  "ms": 212
  },
- "https://naillegacyroswell.com/": {
+ "https://www.meganailsroswell.com/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 291
+ },
+ "https://www.maccosmetics.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 204
- },
- "https://landingstripstudio.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 3394
- },
- "https://www.ulta.com/stores/hinesville-ga-1323": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 249
- },
- "https://palmbeachtan.com/locations/GA/Roswell-Holcomb-Bridge-Road": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://palmbeachtan.com/locations/ga/alpharetta-holcomb-bridge-road",
-  "ms": 596
- },
- "https://www.ulta.com/stores/douglasville-ga-701": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 221
- },
- "https://www.ulta.com/stores/savannah-ga-222": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 248
- },
- "https://www.ulta.com/stores/albany-ga-739": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 283
+  "ms": 1417
  },
  "https://locations.waxcenter.com/ga/athens/athens-0744.html": {
   "status": "live",
   "http_status": 200,
-  "ms": 757
+  "ms": 75
  },
- "http://www.itsamazingbeauty.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 169
- },
- "http://www.amynailandspa.com/": {
+ "https://naillegacyroswell.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1127
+  "ms": 467
  },
- "https://salonlofts.com/salons/east_cobb": {
-  "status": "live",
-  "http_status": 202,
-  "ms": 227
- },
- "https://brazilianwax.com/locations/east-cobb/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 182
- },
- "https://www.idealimage.com/medspa-locations/georgia/atlanta-area/mariettaeastcobb/": {
+ "https://www.ulta.com/stores/hinesville-ga-1323": {
   "status": "live",
   "http_status": 200,
-  "final_url": "https://idealimage.com/",
-  "ms": 1850
- },
- "https://www.suntancity.com/find-a-salon/georgia/rome/riverbend-drive/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 712
- },
- "https://spasydell.com/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 134
- },
- "https://urthyscents.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://urthylife.com/",
-  "ms": 612
- },
- "https://rivernailssalon.com/": {
-  "status": "blocked",
-  "http_status": 403,
-  "final_url": "https://expireddomains.com/domain/rivernailssalon.com?utm_source=redi",
-  "ms": 416
- },
- "https://magicalwaxing.com/locations/tucker": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1399
- },
- "https://adoresthreadinghairsalons.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 40
- },
- "https://locations.waxcenter.com/ga/snellville/snellville-0747.html": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://locations.waxcenter.com/ga/",
-  "ms": 636
- },
- "https://palmbeachtan.com/locations/GA/Athens-Barnett-Shoals-Road": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://palmbeachtan.com/locations/ga/athens-barnett-shoals-road",
-  "ms": 523
- },
- "https://soleiltancartersvi.wixsite.com/website": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 207
- },
- "https://parisianspanailbar.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://parisiansparoswellga.com/",
-  "ms": 524
- },
- "https://itsmetimespa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 309
- },
- "https://islandnailssavannah.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 344
- },
- "https://tandtnails-smyrna.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 130
- },
- "https://www.glossbuckhead.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 197
- },
- "https://www.rosewaterspaandwellness.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 511
- },
- "https://www.ulta.com/stores/mcdonough-ga-587": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 250
- },
- "https://www.ulta.com/stores/snellville-ga-78": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 306
- },
- "http://totalrejuvenationmedspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://totalrejuvenationmedspa.com/",
-  "ms": 1052
- },
- "https://diamondnails.webmenu.money/menu": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 132
- },
- "https://www.spenceraesthetics.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1863
- },
- "https://lushnailsbar.com/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 275
- },
- "https://lynnnailsspamarietta.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1239
- },
- "https://royalnailsandday.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 892
- },
- "https://www.ulta.com/stores/peachtree-city-ga-1095": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 261
+  "ms": 273
  },
  "https://theomnispa.com/location-marietta-ga": {
   "status": "live",
   "http_status": 200,
-  "ms": 4569
+  "ms": 282
  },
- "https://bobsteele.com/": {
+ "https://www.ulta.com/stores/douglasville-ga-701": {
   "status": "live",
   "http_status": 200,
-  "final_url": "https://www.bobsteele.com/",
-  "ms": 728
- },
- "https://www.thestarling.com/spa-midtown-atlanta": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 149
- },
- "https://www.hotnailsmarietta.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 197
- },
- "https://www.tangeroutlet.com/locustgrove/maps#/profile?location=15295": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.tanger.com/locustgrove/map",
-  "ms": 866
- },
- "https://www.tangeroutlet.com/locustgrove/maps#/profile?location=4044": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.tanger.com/locustgrove/map",
-  "ms": 733
- },
- "https://enastyles.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://emmanokyere.wixsite.com/my-site/team-4",
-  "ms": 193
- },
- "https://jadenailsinbrookhaven.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 40
- },
- "https://lauren-dominican-beauty-salon.square.site/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 926
- },
- "https://www.empire.edu/cosmetology-schools/georgia/atlanta-kennesaw": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 194
- },
- "https://lynnnailsspa.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 27
- },
- "https://blancnailbaratlanta.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 258
- },
- "https://avedaarts.edu/locations/atlanta/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://avedaarts.edu/campus/ga/atlanta/",
-  "ms": 658
- },
- "https://www.lesmainsnailbar.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 97
- },
- "https://lushbeautybaratl.com/": {
-  "status": "dead",
-  "http_status": 404,
-  "final_url": "https://www.lushbeautybaratl.com/",
-  "ms": 324
- },
- "https://www.essencesnailsanddayspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 223
- },
- "https://my-threading-place-salon-spa.business.site/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 188
- },
- "https://alexanailsspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.alexanailsspa.com/",
-  "ms": 525
- },
- "https://exquisitenailslewiston.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1228
- },
- "https://simplybeautifulco.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 93
- },
- "https://www.ulta.com/stores/johns-creek-ga-1572": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 377
+  "ms": 305
  },
  "https://skynailsnspa.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://infotogel.live/pengeluaran-sgp-nomor-togel-singapore/",
-  "ms": 8197
+  "ms": 5021
+ },
+ "https://palmbeachtan.com/locations/GA/Roswell-Holcomb-Bridge-Road": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://palmbeachtan.com/locations/ga/alpharetta-holcomb-bridge-road",
+  "ms": 889
+ },
+ "https://magicalwaxing.com/locations/tucker": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 235
+ },
+ "https://www.ulta.com/stores/albany-ga-739": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 420
+ },
+ "https://www.ulta.com/stores/savannah-ga-222": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 466
+ },
+ "http://www.itsamazingbeauty.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 261
+ },
+ "https://salonlofts.com/salons/east_cobb": {
+  "status": "live",
+  "http_status": 202,
+  "ms": 322
+ },
+ "https://brazilianwax.com/locations/east-cobb/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 465
+ },
+ "https://www.suntancity.com/find-a-salon/georgia/rome/riverbend-drive/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 727
+ },
+ "http://www.amynailandspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1193
+ },
+ "https://spasydell.com/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 597
+ },
+ "https://locations.waxcenter.com/ga/snellville/snellville-0747.html": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://locations.waxcenter.com/ga/",
+  "ms": 757
+ },
+ "https://adoresthreadinghairsalons.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 196
+ },
+ "https://rivernailssalon.com/": {
+  "status": "blocked",
+  "http_status": 403,
+  "final_url": "https://expireddomains.com/domain/rivernailssalon.com?utm_source=redi",
+  "ms": 977
+ },
+ "https://palmbeachtan.com/locations/GA/Athens-Barnett-Shoals-Road": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://palmbeachtan.com/locations/ga/athens-barnett-shoals-road",
+  "ms": 531
+ },
+ "https://urthyscents.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://urthylife.com/",
+  "ms": 1143
+ },
+ "https://soleiltancartersvi.wixsite.com/website": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 537
+ },
+ "https://www.idealimage.com/medspa-locations/georgia/atlanta-area/mariettaeastcobb/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://idealimage.com/",
+  "ms": 2468
+ },
+ "https://www.spenceraesthetics.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 653
+ },
+ "https://itsmetimespa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 790
+ },
+ "https://islandnailssavannah.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 861
+ },
+ "https://tandtnails-smyrna.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 596
+ },
+ "https://parisianspanailbar.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://parisiansparoswellga.com/",
+  "ms": 1594
+ },
+ "https://www.ulta.com/stores/snellville-ga-78": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 216
+ },
+ "https://www.glossbuckhead.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 522
+ },
+ "https://www.ulta.com/stores/mcdonough-ga-587": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 384
+ },
+ "https://www.rosewaterspaandwellness.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1101
+ },
+ "https://www.ulta.com/stores/peachtree-city-ga-1095": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 227
+ },
+ "https://lushnailsbar.com/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 645
+ },
+ "https://diamondnails.webmenu.money/menu": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 714
+ },
+ "https://royalnailsandday.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 815
+ },
+ "https://www.thestarling.com/spa-midtown-atlanta": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 171
+ },
+ "http://totalrejuvenationmedspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://totalrejuvenationmedspa.com/",
+  "ms": 1738
+ },
+ "https://www.hotnailsmarietta.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 131
+ },
+ "https://lynnnailsspamarietta.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1505
+ },
+ "https://www.tangeroutlet.com/locustgrove/maps#/profile?location=15295": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.tanger.com/locustgrove/map",
+  "ms": 1004
+ },
+ "https://www.tangeroutlet.com/locustgrove/maps#/profile?location=4044": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.tanger.com/locustgrove/map",
+  "ms": 655
+ },
+ "https://lauren-dominican-beauty-salon.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 679
+ },
+ "https://bobsteele.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.bobsteele.com/",
+  "ms": 1409
+ },
+ "https://jadenailsinbrookhaven.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 202
+ },
+ "https://lynnnailsspa.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 186
+ },
+ "https://enastyles.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://emmanokyere.wixsite.com/my-site/team-4",
+  "ms": 653
+ },
+ "https://blancnailbaratlanta.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 528
+ },
+ "https://lushbeautybaratl.com/": {
+  "status": "dead",
+  "http_status": 404,
+  "final_url": "https://www.lushbeautybaratl.com/",
+  "ms": 372
+ },
+ "https://www.lesmainsnailbar.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 291
+ },
+ "https://avedaarts.edu/locations/atlanta/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://avedaarts.edu/campus/ga/atlanta/",
+  "ms": 1221
+ },
+ "https://exquisitenailslewiston.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1212
+ },
+ "https://www.ulta.com/stores/johns-creek-ga-1572": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 198
+ },
+ "https://www.essencesnailsanddayspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 507
+ },
+ "https://alexanailsspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.alexanailsspa.com/",
+  "ms": 645
+ },
+ "https://my-threading-place-salon-spa.business.site/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 365
+ },
+ "https://www.byebyehairbrazilianwax.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 4325
  },
  "https://www.ulta.com/stores/evans-ga-1495": {
   "status": "live",
   "http_status": 200,
-  "ms": 444
+  "ms": 311
  },
  "https://www.ulta.com/stores/augusta-ga-530": {
   "status": "live",
   "http_status": 200,
-  "ms": 439
+  "ms": 329
  },
- "https://www.heydayskincare.com/pages/midtown": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 225
+ "https://simplybeautifulco.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 232
+ },
+ "https://www.empire.edu/cosmetology-schools/georgia/atlanta-kennesaw": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 1739
  },
  "https://divanailsspamarietta.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 186
+  "ms": 370
  },
- "https://challiseandcompany.com/": {
+ "https://www.heydayskincare.com/pages/midtown": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 543
+ },
+ "https://1016nailhaus.glossgenius.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1931
+  "ms": 843
+ },
+ "https://www.melanatedbeautyspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 325
+ },
+ "https://alphalanmedspaga.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1031
  },
  "https://palmbeachtan.com/locations/GA/Savannah-Charlotte-Road": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://palmbeachtan.com/locations/ga/savannah-charlotte-road",
-  "ms": 882
+  "ms": 1020
  },
  "https://brazilianwax.com/locations/kennesaw/": {
   "status": "live",
   "http_status": 200,
-  "ms": 568
- },
- "https://1016nailhaus.glossgenius.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 857
- },
- "https://alphalanmedspaga.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 991
+  "ms": 827
  },
  "https://margotdominicanhairsalon.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 81
+  "ms": 261
  },
  "https://bwbeautycenter.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 89
+  "ms": 341
+ },
+ "https://linktr.ee/africamami": {
+  "status": "error",
+  "http_status": 406,
+  "ms": 467
  },
  "https://palmbeachtan.com/locations/GA/Kennesaw-Chastain-Road-North-West": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://palmbeachtan.com/locations/ga/kennesaw-chastain-road-north-west",
-  "ms": 782
- },
- "https://www.melanatedbeautyspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 413
- },
- "https://www.vpbodycarespa.com/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 162
- },
- "https://linktr.ee/africamami": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 486
+  "ms": 986
  },
  "https://ultranailskennesaw.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 88
+  "ms": 124
  },
- "https://www.angelnailsga.com/": {
-  "status": "error",
-  "error": "UND_ERR_CONNECT_TIMEOUT",
-  "ms": 10480
- },
- "https://thelashqueens.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 306
- },
- "https://www.ulta.com/stores/atlanta-ga-72": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 200
- },
- "https://pamperatl.com/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 576
- },
- "https://www.byebyehairbrazilianwax.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 6014
+ "https://www.vpbodycarespa.com/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 320
  },
  "https://allurenailspacolumbus.com/": {
   "status": "blocked",
   "http_status": 403,
-  "ms": 171
+  "ms": 123
  },
- "https://allurenailspakx.com/": {
+ "https://www.ulta.com/stores/atlanta-ga-72": {
   "status": "live",
   "http_status": 200,
-  "ms": 1123
+  "ms": 292
  },
- "https://healingmassagefacial.com/": {
+ "https://pamperatl.com/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 672
+ },
+ "https://thelashqueens.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 91
+  "ms": 712
  },
  "https://lanailsga.com/index.htm": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 112
- },
- "https://www.ulta.com/stores/atlanta-ga-223": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 216
- },
- "https://www.b-allofthat.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://b-allofthat.com/",
-  "ms": 371
- },
- "https://viva-atlanta.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 518
- },
- "https://www.skincarebygabriela.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://skincarebygabriela.com/",
-  "ms": 360
- },
- "https://www.waxthreadandscissors.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 327
- },
- "https://anailfameatlanta.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 270
+  "ms": 177
  },
  "https://www.coastatan.com/marietta": {
   "status": "dead",
   "http_status": 404,
   "final_url": "https://palmbeachtan.com/marietta",
+  "ms": 345
+ },
+ "https://healingmassagefacial.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 354
+ },
+ "https://www.ulta.com/stores/atlanta-ga-223": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 302
+ },
+ "https://www.waxthreadandscissors.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 350
+ },
+ "https://www.skincarebygabriela.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://skincarebygabriela.com/",
   "ms": 649
  },
  "https://www.copacabanawax.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 562
+  "ms": 787
  },
- "https://www.merlenormanstudio.com/ga/kennesaw/mn-5901/": {
+ "https://anailfameatlanta.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 252
- },
- "https://lavish-nails-spa-kennesaw.edan.io/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 215
+  "ms": 294
  },
  "https://queennailsga.favesalon.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 270
+  "ms": 379
+ },
+ "https://lavish-nails-spa-kennesaw.edan.io/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 421
+ },
+ "https://www.merlenormanstudio.com/ga/kennesaw/mn-5901/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 640
+ },
+ "https://www.royalnailsmarietta.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1837
+ },
+ "https://viva-atlanta.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 2209
+ },
+ "https://allurenailspakx.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 3258
  },
  "https://www.meshellaroseboutique.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 282
+  "ms": 586
  },
  "https://caprinails1075.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 256
+  "ms": 652
  },
  "https://www.brazilswaxingcenter.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://brazilswaxingcenter.com/",
-  "ms": 333
- },
- "https://www.heydayskincare.com/pages/east-cobb": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 305
- },
- "https://www.nailcaresparoswell.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 37
+  "ms": 844
  },
  "https://locations.waxcenter.com/ga/atlanta/atlanta-midtown-1228.html": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://locations.waxcenter.com/ga/atlanta/",
-  "ms": 854
+  "ms": 1277
  },
  "https://avenueeastcobb.com/directory/amazing-lash-studio/": {
   "status": "live",
   "http_status": 200,
-  "ms": 743
+  "ms": 695
  },
- "https://dermanimedspa.com/": {
+ "https://www.nailcaresparoswell.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 39
+ },
+ "https://www.heydayskincare.com/pages/east-cobb": {
   "status": "live",
   "http_status": 200,
-  "ms": 65
+  "ms": 223
+ },
+ "https://www.b-allofthat.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://b-allofthat.com/",
+  "ms": 2921
+ },
+ "https://avenueeastcobb.com/directory/elo/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 918
  },
  "https://avenueeastcobb.com/directory/faced-the-facial-studio/": {
   "status": "live",
   "http_status": 200,
-  "ms": 595
- },
- "https://avenueeastcobb.com/directory/parisian-nail-salon/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 604
+  "ms": 754
  },
  "https://avenueeastcobb.com/directory/sephora/": {
   "status": "live",
   "http_status": 200,
-  "ms": 930
+  "ms": 941
  },
- "https://locations.waxcenter.com/ga/marietta/east-cobb-0668.html": {
+ "https://avenueeastcobb.com/directory/parisian-nail-salon/": {
   "status": "live",
   "http_status": 200,
-  "ms": 14
- },
- "https://envyislandtan.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 232
- },
- "https://www.royalnailsmarietta.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1723
+  "ms": 605
  },
  "https://hellogorgeousvaldosta.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.hellogorgeousvaldosta.com/",
-  "ms": 326
+  "ms": 336
  },
- "https://avenueeastcobb.com/directory/elo/": {
+ "https://envyislandtan.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1085
+  "ms": 285
+ },
+ "https://www.bathandbodyworks.com/": {
+  "status": "error",
+  "http_status": 307,
+  "ms": 194
  },
  "https://longtruong1003.wixsite.com/trionails": {
   "status": "live",
   "http_status": 200,
-  "ms": 113
- },
- "https://www.perspiresaunastudio.com/ga/east-cobb/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.perspiresaunastudio.com/",
-  "ms": 345
- },
- "https://www.bathandbodyworks.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 251
+  "ms": 139
  },
  "https://ovme.com/a/studio-locations/locations/ovme-east-cobb-atlanta-ga": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://ovme.com/pages/east-cobb-atlanta-ga",
-  "ms": 500
+  "ms": 568
  },
  "https://happynailspacolumbus.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 275
+  "ms": 293
+ },
+ "https://locations.waxcenter.com/ga/marietta/east-cobb-0668.html": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 662
  },
  "https://modernnailbar.us/": {
   "status": "blocked",
   "http_status": 403,
-  "ms": 180
+  "ms": 121
  },
  "https://www.restore.com/locations/ga-alpharetta-ga002": {
   "status": "live",
   "http_status": 200,
-  "ms": 219
+  "ms": 306
  },
- "https://american.macmarketing.us/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 174
- },
- "https://www.morriscodebeauty.com/": {
+ "https://dermanimedspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 155
+  "ms": 1196
  },
  "https://experienceavalon.com/directory/retailers/sephora/": {
   "status": "live",
   "http_status": 200,
-  "ms": 393
+  "ms": 565
+ },
+ "https://american.macmarketing.us/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 83
+ },
+ "https://www.glitzwax.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1301
+ },
+ "https://www.morriscodebeauty.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 137
  },
  "https://nailandhairstudio.wixsite.com/beauty": {
   "status": "live",
   "http_status": 200,
-  "ms": 175
- },
- "https://www.styleseat.com/m/v/glowbraidingatlanta": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 262
- },
- "https://parks-beauty-supply-valdosta.edan.io/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 143
+  "ms": 189
  },
  "https://heyrowan.com/pages/alpharetta-piercing-studio": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://heyrowan.com/pages/ear-piercing-avalon-alpharetta-ga",
-  "ms": 525
+  "ms": 590
+ },
+ "https://www.styleseat.com/m/v/glowbraidingatlanta": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 255
+ },
+ "https://parks-beauty-supply-valdosta.edan.io/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 178
+ },
+ "https://www.perspiresaunastudio.com/ga/east-cobb/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.perspiresaunastudio.com/",
+  "ms": 1295
  },
  "https://www.bebrows.us/": {
   "status": "live",
   "http_status": 200,
-  "ms": 407
+  "ms": 345
  },
- "https://www.glitzwax.com/": {
+ "https://majspa.glossgenius.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1242
+  "ms": 514
+ },
+ "https://nailsbymandy.as.me/schedule/02960c52": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 596
  },
  "https://puritynails21.us/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.puritynails21.us/",
-  "ms": 315
- },
- "https://majspa.glossgenius.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 659
+  "ms": 480
  },
  "https://carmenbeautylounge.as.me/schedule/6c38b7b2": {
   "status": "live",
   "http_status": 200,
-  "ms": 532
- },
- "https://bestnailsthomasville.com/services": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 82
- },
- "https://ayaskin.com/locations/colony-square": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 291
- },
- "https://minervanails@gmail.com/": {
-  "status": "error",
-  "error": "TypeError",
-  "ms": 1
- },
- "https://nailsbymandy.as.me/schedule/02960c52": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 593
- },
- "http://peachtreewaxstudios.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 74
- },
- "https://www.nofilterclub.co/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 134
- },
- "https://www.emariesavannah.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 617
+  "ms": 642
  },
  "https://www.lushnailbar-colonysquare.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 330
+  "ms": 376
  },
- "https://www.sugarcoatbeauty.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 164
+ "https://ayaskin.com/locations/colony-square": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 613
  },
- "https://salonlofts.com/salons/12th_and_midtown": {
-  "status": "live",
-  "http_status": 202,
-  "ms": 128
+ "https://minervanails@gmail.com/": {
+  "status": "error",
+  "error": "TypeError",
+  "ms": 0
  },
- "https://lamiernailbarga.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 313
- },
- "https://4everyoungantiaging.com/atlanta-midtown/": {
+ "https://bestnailsthomasville.com/services": {
   "status": "live",
   "http_status": 200,
   "ms": 218
  },
- "https://virgonail.com/": {
+ "https://www.emariesavannah.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 234
+  "ms": 729
+ },
+ "http://peachtreewaxstudios.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 228
+ },
+ "https://www.nofilterclub.co/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 259
  },
  "https://www.lotusflowerom.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 779
+  "ms": 399
+ },
+ "https://lamiernailbarga.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 215
+ },
+ "https://www.sugarcoatbeauty.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 238
+ },
+ "https://salonlofts.com/salons/12th_and_midtown": {
+  "status": "live",
+  "http_status": 202,
+  "ms": 216
+ },
+ "https://4everyoungantiaging.com/atlanta-midtown/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 479
+ },
+ "https://beautysecretsatl.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 614
+ },
+ "https://www.flairnailandbeautybar.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 675
+ },
+ "https://virgonail.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 416
+ },
+ "https://www.goldenonenaillounge.com/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 145
  },
  "https://exhalespa.com/midtown-atlanta/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://exhalespa.com/atlanta/",
-  "ms": 501
- },
- "https://beautysecretsatl.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 648
- },
- "https://www.goldenonenaillounge.com/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 122
- },
- "https://southernsavvymedspa.com/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 81
- },
- "https://www.soak-polish.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 585
- },
- "https://skincarebygabriela.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 18
- },
- "https://www.jennylind.co/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 131
- },
- "https://lamournailsga.com/": {
-  "status": "error",
-  "error": "UNABLE_TO_GET_ISSUER_CERT_LOCALLY",
-  "ms": 111
- },
- "https://phenixsalonsuites.com/locations/marietta-east-cobb/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 119
- },
- "https://www.zapatl.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 236
+  "ms": 969
  },
  "https://phenixsalonsatl.com/contact/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1023
+  "ms": 1073
  },
- "https://salonlofts.com/salons/ansley_square": {
-  "status": "live",
-  "http_status": 202,
-  "ms": 9
+ "https://southernsavvymedspa.com/": {
+  "status": "error",
+  "error": "UND_ERR_SOCKET",
+  "ms": 192
  },
- "https://www.flairnailandbeautybar.com/": {
+ "https://www.jennylind.co/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1130
+  "ms": 169
  },
  "https://www.sugarpolish.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 751
+  "ms": 716
+ },
+ "https://www.soak-polish.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1204
+ },
+ "https://lamournailsga.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 305
+ },
+ "https://www.zapatl.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 249
+ },
+ "https://skincarebygabriela.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 405
+ },
+ "https://phenixsalonsuites.com/locations/marietta-east-cobb/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 340
+ },
+ "https://challiseandcompany.com/": {
+  "status": "error",
+  "error": "UND_ERR_CONNECT_TIMEOUT",
+  "ms": 10168
+ },
+ "https://salonlofts.com/salons/ansley_square": {
+  "status": "live",
+  "http_status": 202,
+  "ms": 35
  },
  "https://www.simplysuntan.com/": {
   "status": "error",
   "error": "ECONNRESET",
-  "ms": 165
+  "ms": 194
  },
  "https://+14049527174/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 202
+  "ms": 222
  },
  "https://encoresalonsuites.com/salon-suites-marietta-ga/": {
   "status": "live",
   "http_status": 200,
-  "ms": 492
+  "ms": 451
  },
  "https://angelnails1874piedmont.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 368
+  "ms": 304
  },
  "https://cali-nails-augusta.edan.io/": {
   "status": "blocked",
   "http_status": 403,
-  "ms": 358
+  "ms": 225
  },
  "https://www.shopbeaute.co/": {
   "status": "live",
   "http_status": 200,
-  "ms": 844
+  "ms": 950
+ },
+ "https://www.mysalonsuite.com/cumberland/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 550
  },
  "https://brazilianwax.com/locations/marietta-1230-powers-ferry-rd-se/": {
   "status": "blocked",
   "http_status": 403,
-  "ms": 61
+  "ms": 275
  },
  "http://www.cremedelacreme.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://cremedelacreme.com/",
-  "ms": 697
- },
- "https://www.mysalonsuite.com/cumberland/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 525
+  "ms": 1154
  },
  "http://bellaaestheticlaser.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 553
- },
- "https://salonsbyjc.com/location/georgia-marietta-east-cobb/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 248
+  "ms": 1032
  },
  "https://mysite.vagaro.com/bebelbronzestudio1": {
   "status": "live",
   "http_status": 200,
-  "ms": 655
+  "ms": 903
  },
- "https://www.krbeautybar.com/": {
+ "https://salonsbyjc.com/location/georgia-marietta-east-cobb/": {
   "status": "live",
   "http_status": 200,
-  "ms": 321
+  "ms": 439
  },
  "https://skinsations.care/": {
   "status": "live",
   "http_status": 200,
-  "ms": 809
+  "ms": 1384
  },
  "https://afroglowbraidinglounge1.glossgenius.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 611
+  "ms": 648
  },
  "https://ingridwellness.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 400
+  "ms": 337
  },
- "https://www.skinatl.com/": {
+ "https://www.krbeautybar.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 123
- },
- "https://lumieresaesthetics.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 40
- },
- "https://www.mirrorxbylorrie.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 100
- },
- "https://www.pebblespolish.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 262
+  "ms": 902
  },
  "https://www.glamandglowbbs.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 812
+  "ms": 664
+ },
+ "https://www.skinatl.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 154
+ },
+ "https://lumieresaesthetics.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 220
+ },
+ "https://www.mirrorxbylorrie.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 267
+ },
+ "https://www.pebblespolish.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 427
+ },
+ "https://www.baileycosmetic.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://woodstockplasticsurgery.com/",
+  "ms": 602
  },
  "http://www.mainstreetnailstudio.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 208
+  "ms": 313
  },
  "https://vellavbeauty.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 68
+  "ms": 259
  },
  "https://edendayspaandnailspooler.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 205
+  "ms": 342
  },
  "https://www.glamnglow.studio/": {
   "status": "live",
   "http_status": 200,
-  "ms": 167
+  "ms": 216
  },
- "https://www.nailnestatl.com/": {
+ "https://utwaxing.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 612
+  "ms": 2191
  },
  "https://www.one13luxurynails.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 87
+  "ms": 184
+ },
+ "https://www.nailnestatl.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 669
  },
  "https://www.permanentmakeupofatlanta.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://permanentmakeupofatlanta.com/",
-  "ms": 487
- },
- "https://utwaxing.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 2295
- },
- "https://www.miraclebeautysalonatl.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://miraclebeautysalonatl.com/",
-  "ms": 3805
- },
- "https://www.shopatlantaskinspot.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 511
- },
- "https://spalandga.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1506
+  "ms": 570
  },
  "https://elvnelvnessentials.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 398
+  "ms": 220
  },
  "https://www.schoolofglamology.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 173
+  "ms": 150
  },
  "https://locality.com/place/modern-nails-cairo-ga-cairo-ga": {
   "status": "blocked",
   "http_status": 403,
-  "ms": 333
+  "ms": 159
+ },
+ "https://spalandga.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1486
  },
  "https://www.umbodyspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 636
+  "ms": 551
+ },
+ "https://www.shopatlantaskinspot.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 876
+ },
+ "https://salonsbyjc.com/salons/radiant-touch-beauty-studio": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 1150
  },
  "https://no1nailsatlanta.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 503
- },
- "https://www.solasalonstudios.com/locations/marietta-burnt-hickory-village": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 464
+  "ms": 541
  },
  "https://www.designershairandhairgrowth.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 124
+  "ms": 163
+ },
+ "https://www.solasalonstudios.com/locations/marietta-burnt-hickory-village": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 425
  },
  "https://www.refinery21studio.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 222
+  "ms": 329
  },
  "https://www.oneenergywellnessspa.com/": {
   "status": "blocked",
   "http_status": 403,
-  "ms": 128
+  "ms": 110
  },
  "https://www.feathernailbar.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 124
+  "ms": 169
+ },
+ "https://candydropnailshop.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 239
+ },
+ "https://ldnailsspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 184
  },
  "http://rednailscanton.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://rednailscanton.com/",
-  "ms": 310
- },
- "https://candydropnailshop.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 121
- },
- "https://krownluxe.glossgenius.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 500
- },
- "https://ldnailsspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 126
- },
- "https://www.sephora.com/happening/stores/atlantic-station": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 147
+  "ms": 628
  },
  "https://inspirewellnessaesthetics.com/": {
   "status": "blocked",
   "http_status": 403,
-  "ms": 163
+  "ms": 143
  },
- "https://salonsbyjc.com/salons/radiant-touch-beauty-studio": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 2031
+ "https://www.sephora.com/happening/stores/atlantic-station": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 239
+ },
+ "https://krownluxe.glossgenius.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 813
  },
  "https://rcswaxingandthreading.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 77
+  "ms": 91
  },
  "https://magicalwaxing.com/locations/hugh-howell": {
   "status": "live",
   "http_status": 200,
-  "ms": 194
+  "ms": 169
  },
  "https://magicalwaxing.com/locations/norcross": {
   "status": "live",
   "http_status": 200,
-  "ms": 190
+  "ms": 165
  },
  "https://magicalwaxing.com/locations/snellville": {
   "status": "live",
   "http_status": 200,
-  "ms": 65
- },
- "https://sugarpolishnailbaravondale.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1044
- },
- "https://5thnailloungedecatur.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1170
- },
- "https://www.sugarpolishcanton.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 2230
- },
- "https://sonapedicures.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 2736
+  "ms": 52
  },
  "https://magicalwaxing.com/locations/dunwoody": {
   "status": "live",
   "http_status": 200,
-  "ms": 1741
+  "ms": 277
  },
  "https://magicalwaxing.com/locations/marietta": {
   "status": "live",
   "http_status": 200,
-  "ms": 1318
+  "ms": 54
  },
  "https://magicalwaxing.com/locations/loganville": {
   "status": "live",
   "http_status": 200,
-  "ms": 1266
- },
- "https://themidtownbeautybar.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 243
- },
- "https://www.slmmedspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 131
- },
- "https://www.hellosugar.salon/ga-sandysprings-roswellrd": {
-  "status": "blocked",
-  "http_status": 429,
-  "ms": 161
+  "ms": 181
  },
  "https://magicalwaxing.com/locations/stone-mountain": {
   "status": "live",
   "http_status": 200,
-  "ms": 1226
+  "ms": 154
+ },
+ "https://sugarpolishnailbaravondale.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1169
+ },
+ "https://themidtownbeautybar.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 163
+ },
+ "https://sonapedicures.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 2938
+ },
+ "https://www.slmmedspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 300
  },
  "https://nailsdemaison.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 292
+  "ms": 312
  },
  "https://magicalwaxing.com/locations/alpharetta": {
   "status": "live",
   "http_status": 200,
-  "ms": 1234
+  "ms": 920
+ },
+ "https://www.hellosugar.salon/ga-sandysprings-roswellrd": {
+  "status": "blocked",
+  "http_status": 429,
+  "ms": 488
+ },
+ "https://www.sugarpolishcanton.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 2990
  },
  "https://whollybeauty.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 382
+  "ms": 266
+ },
+ "https://lushnailbarwadegreen.com/": {
+  "status": "error",
+  "error": "UND_ERR_CONNECT_TIMEOUT",
+  "ms": 10141
+ },
+ "https://elannailbar.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 128
  },
  "https://www.ulta.com/stores/smyrna-ga-43": {
   "status": "live",
   "http_status": 200,
-  "ms": 376
+  "ms": 373
  },
- "https://elannailbar.com/": {
-  "status": "error",
-  "error": "ETIMEDOUT",
-  "ms": 575
+ "https://www.ulta.com/stores/statesboro-ga-1142": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 404
  },
  "https://only2ubeauty.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://only2ubeauty.com/password",
-  "ms": 559
+  "ms": 444
  },
- "https://www.ulta.com/stores/statesboro-ga-1142": {
+ "https://5thnailloungedecatur.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 256
+  "ms": 2847
  },
- "https://lushnailbarwadegreen.com/": {
-  "status": "error",
-  "error": "UND_ERR_CONNECT_TIMEOUT",
-  "ms": 10341
+ "https://www.ulta.com/stores/cumming-ga-220": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 282
  },
  "https://www.salonvenessa.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://salonvenessa.com/",
-  "ms": 237
- },
- "https://www.ulta.com/stores/cumming-ga-220": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 389
+  "ms": 399
  },
  "https://www.ulta.com/stores/brunswick-ga-447": {
   "status": "live",
   "http_status": 200,
-  "ms": 209
+  "ms": 350
  },
  "https://www.ulta.com/stores/bethlehem-ga-1511": {
   "status": "live",
   "http_status": 200,
-  "ms": 255
- },
- "https://www.ulta.com/stores/dalton-ga-1449": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 281
+  "ms": 247
  },
  "http://nailtrendmarietta.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 44
+  "ms": 45
  },
  "https://www.bonniebliststudios.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 166
- },
- "https://www.ulta.com/stores/marietta-ga-487": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 203
+  "ms": 135
  },
  "https://www.ulta.com/stores/columbus-ga-262": {
   "status": "live",
   "http_status": 200,
-  "ms": 347
- },
- "https://www.ulta.com/stores/dunwoody-ga-1151": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 231
- },
- "https://www.glossandglownail.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1945
- },
- "https://modern-nail.business.site/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 222
- },
- "https://www.upgradetobronze.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 72
- },
- "https://www.madison-reed.com/colorbar/locations/marietta": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 689
- },
- "https://www.skindigo.co/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://skindigo.co/",
-  "ms": 330
- },
- "https://styleofit.com/kim-s-nail-studio-7osgsec": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 257
- },
- "http://www.creativevisionssalon.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 39
- },
- "https://www.hilton.com/en/hotels/atlwcsa-signia-atlanta-georgia-world-congress-center/wellness/spa-signia/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 173
+  "ms": 246
  },
  "https://dermanimedspa.com/dunwoody/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://dermanimedspa.com/dunwoody-ga/",
-  "ms": 8792
+  "ms": 7441
+ },
+ "https://www.ulta.com/stores/dalton-ga-1449": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 417
+ },
+ "https://www.ulta.com/stores/marietta-ga-487": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 503
+ },
+ "https://modern-nail.business.site/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 257
+ },
+ "https://www.ulta.com/stores/dunwoody-ga-1151": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 276
+ },
+ "https://www.upgradetobronze.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 97
+ },
+ "https://www.skindigo.co/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://skindigo.co/",
+  "ms": 248
+ },
+ "https://styleofit.com/kim-s-nail-studio-7osgsec": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 316
+ },
+ "https://www.hilton.com/en/hotels/atlwcsa-signia-atlanta-georgia-world-congress-center/wellness/spa-signia/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 267
+ },
+ "http://anonymoustattoo.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 142
+ },
+ "https://www.glossandglownail.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 2199
+ },
+ "https://www.luckydrawtattoos.com/marietta": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 142
  },
  "https://pavillion.smartlinksusa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 3036
+  "ms": 2136
+ },
+ "https://ironpalmtattoos.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 267
+ },
+ "https://lymassage.wixsite.com/30062": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 260
+ },
+ "http://qualityhealthspa.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 235
+ },
+ "https://www.madison-reed.com/colorbar/locations/marietta": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1185
+ },
+ "https://www.massagetherapyga.info/": {
+  "status": "error",
+  "error": "UNABLE_TO_GET_ISSUER_CERT_LOCALLY",
+  "ms": 287
+ },
+ "https://www.ghosttowntattoo.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 325
+ },
+ "https://crc-day-spa.business.site/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 324
+ },
+ "https://www.yukimassage.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 291
+ },
+ "http://www.strandedtattoo.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1200
+ },
+ "https://yawa-spa-asian-massage-atlanta.business.site/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 194
+ },
+ "https://www.mahaloathens.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 144
+ },
+ "http://www.whatisthebutcher.com/": {
+  "status": "error",
+  "http_status": 503,
+  "final_url": "https://www.whatisthebutcher.com/",
+  "ms": 1578
+ },
+ "https://imbalispa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.imbalispa.com/",
+  "ms": 339
+ },
+ "https://www.miraclebeautysalonatl.com/": {
+  "status": "error",
+  "error": "UND_ERR_CONNECT_TIMEOUT",
+  "ms": 11864
+ },
+ "https://www.healingtouchiyashi.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 95
+ },
+ "https://www.3ravenstattoo.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 143
+ },
+ "https://www.walkthelinetattoo.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 186
+ },
+ "https://locations.massageenvy.com/georgia/marietta/1205-johnson-ferry-road-ste-126.html": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://locations.massageenvy.com/index.html",
+  "ms": 567
+ },
+ "https://lavidamassagecartersvillega.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://handandstone.com/locations/cartersville/",
+  "ms": 411
+ },
+ "https://neetuspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 156
+ },
+ "https://www.pearlsspa.org/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 138
+ },
+ "https://painandwonder.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 209
+ },
+ "https://empireinkstudio.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 336
+ },
+ "https://www.luckygoosetattoo.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 119
+ },
+ "https://www.massagesaugusta.com/": {
+  "status": "blocked",
+  "http_status": 403,
+  "final_url": "https://places.thebest100hotels.com/en/generic/yes-massage-too/?utm_source=massagesaugusta.com&utm_medium=redireccion",
+  "ms": 319
  },
  "https://www.evenedayspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 2662
+  "ms": 3772
  },
- "https://www.baileycosmetic.com/": {
+ "https://elementsmassage.com/evans": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 294
+ },
+ "https://ozartzstudios.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.ozartzstudios.com/",
+  "ms": 420
+ },
+ "https://www.wellnessmassagecumming.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 127
+ },
+ "https://www.templetattoomarietta.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 113
+ },
+ "https://upscalefootspa.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 49
+ },
+ "https://thequeenbeetattoo.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 198
+ },
+ "http://www.poshbodyworks.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://integralhealthstudio.com/massage/",
+  "ms": 2671
+ },
+ "https://www.yuemassagetherapymarietta.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 394
+ },
+ "https://oldeschooltattoo.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 991
+ },
+ "https://lavidamassagesugarhillga.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 971
+ },
+ "https://massageonthesquare.net/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 3207
+ },
+ "https://www.artetattoostudios.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 879
+ },
+ "https://www.epictattoo.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 824
+ },
+ "https://orientalmassage128.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 74
+ },
+ "https://massageinspire.wixsite.com/marietta": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 175
+ },
+ "https://www.edenmassagehouse.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1304
+ },
+ "https://www.planetinktattoos.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 965
+ },
+ "https://aplusmassage.best/": {
   "status": "error",
-  "error": "UND_ERR_CONNECT_TIMEOUT",
-  "ms": 10227
+  "error": "ERR_TLS_CERT_ALTNAME_INVALID",
+  "ms": 364
+ },
+ "https://treatyourfeetatl.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1130
+ },
+ "https://locations.massageenvy.com/georgia/marietta/2960-shallowford-rd.html": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 357
+ },
+ "https://www.lyreflexologyspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 152
+ },
+ "https://iwinfootmassage.wixsite.com/30345": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 118
+ },
+ "https://www.foreverbodiesz.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 248
+ },
+ "http://wellnessmassagega.wixsite.com/30066": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://wellnessmassagega.wixsite.com/30066",
+  "ms": 400
+ },
+ "https://www.andaliaheadspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://andaliaheadspa.com/",
+  "ms": 593
+ },
+ "https://www.allegianceinktattoo.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 367
+ },
+ "https://1819tattooco.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 2946
+ },
+ "https://www.assassintattoosga.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 211
+ },
+ "https://www.squeezemassage.com/appointment/location/13/more-info/midtownatl": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 281
+ },
+ "https://dot.cards/angelst_tattoos?e=ZGV2aWNlLXk0MVROWjZaZnZaLWMtYmw": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 326
+ },
+ "https://avenueeastcobb.com/directory/hand-stone-massage/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 638
+ },
+ "https://soothinghandsga.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 220
+ },
+ "https://www.the-healingroom.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 241
+ },
+ "https://www.rebelridgetattoo.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 212
+ },
+ "https://www.apmustudio.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 206
+ },
+ "https://gallerychimera.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 350
+ },
+ "https://www.inkedarts.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 234
+ },
+ "https://www.gatecitytattoo.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 129
+ },
+ "https://lavidamassagekennesawga.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://kkslot777.com/",
+  "ms": 1894
+ },
+ "https://www.aplusathleticmassage.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 280
+ },
+ "https://www.lavidamassagemariettaga.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://lavidamassagemariettaga.com/",
+  "ms": 4603
+ },
+ "https://luxuryhealingmassa.wixsite.com/website": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 115
+ },
+ "https://www.cocolocostattoos.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 205
+ },
+ "https://www.tranquilescapemassage.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 174
+ },
+ "https://lemongrassdayspaonline.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1096
+ },
+ "https://www.divineritestattoo.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 206
+ },
+ "https://www.atlantaink.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 261
+ },
+ "https://bodhimassagespa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 320
+ },
+ "https://www.atlantatouchtherapy.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 247
+ },
+ "https://asbkspa.com/": {
+  "status": "error",
+  "error": "UND_ERR_SOCKET",
+  "ms": 342
+ },
+ "https://storylineatl.com/": {
+  "status": "error",
+  "error": "UND_ERR_SOCKET",
+  "ms": 309
+ },
+ "https://thehelmtattoopiercing.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 114
+ },
+ "https://www.swinkstattooemporium.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 404
+ },
+ "http://www.creativevisionssalon.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 36
+ },
+ "https://www.mysticowltattoo.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 284
+ },
+ "https://sinkorswimstudio.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1188
+ },
+ "https://urbansanctuaryspa.com/": {
+  "status": "error",
+  "http_status": 520,
+  "ms": 355
+ },
+ "https://massageetoile.com/collier-road/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 988
+ },
+ "https://umispamassage.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1086
+ },
+ "https://massageetoile.com/howell-mill-road/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1574
  }
 }
