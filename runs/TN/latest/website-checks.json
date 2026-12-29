@@ -1,138 +1,753 @@
 {
- "https://www.thealchemysalon.com/": {
+ "https://editsalonchattanooga.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 205
+  "ms": 111
  },
- "https://douglasj.edu/knoxville-school/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 192
- },
- "https://truebluesalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 224
- },
- "http://anewdaymassage.net/": {
+ "http://groominginclaxton.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 248
+  "ms": 80
  },
- "https://zennailbarknoxville.com/": {
+ "https://www.plumfancyhairstudio.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 267
+  "ms": 91
  },
- "http://dicksonnailspa.net/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 121
- },
- "https://omololu.com/": {
+ "https://salons.greatclips.com/us/tn/knoxville/2024-town-center-blvd": {
   "status": "live",
   "http_status": 200,
   "ms": 416
  },
+ "https://salons.greatclips.com/us/tn/knoxville/1035-n-cedar-bluff-rd": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 507
+ },
+ "https://www.greatclips.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 572
+ },
+ "https://www.angieshairdesign.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 494
+ },
+ "https://www.trimnashville.com/": {
+  "status": "error",
+  "error": "ECONNRESET",
+  "ms": 171
+ },
+ "https://salons.greatclips.com/us/tn/bristol/412-pinnacle-pkwy": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 554
+ },
+ "https://larueshaircutters.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 109
+ },
+ "http://www.holidaybarbershop.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "http://www.holidaybarbershop.com/index.html",
+  "ms": 703
+ },
+ "https://salons.greatclips.com/us/tn/hixson/5928-hixson-pike": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 276
+ },
+ "https://barberkingstheoriginal.com/": {
+  "status": "error",
+  "error": "UNABLE_TO_GET_ISSUER_CERT_LOCALLY",
+  "ms": 267
+ },
+ "https://www.supercuts.com/locations/nearme/haircut/tn/red-bank/3849-dayton-blvd-ste-107/81308": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 209
+ },
+ "https://www.edbaileybarbers.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 170
+ },
+ "https://m.greatclips.com/salons/4410": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://salons.greatclips.com/us/tn/springfield/2552-memorial-blvd",
+  "ms": 883
+ },
+ "https://haircutmenturnpikeoakridgetn.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 31
+ },
+ "https://salons.greatclips.com/us/tn/cleveland/645-paul-huff-pkwy-nw": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 149
+ },
+ "https://trumangrey.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.trumangrey.com/",
+  "ms": 399
+ },
+ "https://www.everydaymagicksalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 81
+ },
+ "https://backstage-salon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 161
+ },
+ "https://www.supercuts.com/locations/nearme/haircut/tn/cleveland/118-stuart-rd-ne/82509": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 7
+ },
+ "https://salonocknox.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 141
+ },
+ "https://haircolorchattanooga.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 178
+ },
+ "https://loweredmensgrooming.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 158
+ },
+ "https://www.boltsbarbershop.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 174
+ },
+ "https://salons.greatclips.com/us/tn/elizabethton/1514-west-elk-avenue": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 301
+ },
+ "https://salons.greatclips.com/us/tn/knoxville/10661-hardin-valley-road": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 88
+ },
+ "https://hairbysher.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.hairbysher.com/",
+  "ms": 609
+ },
+ "https://hdstarbarbershop.org/": {
+  "status": "error",
+  "error": "UND_ERR_SOCKET",
+  "ms": 156
+ },
+ "https://www.csbarbers.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 278
+ },
+ "https://salons.greatclips.com/us/tn/ooltewah/5910-reagan-lane": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 235
+ },
+ "https://salons.greatclips.com/us/tn/knoxville/11657-parkside-dr": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 231
+ },
+ "https://www.hawkinsbarbershop.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 167
+ },
+ "https://www.cuttingcrewknoxville.com/powell-nw-knoxville/4085926": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 433
+ },
+ "https://www.studio135knoxville.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://studio135knoxville.com/",
+  "ms": 288
+ },
+ "https://gambuzzasbarbershop.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 436
+ },
+ "https://www.huehairstudionashville.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 141
+ },
+ "https://anchorbarberco.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 275
+ },
+ "https://westside-salon.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 689
+ },
+ "https://brucescutandcurl.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.brucescutandcurl.com/",
+  "ms": 2020
+ },
+ "https://www.salonmercuryknox.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 98
+ },
+ "https://www.atouchofeden2.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 439
+ },
+ "https://sportclips.com/us-tn-sevierville-tn411": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 462
+ },
+ "https://salons.greatclips.com/us/tn/knoxville/113-moss-grove-blvd": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 160
+ },
+ "https://naturalalternativessalonspa.com/locations/the-landings-at-cedar-bluff/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 214
+ },
+ "https://downtownbourbonandblades.barberly.app/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 557
+ },
+ "https://sportclips.com/us-tn-knoxville-tn412": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 413
+ },
+ "https://pikebarbershop.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 84
+ },
+ "https://sportclips.com/us-tn-knoxville-tn405": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 402
+ },
+ "https://naturalalternativessalonspa.com/locations/western-plaza-bearden/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 176
+ },
+ "https://booksy.com/en-us/1012832_dee-the-barber_barber-shop_35902_knoxville": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 813
+ },
+ "https://wildfiresalonnashville.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 371
+ },
+ "https://rocbarbering.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 382
+ },
+ "https://roccocosalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 375
+ },
+ "https://sportclips.com/us-tn-knoxville-tn408": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 559
+ },
+ "https://www.kingcameonashvillebarber.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 67
+ },
+ "https://lavishlylaidhair.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 432
+ },
+ "https://luxebygoulds.com/germantown": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://luxebygoulds.com/germantown/",
+  "ms": 451
+ },
+ "https://salons.greatclips.com/us/tn/hixson/5450-highway-153": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 238
+ },
+ "https://breeze-hair-restoration.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 687
+ },
+ "https://enkoresalon.com/": {
+  "status": "error",
+  "error": "UND_ERR_SOCKET",
+  "ms": 181
+ },
+ "https://hbisalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 125
+ },
+ "https://jr-barbershop.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 413
+ },
+ "https://meagahair.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 436
+ },
+ "https://www.saintsalonchatt.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 114
+ },
+ "https://hair-by-megan-105147.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 593
+ },
+ "https://www.salonsbyjc.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://salonsbyjc.com/",
+  "ms": 195
+ },
+ "https://scoutsbarbershop.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 215
+ },
+ "https://rodneymitchellsalon.com/": {
+  "status": "error",
+  "error": "UND_ERR_SOCKET",
+  "ms": 240
+ },
+ "https://salon387.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 244
+ },
+ "https://www.goodsisterstudio.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 181
+ },
+ "https://www.sportclipsinc.com/store/TN407": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 211
+ },
+ "https://collectivesalondayspa.com/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 160
+ },
+ "https://www.rosstheboss.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://rosstheboss.com/",
+  "ms": 3306
+ },
+ "https://sportclips.com/us-tn-murfreesboro-tn222": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 304
+ },
+ "https://better-beauty-studio.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 473
+ },
+ "https://www.the-root-house.com/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 752
+ },
+ "https://bayleemadon.glossgenius.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 395
+ },
+ "https://styledbypoppyandpearl.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 320
+ },
+ "https://salons.greatclips.com/us/tn/powell/221-e-emory-rd": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 164
+ },
+ "https://sportclips.com/us-tn-mtjuliet-tn204": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 248
+ },
+ "https://uncleclassicbarbershop.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 398
+ },
+ "https://locality.com/place/hair-station-clarksville-tn": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 71
+ },
+ "https://choppercitybarbershop.simplybook.me/sheduler/manage": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1044
+ },
+ "https://fatheads-barbershop.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 155
+ },
+ "http://liztorressalon.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 58
+ },
+ "https://linktr.ee/thedapperdenbarbershop": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1319
+ },
+ "https://haircutmenwilmarudolphclarksvilletn.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 78
+ },
+ "https://www.salonazure.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 194
+ },
+ "https://www.manecontrolsalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 128
+ },
+ "https://sportclips.com/us-tn-knoxville-tn414": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 287
+ },
+ "https://royevansnewbeginnings.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 108
+ },
+ "https://www.whatsnewthesalon.com/all-salon-services/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://whatsnewthesalon.com/all-salon-services/",
+  "ms": 807
+ },
+ "https://salons.greatclips.com/us/tn/chattanooga/2372-lifestyle-way": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 147
+ },
+ "https://lavoguehairsalon.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 68
+ },
+ "https://www.vagaro.com/philbillycutandshave": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 2228
+ },
+ "https://sportclips.com/us-tn-chattanooga-tn501": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 259
+ },
+ "https://shapowlabs.com/": {
+  "status": "error",
+  "error": "DEPTH_ZERO_SELF_SIGNED_CERT",
+  "ms": 227
+ },
+ "https://salons.greatclips.com/us/tn/chattanooga/2288-gunbarrel-rd": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 210
+ },
+ "https://www.greenpeasalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 245
+ },
+ "https://www.montysbarbershop.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://montysbarbershop.com/",
+  "ms": 462
+ },
+ "https://salons.greatclips.com/us/tn/ashland-city/300-hutton-place": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 225
+ },
+ "https://moosenashville.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.moosenashville.com/",
+  "ms": 563
+ },
+ "https://styles-unlimited-tn.hub.biz/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 77
+ },
+ "https://fruitshairlab.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 772
+ },
+ "https://www.blza.com/locations/turkey-creek/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 315
+ },
+ "https://rosstheboss.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 59
+ },
+ "https://www.thealchemysalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 192
+ },
+ "https://goodhairdaybyaudrey.glossgenius.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 299
+ },
+ "https://truebluesalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 110
+ },
+ "https://douglasj.edu/knoxville-school/": {
+  "status": "error",
+  "error": "UND_ERR_SOCKET",
+  "ms": 211
+ },
+ "https://phenixsalonstennessee.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 972
+ },
+ "https://www.hbisalon.com/hair-benders-east-brainerd/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://hbisalon.com/hair-benders-east-brainerd/",
+  "ms": 1083
+ },
+ "http://anewdaymassage.net/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 47
+ },
+ "https://zennailbarknoxville.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 536
+ },
+ "http://dicksonnailspa.net/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 52
+ },
+ "https://omololu.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 230
+ },
  "https://www.expressionshairandtan.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 226
+  "ms": 158
  },
  "http://camillesbeautystudio.net/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 283
+  "ms": 45
  },
  "https://lebellanailspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 399
+  "ms": 351
  },
- "https://www.jillbrooksbeauty.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 204
- },
- "https://www.ulta.com/stores/bristol-tn-756": {
+ "https://www.hamiltonplace.com/store/beauty_xpress?location=u0277": {
   "status": "live",
   "http_status": 200,
-  "ms": 556
+  "ms": 1327
  },
  "https://www.suntancity.com/find-a-salon/tennessee/maryville/hunters-crossing/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1075
+  "ms": 834
  },
- "https://www.ulta.com/stores/nashville-tn-722": {
+ "https://www.ulta.com/stores/bristol-tn-756": {
   "status": "live",
   "http_status": 200,
-  "ms": 369
+  "ms": 431
  },
- "https://a2aspasalon.com/": {
+ "https://topnailsclintontn.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 661
+  "ms": 555
  },
- "https://www.ulta.com/stores/jackson-tn-237": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 393
- },
- "https://www.ulta.com/stores/murfreesboro-tn-254": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 379
- },
- "https://vibesnailsandlotionbar.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 202
+ "https://serenity-nails-tn.hub.biz/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 70
  },
  "https://www.marykay.com/bvaughn": {
   "status": "live",
   "http_status": 200,
-  "ms": 1356
+  "ms": 932
  },
- "https://demo6.zotawebsites.com/": {
-  "status": "error",
-  "error": "ERR_TLS_CERT_ALTNAME_INVALID",
-  "ms": 326
+ "https://www.rougesalonandgallery.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1884
+ },
+ "https://www.jillbrooksbeauty.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 140
+ },
+ "https://imagestudios360.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://imagestudios.co/",
+  "ms": 1887
  },
  "https://www.simplyyoudayspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1193
+  "ms": 543
  },
- "https://beautyboxtn.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 147
+ "https://www.ulta.com/stores/nashville-tn-722": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 306
+ },
+ "https://3d-nail.hub.biz/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 97
+ },
+ "https://www.ulta.com/stores/murfreesboro-tn-254": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 335
+ },
+ "https://vibesnailsandlotionbar.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 74
+ },
+ "http://www.salonfxspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.salonfxspa.com/Default.asp",
+  "ms": 827
+ },
+ "https://demo6.zotawebsites.com/": {
+  "status": "error",
+  "error": "ERR_TLS_CERT_ALTNAME_INVALID",
+  "ms": 190
+ },
+ "https://www.ulta.com/stores/jackson-tn-237": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 495
  },
  "https://amomentspeace.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 312
+  "ms": 124
  },
- "https://www.ulta.com/stores/oak-ridge-tn-1145": {
+ "https://a2aspasalon.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 193
+  "ms": 673
+ },
+ "https://beautyboxtn.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 82
+ },
+ "https://www.bathandbodyworks.com/": {
+  "status": "error",
+  "http_status": 307,
+  "ms": 197
+ },
+ "https://www.luxnailspacleveland.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 363
+ },
+ "https://zennailspatn.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 354
  },
  "https://www.lldtek.org/salon/appt/VkU1Zk1UQXlNalk9": {
   "status": "live",
   "http_status": 200,
-  "ms": 664
+  "ms": 898
  },
  "https://nailstrixandspa.us/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 92
+  "ms": 17
  },
- "https://stores.sallybeauty.com/tn/oakridge/beauty-supply-oakridge-tn-3954.html": {
+ "https://www.ulta.com/stores/oak-ridge-tn-1145": {
   "status": "live",
   "http_status": 200,
-  "ms": 285
+  "ms": 595
  },
  "https://nailspaclarksville.com/": {
   "status": "dead",
@@ -142,592 +757,706 @@
  "https://curlupanddyehairandnailsalon.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 50
- },
- "https://spaoneseventy.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 209
- },
- "https://spaloungestudio.com/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 135
+  "ms": 57
  },
  "https://phenixsalonsuitestn.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 799
+  "ms": 1047
  },
- "https://www.larimarmedspa.com/contact": {
+ "https://spaoneseventy.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 187
+  "ms": 617
  },
- "https://jbangssalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.jbangssalon.com/",
-  "ms": 313
- },
- "https://zennailmaryville.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 162
- },
- "https://www.ulta.com/stores/knoxville-tn-760": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 238
- },
- "https://www.bathandbodyworks.com/?cm_mmc=local_BBW02372": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 242
- },
- "https://www.ulta.com/stores/tullahoma-tn-1730": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 214
- },
- "https://manhattannailbaror.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1310
- },
- "https://www.rosstheboss.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://rosstheboss.com/",
-  "ms": 3397
- },
- "https://www.ulta.com/stores/sevierville-tn-638": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 228
- },
- "https://premanailsandlashes.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1801
- },
- "https://www.changesmedical.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://changesmedical.com/",
-  "ms": 469
- },
- "http://wfsites.websitecreatorprotool.com/beautyandbeyondnashville.com/home.html": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 165
- },
- "https://divinestylesmobilesalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.divinestylesmobilesalon.com/",
-  "ms": 312
- },
- "https://www.laseraway.com/locations/tn/nashville/": {
+ "https://spaloungestudio.com/": {
   "status": "blocked",
   "http_status": 403,
-  "ms": 187
+  "ms": 93
  },
  "https://www.exquisitenailsfranklin.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://exquisitenailsfranklin.com/",
-  "ms": 2290
+  "ms": 1237
+ },
+ "https://stores.sallybeauty.com/tn/oakridge/beauty-supply-oakridge-tn-3954.html": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 936
+ },
+ "https://www.larimarmedspa.com/contact": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 242
+ },
+ "https://jbangssalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.jbangssalon.com/",
+  "ms": 438
+ },
+ "https://labellanailspapineyflats.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 462
+ },
+ "https://www.bathandbodyworks.com/?cm_mmc=local_BBW02372": {
+  "status": "error",
+  "http_status": 307,
+  "ms": 56
+ },
+ "https://www.ulta.com/stores/knoxville-tn-760": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 217
+ },
+ "https://zennailmaryville.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 424
+ },
+ "https://www.ulta.com/stores/tullahoma-tn-1730": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 520
+ },
+ "https://www.ulta.com/stores/sevierville-tn-638": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 377
+ },
+ "https://divinestylesmobilesalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.divinestylesmobilesalon.com/",
+  "ms": 304
+ },
+ "https://madebeautybyher.glossgenius.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 513
+ },
+ "http://wfsites.websitecreatorprotool.com/beautyandbeyondnashville.com/home.html": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 266
+ },
+ "https://vipnailsspanashville.com/": {
+  "status": "dead",
+  "error": "EAI_AGAIN",
+  "ms": 439
+ },
+ "https://thewaxhouse.net/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1448
+ },
+ "https://www.laseraway.com/locations/tn/nashville/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 174
  },
  "https://www.omaetsalon.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.underbellyjax.com/",
-  "ms": 359
+  "ms": 631
  },
  "https://jadorehausofbrows.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 218
+  "ms": 175
  },
  "https://www.merlenormanofbellevue.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 165
- },
- "https://thenailbarnorthshore.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 235
+  "ms": 200
  },
  "https://www.vipnailsspajohnsoncity.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 460
+  "ms": 621
  },
- "https://vipnailsspanashville.com/": {
-  "status": "dead",
-  "error": "EAI_AGAIN",
-  "ms": 655
+ "https://changesmedical.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 2302
  },
  "https://www.54thnailfarragut.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 222
+  "ms": 140
+ },
+ "https://thenailbarnorthshore.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 344
  },
  "https://bella-nails-cookeville.edan.io/": {
   "status": "blocked",
   "http_status": 403,
-  "ms": 363
+  "ms": 139
  },
- "https://thewaxhouse.net/": {
+ "https://premanailsandlashes.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1491
+  "ms": 4021
  },
  "https://serenitysuitessalonspa.com/home": {
   "status": "live",
   "http_status": 200,
-  "ms": 329
- },
- "https://aspirebarberandbeauty.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 387
+  "ms": 257
  },
  "https://5thnailloungetn.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 438
+  "ms": 141
+ },
+ "https://aspirebarberandbeauty.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 397
+ },
+ "https://sassynailssalon.godaddysites.com/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 117
  },
  "https://www.hausofmo.co/": {
   "status": "live",
   "http_status": 200,
-  "ms": 270
+  "ms": 240
+ },
+ "https://mnailspa1.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 162
  },
  "https://westlandnailsknoxville.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 259
+  "ms": 121
+ },
+ "https://nicole-diamond-holistic-skin-care.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 348
  },
  "https://pureluxespa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 104
+  "ms": 114
  },
  "https://dynastynailbar.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 172
+  "ms": 257
  },
- "https://polishednailssalon.wixsite.com/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 218
+ "https://dermazenspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 2302
  },
  "https://topknoxbeautybar.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.topknoxbeautybar.com/",
-  "ms": 317
+  "ms": 220
  },
- "https://nicole-diamond-holistic-skin-care.square.site/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 967
- },
- "https://blancnailbarknox.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 155
+ "https://polishednailssalon.wixsite.com/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 240
  },
  "https://abetteryoumedspatn.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.abetteryoumedspatn.com/",
-  "ms": 338
+  "ms": 242
  },
- "https://mnailspa1.com/": {
+ "https://manhattannailbaror.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1881
+  "ms": 5477
+ },
+ "https://blancnailbarknox.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 538
  },
  "https://aponte-salon.square.site/": {
   "status": "live",
   "http_status": 200,
-  "ms": 605
+  "ms": 408
  },
  "https://locations.waxcenter.com/tn/knoxville/knoxville-brookview-0802.html": {
   "status": "live",
   "http_status": 200,
-  "ms": 293
+  "ms": 480
  },
  "https://coconailslashes.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1104
+  "ms": 1164
  },
  "http://www.lovely-nail.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 264
+  "ms": 135
  },
  "https://parisnailspaalcoa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 161
- },
- "https://54thnailloungealcoa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 2944
- },
- "https://urbannailbarknoxville.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 3330
+  "ms": 266
  },
  "https://serenitynailsut.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 2911
+  "ms": 3088
  },
  "https://linktr.ee/lunasnailandwax": {
   "status": "live",
   "http_status": 200,
-  "ms": 239
- },
- "https://aspiralhealing.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 326
+  "ms": 81
  },
  "https://www.armewellness.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://armewellness.com/",
-  "ms": 679
+  "ms": 588
  },
- "https://chanailspachattanooga.com/": {
+ "https://aspiralhealing.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 223
- },
- "https://envyspanails.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 529
- },
- "https://www.lashesandesthetics.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 876
+  "ms": 334
  },
  "http://thenailroombearden.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1825
+  "ms": 1523
  },
- "https://the-facial-room-salon-spa.square.site/": {
+ "https://www.lashesandesthetics.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 640
+  "ms": 553
+ },
+ "https://envyspanails.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 472
  },
  "https://removery.com/tattoo-removal/locations/tn/knoxville/bearden-hills/": {
   "status": "live",
   "http_status": 200,
-  "ms": 2000
+  "ms": 2249
  },
- "http://www.statebeautystores.com/20101/": {
+ "http://sequoianailsclinton.com/": {
+  "status": "error",
+  "error": "UND_ERR_CONNECT_TIMEOUT",
+  "ms": 10164
+ },
+ "https://the-facial-room-salon-spa.square.site/": {
   "status": "live",
   "http_status": 200,
-  "ms": 194
+  "ms": 620
  },
  "https://www.glotanning.com/location/hixson-tn/": {
   "status": "live",
   "http_status": 200,
-  "ms": 591
- },
- "http://mitchellssalonspa.com/": {
-  "status": "blocked",
-  "http_status": 403,
-  "final_url": "https://expireddomains.com/domain/mitchellssalonspa.com?utm_source=redi",
-  "ms": 348
- },
- "https://www.ulta.com/stores/kingsport-tn-372": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 525
- },
- "https://www.ulta.com/stores/cookeville-tn-1199": {
-  "status": "live",
-  "http_status": 200,
   "ms": 410
  },
- "https://www.ulta.com/stores/smyrna-tn-1201": {
+ "https://wrightswaxco.square.site/": {
   "status": "live",
   "http_status": 200,
-  "ms": 250
- },
- "https://www.southofnewyorksalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 193
- },
- "https://www.ulta.com/stores/chattanooga-tn-308": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 279
- },
- "https://www.ulta.com/stores/dyersburg-tn-1644": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 278
+  "ms": 624
  },
  "https://elegantsknnbeautybar.as.me/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://elegantsknnbeautybar.as.me/schedule/c37bf4a3",
-  "ms": 1289
+  "ms": 1124
  },
- "https://www.ulta.com/stores/clarksville-tn-733": {
+ "https://nail-trix-maryville.edan.io/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 46
+ },
+ "https://skinpharm.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 278
+  "ms": 425
  },
- "https://jclaresnailsalon.com/": {
+ "https://curatemedspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 464
+  "ms": 152
  },
- "https://head2toemassage.com/": {
+ "https://www.tatianalaykam.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 231
+  "ms": 1738
  },
- "http://inkgallerytattoo.net/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 67
- },
- "https://thebristoltattooco.dudaone.com/home": {
+ "https://chanailspachattanooga.com/": {
   "status": "live",
   "http_status": 200,
-  "final_url": "https://thebristoltattooco.dudaone.com/",
-  "ms": 397
+  "ms": 2176
+ },
+ "https://westendnailbarnashville.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1321
+ },
+ "https://beautifulnailstn.localsearch.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 788
+ },
+ "https://www.merlenormanstudio.com/tn/elizabethton/mn-10067/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 217
+ },
+ "https://palmbeachtan.com/locations/tn/bartlett-stage-road": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 961
+ },
+ "https://www.bendsoap.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 323
+ },
+ "https://www.theerasure.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 702
+ },
+ "https://nailspa5star.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 268
+ },
+ "http://buffcitysoap.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://buffcitysoap.com/",
+  "ms": 828
+ },
+ "https://54thnailloungealcoa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 8852
+ },
+ "https://tinanailfarragut.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1198
+ },
+ "http://www.statebeautystores.com/20101/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 119
+ },
+ "https://www.topnails.org/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 878
+ },
+ "http://mitchellssalonspa.com/": {
+  "status": "blocked",
+  "http_status": 403,
+  "final_url": "https://expireddomains.com/domain/mitchellssalonspa.com?utm_source=redi",
+  "ms": 483
+ },
+ "https://www.ulta.com/stores/kingsport-tn-372": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 250
  },
  "https://www.zennailspa.com/zen-nail-spa-hamilton-place-chattanooga": {
   "status": "live",
   "http_status": 200,
-  "ms": 1200
+  "ms": 171
+ },
+ "https://stores.saloncentric.com/tn/chattanooga/2205": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 161
+ },
+ "https://www.ulta.com/stores/cookeville-tn-1199": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 593
+ },
+ "https://www.ulta.com/stores/smyrna-tn-1201": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 286
+ },
+ "https://www.ulta.com/stores/dyersburg-tn-1644": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 260
+ },
+ "https://www.ulta.com/stores/chattanooga-tn-308": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 400
+ },
+ "https://www.southofnewyorksalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 126
+ },
+ "https://www.wabisabi.clinic/": {
+  "status": "error",
+  "error": "TimeoutError",
+  "ms": 15001
+ },
+ "https://jclaresnailsalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 301
+ },
+ "https://urbannailbarknoxville.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 11773
+ },
+ "https://goldenbnaillounge.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 3942
+ },
+ "https://www.ulta.com/stores/clarksville-tn-733": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 268
+ },
+ "https://head2toemassage.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 227
  },
  "https://www.thecomfortzone.co/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 104
+  "ms": 9
+ },
+ "http://inkgallerytattoo.net/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 68
  },
  "http://murfreesborohealingmassage.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 109
+  "ms": 68
  },
- "https://casablancanailbartn.com/": {
+ "https://www.jinxprooftattooemporium.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 50
+ },
+ "https://www.knoxvillemassagespas.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 781
+  "ms": 220
  },
  "http://sunnymassage.net/": {
   "status": "live",
   "http_status": 200,
   "final_url": "http://www.sunnymassage.net/",
-  "ms": 337
+  "ms": 501
  },
- "https://www.jinxprooftattooemporium.com/": {
+ "https://www.helmassageandwellness.com/": {
   "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 134
+  "http_status": 404,
+  "ms": 135
  },
- "https://www.knoxvillemassagespas.com/": {
+ "https://thebristoltattooco.dudaone.com/home": {
   "status": "live",
   "http_status": 200,
-  "ms": 305
- },
- "https://riversidetattoo.club/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 251
+  "final_url": "https://thebristoltattooco.dudaone.com/",
+  "ms": 816
  },
  "https://www.reposemt.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://reposemt.com/",
-  "ms": 422
+  "ms": 499
  },
- "http://sequoianailsclinton.com/": {
-  "status": "error",
-  "error": "UND_ERR_CONNECT_TIMEOUT",
-  "ms": 10305
+ "https://riversidetattoo.club/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 167
+ },
+ "https://bigdaddysviciouscolorstattoos.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 47
+ },
+ "https://wakespa.com/knoxville-tn-spa-massage/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 214
+ },
+ "https://casablancanailbartn.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1524
+ },
+ "https://rosemassageandspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 129
+ },
+ "https://www.elitetattoocompanyknoxville.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 258
  },
  "https://oasismassageandspa.net/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://sacredsagespa.com/",
-  "ms": 406
- },
- "https://wakespa.com/knoxville-tn-spa-massage/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 195
- },
- "https://bigdaddysviciouscolorstattoos.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 246
- },
- "https://www.topnails.org/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 2270
- },
- "https://serendipitywellnesstn.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 297
- },
- "https://www.helmassageandwellness.com/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 830
- },
- "https://rosemassageandspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 367
- },
- "https://www.elitetattoocompanyknoxville.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 433
+  "ms": 528
  },
  "https://www.nowornevergallery.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 363
+  "ms": 88
  },
- "https://olivbodybar.com/": {
+ "https://serendipitywellnesstn.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 434
+  "ms": 444
  },
  "https://www.goldcrosstattooco.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 453
- },
- "https://locations.massageenvy.com/tennessee/knoxville/9450-s-northshore-dr.html": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 723
- },
- "http://westartstattoostudio.weebly.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 277
- },
- "https://laughingkoffintattoo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 248
- },
- "https://www.c1hmassage.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 217
- },
- "https://hhtattoonashville.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 291
+  "ms": 191
  },
  "https://locations.massageenvy.com/tennessee/alcoa/258-hamilton-crossing-drive.html": {
   "status": "live",
   "http_status": 200,
-  "ms": 902
+  "ms": 156
+ },
+ "https://locations.massageenvy.com/tennessee/knoxville/9450-s-northshore-dr.html": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 324
+ },
+ "https://olivbodybar.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 235
+ },
+ "http://westartstattoostudio.weebly.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 90
+ },
+ "https://laughingkoffintattoo.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 146
+ },
+ "https://www.c1hmassage.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 143
  },
  "https://inkdoctordoodle.square.site/": {
   "status": "live",
   "http_status": 200,
-  "ms": 933
+  "ms": 664
+ },
+ "https://hhtattoonashville.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 225
  },
  "https://www.studio617tattoos.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 314
+  "ms": 176
  },
  "https://threeoakswellness.square.site/": {
   "status": "live",
   "http_status": 200,
-  "ms": 927
- },
- "https://www.tattootechnique97.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 147
- },
- "http://www.tattoo.com/dennis-sullivan-tattoos": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 219
+  "ms": 813
  },
  "https://iloveyou.tattoo/": {
   "status": "live",
   "http_status": 200,
-  "ms": 444
+  "ms": 289
+ },
+ "http://www.tattoo.com/dennis-sullivan-tattoos": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 48
+ },
+ "https://www.tattootechnique97.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 115
+ },
+ "https://dark-raine-tattoo-studio-llc-105288.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 477
+ },
+ "https://trilogymemphis.com/": {
+  "status": "error",
+  "error": "UND_ERR_SOCKET",
+  "ms": 201
  },
  "https://www.passionfishtattoostudio.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
   "ms": 55
  },
- "https://trilogymemphis.com/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 132
+ "https://locations.massageenvy.com/tennessee/chattanooga/2100-hamilton-place-blvd.html": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 61
  },
  "https://www.sursamassageandwellness.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 991
- },
- "https://dark-raine-tattoo-studio-llc-105288.square.site/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 476
- },
- "https://locations.massageenvy.com/tennessee/chattanooga/2100-hamilton-place-blvd.html": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 262
+  "ms": 1408
  },
  "https://hard-knox-tattoo.mapsite.site/": {
   "status": "live",
   "http_status": 200,
-  "ms": 641
+  "ms": 750
  },
  "https://mysite.vagaro.com/harmonymassageclarksville/home": {
   "status": "live",
   "http_status": 200,
-  "ms": 709
+  "ms": 730
+ },
+ "https://5thnailspaknoxvilletn.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 9209
  },
  "https://www.tattoosunrise.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://sunrisetattoo.com/",
-  "ms": 1772
+  "ms": 2826
  },
- "https://www.wabisabi.clinic/": {
-  "status": "error",
-  "error": "TimeoutError",
-  "ms": 15001
+ "https://luxenailbarinc.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 9107
+ },
+ "https://kingnailsspatn.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 11936
  }
 }
