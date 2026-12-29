@@ -1,10 +1,10 @@
 {
  "state": "AR",
  "census_places": 621,
- "places_covered": 17,
- "place_coverage_pct": 2.7,
+ "places_covered": 18,
+ "place_coverage_pct": 2.9,
  "census_counties": 75,
- "counties_covered": 13,
+ "counties_covered": 14,
  "counties_uncovered": [
   "Arkansas County",
   "Ashley County",
@@ -25,7 +25,6 @@
   "Drew County",
   "Franklin County",
   "Fulton County",
-  "Garland County",
   "Grant County",
   "Hempstead County",
   "Hot Spring County",
@@ -81,11 +80,11 @@
   },
   {
    "name": "North Little Rock",
-   "shops": 5
+   "shops": 7
   },
   {
    "name": "Rogers",
-   "shops": 4
+   "shops": 5
   },
   {
    "name": "Eureka Springs",
@@ -96,15 +95,15 @@
    "shops": 3
   },
   {
-   "name": "Fort Smith",
-   "shops": 3
-  },
-  {
    "name": "Little Rock",
    "shops": 3
   },
   {
    "name": "Harrison",
+   "shops": 2
+  },
+  {
+   "name": "Fort Smith",
    "shops": 2
   },
   {
@@ -138,13 +137,17 @@
   {
    "name": "Searcy",
    "shops": 1
+  },
+  {
+   "name": "Hot Springs",
+   "shops": 1
   }
  ],
  "uncovered_places_with_held_candidates": [
   {
    "name": "Cabot",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 9
+   "held_candidates": 11
   },
   {
    "name": "Van Buren",
@@ -154,17 +157,17 @@
   {
    "name": "Arkadelphia",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 7
-  },
-  {
-   "name": "Hot Springs",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 6
+   "held_candidates": 8
   },
   {
    "name": "Siloam Springs",
    "type": "INCORPORATED PLACE",
-   "held_candidates": 6
+   "held_candidates": 8
+  },
+  {
+   "name": "Atkins",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 5
   },
   {
    "name": "Marked Tree",
@@ -175,11 +178,6 @@
    "name": "Pine Bluff",
    "type": "INCORPORATED PLACE",
    "held_candidates": 5
-  },
-  {
-   "name": "Atkins",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 4
   },
   {
    "name": "Sherwood",
@@ -193,6 +191,11 @@
   },
   {
    "name": "Bryant",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 3
+  },
+  {
+   "name": "Charleston",
    "type": "INCORPORATED PLACE",
    "held_candidates": 3
   },
@@ -213,11 +216,6 @@
   },
   {
    "name": "Bella Vista",
-   "type": "INCORPORATED PLACE",
-   "held_candidates": 2
-  },
-  {
-   "name": "Charleston",
    "type": "INCORPORATED PLACE",
    "held_candidates": 2
   },
@@ -267,6 +265,11 @@
    "held_candidates": 1
   },
   {
+   "name": "Carthage",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
    "name": "Cave City",
    "type": "INCORPORATED PLACE",
    "held_candidates": 1
@@ -289,6 +292,16 @@
   {
    "name": "Farmington",
    "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Hardy",
+   "type": "INCORPORATED PLACE",
+   "held_candidates": 1
+  },
+  {
+   "name": "Hot Springs Village",
+   "type": "CENSUS DESIGNATED PLACE",
    "held_candidates": 1
   },
   {
@@ -372,6 +385,6 @@
    "held_candidates": 1
   }
  ],
- "uncovered_places_without_candidates": 558,
+ "uncovered_places_without_candidates": 555,
  "source": "U.S. Census Bureau 2020 place-by-county and county code files"
 }
