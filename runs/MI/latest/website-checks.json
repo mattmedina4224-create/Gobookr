@@ -1,2618 +1,2632 @@
 {
- "http://hotelvenussalon.net/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 163
- },
  "https://www.supercuts.com/locations/mi/lansing/frandor-plaza-haircuts-82640.html": {
   "status": "live",
   "http_status": 200,
-  "ms": 239
+  "ms": 101
  },
- "https://www.salonre.com/": {
-  "status": "error",
-  "http_status": 502,
-  "ms": 277
- },
- "https://nolas.salon/": {
+ "http://hotelvenussalon.net/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 343
+  "ms": 174
  },
- "https://a2hairspot.com/": {
+ "https://www.salonre.com/": {
   "status": "live",
-  "http_status": 200,
-  "ms": 458
- },
- "https://robertsons-center-traverse-city.edan.io/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 275
+  "http_status": 202,
+  "ms": 270
  },
  "https://www.foremostbarbershop.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 483
+  "ms": 337
+ },
+ "https://nolas.salon/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 340
+ },
+ "https://a2hairspot.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 473
  },
  "https://www.costcutters.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 409
+  "ms": 422
+ },
+ "https://robertsons-center-traverse-city.edan.io/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 346
  },
  "https://www.salonlegato.com/": {
   "status": "live",
   "http_status": 200,
   "ms": 409
  },
+ "https://salonsbyjc.com/location/michigan-novi/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 448
+ },
  "https://www.pittsbarbershop.com/": {
   "status": "error",
   "error": "ERR_TLS_CERT_ALTNAME_INVALID",
-  "ms": 321
+  "ms": 326
  },
  "https://avissasalon.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 410
+  "ms": 505
  },
  "https://douglasj.edu/ann-arbor-student-services": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 418
- },
- "https://salonsbyjc.com/location/michigan-novi/": {
   "status": "live",
-  "http_status": 200,
-  "ms": 728
- },
- "https://thestudioforhair.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 427
- },
- "https://www.greatclips.com/salons/1732": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://salons.greatclips.com/us/mi/commerce-township/1729-haggerty-hwy",
-  "ms": 726
- },
- "https://campusbarber.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 418
- },
- "http://adoredboutique.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.adoredboutique.com/",
-  "ms": 1323
- },
- "https://www.dyehairco.com/webinar-registration": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 286
- },
- "https://www.bulldogsbarbers.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 205
- },
- "https://www.greatclips.com/salons/9817": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://salons.greatclips.com/us/mi/novi/31194-beck-rd",
-  "ms": 649
- },
- "http://studioonehairdesigns.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 222
+  "http_status": 202,
+  "ms": 417
  },
  "https://www.greatclips.com/salons/9443": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://salons.greatclips.com/us/mi/saline/6889-state-rd",
-  "ms": 1572
+  "ms": 1025
+ },
+ "http://adoredboutique.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.adoredboutique.com/",
+  "ms": 1129
+ },
+ "https://thestudioforhair.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 366
+ },
+ "https://www.greatclips.com/salons/1732": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://salons.greatclips.com/us/mi/commerce-township/1729-haggerty-hwy",
+  "ms": 739
+ },
+ "https://campusbarber.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 430
+ },
+ "https://www.bulldogsbarbers.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 286
+ },
+ "https://www.dyehairco.com/webinar-registration": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 414
+ },
+ "https://www.greatclips.com/salons/9817": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://salons.greatclips.com/us/mi/novi/31194-beck-rd",
+  "ms": 538
+ },
+ "http://studioonehairdesigns.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 238
  },
  "https://coachandfourbarbers.com/": {
   "status": "blocked",
   "http_status": 403,
-  "ms": 291
+  "ms": 252
  },
  "http://www.a2hairstudio.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 172
+  "ms": 249
  },
  "https://haircutmenpittsfieldannarbormi.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 211
+  "ms": 369
  },
  "https://classictecknique.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 297
+  "ms": 417
+ },
+ "http://u2hairsalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 893
  },
  "https://www.quinnvise.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://quinnvise.com/",
-  "ms": 742
- },
- "http://u2hairsalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 741
- },
- "https://www.thesalonseventeen.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 250
+  "ms": 916
  },
  "http://arcadebarbers.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://arcadebarbers.com/",
-  "ms": 678
- },
- "http://www.nogginzhairshop.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://nogginzhairshop.com/",
-  "ms": 772
+  "ms": 615
  },
  "https://www.mypuravida.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://mypuravida.com/",
-  "ms": 917
+  "ms": 925
+ },
+ "https://www.thesalonseventeen.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 303
+ },
+ "https://salondelara.com/": {
+  "status": "live",
+  "http_status": 202,
+  "ms": 304
  },
  "https://www.signaturestyle.com/locations/mi/lansing/borics-hair-care-borics-hair-care-haircuts-75099.html": {
   "status": "dead",
   "http_status": 404,
-  "ms": 543
+  "ms": 497
  },
- "https://salondelara.com/": {
+ "http://www.nogginzhairshop.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://nogginzhairshop.com/",
+  "ms": 1255
+ },
+ "https://www.sleeksalon.com/": {
   "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 365
+  "error": "ERR_TLS_CERT_ALTNAME_INVALID",
+  "ms": 283
  },
  "https://lockworx.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 187
- },
- "https://taylorandcoltmi.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 168
+  "ms": 404
  },
  "https://www.allforyoubeautysalon.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 193
+  "ms": 100
+ },
+ "https://www.bellagiohairstudio.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 128
  },
  "https://www.greatclips.com/salons/8768": {
   "status": "dead",
   "http_status": 404,
   "final_url": "https://salons.greatclips.com/8768",
-  "ms": 117
- },
- "https://www.sleeksalon.com/": {
-  "status": "error",
-  "error": "ERR_TLS_CERT_ALTNAME_INVALID",
-  "ms": 279
- },
- "https://www.fantasticsams.com/about/regions/detroit-mi/fantastic-sams-ann-arbor-mi": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.fantasticsams.com/salons/fantastic-sams-ann-arbor-mi",
-  "ms": 682
- },
- "https://www.supercuts.com/locations/nearme/haircut/MI/FENTON/15090-SILVER-PKWY-STE-M/82678": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 20
+  "ms": 126
  },
  "http://marcoshairco.net/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 323
+  "ms": 49
  },
- "https://www.botangles.net/": {
+ "https://www.supercuts.com/locations/nearme/haircut/MI/FENTON/15090-SILVER-PKWY-STE-M/82678": {
   "status": "live",
   "http_status": 200,
-  "final_url": "https://botangles.net/",
-  "ms": 910
+  "ms": 15
+ },
+ "https://judesbarbershop.com/": {
+  "status": "live",
+  "http_status": 202,
+  "ms": 233
  },
  "http://www.ladyjanehaircuts.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.ladyjanes.com/",
-  "ms": 2494
- },
- "https://www.bellagiohairstudio.com/": {
-  "status": "error",
-  "error": "ECONNREFUSED",
-  "ms": 763
- },
- "https://judesbarbershop.com/": {
-  "status": "error",
-  "http_status": 520,
-  "ms": 579
+  "ms": 2444
  },
  "https://salondetroit.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 297
+  "ms": 195
+ },
+ "https://www.botangles.net/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://botangles.net/",
+  "ms": 1102
+ },
+ "https://www.fantasticsams.com/about/regions/detroit-mi/fantastic-sams-ann-arbor-mi": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.fantasticsams.com/salons/fantastic-sams-ann-arbor-mi",
+  "ms": 1266
  },
  "https://unionhaircompanymi.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 171
+  "ms": 249
  },
  "https://salons.greatclips.com/us/mi/dearborn": {
   "status": "live",
   "http_status": 200,
-  "ms": 183
+  "ms": 72
+ },
+ "https://www.wsalonbarberspa.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 79
+ },
+ "https://salons.greatclips.com/us/mi/taylor/7725-telegraph-rd": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 57
  },
  "https://www.vagaro.com/us04/rachelrave": {
   "status": "dead",
   "http_status": 404,
   "final_url": "https://www.vagaro.com/PageNotFound.aspx",
-  "ms": 1023
- },
- "https://www.wsalonbarberspa.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 212
- },
- "https://salons.greatclips.com/us/mi/taylor/7725-telegraph-rd": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 90
+  "ms": 1133
  },
  "https://www.mfhstudio.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://mfhstudio.com/",
-  "ms": 980
- },
- "http://gotmoorestyle.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 196
- },
- "https://letys-cuts-n-styles.edan.io/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 206
+  "ms": 848
  },
  "http://www.stignacebarbershop.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 454
+  "ms": 337
  },
- "https://grandluxesalon.com/": {
+ "http://gotmoorestyle.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 117
+  "ms": 50
  },
- "https://theroomhair.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 261
+ "https://letys-cuts-n-styles.edan.io/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 113
  },
  "https://www.1890grooming.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 451
+  "ms": 353
+ },
+ "https://taylorandcoltmi.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1486
+ },
+ "https://grandluxesalon.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 240
+ },
+ "https://theroomhair.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 311
  },
  "https://styletherunway.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.styletherunway.com/",
-  "ms": 419
- },
- "https://teammoneyfade.com/": {
-  "status": "blocked",
-  "http_status": 403,
-  "final_url": "https://tklgroup.co.za/course.php",
-  "ms": 675
- },
- "https://vagaro.com/isaniandcompany": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.vagaro.com/isaniandcompany",
-  "ms": 1176
- },
- "http://www.lindageebeauty.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 53
- },
- "http://elitecutz313.booksy.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://lhkw.app.link/P73DCwBALgb?_p=c11335dc990565eee31d89e3eab5b2",
-  "ms": 633
- },
- "https://vbarbershop.com/locations/royal-oak/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://vbarbershop.com/pages/location/royal-oak/",
-  "ms": 662
- },
- "https://www.ladyjanes.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 864
- },
- "https://weegeehairstudio.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 311
- },
- "https://salons.greatclips.com/us/mi/dewitt/13070-s-us-highway-27": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 166
- },
- "https://www.vagaro.com/hotspothairsalon": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1004
- },
- "http://www.dascolabarbers.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 405
- },
- "https://www.bestprosintown.com/mi/detroit/chloe-starr-hair-closet-/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 430
- },
- "https://www.foresthillsbarber.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 488
+  "ms": 592
  },
  "https://dynfly.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.dynfly.com/",
-  "ms": 902
+  "ms": 315
+ },
+ "http://www.lindageebeauty.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 59
+ },
+ "https://vbarbershop.com/locations/royal-oak/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://vbarbershop.com/pages/location/royal-oak/",
+  "ms": 673
+ },
+ "https://www.ladyjanes.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 880
+ },
+ "https://weegeehairstudio.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 175
+ },
+ "http://www.dascolabarbers.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 303
+ },
+ "https://salons.greatclips.com/us/mi/dewitt/13070-s-us-highway-27": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 88
+ },
+ "https://www.foresthillsbarber.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 311
+ },
+ "https://www.bestprosintown.com/mi/detroit/chloe-starr-hair-closet-/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 363
  },
  "https://lavi-salon-hair-salon.business.site/": {
   "status": "dead",
   "http_status": 404,
-  "ms": 244
- },
- "https://presidential-suites.edan.io/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 110
- },
- "https://www.goldiloxxholland.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 237
- },
- "https://ariasalon13.wixsite.com/stylist": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 211
+  "ms": 245
  },
  "https://www.signaturestyle.com/brands/borics.html": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.signaturestyle.com/borics",
-  "ms": 488
+  "ms": 240
  },
  "https://hairmx.com/locations/hair-mechanix-monroe/": {
   "status": "live",
   "http_status": 200,
-  "ms": 446
+  "ms": 196
+ },
+ "http://elitecutz313.booksy.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://lhkw.app.link/P73DCwBALgb?_p=c21429c6981c66f3e50387fc",
+  "ms": 1464
+ },
+ "https://presidential-suites.edan.io/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 115
+ },
+ "https://www.goldiloxxholland.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 142
+ },
+ "https://vagaro.com/isaniandcompany": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.vagaro.com/isaniandcompany",
+  "ms": 2266
+ },
+ "https://ariasalon13.wixsite.com/stylist": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 193
  },
  "https://www.hairbyellieandco.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 88
- },
- "https://www.aviancehairstudio.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 69
- },
- "https://www.haircarriganhair.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 173
+  "ms": 22
  },
  "https://kingsroom.net/": {
   "status": "live",
   "http_status": 200,
-  "ms": 349
+  "ms": 133
  },
- "http://www.deluxebarberparlor.com/": {
+ "https://www.aviancehairstudio.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 96
+  "ms": 84
  },
  "https://salons.greatclips.com/us/mi/ann-arbor/1423-e-stadium-blvd": {
   "status": "live",
   "http_status": 200,
-  "ms": 239
+  "ms": 66
  },
- "https://www.salonwestdearborn.com/": {
+ "https://www.haircarriganhair.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 149
+  "ms": 184
+ },
+ "http://www.deluxebarberparlor.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 75
+ },
+ "https://www.vagaro.com/hotspothairsalon": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 2029
+ },
+ "https://hairloft.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 669
  },
  "https://www.drybarshops.com/service/locator/detail/?slug=birmingham": {
   "status": "live",
   "http_status": 200,
-  "ms": 172
+  "ms": 238
  },
- "https://booking.appt.cm/business/2d664047-8a2f-467e-8f77-cb4e8f05f80b": {
+ "https://www.salonwestdearborn.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 842
+  "ms": 165
+ },
+ "https://salons.greatclips.com/us/mi/okemos/4918-marsh-rd": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 64
  },
  "https://www.avantiofclarkston.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://avantiofclarkston.com/",
-  "ms": 454
+  "ms": 615
  },
  "https://classbarber.setmore.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 563
+  "ms": 608
  },
  "https://urbanjonnys.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 234
- },
- "https://salons.greatclips.com/us/mi/okemos/4918-marsh-rd": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 263
- },
- "https://www.fresha.com/a/the-cutting-edge-salon-cheboygan-992-south-main-street-8audadrz": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 236
- },
- "https://www.dapperhousebarber.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 482
- },
- "https://www.smartstyle.com/locations/nearme/haircut/MI/CHEBOYGAN/Cheboygan-SS-UP-MI---18505/18505": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 328
- },
- "https://stylistic-hair-design.business.site/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 254
- },
- "https://www.thegoodlifeshavingcompany.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 275
- },
- "https://www.mysalonsuite.com/members/daniel-zotka/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 652
- },
- "https://hairloft.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1596
+  "ms": 161
  },
  "https://www.unionbarber.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://unionbarber.com/",
-  "ms": 1199
+  "ms": 707
+ },
+ "https://booking.appt.cm/business/2d664047-8a2f-467e-8f77-cb4e8f05f80b": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1368
+ },
+ "https://www.smartstyle.com/locations/nearme/haircut/MI/CHEBOYGAN/Cheboygan-SS-UP-MI---18505/18505": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 303
+ },
+ "https://www.mysalonsuite.com/members/daniel-zotka/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 511
+ },
+ "https://stylistic-hair-design.business.site/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 237
+ },
+ "https://www.fresha.com/a/the-cutting-edge-salon-cheboygan-992-south-main-street-8audadrz": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 467
+ },
+ "https://www.thegoodlifeshavingcompany.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 227
  },
  "https://www.mirabellasalonokemos.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 184
- },
- "https://www.sidelightsalon.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 39
+  "ms": 185
  },
  "https://hqformen.com/location/": {
   "status": "live",
   "http_status": 200,
-  "ms": 560
- },
- "https://bellausalon.wordpress.com/": {
-  "status": "dead",
-  "http_status": 410,
-  "ms": 144
+  "ms": 467
  },
  "https://supercuts.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.supercuts.com/",
-  "ms": 366
+  "ms": 98
  },
- "https://zonsalon.glossgenius.com/": {
+ "https://www.sidelightsalon.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 75
+ },
+ "https://www.dapperhousebarber.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 299
+  "ms": 981
+ },
+ "https://bellausalon.wordpress.com/": {
+  "status": "dead",
+  "http_status": 410,
+  "ms": 245
  },
  "https://www.youreclipssalon.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 307
+  "ms": 356
  },
  "https://www.vagaro.com/lavishllc": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://mysite.vagaro.com/lavishllc",
-  "ms": 1313
+  "ms": 1431
  },
- "https://suitesalons.com/": {
+ "https://zonsalon.glossgenius.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 587
+  "ms": 630
  },
  "https://www.bettygreensalon.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.bgstudios.online/",
-  "ms": 288
- },
- "https://www.morganhaircompany.com/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 201
- },
- "https://www.salonthirtytwo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 126
- },
- "https://salons.greatclips.com/us/mi/fraser/34835-utica-rd": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 153
+  "ms": 418
  },
  "https://rootzhairsalon.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://rootzhairsalon.com/index.html",
-  "ms": 682
+  "ms": 651
  },
- "https://www.hairunitesus.com/": {
+ "https://shop.saloninteractive.com/store/SalonSuziLLC": {
   "status": "live",
   "http_status": 200,
-  "ms": 516
+  "ms": 968
+ },
+ "https://www.morganhaircompany.com/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 315
+ },
+ "https://www.salonthirtytwo.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 236
+ },
+ "https://salons.greatclips.com/us/mi/fraser/34835-utica-rd": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 101
+ },
+ "https://www.lansingbarbercollege.org/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 901
+ },
+ "https://icybarbershop.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://homepemuda.com/kontrol.html",
+  "ms": 1014
+ },
+ "https://suitesalons.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1717
  },
  "https://blacktulipsalonspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 146
+  "ms": 198
  },
  "https://salonbella.net/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.salonbella.net/",
-  "ms": 304
+  "ms": 374
  },
- "https://www.lansingbarbercollege.org/": {
+ "https://www.hairunitesus.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 964
- },
- "https://shop.saloninteractive.com/store/SalonSuziLLC": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1322
+  "ms": 802
  },
  "https://www.shine-hairdesign.com/": {
   "status": "dead",
   "http_status": 404,
-  "ms": 430
- },
- "https://craftyourhair.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 238
+  "ms": 257
  },
  "https://www.mildflowerbeauty.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 491
+  "ms": 235
  },
- "https://leftysbarbershopferndale.setmore.com/": {
+ "https://craftyourhair.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 430
- },
- "https://icybarbershop.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://pemudatoto.net/menu/",
-  "ms": 1642
+  "ms": 320
  },
  "https://www.shinesalonandspa.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.shinesalonandspa.com/Error/CookiesDisabled",
-  "ms": 1323
- },
- "https://suitebobsbeauty.glossgenius.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 393
- },
- "https://theoriginalhairlounge.glossgenius.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 548
+  "ms": 1020
  },
  "https://www.petoskeygolfcenter.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 243
+  "ms": 221
  },
- "https://www.lizryansalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 149
+ "https://teammoneyfade.com/": {
+  "status": "blocked",
+  "http_status": 403,
+  "final_url": "https://tklgroup.co.za/course.php",
+  "ms": 5748
  },
  "https://salons.greatclips.com/us/mi/livonia/17392-haggerty-rd": {
   "status": "live",
   "http_status": 200,
-  "ms": 261
- },
- "https://westsidesalon.net/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 303
- },
- "https://www.farbabeauty.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 134
+  "ms": 80
  },
  "https://www.lespritacademy.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1255
+  "ms": 924
+ },
+ "https://westsidesalon.net/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 218
+ },
+ "https://theoriginalhairlounge.glossgenius.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 677
+ },
+ "https://leftysbarbershopferndale.setmore.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 761
+ },
+ "https://www.lizryansalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 127
+ },
+ "https://www.farbabeauty.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 177
  },
  "https://hair-by-shannon.square.site/": {
   "status": "live",
   "http_status": 200,
-  "ms": 386
- },
- "https://www.accentssalon-cheboygan.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1054
+  "ms": 489
  },
  "https://chivalrybarber.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 231
- },
- "https://grondins.com/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 346
- },
- "https://square.site/book/0175NH3KHZDNN/oakley-the-barber-sturgis-mi": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 326
+  "ms": 295
  },
  "https://hairbyravenp.square.site/": {
   "status": "live",
   "http_status": 200,
-  "ms": 631
+  "ms": 544
+ },
+ "https://grondins.com/": {
+  "status": "live",
+  "http_status": 202,
+  "ms": 189
  },
  "https://www.collusionsalon.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 738
+  "ms": 660
+ },
+ "https://suitebobsbeauty.glossgenius.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1307
  },
  "https://jazzie-perfections.square.site/": {
   "status": "live",
   "http_status": 200,
-  "ms": 591
+  "ms": 561
  },
- "https://udibarber.square.site/": {
+ "https://square.site/book/0175NH3KHZDNN/oakley-the-barber-sturgis-mi": {
   "status": "live",
   "http_status": 200,
-  "ms": 720
+  "ms": 407
  },
  "https://www.studioonethirtyfour.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 261
+  "ms": 168
+ },
+ "https://udibarber.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 883
  },
  "https://kutz-by-ant.square.site/": {
   "status": "live",
   "http_status": 200,
-  "ms": 582
+  "ms": 595
  },
  "https://the-sultan-s-shear-landing.vercel.app/": {
   "status": "dead",
   "http_status": 404,
-  "ms": 126
+  "ms": 131
  },
- "https://youniversalkutzllc.square.site/": {
+ "https://www.accentssalon-cheboygan.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 558
+  "ms": 2103
  },
  "https://kojisempire.square.site/": {
   "status": "live",
   "http_status": 200,
-  "ms": 782
+  "ms": 614
  },
  "https://onesocietysalon.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 519
+  "ms": 391
  },
- "https://love-locs-by-scott.square.site/": {
+ "https://hairbanditofficial.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 428
+  "ms": 162
+ },
+ "https://shop.saloninteractive.com/store/StephanieSyckle": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 942
  },
  "https://web.getsquire.com/brands/the-good-life-barber-lounge": {
   "status": "blocked",
   "http_status": 403,
   "final_url": "https://getsquire.com/booking/brands/the-good-life-barber-lounge",
-  "ms": 220
+  "ms": 224
  },
- "https://hairbanditofficial.com/": {
+ "https://love-locs-by-scott.square.site/": {
   "status": "live",
   "http_status": 200,
-  "ms": 323
+  "ms": 459
  },
- "https://shop.saloninteractive.com/store/StephanieSyckle": {
+ "https://youniversalkutzllc.square.site/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1395
+  "ms": 845
  },
  "https://www.firstimpressionsbarbershop.org/": {
   "status": "live",
   "http_status": 200,
-  "ms": 364
+  "ms": 174
  },
- "https://realbarbershopmi.com/": {
+ "https://varsitybarbershop.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 567
- },
- "https://booksy.com/en-us/1279341_the-peoples-choice-barbershop_barber-shop_23585_madison-heights": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 776
+  "ms": 178
  },
  "https://fantasticscissor.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://booking.fantasticscissor.com/",
-  "ms": 755
+  "ms": 527
+ },
+ "https://realbarbershopmi.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 472
+ },
+ "https://booksy.com/en-us/1279341_the-peoples-choice-barbershop_barber-shop_23585_madison-heights": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 663
+ },
+ "https://salons.greatclips.com/us/mi/ann-arbor/3145-ann-arbor-saline-rd": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 103
  },
  "https://havensalonsuite.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.havensalonsuite.com/",
-  "ms": 269
- },
- "https://varsitybarbershop.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 419
- },
- "https://salons.greatclips.com/us/mi/ann-arbor/3145-ann-arbor-saline-rd": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 252
- },
- "https://www.santorini-salon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 247
+  "ms": 307
  },
  "https://www.fresha.com/a/platinum-hair-design-monroe-1412-west-elm-avenue-t7iq258h": {
   "status": "live",
   "http_status": 200,
-  "ms": 83
+  "ms": 238
+ },
+ "https://www.santorini-salon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 381
  },
  "http://www.shearmagicbydanielle.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.shearmagicbydanielle.com/",
-  "ms": 637
- },
- "https://www.salon416.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 2037
+  "ms": 551
  },
  "https://www.bgstudios.online/": {
   "status": "live",
   "http_status": 200,
-  "ms": 69
+  "ms": 75
  },
  "https://www.fresha.com/lvp/accents-hair-salon-south-elk-street-sandusky-0a6zkW": {
   "status": "live",
   "http_status": 200,
-  "ms": 247
- },
- "https://lathershops.square.site/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 315
- },
- "https://suitesocietystudios.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1996
- },
- "https://www.haircutsarefun.com/location/northville-mi": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://haircutsarefun.com/location/northville-mi/",
-  "ms": 878
- },
- "https://www.indigosalonescanaba.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 216
- },
- "https://www.cosmetistesalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 283
- },
- "https://escanaba.paulmitchell.edu/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 176
+  "ms": 92
  },
  "http://www.barryncompany.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 298
+  "ms": 244
+ },
+ "https://lathershops.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 408
+ },
+ "https://www.indigosalonescanaba.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 34
+ },
+ "https://escanaba.paulmitchell.edu/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 94
+ },
+ "https://www.cosmetistesalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 150
  },
  "https://styled-by-ryah-108953.square.site/": {
   "status": "live",
   "http_status": 200,
-  "ms": 866
+  "ms": 834
  },
- "http://www.lakyssalon.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 164
- },
- "http://sundancestudiosalon.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 71
- },
- "https://nudethesalon.com/": {
+ "https://suitesocietystudios.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 399
- },
- "https://www.rcollectivesalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 413
+  "ms": 1847
  },
  "https://www.transformedhairdesign.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 555
+  "ms": 201
+ },
+ "https://nudethesalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 143
+ },
+ "http://www.lakyssalon.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 74
+ },
+ "http://sundancestudiosalon.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 47
+ },
+ "https://www.rcollectivesalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 188
+ },
+ "https://www.salon416.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 2439
  },
  "https://www.cretiaelegance.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 140
+  "ms": 143
+ },
+ "https://www.supercuts.com/locations/nearme/haircut/mi/sterling-heights/11449-15-mile-rd/82636": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 141
+ },
+ "https://www.cella-marstudio.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 183
  },
  "https://businessfinder.mlive.com/1262460/Styling-Center-Belleville-MI": {
   "status": "blocked",
   "http_status": 403,
   "final_url": "https://www.mlive.com/",
-  "ms": 490
- },
- "https://www.cella-marstudio.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 163
- },
- "https://www.supercuts.com/locations/nearme/haircut/mi/sterling-heights/11449-15-mile-rd/82636": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 247
- },
- "https://square.site/book/P9XXSAZXFWV7Y/precision-haircuts-for-men-southgate-mi": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 291
+  "ms": 729
  },
  "https://salon22spa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 366
- },
- "https://fringewestbloomfield.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 136
+  "ms": 323
  },
  "https://www.ardorandgrit.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 317
- },
- "https://www.plasalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 299
- },
- "https://www.vibesalonsuite.com/woodhaven": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.vibesalonsuites.com/woodhaven",
-  "ms": 583
- },
- "https://thehairportsalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 121
+  "ms": 113
  },
  "https://zachsbarbershop.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.zachsbarbershop.com/",
-  "ms": 1369
+  "ms": 914
+ },
+ "https://fringewestbloomfield.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 238
+ },
+ "https://square.site/book/P9XXSAZXFWV7Y/precision-haircuts-for-men-southgate-mi": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 459
+ },
+ "https://www.vibesalonsuite.com/woodhaven": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.vibesalonsuites.com/woodhaven",
+  "ms": 457
+ },
+ "https://www.plasalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 390
  },
  "https://africangenesishairbraidingdetroit.wordpress.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 111
+  "ms": 192
  },
- "https://davidpressleyschool.com/taylor/": {
+ "https://thehairportsalon.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 160
- },
- "https://www.therougesalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 136
- },
- "http://www.thehaircraftcompany.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.thehaircraftcompany.com/",
-  "ms": 592
- },
- "https://www.cornerhairdesignandspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 666
- },
- "https://salons.greatclips.com/us/mi/allendale/5135-lake-michigan-dr": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 241
- },
- "https://www.theshopgr.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 307
- },
- "https://rileyjamessalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 292
- },
- "https://sallyshairstyling.wixsite.com/sally": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 177
- },
- "https://www.mibliss.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 226
- },
- "https://salons.greatclips.com/us/mi/clawson/1228-w-14-mile-rd": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 240
- },
- "https://roysbarbershop.wixsite.com/mysite/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://roysbarbershop.wixsite.com/mysite",
-  "ms": 175
- },
- "https://upper-cut-mi.hub.biz/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 64
+  "ms": 201
  },
  "https://www.salonnouveauvous.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://snvpetoskey.com/",
-  "ms": 1788
+  "ms": 1219
+ },
+ "http://www.thehaircraftcompany.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.thehaircraftcompany.com/",
+  "ms": 441
+ },
+ "https://www.therougesalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 158
+ },
+ "https://www.cornerhairdesignandspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 584
+ },
+ "https://www.theshopgr.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 127
+ },
+ "https://salons.greatclips.com/us/mi/allendale/5135-lake-michigan-dr": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 229
+ },
+ "https://sallyshairstyling.wixsite.com/sally": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 134
+ },
+ "https://rileyjamessalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 203
+ },
+ "https://www.mibliss.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 126
+ },
+ "https://davidpressleyschool.com/taylor/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 456
+ },
+ "https://salons.greatclips.com/us/mi/clawson/1228-w-14-mile-rd": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 90
+ },
+ "https://upper-cut-mi.hub.biz/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 229
+ },
+ "https://roysbarbershop.wixsite.com/mysite/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://roysbarbershop.wixsite.com/mysite",
+  "ms": 355
  },
  "https://www.fresha.com/a/injoy-salon-alpena-421-west-miller-street-abf7wc2w/booking": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.fresha.com/a/injoy-salon-alpena-421-west-miller-street-abf7wc2w/booking/offline",
-  "ms": 340
+  "ms": 163
  },
  "https://daisysalonstudios.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 325
- },
- "https://www.costcutters.com/locations/nearme/haircut/mi/sterling-heights/35752-van-dyke-ave/15729": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 124
+  "ms": 129
  },
  "https://www.salonwink.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 317
- },
- "https://salons.greatclips.com/us/mi/sterling-heights/40792-ryan-rd": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 197
+  "ms": 194
  },
  "http://www.refinedbarbercompany.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.refinedbarbercompany.com/",
-  "ms": 429
+  "ms": 198
+ },
+ "https://www.costcutters.com/locations/nearme/haircut/mi/sterling-heights/35752-van-dyke-ave/15729": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 186
+ },
+ "https://shop.saloninteractive.com/store/ACutAboveFamilySalon": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1111
+ },
+ "https://salons.greatclips.com/us/mi/sterling-heights/40792-ryan-rd": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 165
+ },
+ "https://reneesalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 178
  },
  "https://www.vagaro.com/itsaboutyousalonandspa": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://mysite.vagaro.com/itsaboutyousalonandspa",
-  "ms": 1279
- },
- "https://reneesalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 312
- },
- "https://shop.saloninteractive.com/store/ACutAboveFamilySalon": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1504
+  "ms": 1141
  },
  "https://annasbliss.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 663
- },
- "https://www.paulmitchell.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 282
- },
- "https://www.hair2daresalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 268
- },
- "https://www.all-about-the-hair.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://all-about-the-hair.com/",
-  "ms": 399
- },
- "https://salons.greatclips.com/us/mi/warren/13586-e-14-mile-rd": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 247
- },
- "https://www.lashcafebeauty.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 137
- },
- "https://salonindigo.net/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 204
- },
- "https://www.hairmx.com/locations/hair-mechanix-sterling-heights/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://hairmx.com/locations/hair-mechanix-sterling-heights/",
-  "ms": 621
- },
- "https://www.fresha.com/lvp/bb-salon-dequindre-road-sterling-heights-KkW1w1": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 20
- },
- "https://ladyjanes.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.ladyjanes.com/",
-  "ms": 1187
- },
- "https://www.fresha.com/lvp/golden-finger-salon-15-mile-road-sterling-heights-BKDRWa": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 157
- },
- "https://northvillebarbers.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 118
- },
- "https://www.parloursevensalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 156
- },
- "https://www.vagaro.com/uniquebeautyaffairs": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1019
- },
- "https://timelesscuttz.setmore.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 529
- },
- "https://rosehairsalon.simplybook.me/v2/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 752
- },
- "https://www.thehairshacktc.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 580
- },
- "https://www.vagaro.com/us03/pleindeviebeautylounge": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1652
- },
- "https://twistedscissorsblissfield.square.site/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 567
- },
- "https://salons.greatclips.com/us/mi/monroe/2227-telegraph-rd": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 165
- },
- "https://stores.saloncentric.com/mi/dearborn/2526": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 256
- },
- "https://www.ulta.com/stores/portage-mi-348": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 267
- },
- "https://www.ulta.com/stores/lansing-mi-1268": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 430
- },
- "http://www.ritzsalonesc.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 63
- },
- "https://apsaraspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.apsaraspa.com/",
-  "ms": 488
- },
- "https://www.ulta.com/stores/lansing-mi-702": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 249
- },
- "https://www.blissfulbladesbarbershop.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1334
- },
- "https://www.vagaro.com/thebungalow2": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1341
- },
- "https://www.ulta.com/stores/marquette-mi-705": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 235
- },
- "http://ww25.bellabeautyco.us/index.html": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 112
- },
- "https://jcpenney.com/d/salon": {
-  "status": "error",
-  "error": "TimeoutError",
-  "ms": 15000
- },
- "https://www.modernanails.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 49
+  "ms": 494
  },
  "http://www.carsonsbarbershop.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://carsonsbarbershop.com/",
-  "ms": 6364
+  "ms": 3786
  },
- "http://facialsnmore.com/": {
+ "https://www.hair2daresalon.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 259
+  "ms": 273
  },
- "https://www.ulta.com/stores/ann-arbor-mi-626": {
+ "https://www.all-about-the-hair.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 499
+  "final_url": "https://all-about-the-hair.com/",
+  "ms": 519
  },
- "http://www.orchidskin.com/": {
+ "https://salons.greatclips.com/us/mi/warren/13586-e-14-mile-rd": {
   "status": "live",
   "http_status": 200,
-  "ms": 184
+  "ms": 193
  },
- "https://numbersixsalon.com/": {
+ "https://www.paulmitchell.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 580
+  "ms": 578
  },
- "https://milanlaser.com/locations/mi/ann-arbor/3354-washtenaw-ave": {
+ "https://www.lashcafebeauty.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 739
+  "ms": 179
  },
- "http://www.blushsalonmi.com/": {
+ "https://www.hairmx.com/locations/hair-mechanix-sterling-heights/": {
   "status": "live",
   "http_status": 200,
-  "ms": 529
+  "final_url": "https://hairmx.com/locations/hair-mechanix-sterling-heights/",
+  "ms": 381
  },
- "https://fivestarnailsandspa.com/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 359
- },
- "https://www.donnaspasalon.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 49
- },
- "https://salonagape.com/": {
+ "https://salonindigo.net/": {
   "status": "live",
   "http_status": 200,
-  "ms": 341
+  "ms": 179
  },
- "https://www.polishedoutlook.com/": {
+ "https://www.fresha.com/lvp/bb-salon-dequindre-road-sterling-heights-KkW1w1": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 19
+ },
+ "https://www.fresha.com/lvp/golden-finger-salon-15-mile-road-sterling-heights-BKDRWa": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 15
+ },
+ "https://rosehairsalon.simplybook.me/v2/": {
   "status": "live",
   "http_status": 200,
   "ms": 350
  },
- "https://www.ulta.com/stores/novi-mi-485": {
+ "https://northvillebarbers.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 343
+  "ms": 205
  },
- "https://square.site/book/41DXRFPW9EWCG/vanitee-nails-lansing-mi": {
+ "https://ladyjanes.com/": {
   "status": "live",
   "http_status": 200,
-  "final_url": "https://www.vaniteenails.com/",
-  "ms": 1293
+  "final_url": "https://www.ladyjanes.com/",
+  "ms": 1494
  },
- "https://5starnails.net/": {
+ "https://timelesscuttz.setmore.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 431
+ },
+ "https://www.parloursevensalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 176
+ },
+ "https://www.thehairshacktc.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 398
+ },
+ "https://www.vagaro.com/us03/pleindeviebeautylounge": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1310
+ },
+ "https://salons.greatclips.com/us/mi/monroe/2227-telegraph-rd": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 204
+ },
+ "https://jcpenney.com/d/salon": {
+  "status": "error",
+  "error": "TimeoutError",
+  "ms": 15001
+ },
+ "https://www.haircutsarefun.com/location/northville-mi": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://haircutsarefun.com/location/northville-mi/",
+  "ms": 6154
+ },
+ "https://stores.saloncentric.com/mi/dearborn/2526": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 278
+ },
+ "https://twistedscissorsblissfield.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 676
+ },
+ "https://www.fantasticsams.com/salons/fantastic-sams-monroe-mi": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 693
+ },
+ "https://www.blissfulbladesbarbershop.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1409
+ },
+ "http://www.ritzsalonesc.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 83
+  "ms": 75
  },
- "http://www.salonheadwestnovi.com/": {
+ "https://www.ulta.com/stores/portage-mi-348": {
   "status": "live",
   "http_status": 200,
-  "ms": 447
+  "ms": 501
  },
- "https://www.artisancosmeticsurgery.com/": {
+ "https://www.ulta.com/stores/lansing-mi-702": {
   "status": "live",
   "http_status": 200,
-  "final_url": "https://rtpslotnusa.biz/",
-  "ms": 1549
+  "ms": 318
  },
- "http://asalonmi.com/": {
+ "https://apsaraspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.apsaraspa.com/",
+  "ms": 599
+ },
+ "https://www.vagaro.com/uniquebeautyaffairs": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 2488
+ },
+ "https://www.ulta.com/stores/lansing-mi-1268": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 879
+ },
+ "http://ww25.bellabeautyco.us/index.html": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 89
+  "ms": 75
+ },
+ "https://www.vagaro.com/thebungalow2": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1631
+ },
+ "https://www.modernanails.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 61
+ },
+ "https://www.ulta.com/stores/marquette-mi-705": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 323
+ },
+ "http://facialsnmore.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 172
+ },
+ "http://www.orchidskin.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 220
+ },
+ "http://www.blushsalonmi.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 265
+ },
+ "https://www.ulta.com/stores/ann-arbor-mi-626": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 514
+ },
+ "https://www.donnaspasalon.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 124
+ },
+ "https://fivestarnailsandspa.com/": {
+  "status": "live",
+  "http_status": 202,
+  "ms": 148
+ },
+ "https://milanlaser.com/locations/mi/ann-arbor/3354-washtenaw-ave": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 573
+ },
+ "https://annshairaffairandspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 4864
  },
  "https://shearconcepts.net/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.shearconcepts.net/",
-  "ms": 726
+  "ms": 346
  },
- "http://salonwestandcompany.com/": {
+ "https://www.polishedoutlook.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 222
+ },
+ "https://numbersixsalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 708
+ },
+ "https://salonagape.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 295
+ },
+ "https://www.ulta.com/stores/novi-mi-485": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 397
+ },
+ "http://www.salonheadwestnovi.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 349
+ },
+ "https://5starnails.net/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 123
+  "ms": 296
+ },
+ "http://asalonmi.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 261
  },
  "https://www.ulta.com/stores/saginaw-mi-522": {
   "status": "live",
   "http_status": 200,
-  "ms": 266
+  "ms": 351
+ },
+ "http://salonwestandcompany.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 342
  },
  "http://nyclassicspaandtanning.net/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 111
- },
- "https://www.ellestudionovi.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 321
- },
- "https://annshairaffairandspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 5489
- },
- "https://www.ulta.com/stores/grand-rapids-mi-580": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 274
- },
- "https://shopmakeupblvd.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 180
- },
- "https://uptownsuncompany.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 249
- },
- "https://www.ulta.com/stores/okemos-mi-349": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 345
+  "ms": 406
  },
  "https://www.visavisa2.com/": {
   "status": "dead",
   "http_status": 404,
-  "ms": 517
+  "ms": 455
  },
- "http://www.alicenails.com/": {
+ "https://www.ellestudionovi.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 315
+  "ms": 828
  },
- "http://elementsalonanddayspa.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 323
- },
- "https://www.ulta.com/stores/woodhaven-mi-475": {
+ "https://uptownsuncompany.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 540
+  "ms": 209
  },
- "https://www.davinailsmi.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 337
- },
- "https://locations.waxcenter.com/mi/annarbor/ann-arbor-oak-valley-0749.html": {
+ "https://square.site/book/41DXRFPW9EWCG/vanitee-nails-lansing-mi": {
   "status": "live",
   "http_status": 200,
-  "ms": 752
- },
- "http://thesalonandspa65.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 321
- },
- "https://www.totalsalonandspa.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 235
- },
- "http://instafirmbodywrap.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 288
+  "final_url": "https://www.vaniteenails.com/",
+  "ms": 1843
  },
  "https://agelessbeautycenterokemos.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.agelessbeautycenterokemos.com/",
-  "ms": 1100
+  "ms": 727
  },
- "https://www.ulta.com/stores/canton-mi-1207": {
+ "https://shopmakeupblvd.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 167
+ },
+ "https://www.ulta.com/stores/grand-rapids-mi-580": {
   "status": "live",
   "http_status": 200,
-  "ms": 286
+  "ms": 721
+ },
+ "https://locations.waxcenter.com/mi/annarbor/ann-arbor-oak-valley-0749.html": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 543
+ },
+ "https://www.ulta.com/stores/woodhaven-mi-475": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 256
+ },
+ "http://elementsalonanddayspa.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 207
+ },
+ "https://www.artisancosmeticsurgery.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://rtpslotnusa.biz/",
+  "ms": 2231
+ },
+ "https://www.ulta.com/stores/okemos-mi-349": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 440
+ },
+ "https://www.davinailsmi.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 196
+ },
+ "http://www.alicenails.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 303
+ },
+ "http://thesalonandspa65.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 258
+ },
+ "https://www.totalsalonandspa.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 197
+ },
+ "http://instafirmbodywrap.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 196
  },
  "http://www.lcisalon.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 244
+  "ms": 242
+ },
+ "https://www.ulta.com/stores/canton-mi-1207": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 391
+ },
+ "https://royaloakstudionails.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 433
  },
  "https://bookbeachhaven.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 472
- },
- "https://www.ulta.com/stores/shelby-township-mi-505": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 300
+  "ms": 509
  },
  "https://www.luxestudioswyandotte.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 219
+  "ms": 351
+ },
+ "https://www.awigandaprayer.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 357
  },
  "http://www.divanailspaannarbor.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.caffetriestesj.com/",
-  "ms": 934
- },
- "https://royaloakstudionails.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 535
+  "ms": 857
  },
  "https://salonkarasandco.com/": {
   "status": "error",
   "error": "ECONNRESET",
-  "ms": 184
- },
- "https://www.ulta.com/stores/flint-mi-541": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 250
- },
- "https://www.awigandaprayer.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 286
+  "ms": 165
  },
  "https://www.ulta.com/stores/lapeer-mi-1296": {
   "status": "live",
   "http_status": 200,
-  "ms": 335
+  "ms": 366
  },
  "https://grlash.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 112
+  "ms": 160
  },
- "https://www.ulta.com/stores/bloomfield-hills-mi-516": {
+ "https://www.ulta.com/stores/shelby-township-mi-505": {
   "status": "live",
   "http_status": 200,
-  "ms": 273
+  "ms": 841
  },
  "https://www.ulta.com/stores/farmington-hills-mi-217": {
   "status": "live",
   "http_status": 200,
-  "ms": 390
+  "ms": 460
  },
- "https://www.ulta.com/stores/white-lake-mi-1394": {
+ "https://www.ulta.com/stores/bloomfield-hills-mi-516": {
   "status": "live",
   "http_status": 200,
-  "ms": 296
+  "ms": 424
  },
  "https://www.ulta.com/stores/warren-mi-1214": {
   "status": "live",
   "http_status": 200,
-  "ms": 521
- },
- "https://www.ulta.com/stores/grandville-mi-601": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 264
- },
- "https://www.trichosalonandspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 242
- },
- "https://www.ulta.com/stores/shelby-township-mi-1240": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 224
- },
- "http://bathandbodyworks.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "http://www.bathandbodyworks.com/",
-  "ms": 300
+  "ms": 543
  },
  "https://businessfinder.mlive.com/1269161/Alisha-Michelles-Unisex-Hair-Salon-Dearborn-MI": {
   "status": "blocked",
   "http_status": 403,
   "final_url": "https://www.mlive.com/",
-  "ms": 569
+  "ms": 200
  },
- "https://opencorporates.com/companies/us_mi/801797125": {
+ "https://www.ulta.com/stores/white-lake-mi-1394": {
   "status": "live",
   "http_status": 200,
-  "ms": 574
+  "ms": 504
  },
- "https://www.franklin-nailsalon.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 55
- },
- "https://greatlakesbathandbody.com/": {
+ "https://www.trichosalonandspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 242
+  "ms": 165
  },
- "https://lynna-nails.hub.biz/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 135
- },
- "https://themanesalonfr.com/": {
+ "https://www.ulta.com/stores/flint-mi-541": {
   "status": "live",
   "http_status": 200,
-  "ms": 175
- },
- "https://www.pavlovaspasalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 262
- },
- "https://www.ulta.com/stores/adrian-mi-1106": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 217
- },
- "https://booksy.com/en-us/96091_platinum-luxe-beauty-co_hair-salon_23792_belleville": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 724
+  "ms": 730
  },
  "https://locations.waxcenter.com/mi/royaloak/royal-oak-woodward-corners-0932.html": {
   "status": "live",
   "http_status": 200,
-  "ms": 371
+  "ms": 51
+ },
+ "https://www.ulta.com/stores/grandville-mi-601": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 356
+ },
+ "https://www.franklin-nailsalon.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 114
+ },
+ "https://www.pavlovaspasalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 228
+ },
+ "http://bathandbodyworks.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "http://www.bathandbodyworks.com/",
+  "ms": 484
+ },
+ "https://opencorporates.com/companies/us_mi/801797125": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 756
  },
  "https://edendetroit.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 253
+  "ms": 110
+ },
+ "https://www.ulta.com/stores/shelby-township-mi-1240": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 581
+ },
+ "https://booksy.com/en-us/96091_platinum-luxe-beauty-co_hair-salon_23792_belleville": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 688
+ },
+ "https://www.ulta.com/stores/adrian-mi-1106": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 215
+ },
+ "https://lynna-nails.hub.biz/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 169
+ },
+ "https://greatlakesbathandbody.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 538
+ },
+ "https://themanesalonfr.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 217
  },
  "https://www.ilovewaxology.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 130
+  "ms": 252
  },
  "https://kay-beauty-supply4detroit.edan.io/": {
   "status": "blocked",
   "http_status": 403,
-  "ms": 157
+  "ms": 259
  },
  "https://golden-touch.edan.io/": {
   "status": "blocked",
   "http_status": 403,
-  "ms": 208
+  "ms": 313
  },
  "https://jazznailsandspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 361
- },
- "https://epiphanysalon.com/downtown/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1205
+  "ms": 448
  },
  "https://locations.waxcenter.com/mi/grandrapids/grand-rapids-0750.html": {
   "status": "live",
   "http_status": 200,
-  "ms": 565
+  "ms": 376
  },
- "https://soapsandsuchalpena.com/": {
+ "https://epiphanysalon.com/downtown/": {
   "status": "live",
   "http_status": 200,
-  "ms": 522
+  "ms": 1214
  },
  "https://kalonsalonandspa.us/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 217
+  "ms": 173
  },
- "https://thefrontroomsmi.com/": {
+ "https://soapsandsuchalpena.com/": {
   "status": "live",
   "http_status": 200,
-  "final_url": "https://www.thefrontroomsmi.com/",
-  "ms": 888
- },
- "https://www.vagaro.com/salonprecise": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1037
- },
- "https://www.ulta.com/stores/troy-mi-1566": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 231
+  "ms": 426
  },
  "https://trinitysalonoflivonia.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.trinitysalonoflivonia.com/",
-  "ms": 1278
+  "ms": 880
  },
  "https://www.massage325.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 576
+  "ms": 433
  },
  "https://buffcitysoap.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1315
- },
- "https://linktr.ee/bellosalonco": {
-  "status": "error",
-  "http_status": 406,
-  "ms": 593
+  "ms": 951
  },
  "https://locations.waxcenter.com/mi/novi/novi-novi-town-center-1068.html": {
   "status": "live",
   "http_status": 200,
-  "ms": 375
+  "ms": 69
  },
- "https://www.headsupsalongb.com/": {
+ "https://www.ulta.com/stores/troy-mi-1566": {
   "status": "live",
   "http_status": 200,
-  "ms": 291
+  "ms": 449
  },
- "https://harborsidebathandbody.com/": {
+ "https://thefrontroomsmi.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 673
+  "final_url": "https://www.thefrontroomsmi.com/",
+  "ms": 1236
  },
  "https://www.ulta.com/stores/holland-mi-432": {
   "status": "live",
   "http_status": 200,
-  "ms": 224
+  "ms": 255
+ },
+ "https://linktr.ee/bellosalonco": {
+  "status": "error",
+  "http_status": 406,
+  "ms": 851
+ },
+ "https://harborsidebathandbody.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 713
+ },
+ "https://www.headsupsalongb.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 571
  },
  "https://www.ulta.com/stores/gaylor-mi-692": {
   "status": "live",
   "http_status": 200,
-  "ms": 258
- },
- "https://b-b-nails.business.site/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 462
+  "ms": 369
  },
  "https://www.ulta.com/stores/traverse-city-mi-584": {
   "status": "live",
   "http_status": 200,
-  "ms": 339
+  "ms": 328
+ },
+ "https://www.vagaro.com/salonprecise": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 2277
+ },
+ "https://b-b-nails.business.site/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 805
  },
  "https://ajnailspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 977
+  "ms": 816
  },
  "https://www.motorcityfloat.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 925
+  "ms": 609
+ },
+ "https://jt-nails.edan.io/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 679
+ },
+ "https://www.bathandbodyworks.com/": {
+  "status": "error",
+  "http_status": 307,
+  "ms": 546
  },
  "https://www.bellereveaesthetics.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://bellereveaesthetics.com/",
-  "ms": 1333
- },
- "https://jt-nails.edan.io/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 788
- },
- "https://www.bathandbodyworks.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 919
- },
- "https://www.pureskincarespa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 367
- },
- "https://www.ulta.com/stores/mount-pleasant-mi-1656": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 298
- },
- "https://my-site-103575-100962.square.site/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 519
- },
- "https://www.skinstudiomi.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 323
- },
- "https://www.thenakedlash.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 404
+  "ms": 1682
  },
  "https://www.lightrx.com/locations/okemos/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.regevity.com/locations/okemos/",
-  "ms": 2571
+  "ms": 2203
+ },
+ "https://www.pureskincarespa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 560
+ },
+ "https://www.ulta.com/stores/mount-pleasant-mi-1656": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 411
+ },
+ "https://www.skinstudiomi.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 410
+ },
+ "https://my-site-103575-100962.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 911
+ },
+ "https://www.thenakedlash.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 468
  },
  "https://www.ulta.com/stores/livonia-mi-621": {
   "status": "live",
   "http_status": 200,
-  "ms": 253
+  "ms": 326
  },
  "https://www.holisticspa104.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 906
+  "ms": 682
+ },
+ "https://ziptanzwellness.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 722
  },
  "https://www.empoweredaesthetics.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.withempowered.com/",
-  "ms": 993
- },
- "https://ziptanzwellness.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 556
- },
- "https://vagaro.com/salon991": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.vagaro.com/salon991",
-  "ms": 1400
- },
- "https://bathsavvy.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 393
- },
- "https://tributesalonspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 340
- },
- "https://aquabodylab.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 443
- },
- "https://www.solitudefloatspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 342
+  "ms": 1111
  },
  "https://cosmosalonstudios.com/location/troy/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://cosmosalonstudios.com/locations/troy",
-  "ms": 1129
+  "ms": 1128
  },
- "https://www.etsy.com/shop/whippedupcosmetics": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 369
- },
- "https://www.viptan.net/": {
+ "https://tributesalonspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 537
+  "ms": 745
  },
- "https://davinails.com/": {
+ "https://bathsavvy.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 680
+  "ms": 907
  },
- "https://www.glowmybodyspas.com/": {
+ "https://aquabodylab.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 683
+  "ms": 209
  },
- "https://www.productofafricaus.com/": {
+ "https://www.solitudefloatspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 550
- },
- "https://www.restore.com/locations/mi-northville-mi002": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 514
+  "ms": 219
  },
  "https://rosenailsgaylord.mysalononline.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://rosenailsgaylord.mysalononline.com/Error/CookiesDisabled",
-  "ms": 2749
+  "ms": 1967
+ },
+ "https://www.etsy.com/shop/whippedupcosmetics": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 223
+ },
+ "https://vagaro.com/salon991": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.vagaro.com/salon991",
+  "ms": 2560
+ },
+ "https://www.viptan.net/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 439
+ },
+ "https://www.glowmybodyspas.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 432
+ },
+ "https://davinails.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 707
+ },
+ "https://www.productofafricaus.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 778
  },
  "https://blissnailsandspanorthville.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 621
+  "ms": 757
  },
  "https://www.blackwidowbeauty.com/s/appointments": {
   "status": "live",
   "http_status": 200,
-  "ms": 1301
+  "ms": 1146
  },
- "https://lashesbytaylorrae.square.site/": {
+ "https://www.restore.com/locations/mi-northville-mi002": {
   "status": "live",
   "http_status": 200,
-  "ms": 601
+  "ms": 767
  },
  "https://exo-regen.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 305
+  "ms": 488
  },
  "http://bebesnailsa2.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 365
+  "ms": 436
  },
- "https://beewaxedcosmetics.com/": {
+ "https://lashesbytaylorrae.square.site/": {
   "status": "live",
   "http_status": 200,
-  "ms": 2646
+  "ms": 1093
  },
  "https://www.motorcitytan.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 481
+  "ms": 456
+ },
+ "https://beewaxedcosmetics.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 3127
  },
  "https://staceys-lavender-park-salon.square.site/": {
   "status": "live",
   "http_status": 200,
-  "ms": 875
- },
- "https://www.oaklandmall.com/store/tai-ji-wellness": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 607
- },
- "https://lenailspacheboygan.com/": {
-  "status": "blocked",
-  "http_status": 403,
-  "final_url": "https://www.pinkpigrestaurant.com/restaurant",
-  "ms": 5560
- },
- "http://skinmaven.net/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://skinmaven.net/",
-  "ms": 710
- },
- "https://eyeamgorgeous.square.site/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1091
+  "ms": 722
  },
  "https://naturalnailsspaannarbor.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://naturalnailssalonannarbor.com/",
-  "ms": 1305
+  "ms": 908
+ },
+ "https://www.oaklandmall.com/store/tai-ji-wellness": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 395
+ },
+ "https://eyeamgorgeous.square.site/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1001
+ },
+ "http://skinmaven.net/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://skinmaven.net/",
+  "ms": 797
  },
  "https://j2tanning.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 197
- },
- "http://www.funtan.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.funtan.com/",
-  "ms": 625
+  "ms": 422
  },
  "http://satoridayspa.co/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.satoridayspa.co/",
-  "ms": 786
- },
- "https://www.allureasalonandspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 716
+  "ms": 913
  },
  "https://k-nails-adrian.nailsites.com/": {
   "status": "live",
   "http_status": 200,
-  "final_url": "https://k-nails-adrian.nailsites.net/",
-  "ms": 977
+  "ms": 645
+ },
+ "http://www.funtan.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.funtan.com/",
+  "ms": 897
+ },
+ "https://www.allureasalonandspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 859
  },
  "https://leenailsmonroe.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 276
- },
- "https://www.vagaro.com/houseofbeautyandco": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1102
- },
- "https://www.ulta.com/stores/allen-park-mi-342": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 251
- },
- "http://www.tanologyskin.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 48
- },
- "https://www.mysalonsuite.com/eastlansing/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 632
- },
- "https://fabulousnailsannarbor.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 2641
- },
- "https://victoriadayspamonroe.com/": {
-  "status": "error",
-  "error": "ECONNRESET",
-  "ms": 98
- },
- "https://www.vagaro.com/estheticsbymacyllcattanbar": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1190
- },
- "https://www.ulta.com/stores/midland-mi-734": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 208
- },
- "https://www.ulta.com/stores/battle-creek-mi-738": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 290
- },
- "https://www.thebeautyclub-detroit.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 146
- },
- "https://www.bellaninadayspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 170
+  "ms": 191
  },
  "http://www.greekgoddessnailspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1131
+  "ms": 395
  },
- "https://polished-106433.square.site/": {
+ "https://fabulousnailsannarbor.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 2370
+ },
+ "https://www.vagaro.com/houseofbeautyandco": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1225
+ },
+ "http://www.tanologyskin.com/": {
   "status": "dead",
-  "http_status": 404,
-  "ms": 264
+  "error": "ENOTFOUND",
+  "ms": 45
  },
- "https://theartisan.company/": {
+ "https://lenailspacheboygan.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 329
+  "final_url": "https://www.grabgopizza.com/menu",
+  "ms": 7582
  },
- "https://angelakristie.com/": {
+ "https://www.mysalonsuite.com/eastlansing/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1924
+  "ms": 396
  },
- "https://www.benjisalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 804
- },
- "https://bloomfieldnailsannarbor.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 833
- },
- "https://studiomonroerockford.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 917
+ "https://victoriadayspamonroe.com/": {
+  "status": "error",
+  "error": "ECONNRESET",
+  "ms": 138
  },
  "https://shearsandshaves.com/": {
   "status": "error",
   "error": "UND_ERR_CONNECT_TIMEOUT",
-  "ms": 10443
+  "ms": 10075
+ },
+ "https://www.ulta.com/stores/midland-mi-734": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 288
+ },
+ "https://www.ulta.com/stores/battle-creek-mi-738": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 522
+ },
+ "https://www.bellaninadayspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 230
+ },
+ "https://www.thebeautyclub-detroit.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 255
+ },
+ "https://www.ulta.com/stores/allen-park-mi-342": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 755
+ },
+ "https://polished-106433.square.site/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 304
+ },
+ "https://theartisan.company/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 231
+ },
+ "https://angelakristie.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1602
+ },
+ "https://bloomfieldnailsannarbor.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 303
+ },
+ "https://studiomonroerockford.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 278
  },
  "https://www.acharmedlifenailsalon.com/": {
   "status": "error",
   "error": "ECONNRESET",
-  "ms": 909
+  "ms": 274
  },
  "https://www.ulta.com/stores/taylor-mi-1029": {
   "status": "live",
   "http_status": 200,
-  "ms": 649
- },
- "https://www.lucysbeautyboutique.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 677
- },
- "https://www.ulta.com/stores/orion-township-mi-257": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 345
- },
- "https://www.kvitalityspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 749
+  "ms": 296
  },
  "https://earthandskydayspa.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 570
+  "ms": 30
+ },
+ "https://www.lucysbeautyboutique.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 428
+ },
+ "https://www.ulta.com/stores/orion-township-mi-257": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 213
+ },
+ "https://www.kvitalityspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 332
+ },
+ "https://www.benjisalon.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 714
+ },
+ "https://www.vagaro.com/estheticsbymacyllcattanbar": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 2503
  },
  "https://www.7salonspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 643
+  "ms": 138
  },
  "https://www.advancedwellspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 476
- },
- "http://zoelifespasalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://zoelifespasalon.com/",
-  "ms": 4330
+  "ms": 251
  },
  "https://uber-nails.business.site/": {
   "status": "dead",
   "http_status": 404,
-  "ms": 587
- },
- "https://www.fringemain.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 347
- },
- "https://windsorbeauty.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 532
+  "ms": 264
  },
  "https://isb-oceanspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 741
+  "ms": 254
+ },
+ "https://www.fringemain.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 229
  },
  "http://soapsandsuchalpena.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://soapsandsuchalpena.com/",
-  "ms": 1033
+  "ms": 571
  },
  "https://tina-nail-spa.edan.io/#google_vignette": {
   "status": "blocked",
   "http_status": 403,
   "final_url": "https://tina-nail-spa.edan.io/",
-  "ms": 328
+  "ms": 156
  },
- "https://electricsunsalon.com/": {
+ "https://windsorbeauty.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 679
+  "ms": 572
  },
  "https://familynails2.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 755
+  "ms": 357
  },
- "https://www.pinkbeautymedcenter.com/": {
+ "https://electricsunsalon.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 659
- },
- "https://kozynailsandspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 774
- },
- "https://www.bluenailsandspa.com/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 739
+  "ms": 427
  },
  "https://linktr.ee/sstardustnails": {
   "status": "live",
   "http_status": 200,
-  "ms": 803
+  "ms": 250
  },
- "https://www.pristinenails.biz/": {
+ "http://zoelifespasalon.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 3463
+  "final_url": "https://zoelifespasalon.com/",
+  "ms": 4588
  },
- "https://prettynailssterlingheights.com/": {
+ "https://kozynailsandspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1029
+  "ms": 346
  },
- "https://totaltanwellness.com/": {
+ "https://www.pinkbeautymedcenter.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 522
+  "ms": 426
+ },
+ "https://www.personasalonspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 238
  },
  "https://nirvanaorganicspa.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 781
+  "ms": 275
+ },
+ "https://prettynailssterlingheights.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 303
  },
  "https://www.handandstoneclintontownship.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://handandstone.com/locations/clinton-township/",
-  "ms": 1530
+  "ms": 686
  },
- "https://www.personasalonspa.com/": {
+ "https://totaltanwellness.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 667
- },
- "https://beautifulbodyspami.wixsite.com/beautifulbodyspa": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 335
- },
- "https://rrmedispa.com/": {
-  "status": "error",
-  "error": "ECONNRESET",
-  "ms": 324
+  "ms": 293
  },
  "https://chilipepperstanning.com/locations/sterling-heights/5822-15-mile/": {
   "status": "live",
   "http_status": 200,
-  "ms": 826
+  "ms": 173
+ },
+ "https://beautifulbodyspami.wixsite.com/beautifulbodyspa": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 190
+ },
+ "https://rrmedispa.com/": {
+  "status": "error",
+  "error": "ECONNRESET",
+  "ms": 195
+ },
+ "https://www.bluenailsandspa.com/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 763
  },
  "https://organicnailspami.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 540
- },
- "https://bahamabreezesalon.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 2990
- },
- "https://prettyeyebrowsmi.com/location/833/Sterling-Heights-MI": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 787
- },
- "https://www.nectarbodyfaceskin.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 644
- },
- "https://bloomnailandspamonroe.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 813
- },
- "https://tanbardundee.com/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 639
+  "ms": 114
  },
  "https://www.alexandra-vincent-esthetics.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1240
+  "ms": 485
  },
- "https://www.luckymonkeytattoo.com/": {
+ "https://bloomnailandspamonroe.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 539
+  "ms": 376
  },
- "http://www.iconictattoodetroit.com/": {
+ "https://tanbardundee.com/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 87
+ },
+ "https://www.nectarbodyfaceskin.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 518
+  "ms": 534
  },
- "https://www.gypsykingstattoos.com/": {
+ "https://www.bluwaterspasalon.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 675
+  "ms": 188
  },
- "https://milanlaser.com/locations/mi/detroit/14471-lakeside-cir": {
+ "https://prettyeyebrowsmi.com/location/833/Sterling-Heights-MI": {
   "status": "live",
   "http_status": 200,
-  "ms": 1790
- },
- "https://www.vagaro.com/nails4usterlingheights/book-now": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1969
+  "ms": 633
  },
  "https://www.blackballtattoo.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1494
+  "ms": 124
+ },
+ "https://www.luckymonkeytattoo.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 296
+ },
+ "http://www.iconictattoodetroit.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 213
+ },
+ "https://www.gypsykingstattoos.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 198
+ },
+ "https://milanlaser.com/locations/mi/detroit/14471-lakeside-cir": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1011
+ },
+ "https://www.pristinenails.biz/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 3268
  },
  "https://www.upfootcare.com/": {
   "status": "dead",
   "http_status": 404,
-  "ms": 1561
+  "ms": 419
  },
  "https://www.restoringreliefmassage.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1250
- },
- "https://www.mstreetmassagetherapy.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1257
- },
- "https://www.bambooforesthealingarts.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 2026
+  "ms": 270
  },
  "https://www.jjukurispa.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://jjukurispa.com/",
-  "ms": 2054
+  "ms": 708
  },
  "https://www.metaphysicamassage.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.metaphysicawellness.com/",
-  "ms": 1993
+  "ms": 633
  },
- "https://www.threefatestattoogallery.com/": {
+ "https://bahamabreezesalon.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 643
+  "ms": 3019
  },
- "https://thebarrecode.com/studio/rochester-hills/": {
-  "status": "dead",
-  "http_status": 404,
-  "ms": 891
- },
- "http://www.glcmt.com/": {
+ "https://www.mstreetmassagetherapy.com/": {
   "status": "live",
   "http_status": 200,
-  "final_url": "https://www.glcmt.com/",
-  "ms": 2843
+  "ms": 481
  },
- "https://www.relaxstation.com/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 1354
- },
- "https://www.americanpridetattoos.com/": {
+ "https://www.vagaro.com/nails4usterlingheights/book-now": {
   "status": "live",
   "http_status": 200,
-  "final_url": "https://americanpridetattoos.com/",
-  "ms": 2053
+  "ms": 1641
  },
- "http://www.frontstreettattoostudio.com/": {
+ "https://www.bambooforesthealingarts.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1863
+  "ms": 1015
  },
  "https://massagegreenspa.com/locations/spa/livonia": {
   "status": "dead",
   "http_status": 404,
   "final_url": "https://www.massagegreenspa.com/locations/spa/livonia",
-  "ms": 2824
+  "ms": 622
+ },
+ "http://www.glcmt.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://www.glcmt.com/",
+  "ms": 704
+ },
+ "https://www.threefatestattoogallery.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 375
+ },
+ "https://www.relaxstation.com/": {
+  "status": "live",
+  "http_status": 202,
+  "ms": 300
+ },
+ "https://thebarrecode.com/studio/rochester-hills/": {
+  "status": "dead",
+  "http_status": 404,
+  "ms": 536
+ },
+ "https://www.americanpridetattoos.com/": {
+  "status": "live",
+  "http_status": 200,
+  "final_url": "https://americanpridetattoos.com/",
+  "ms": 1077
  },
  "https://www.karmaknife.art/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1445
- },
- "https://www.tranquilpalmsspa.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 1517
+  "ms": 684
  },
  "https://www.brandedbybrittanybooking.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 720
+  "ms": 587
  },
  "https://blackeagletattooco.com/": {
   "status": "dead",
   "error": "ENOTFOUND",
-  "ms": 776
+  "ms": 632
+ },
+ "http://www.frontstreettattoostudio.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 1164
  },
  "https://www.betterlivingalpena.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 789
+  "ms": 690
+ },
+ "https://www.massageworkstherapy.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 451
  },
  "https://massageblissokemos.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.massageblissokemos.com/",
-  "ms": 3038
- },
- "https://www.massageworkstherapy.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 820
+  "ms": 1623
  },
  "https://www.massagebook.com/Alpena~Massage~AlpenaTherapeuticMassage": {
   "status": "live",
   "http_status": 200,
-  "ms": 1125
- },
- "https://www.paragonink.com/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 731
- },
- "https://www.aworldofrelaxation.com/": {
-  "status": "blocked",
-  "http_status": 403,
-  "ms": 654
+  "ms": 499
  },
  "https://www.wellwishestattoo.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 857
+  "ms": 310
  },
- "https://feralcattattoo.com/": {
-  "status": "error",
-  "http_status": 500,
-  "ms": 1231
+ "https://www.paragonink.com/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 335
+ },
+ "https://www.aworldofrelaxation.com/": {
+  "status": "blocked",
+  "http_status": 403,
+  "ms": 311
  },
  "https://www.hivetattoo.ink/": {
   "status": "live",
   "http_status": 200,
-  "ms": 765
+  "ms": 466
  },
  "https://www.uticatattoos.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 809
+  "ms": 496
  },
  "https://www.serendipitydayspas.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 454
+  "ms": 502
  },
  "https://screamingneedletattoo.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 660
+  "ms": 592
+ },
+ "https://feralcattattoo.com/": {
+  "status": "error",
+  "http_status": 500,
+  "ms": 1144
  },
  "http://www.vitality4u.net/": {
   "status": "live",
   "http_status": 200,
-  "ms": 434
- },
- "https://www.coppercointattoo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 444
+  "ms": 617
  },
  "https://houseofjademassage.com/": {
-  "status": "error",
-  "error": "UND_ERR_SOCKET",
-  "ms": 401
+  "status": "live",
+  "http_status": 202,
+  "ms": 254
  },
  "https://www.emeraldsunstudios.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 372
- },
- "https://handandstone.com/locations/northville/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 189
+  "ms": 317
  },
  "https://starbirdtattoo.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 256
- },
- "http://soverignarmstattoogr.com/": {
-  "status": "dead",
-  "error": "ENOTFOUND",
-  "ms": 80
- },
- "https://www.meetinghousetattoo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 289
- },
- "https://www.folkloretattoomi.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 358
- },
- "https://www.leseaudesangtattoo.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 264
- },
- "https://truebluetattoocompany.com/": {
-  "status": "live",
-  "http_status": 200,
-  "final_url": "https://www.truebluetattoocompany.com/",
-  "ms": 298
- },
- "https://www.straydogstattoostudio.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 194
+  "ms": 309
  },
  "https://zen-ergy-spa.square.site/": {
   "status": "live",
   "http_status": 200,
-  "ms": 1055
+  "ms": 649
  },
- "https://www.pinupsandneedles.com/": {
-  "status": "error",
-  "http_status": 502,
-  "ms": 233
+ "https://www.coppercointattoo.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 593
+ },
+ "https://handandstone.com/locations/northville/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 315
+ },
+ "https://www.meetinghousetattoo.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 227
+ },
+ "http://soverignarmstattoogr.com/": {
+  "status": "dead",
+  "error": "ENOTFOUND",
+  "ms": 122
+ },
+ "https://www.folkloretattoomi.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 268
  },
  "https://tattoshopsnearme.com/liquid-swordz": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://tattoshopsnearme.com/liquid-swordz/",
-  "ms": 2173
+  "ms": 1760
  },
- "https://livinglightmassage.com/": {
+ "https://www.pinupsandneedles.com/": {
+  "status": "live",
+  "http_status": 202,
+  "ms": 145
+ },
+ "https://www.straydogstattoostudio.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 264
+  "ms": 188
  },
  "https://www.awolct.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 345
+  "ms": 223
  },
- "https://www.eternaltattoos.com/": {
+ "https://truebluetattoocompany.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 289
+  "final_url": "https://www.truebluetattoocompany.com/",
+  "ms": 498
+ },
+ "https://livinglightmassage.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 324
  },
  "https://www.lostcreektattoomi.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 450
+  "ms": 226
  },
- "http://www.goldentouchmassage.org/": {
+ "https://www.leseaudesangtattoo.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 529
+  "ms": 797
  },
- "http://dtmassage.com/": {
+ "https://www.eternaltattoos.com/": {
   "status": "live",
   "http_status": 200,
-  "final_url": "https://www.dtmassage.com/",
-  "ms": 1054
- },
- "https://25healthspamassage.wixsite.com/website": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 254
+  "ms": 240
  },
  "https://harborhealthandmassage.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://www.harborhealthandmassage.com/",
-  "ms": 795
- },
- "http://www.associatesmassage.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 529
- },
- "https://timberandtidestattooco.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 182
- },
- "https://www.fresha.com/lvp/st-ignace-tattoo-north-state-street-st-ignace-ylA7ky": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 120
- },
- "https://nanette.amtamembers.com/": {
-  "status": "live",
-  "http_status": 200,
-  "ms": 233
+  "ms": 594
  },
  "https://www.spiritofthenorthwellness.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 814
+  "ms": 325
+ },
+ "http://www.goldentouchmassage.org/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 492
+ },
+ "http://www.associatesmassage.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 439
+ },
+ "https://25healthspamassage.wixsite.com/website": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 400
  },
  "https://www.americanmadetattoos.com/": {
   "status": "blocked",
   "http_status": 403,
   "final_url": "https://expireddomains.com/domain/americanmadetattoos.com?utm_source=redi",
-  "ms": 968
+  "ms": 875
+ },
+ "https://www.fresha.com/lvp/st-ignace-tattoo-north-state-street-st-ignace-ylA7ky": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 202
+ },
+ "https://timberandtidestattooco.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 355
  },
  "https://millerinktattoostudio.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 457
+  "ms": 302
  },
- "https://www.ulta.com/stores/northville-mi-563": {
+ "http://dtmassage.com/": {
   "status": "live",
   "http_status": 200,
-  "ms": 360
+  "final_url": "https://www.dtmassage.com/",
+  "ms": 1551
  },
- "https://www.massagebook.com/therapists/AvodahRestorativeMassage": {
+ "https://www.tropicaltouchspas.com/locations/monroe-mi/": {
   "status": "live",
   "http_status": 200,
-  "ms": 993
+  "ms": 293
  },
  "https://www.studio42tattoo.com/": {
   "status": "live",
   "http_status": 200,
   "final_url": "https://studio42tattoo.com/",
-  "ms": 4865
+  "ms": 2197
+ },
+ "https://www.ulta.com/stores/northville-mi-563": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 386
+ },
+ "https://www.massagebook.com/therapists/AvodahRestorativeMassage": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 733
+ },
+ "https://www.tranquilpalmsspa.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 9226
+ },
+ "https://nanette.amtamembers.com/": {
+  "status": "live",
+  "http_status": 200,
+  "ms": 8123
  }
 }
