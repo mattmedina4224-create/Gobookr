@@ -1,0 +1,73 @@
+name: Scheduler end-to-end
+# Runs the shared scheduler against a throwaway Postgres 16 loaded with invented sample data
+# (tests/fixtures/design + tests/fixtures/scheduler) and drives it in Chromium on desktop and iPhone:
+# customer booking, walk-ins, lunch blocks, rescheduling, cancellation, simultaneous booking and staff
+# permissions. Screenshots and results are uploaded as a build artifact. Never touches production.
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'lib/scheduler/**'
+      - 'routes/scheduler.js'
+      - 'public/scheduler.*'
+      - 'db/migrations/20261231_shop_scheduler.sql'
+      - 'tests/fixtures/scheduler/**'
+      - 'scripts/scheduler-e2e.js'
+      - '.github/workflows/scheduler-e2e.yml'
+permissions:
+  contents: read
+concurrency:
+  group: scheduler-e2e-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  e2e:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_PASSWORD: design
+          POSTGRES_DB: tovara
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U postgres" --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      DATABASE_URL: postgres://postgres:design@localhost:5432/tovara
+      PGPASSWORD: design
+      PORT: '3000'
+      APP_URL: http://localhost:3000
+      BUSINESS_TEAMS_ENABLED: '1'
+      STRIPE_SECRET_KEY: disabled-in-preview
+      SCHEDULER_PILOT_SHOP_IDS: '50'
+      TRUST_PROXY: '1'
+      DB_READ_CACHE_TTL_MS: '0'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Install app and browser
+        run: |
+          npm install --no-audit --no-fund
+          npm install --no-save --no-audit --no-fund playwright@1
+          npx playwright install --with-deps chromium
+      - name: Load sample database and scheduler migration
+        run: |
+          for f in tests/fixtures/design/schema.sql tests/fixtures/design/seed.sql db/migrations/20261231_shop_scheduler.sql db/migrations/20261231_shop_scheduler.sql tests/fixtures/scheduler/seed.sql; do
+            psql -h localhost -U postgres -d tovara -v ON_ERROR_STOP=1 -q -f "$f"
+          done
+      - name: Start Tovara
+        run: |
+          nohup node server.js > /tmp/server.log 2>&1 &
+          for i in $(seq 1 30); do curl -sf http://localhost:3000/ > /dev/null && break; sleep 1; done
+      - name: Run scheduler end-to-end
+        run: node scripts/scheduler-e2e.js http://localhost:3000 /tmp/scheduler-shots
+      - name: Server log
+        if: always()
+        run: tail -n 200 /tmp/server.log || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: scheduler-e2e
+          path: /tmp/scheduler-shots
