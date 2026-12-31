@@ -95,7 +95,10 @@ function data(extra = {}) {
 }
 
 test('My Business has the brief’s sections, in order, and every tab renders cleanly', () => {
-  assert.deepEqual(BC.NAV.map((s) => s.label), ['Overview', 'My Business Profile', 'My Team', 'Recruiting', 'Analytics', 'AI Assistant', 'Settings']);
+  assert.deepEqual(BC.NAV.map((s) => s.label), ['Overview', 'My Business Profile', 'Calendar', 'My Team', 'Recruiting', 'Analytics', 'AI Assistant', 'Settings']);
+  // Calendar appears only for scheduler pilot locations.
+  assert.doesNotMatch(View.page({ shop: shopA, shops: [shopA], tab: 'overview', step: null, data: data() }), />Calendar</);
+  assert.match(View.page({ shop: shopA, shops: [shopA], tab: 'overview', step: null, data: { ...data(), scheduler: true } }), /href="\/dashboard\/schedule\?shop=\d+"/);
   for (const tab of BC.TAB_KEYS) {
     const html = View.page({ shop: shopA, shops: [shopA], tab, step: null, data: data() });
     assert.doesNotMatch(html, /undefined|NaN|\[object Object\]/, tab);
