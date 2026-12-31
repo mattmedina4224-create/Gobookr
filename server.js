@@ -37,6 +37,7 @@ require('./routes/billing')(router);
 require('./routes/square')(router);
 require('./routes/meta-connect')(router);
 require('./routes/shops')(router);
+require('./routes/scheduler')(router);
 require('./routes/shop-profile-routes')(router);
 require('./routes/recruiting')(router);
 require('./routes/shop-dashboard')(router);

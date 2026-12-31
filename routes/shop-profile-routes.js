@@ -168,6 +168,7 @@ function render(ctx, shop, shops, { tab, step, flash, status = 200, extra } = {}
     try { data.ai.drafts = AIB.drafts(shop.id); if (data.ai.mode !== 'off') data.ai.allowance = AIB.allowance(shop.id); } catch (_) { data.ai.unavailable = true; }
   }
   data.admin = isAdmin(ctx);
+  data.scheduler = require('../lib/scheduler/store').enabledFor(shop.id);
   const html = View.page({ shop, shops, tab: t, step: s, data, flash: flash || flashFromQuery(ctx.query) });
   send(ctx.res, html, status);
 }

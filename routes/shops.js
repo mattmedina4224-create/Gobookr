@@ -66,7 +66,8 @@ module.exports = function (router) {
     const saved = ctx.currentUser?.role === 'customer' ? ShopProfile.shopSaved(ctx.currentUser.id, shop.id) : false;
     const origin = appOrigin();
     const body = renderProfile({ shop, profile, listedPros, mode, canEdit: isOwner, relationship, csrf: ctx.session?.csrf_token || '', reviews,
-      saveControl: shopFavoriteControl(shop, ctx, saved), saveControlCompact: shopFavoriteControl(shop, ctx, saved), shareUrl: `${origin}/shop/${Number(shop.id)}` });
+      saveControl: shopFavoriteControl(shop, ctx, saved), saveControlCompact: shopFavoriteControl(shop, ctx, saved), shareUrl: `${origin}/shop/${Number(shop.id)}`,
+      tovaraBooking: claimed && require('../lib/scheduler/store').enabledFor(shop.id) });
     const shopUrl = siteUrl('/shop/' + shop.id);
     const local = localLinks({ state: shop.state, city: shop.city, categories: profile.categories });
     const business = structuredData(shop, profile, full, shopUrl);
